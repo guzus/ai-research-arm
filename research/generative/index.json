@@ -3802,5 +3802,19 @@
     "source": "workflow_dispatch",
     "prompt": "SemiAnalysis InferenceX adds TPU and Trainium: does the 1.5–2.5x perf-per-dollar edge over Nvidia GPUs survive pricing scrutiny",
     "tags": []
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-majmudaradam-s",
+    "file": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "Where Pricing Power Lives: Testing the 'AI Erases the Moat' Trope Against the Situational Awareness Letter",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-28T23:15:04Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/MajmudarAdam/status/2126636258093137935. Start by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
