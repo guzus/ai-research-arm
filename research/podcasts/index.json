@@ -1,9 +1,37 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-11-28T13:31:00Z",
+  "updated_at": "2026-11-28T21:51:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "interconnects-interviews:Ud4sQz-5TOk",
+      "show_id": "interconnects-interviews",
+      "show": "Interconnects (Nathan Lambert)",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "research"
+      ],
+      "title": "Today's Most Impactful Post-Training Research Directions",
+      "url": "https://www.youtube.com/watch?v=Ud4sQz-5TOk",
+      "video_id": "Ud4sQz-5TOk",
+      "audio_url": null,
+      "published_at": "2026-11-28T16:21:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-11-28T21:51:00Z",
+      "duration_s": 2422,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-11-28T21:51:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "cognitive-revolution:Bh17p93s8O4",
       "show_id": "cognitive-revolution",
@@ -25,8 +53,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-28T13:31:00Z",
-        "attempts": 1
+        "checked_at": "2026-11-28T21:51:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -53,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-28T13:31:00Z",
-        "attempts": 1
+        "checked_at": "2026-11-28T21:51:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +109,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-28T13:31:00Z",
-        "attempts": 3
+        "checked_at": "2026-11-28T21:51:00Z",
+        "attempts": 4
       },
       "excerpts": [],
       "description": ""
@@ -7996,414 +8024,6 @@
       },
       "excerpts": [],
       "description": "Artificial Analysis overhauls the Intelligence Index with version five, and the new benchmarks reshuffle the AI model leaderboard. NLW breaks down what changed, why private datasets and agentic tasks matter, and how the gap between US and open weight models widened. In the headlines: Google’s Gemini 4 Carbon takes the top spot, Google and Microsoft cloud earnings, and a broader DOJ probe into NVIDIA. The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "training-data:64vUl9k-IAQ",
-      "show_id": "training-data",
-      "show": "Sequoia Capital (Training Data)",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "startups"
-      ],
-      "title": "Crusoe CEO Chase Lochmiller: Turning Stranded Energy Into Intelligence",
-      "url": "https://www.youtube.com/watch?v=64vUl9k-IAQ",
-      "video_id": "64vUl9k-IAQ",
-      "audio_url": null,
-      "published_at": "2026-10-29T15:14:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 3642,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 9295,
-        "checked_at": "2026-10-31T03:14:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Everything from power generation, power delivery and power plant construction, working with independent power producers and utilities, to building data centers operating at scale, from very large to very small AI factories, and building and operating a managed AI cloud platform with managed services . This is a whole wide range of different workers.",
-          "at_s": 362,
-          "url": "https://www.youtube.com/watch?v=64vUl9k-IAQ&t=362s"
-        },
-        {
-          "text": "There are different margins in this chain that fluctuate depending on oil prices, consumer demand, or business needs. For us, I see it this way: we're trying to build an AI supergiant in the same way that Exxon and Chevron are supergiants in the oil and gas industry.",
-          "at_s": 1110,
-          "url": "https://www.youtube.com/watch?v=64vUl9k-IAQ&t=1110s"
-        },
-        {
-          "text": "We strive to find and stimulate innovative energy solutions. These could be projects like Blue Energy. They are testing new technologies for producing nuclear energy. We have another partnership with Allo that we recently announced—we're trying to launch the first AI factory based on small modular reactors at Idaho National Laboratory.",
-          "at_s": 1261,
-          "url": "https://www.youtube.com/watch?v=64vUl9k-IAQ&t=1261s"
-        },
-        {
-          "text": "From companies like Redwood Materials, which recycle old car batteries, to long-term storage solutions like Form Energy and Entora, which we believe will create cost-effective 100-hour batteries. There is a whole range of different solutions, and we believe we need them all. The demand for energy from intelligent systems is simply insatiable.",
-          "at_s": 1383,
-          "url": "https://www.youtube.com/watch?v=64vUl9k-IAQ&t=1383s"
-        },
-        {
-          "text": "So I was thinking about this and I felt like AI is a metascience that's not going to improve one thing, it's going to improve everything, right? I had a professor at Stanford named Andrew Yin, and he has this famous quote where he says, \"AI is like electricity,\" right? Electricity is not good for just one thing, right?",
-          "at_s": 1546,
-          "url": "https://www.youtube.com/watch?v=64vUl9k-IAQ&t=1546s"
-        },
-        {
-          "text": "It led to all these new startups that needed the exact same computing infrastructure that we were building, and the exact same storage, compute, networking, etc. solutions . I always felt that Bitcoin and AI—and I still do— actually go together really well, because AI data centers don't consume energy like Bitcoin mining does.",
-          "at_s": 1746,
-          "url": "https://www.youtube.com/watch?v=64vUl9k-IAQ&t=1746s"
-        }
-      ],
-      "description": "Chase Lochmiller runs one of the most operationally complex companies in AI: Crusoe builds power plants, manufactures electrical equipment, operates gigawatt-scale data centers, and runs a managed AI cloud on top, all under one roof. He just closed a round at a $31 billion valuation, and he got there by selling off the Bitcoin mining business that was paying the bills. Chase explains why Crusoe is modeled on Exxon, not a cloud provider, and why he partners with companies that"
-    },
-    {
-      "id": "nvidia:JXEMFLQwi4A",
-      "show_id": "nvidia",
-      "show": "NVIDIA",
-      "kind": "video",
-      "priority": "P1",
-      "tags": [
-        "official",
-        "compute"
-      ],
-      "title": "GTC Berlin 2026: Power Demand, Increasing Grid Reliability and Resiliency",
-      "url": "https://www.youtube.com/watch?v=JXEMFLQwi4A",
-      "video_id": "JXEMFLQwi4A",
-      "audio_url": null,
-      "published_at": "2026-10-29T15:14:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 2484,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 7257,
-        "checked_at": "2026-10-31T03:14:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "That means 15 years ago we had around 40 big power plants. Meanwhile in our system we have more than 1 million uh renewable generation plants. That means on European level we are the most decentralized energy system perhaps in the world. For example, we have more res residential storage systems connected to our system than in California.",
-          "at_s": 234,
-          "url": "https://www.youtube.com/watch?v=JXEMFLQwi4A&t=234s"
-        },
-        {
-          "text": "Um I would say if you would have asked me this two years ago I would say there is big differences and this is the way how we are tackling this but at the moment globally be it Indonesia be India talking with the customers there in Asia talking with the customers also in Europe but also northern South America",
-          "at_s": 578,
-          "url": "https://www.youtube.com/watch?v=JXEMFLQwi4A&t=578s"
-        },
-        {
-          "text": "Grid planning, how we're going to bring on new capacity, how we're going to make sure that power continues to flow. But let's switch over to the security dimension of this and and what happens when infrastructure is deliberately targeted or is affected.",
-          "at_s": 713,
-          "url": "https://www.youtube.com/watch?v=JXEMFLQwi4A&t=713s"
-        },
-        {
-          "text": "Before I come to the attacks on to our company, let me take one step back because security of supply has is one of our core values as a company. That is our daily business to be responsible 24 hours a day, 7 days a week to secure security of supply.",
-          "at_s": 1000,
-          "url": "https://www.youtube.com/watch?v=JXEMFLQwi4A&t=1000s"
-        },
-        {
-          "text": "I use it several times on other aspects how to protect the transformer, how to predict the transformer availability and how to increase the capacity. Um capacity is bit like okay like 20 years ago the car industry 30 years ago put sensors in the engine and they have higher efficiency. We talk about downsizing of engines.",
-          "at_s": 1497,
-          "url": "https://www.youtube.com/watch?v=JXEMFLQwi4A&t=1497s"
-        },
-        {
-          "text": "And you know, we've heard a lot in the industry right now about these longunning AI agents and and cyber attacks and the sophistication of them. Adnan, let me just ask real quick about you were one of the first energy companies to join us when we announced the open agent security platform.",
-          "at_s": 1778,
-          "url": "https://www.youtube.com/watch?v=JXEMFLQwi4A&t=1778s"
-        }
-      ],
-      "description": "Hear leaders from Siemens Energy, Bayernwerk, and TenneT discuss how AI and accelerated computing are helping modernize grid operations, integrate distributed energy resources, and keep power reliable as demand rises."
-    },
-    {
-      "id": "no-priors:EZcWEsMuLb4",
-      "show_id": "no-priors",
-      "show": "No Priors",
-      "kind": "podcast",
-      "priority": "P0",
-      "tags": [
-        "interviews",
-        "startups"
-      ],
-      "title": "Taking on ServiceNow: Coding Agents for the Rest of Us with Serval Co-Founder and CEO Jake Stauch",
-      "url": "https://www.youtube.com/watch?v=EZcWEsMuLb4",
-      "video_id": "EZcWEsMuLb4",
-      "audio_url": null,
-      "published_at": "2026-10-29T15:14:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 2286,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 7579,
-        "checked_at": "2026-10-31T03:14:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "So you say, \"Okay, I want my agent to do X, Y, and Z.\" Well, most large enterprise-level organizations will be very unhappy with this.",
-          "at_s": 354,
-          "url": "https://www.youtube.com/watch?v=EZcWEsMuLb4&t=354s"
-        },
-        {
-          "text": "I think just as email, Slack, and other tools have changed the way we communicate at work, personal agents will also become an important part of this. I think everyone will have their own personal agent who will perform tasks and delegate them to other personal agents. So your agent will communicate with other agents at work.",
-          "at_s": 991,
-          "url": "https://www.youtube.com/watch?v=EZcWEsMuLb4&t=991s"
-        },
-        {
-          "text": "Our enterprise customers, when it comes to overall code generation costs for development teams, have come a long way this year, right? They say, \"We'll let people try.\" Then we will use the tokens to the fullest, and then we will limit it and find out who is actually working productively.",
-          "at_s": 1291,
-          "url": "https://www.youtube.com/watch?v=EZcWEsMuLb4&t=1291s"
-        },
-        {
-          "text": "And so there will be a SaaS apocalypse, but precisely among those companies with small capitalization that offer individual solutions. I don't think you can really do without the core accounting systems: ERP, HRIS, ITSM, CRM. I think they will stay. They can transform, and what we see with Serval is we are displacing these tools.",
-          "at_s": 1496,
-          "url": "https://www.youtube.com/watch?v=EZcWEsMuLb4&t=1496s"
-        },
-        {
-          "text": "Or even: \"Let me just do it for you.\" And then we realized that it would be great if customers could simply communicate with an agent who understands their requirements and translates them into product primitives. So we created an agent called Catalyst that does just that. This is an agent for managing the platform .",
-          "at_s": 1670,
-          "url": "https://www.youtube.com/watch?v=EZcWEsMuLb4&t=1670s"
-        },
-        {
-          "text": "Today we are 200 people. 200 people. in January, so it's been a year of incredible growth. This is an impressive year. First, do you expect the hiring rate to remain as high, and as someone who believes in AI—why exactly?",
-          "at_s": 1996,
-          "url": "https://www.youtube.com/watch?v=EZcWEsMuLb4&t=1996s"
-        }
-      ],
-      "description": "What happens when you put code-generation agents in the hands of enterprise IT teams? With Serval, you get a system where it's easy for everyone to be a builder. Sarah Guo and Elad Gil sit down with Serval co-founder and CEO Jake Stauch to analyze his company’s direct challenge to ServiceNow as the enterprise automation and service management system of record. Jake explains that by building an AI platform for enterprise IT departments with Serval, users can safely build while"
-    },
-    {
-      "id": "microsoft-research:k6oC-6TPAr8",
-      "show_id": "microsoft-research",
-      "show": "Microsoft Research",
-      "kind": "video",
-      "priority": "P2",
-      "tags": [
-        "official",
-        "research"
-      ],
-      "title": "Microsoft Research Focus – Edition #97",
-      "url": "https://www.youtube.com/watch?v=k6oC-6TPAr8",
-      "video_id": "k6oC-6TPAr8",
-      "audio_url": null,
-      "published_at": "2026-10-29T15:14:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 415,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-01T06:47:00Z",
-        "attempts": 3
-      },
-      "excerpts": [],
-      "description": "Host Sowbhagya Suresh shares some of the latest news and cutting-edge research from across Microsoft—from understanding the challenges facing coding agents to uncovering how people use AI at work and improving extended-range weather forecasting. Introduction A self-improving agentic framework Understanding coding agent success and failure Evolving agent skills with activity logs Looking beyond similarities in AI use Helping teachers make more time for teaching Improving extended-range weather forecasting BioEmu2 now available in public preview Final thoughts"
-    },
-    {
-      "id": "decoder:Yvy_Qm14odU",
-      "show_id": "decoder",
-      "show": "Decoder with Nilay Patel",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "Anthropic is asking Wall Street to believe in AGI",
-      "url": "https://www.youtube.com/watch?v=Yvy_Qm14odU",
-      "video_id": "Yvy_Qm14odU",
-      "audio_url": null,
-      "published_at": "2026-10-29T15:14:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 2542,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 9249,
-        "checked_at": "2026-10-31T03:14:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Um you know right now if anthropics at 65 million of revenue per inference megawatt you know this was you know mid- teens last year at this time. And I I think what we've said on you know maybe opus 55 on a blackwell you can get to 100 120 million of revenue per megawatt.",
-          "at_s": 583,
-          "url": "https://www.youtube.com/watch?v=Yvy_Qm14odU&t=583s"
-        },
-        {
-          "text": "But but I think that's something and there's an interesting, you know, number in the S1 that 80% of revenue in the last six or last 3 months comes from models released in the last 6 months. So then you say, okay, 20% of the models are like Opus, you know, 4.5 um in earlier, you know, versions.",
-          "at_s": 798,
-          "url": "https://www.youtube.com/watch?v=Yvy_Qm14odU&t=798s"
-        },
-        {
-          "text": "And if you believe it c, you know, they include a cost of goods sold, it, you know, it's sub $50 per month. And they said the same thing of their top 5% of cloud code users, they're spending $18,000 a year on average.",
-          "at_s": 1515,
-          "url": "https://www.youtube.com/watch?v=Yvy_Qm14odU&t=1515s"
-        },
-        {
-          "text": "This is the marketing channel where Anthropic gets a rev share, right? And if you're AWS and you're saying, \"Oh, I'm running anthropic compute for, you know, let's say 10, you know, 10 million per megawatt, but now I'm getting 16% of 65 a megawatt plus the the compute, you know, cost as well.",
-          "at_s": 1686,
-          "url": "https://www.youtube.com/watch?v=Yvy_Qm14odU&t=1686s"
-        },
-        {
-          "text": "Searches now AI overviews. looking at the anthropic S1. What are you looking ahead to in OpenAIs because they are a more consumerf facing company? Yeah. So, OpenAI was 6040 consumer, you know, 60% consumer, 40% enterprise at the end of Q1, you know, that didn't flip for the first time until January or August to be enterprise focused.",
-          "at_s": 2277,
-          "url": "https://www.youtube.com/watch?v=Yvy_Qm14odU&t=2277s"
-        },
-        {
-          "text": "These token volumes didn't disappear. They just shifted to in Meta's internal models. Um, you know, they started cracking down on anti-distillation anthropic did and that was, you know, 5% of revenue, you know, prior and I think they said 5 to 7% was of revenue in the S1 is stuff against their terms of service.",
-          "at_s": 2410,
-          "url": "https://www.youtube.com/watch?v=Yvy_Qm14odU&t=2410s"
-        }
-      ],
-      "description": "Today, I’m joined by Joey Brookhart, an analyst at the chip and AI research firm SemiAnalysis, to help me dig into the story inside the massive Anthropic IPO filing. This isn’t just about a single company’s financials, or its lofty ambitions or frankly ludicrous risk factors, which include maybe automating every job or, you know, killing everyone. It’s also the clearest look yet at how the business of frontier AI actually works and who’s really paying for it. #anthropic #tech"
-    },
-    {
-      "id": "ai-daily-brief:HOgj6cJ9oxQ",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "AI Can Now Create Worlds You Can Change in Real Time",
-      "url": "https://www.youtube.com/watch?v=HOgj6cJ9oxQ",
-      "video_id": "HOgj6cJ9oxQ",
-      "audio_url": null,
-      "published_at": "2026-10-29T15:14:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 1729,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-01T06:47:00Z",
-        "attempts": 4
-      },
-      "excerpts": [],
-      "description": "Google’s Genie 4 shows how close AI is to inventing playable worlds on the fly, with big implications for gaming and robotics. NLW breaks down real-time prompting, generative audio, and the Gemini reasoning loop behind the new world model. In the headlines: Anthropic acquires a one-person biotech startup, markets cheer the Anthropic S1, and scientists push back on OpenAI’s physics disclosure. The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "a16z:cRJ7CfaK1Vc",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "How to Build the Next SpaceX or Tesla",
-      "url": "https://www.youtube.com/watch?v=cRJ7CfaK1Vc",
-      "video_id": "cRJ7CfaK1Vc",
-      "audio_url": null,
-      "published_at": "2026-10-29T15:14:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 2957,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 10653,
-        "checked_at": "2026-10-31T03:14:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "And now the company behind DJ or the the folks behind DJI are now the largest producers of robots in the world because what is very similar to a drone motor is a robot actuator which is the hardest part of building a robot.",
-          "at_s": 337,
-          "url": "https://www.youtube.com/watch?v=cRJ7CfaK1Vc&t=337s"
-        },
-        {
-          "text": "Um, and so the ability to to kind of pass on some of that capex to the defense industrial base, I think is uh will be really powerful as we as we uh rebuild kind of industrial capacity in the United States. So what specifically are you seeing startups do to drive down costs and move faster? Yeah.",
-          "at_s": 501,
-          "url": "https://www.youtube.com/watch?v=cRJ7CfaK1Vc&t=501s"
-        },
-        {
-          "text": "We need it for security and safety and deterrence, but then all of a sudden you're going to have this, you know, kind of robotic wave that will come in America. I said it, you know, AI can't turn a wrench yet. They can. They will eventually.",
-          "at_s": 1796,
-          "url": "https://www.youtube.com/watch?v=cRJ7CfaK1Vc&t=1796s"
-        },
-        {
-          "text": "Like, you know, they're going to build more 737s. They're going to get paid the same way if it's a for 50-y old landing gear or if it's a new landing gear. The problem though is when you keep iterating on these new requirements for end systems, at some point the 50-year-old subsystem just doesn't work.",
-          "at_s": 1977,
-          "url": "https://www.youtube.com/watch?v=cRJ7CfaK1Vc&t=1977s"
-        },
-        {
-          "text": "And another important point here is like you know you could be pessimistic and you can say okay Connor all these new military or end systems like not all of them are going to be adopted so like that that top down demand or or or or Aaron like we're not actually going to increase energy by four times like",
-          "at_s": 2199,
-          "url": "https://www.youtube.com/watch?v=cRJ7CfaK1Vc&t=2199s"
-        },
-        {
-          "text": "Just um there's that very famous chart of like US power production versus like China new new power new energy production like America's line is like basically flat and China's is you know up and to the right like like I I guess some question uh around like like what would it take to close that gap or how how",
-          "at_s": 2664,
-          "url": "https://www.youtube.com/watch?v=cRJ7CfaK1Vc&t=2664s"
-        }
-      ],
-      "description": "America’s defense, energy, manufacturing, and robotics booms are increasingly becoming one story: the rebuilding of the country’s industrial base. This year’s AD50 highlights the companies building across that stack, from critical materials and factories to the systems they ultimately power. a16z’s Erin Price-Wright and Connor Love join Elena Burger to unpack what has changed. They discuss how defense demand can help finance manufacturing capacity that ultimately serves much larger commercial markets, why AI is changing the economics of American factories,"
-    },
-    {
-      "id": "20vc:2-aUmDMZgLE",
-      "show_id": "20vc",
-      "show": "20VC",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Instinct Worth 30BN? | Microsoft Cuts 27,000 Jobs While Meta Taps Equity Markets for $95B CapEx",
-      "url": "https://www.youtube.com/watch?v=2-aUmDMZgLE",
-      "video_id": "2-aUmDMZgLE",
-      "audio_url": null,
-      "published_at": "2026-10-29T15:14:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 3617,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 11582,
-        "checked_at": "2026-10-31T10:34:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Tsuk needs $95 billion, and this week, on Monday, he announced a raise of up to $95 billion. 35— common stock, 60— market price program. Are there any conclusions to be drawn from this, combined with the fact that the chip market lost 200 billion in a day and the public markets are bleeding since Neo Clouds failed?",
-          "at_s": 1172,
-          "url": "https://www.youtube.com/watch?v=2-aUmDMZgLE&t=1172s"
-        },
-        {
-          "text": "Because China, in its own way, is also demonstrating amazing results, but it's interesting that that market fell by 40% and has strange liquidity, while ours is on fire. Speaking of China being on fire: Deep Seat is raising about $15 billion, the largest private round in China, by the way .",
-          "at_s": 1308,
-          "url": "https://www.youtube.com/watch?v=2-aUmDMZgLE&t=1308s"
-        },
-        {
-          "text": "Now OpenAI and others will fill that niche, and cheap models will bridge the gap , as each of them now has a much better and cheaper model. And we can see the share of these open-source models drop from 60-something percent on OpenRouter to 10% in half a year, and that wouldn't be anything extraordinary, given what we've seen.",
-          "at_s": 2026,
-          "url": "https://www.youtube.com/watch?v=2-aUmDMZgLE&t=2026s"
-        },
-        {
-          "text": "Legora raised 550 million at a valuation of 8.8 billion. We've talked a lot about Legora vs. Harvey in the past. And they crossed the 200 million mark in annual revenue. Um, just in the last 24 hours, there have been rumors. Um, and of course we never, ever comment on rumors, right, Rory?",
-          "at_s": 2256,
-          "url": "https://www.youtube.com/watch?v=2-aUmDMZgLE&t=2256s"
-        },
-        {
-          "text": "Okay, next item on the investment committee, Jason. Kevin Wilde leaves OpenAI Science to start Warp Science with 215 million. This is a very early pre-session, so you may feel uncomfortable because there is no data. OpenAI Research Chief Bob McGrew raised $232 million in a Series A round. We also have Lagora's $550 million round.",
-          "at_s": 2711,
-          "url": "https://www.youtube.com/watch?v=2-aUmDMZgLE&t=2711s"
-        },
-        {
-          "text": "What is OpenAI's growth potential at a valuation of $1.25 trillion? Well, look, both of these companies are going to become $10-20 trillion companies. Just look at their growth and scale. Look at Anthropic. Today, this is only 0.1% of the budgets of Fortune 500 companies.",
-          "at_s": 2887,
-          "url": "https://www.youtube.com/watch?v=2-aUmDMZgLE&t=2887s"
-        }
-      ],
-      "description": "Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more. Rory O’Driscoll is a General Partner @ Scale where he has led investments in category leaders such as Bill.com (BILL), Box (BOX), DocuSign (DOCU), and WalkMe (WKME), among others. Timestamps: Intro Anthropic Files S1 Why Anthropic May Still Be Underestimated The Scariest Metric in Anthropic’s S1 Is AI Debt Financing Starting to Break?"
     }
   ]
 }
