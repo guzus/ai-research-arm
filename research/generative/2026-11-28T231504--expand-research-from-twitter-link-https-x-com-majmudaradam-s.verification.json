@@ -1,0 +1,10 @@
+{"claims":[
+{"id":"v1","text":"The Citrini post says a competent developer could deploy a functional competitor in weeks, with new entrants passing 90-95% of the delivery fee through to the driver","verdict":"supported","citation":"https://www.citriniresearch.com/p/2028gic"},
+{"id":"v2","text":"DoorDash's Q3 2026 release reports 993 million orders, up 28% (17% excluding Deliveroo)","verdict":"supported","citation":"https://www.sec.gov/Archives/edgar/data/0001792789/000179278926000062/proddashex991-pressrelease.htm"},
+{"id":"v3","text":"NVIDIA reported Q3 FY2027 revenue of $115.8B, up 103% year on year","verdict":"supported","citation":"https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"},
+{"id": "v4","text":"Amazon's own Q3 2026 release shows operating income of $28.1B, of which AWS contributed $17.8B","verdict":"supported","citation":"https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"},
+{"id":"v5","text":"Davis and Palumbo estimate land at about 50% of housing value across 46 large metros at end-2004, up from 32% in 1984","verdict":"supported","citation":"https://www.federalreserve.gov/econres/feds/the-price-of-residential-land-in-large-us-cities.htm"},
+{"id":"v6","text":"One reported figure puts supply and capacity commitments at about $390B at 25 October, up from $119B in April","verdict":"weak","citation":"https://fourweekmba.com/ai-nvidia-supply-commitments-hit-390b-7-3x-its-cash-pile/"},
+{"id":"v7","text":"Morgan Stanley and DigiTimes estimates cited in a search summary put NVIDIA at about 60% of 2026 CoWoS capacity","verdict":"weak","citation":"https://wccftech.com/nvidia-alone-has-tsmc-advanced-packaging-lines-booked-for-several-years-ahead/"},
+{"id":"v8","text":"Morningstar reportedly upgraded 18 moat ratings and downgraded 59 in the first half of 2026","verdict":"weak","citation":"https://www.morningstar.com/stocks/how-measure-companys-competitive-advantage"}
+]}

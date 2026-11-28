@@ -1,5 +1,5 @@
 {
-  "article_count": 120,
+  "article_count": 121,
   "articles": [
     {
       "claim_count": 18,
@@ -1141,6 +1141,16 @@
       "stem": "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2",
       "tags": [],
       "title": "The 2.28x that was 4% silicon: does the TPU and Trainium perf-per-dollar edge survive pricing scrutiny?"
+    },
+    {
+      "claim_count": 6,
+      "created_at": "2026-11-28T23:15:04Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-majmudaradam-s",
+      "stem": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "Where Pricing Power Lives: Testing the 'AI Erases the Moat' Trope Against the Situational Awareness Letter"
     }
   ],
   "by_host": {
@@ -1164,7 +1174,8 @@
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c19",
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c30",
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c27",
-      "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c31"
+      "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c31",
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c3"
     ],
     "3dincites.com": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c17"
@@ -2644,6 +2655,9 @@
       "2026-07-23T173142--why-hims-hers-is-betting-on-peptide-therapy-and-what-it-coul#c16",
       "2026-07-23T173142--why-hims-hers-is-betting-on-peptide-therapy-and-what-it-coul#c3"
     ],
+    "citriniresearch.com": [
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c1"
+    ],
     "citybiz.co": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c4"
     ],
@@ -3843,7 +3857,8 @@
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c2"
     ],
     "federalreserve.gov": [
-      "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c42"
+      "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c42",
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c6"
     ],
     "fedscoop.com": [
       "2026-07-13T201149--expand-research-from-twitter-link-https-x-com-guilleflorvs-s#c12"
@@ -4723,7 +4738,8 @@
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c1",
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c2",
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c3",
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c34"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c34",
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c4"
     ],
     "investor.sandisk.com": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c40"
@@ -4765,7 +4781,8 @@
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c14"
     ],
     "ir.aboutamazon.com": [
-      "2026-06-24T160453--test-ornn-com-codex-2#C13"
+      "2026-06-24T160453--test-ornn-com-codex-2#C13",
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c5"
     ],
     "ir.crowdstrike.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c25"
@@ -6482,7 +6499,9 @@
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c30",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c41",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c6",
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c35"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c35",
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c2",
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c3"
     ],
     "securityaffairs.com": [
       "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c8"
@@ -7870,6 +7889,9 @@
     "https://247wallst.com/investing/2026/07/17/amd-falls-5-intel-drops-4-nvidia-slides-3-before-recovering-as-rotation-hits-semiconductor-stocks": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c19",
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c30"
+    ],
+    "https://247wallst.com/investing/2026/10/30/out-of-993-million-doordash-orders-ai-agents-only-placed-a-few-hundred": [
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c3"
     ],
     "https://808bits.com/articles/binance-hot-wallet-eip-7702-delegations": [
       "2026-10-30T055440--expand-research-from-twitter-link-https-x-com-odysseas-eth-s#c2"
@@ -11929,6 +11951,9 @@
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c2",
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c3"
     ],
+    "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027": [
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c4"
+    ],
     "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx": [
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c34"
     ],
@@ -11980,6 +12005,9 @@
     ],
     "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-First-Quarter-Results/default.aspx": [
       "2026-06-24T160453--test-ornn-com-codex-2#C13"
+    ],
+    "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results": [
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c5"
     ],
     "https://ir.crowdstrike.com/news-releases/news-release-details/2026-crowdstrike-global-threat-report-ai-accelerates-adversaries": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c25"
@@ -15310,6 +15338,9 @@
       "2026-07-23T173142--why-hims-hers-is-betting-on-peptide-therapy-and-what-it-coul#c16",
       "2026-07-23T173142--why-hims-hers-is-betting-on-peptide-therapy-and-what-it-coul#c3"
     ],
+    "https://www.citriniresearch.com/p/2028gic": [
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c1"
+    ],
     "https://www.citybiz.co/article/882039/citadel-buys-most-of-ai-hedge-fund-situational-awareness-public-portfolio-after-tech-selloff": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c4"
     ],
@@ -16125,6 +16156,9 @@
     "https://www.federalregister.gov/public-inspection/raw_text/202/621/447.txt": [
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c1",
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c2"
+    ],
+    "https://www.federalreserve.gov/econres/feds/the-price-of-residential-land-in-large-us-cities.htm": [
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c6"
     ],
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c42"
@@ -17536,6 +17570,9 @@
     "https://www.sec.gov/Archives/edgar/data/0001783879/000178387926000114/hood-20260630.htm": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c19"
     ],
+    "https://www.sec.gov/Archives/edgar/data/0001792789/000179278926000062/proddashex991-pressrelease.htm": [
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c3"
+    ],
     "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm": [
       "2026-07-02T105627--meta-compute-meta-selling-surplus-ai-capacity-and-the-neoclo#c12",
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c22"
@@ -17667,6 +17704,9 @@
     ],
     "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000019/mrvl-20260502.htm": [
       "2026-08-22T155949--marvell-s-58-97m-share-google-warrant-what-240-tranches-of-5#mrvl-6"
+    ],
+    "https://www.sec.gov/Archives/edgar/data/2045724/000093583626000610/form13fInfoTable.xml": [
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c2"
     ],
     "https://www.sec.gov/Archives/edgar/data/2084026/000143774926017093/quma20260513_s1a.htm": [
       "2026-08-20T161810--expand-research-from-twitter-link-https-x-com-crypto-mckenna#c6"
@@ -19027,7 +19067,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3472,
+  "claim_count": 3478,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -101227,9 +101267,150 @@
       "source_tiers": [],
       "source_urls": [],
       "type": "derived"
+    },
+    {
+      "article": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s",
+      "article_created_at": "2026-11-28T23:15:04Z",
+      "article_title": "Where Pricing Power Lives: Testing the 'AI Erases the Moat' Trope Against the Situational Awareness Letter",
+      "as_of": "2026-02-22",
+      "claim": "Citrini's 2028 Global Intelligence Crisis post says a competent developer could deploy a DoorDash competitor in weeks with 90-95% fee pass-through; Amazon is not named",
+      "confidence": "medium",
+      "hosts": [
+        "citriniresearch.com"
+      ],
+      "id": "c1",
+      "key": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.citriniresearch.com/p/2028gic"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s",
+      "article_created_at": "2026-11-28T23:15:04Z",
+      "article_title": "Where Pricing Power Lives: Testing the 'AI Erases the Moat' Trope Against the Situational Awareness Letter",
+      "as_of": "2026-09-30",
+      "claim": "Situational Awareness LP's 13F-HR for Q3 2026 reports about $1.58B, about 66% calls, with no NVDA/AMD/AVGO/ASML/TSM lines and no puts",
+      "confidence": "medium",
+      "hosts": [
+        "sec.gov"
+      ],
+      "id": "c2",
+      "key": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c2",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2045724/000093583626000610/form13fInfoTable.xml"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s",
+      "article_created_at": "2026-11-28T23:15:04Z",
+      "article_title": "Where Pricing Power Lives: Testing the 'AI Erases the Moat' Trope Against the Situational Awareness Letter",
+      "as_of": "2026-10-28",
+      "claim": "DoorDash Q3 2026 orders were 993M, up 28% (17% excluding Deliveroo); third-party agents placed several hundred orders cumulatively",
+      "confidence": "high",
+      "hosts": [
+        "247wallst.com",
+        "sec.gov"
+      ],
+      "id": "c3",
+      "key": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c3",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001792789/000179278926000062/proddashex991-pressrelease.htm",
+        "https://247wallst.com/investing/2026/10/30/out-of-993-million-doordash-orders-ai-agents-only-placed-a-few-hundred"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s",
+      "article_created_at": "2026-11-28T23:15:04Z",
+      "article_title": "Where Pricing Power Lives: Testing the 'AI Erases the Moat' Trope Against the Situational Awareness Letter",
+      "as_of": "2026-11-17",
+      "claim": "NVIDIA Q3 FY2027 revenue was $115.8B, up 103%, with Q4 gross margin guided to 71-72%",
+      "confidence": "high",
+      "hosts": [
+        "investor.nvidia.com"
+      ],
+      "id": "c4",
+      "key": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c4",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s",
+      "article_created_at": "2026-11-28T23:15:04Z",
+      "article_title": "Where Pricing Power Lives: Testing the 'AI Erases the Moat' Trope Against the Situational Awareness Letter",
+      "as_of": "2026-10-29",
+      "claim": "Amazon Q3 2026 operating income was $28.1B of which AWS was $17.8B",
+      "confidence": "high",
+      "hosts": [
+        "ir.aboutamazon.com"
+      ],
+      "id": "c5",
+      "key": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c5",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s",
+      "article_created_at": "2026-11-28T23:15:04Z",
+      "article_title": "Where Pricing Power Lives: Testing the 'AI Erases the Moat' Trope Against the Situational Awareness Letter",
+      "as_of": "2006-06-01",
+      "claim": "Land was about 50% of housing value across 46 large US metros at end-2004, up from 32% in 1984",
+      "confidence": "high",
+      "hosts": [
+        "federalreserve.gov"
+      ],
+      "id": "c6",
+      "key": "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c6",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://www.federalreserve.gov/econres/feds/the-price-of-residential-land-in-large-us-cities.htm"
+      ],
+      "type": "metric"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1638,
+  "reusable_count": 1640,
   "schema_version": 1
 }
