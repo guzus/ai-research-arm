@@ -1,0 +1,13 @@
+Twitter/X AI Pulse - 2026-11-28 23:37:40 UTC
+
+CYCLE: Platforms put agent access behind official gateways
+
+QUICK HITS:
+• Google reportedly requires AI agents to reach Workspace via official MCP/CLI from 1 Feb 2027 [⚠]
+• Azure AI Gateway reportedly GA as standalone multi-model service, 17 regions [⚠]
+• Cloudflare reportedly launches Search for Agents [⚠]
+• DeepSeek reportedly open-sources Ascend 950 kernels near theoretical peak [⚠]
+
+WATCH: Google's Workspace announcement on the 1 Feb 2027 API limits
+
+Full update on GitHub.
