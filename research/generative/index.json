@@ -3816,5 +3816,19 @@
     "tags": [
       "twitter-seed"
     ]
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+    "file": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-29T08:13:31Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/oliviscusAI/status/2125961372559454527\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]

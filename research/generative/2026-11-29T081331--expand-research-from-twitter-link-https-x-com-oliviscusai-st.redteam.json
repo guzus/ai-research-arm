@@ -1,0 +1,7 @@
+{
+  "findings": [
+    {"claim_id": "c1", "claim_text": "Table III of the paper totals $4,312 using US prices and $3,236 using China prices, and the line items add up to both totals.", "contradicting_url": "https://orobot.io/o/program/BROKER-2/berkeley-humanoid-lite", "contradicting_quote": "Re-priced from Digikey, the cart total is $4,794.17; the original published sheet is now $443.58 low.", "severity": "low", "no_contradiction_found": false},
+    {"claim_id": "c2", "claim_text": "The durability evidence is a single 60-hour rig test.", "contradicting_url": "https://lite.berkeley-humanoid.org", "contradicting_quote": "Extensive testing on the 3D-printed actuators to validate their durability and alleviate concerns about the reliability of plastic components.", "severity": "low", "no_contradiction_found": false},
+    {"claim_id": "c3", "claim_text": "Height is stated inconsistently across sources.", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true}
+  ]
+}

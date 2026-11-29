@@ -1,5 +1,5 @@
 {
-  "article_count": 121,
+  "article_count": 122,
   "articles": [
     {
       "claim_count": 18,
@@ -1151,6 +1151,16 @@
         "twitter-seed"
       ],
       "title": "Where Pricing Power Lives: Testing the 'AI Erases the Moat' Trope Against the Situational Awareness Letter"
+    },
+    {
+      "claim_count": 18,
+      "created_at": "2026-11-29T08:13:31Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "stem": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports"
     }
   ],
   "by_host": {
@@ -2083,7 +2093,16 @@
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c12",
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c15",
       "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c6",
-      "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c7"
+      "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c7",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c1",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c11",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c2",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c3",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c4",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c5",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c6",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c7"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -2381,7 +2400,8 @@
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c12",
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c3",
       "2026-09-01T072226--expand-research-from-twitter-link-https-x-com-runecrypto-sta#c4",
-      "2026-09-24T044452--expand-research-from-twitter-link-https-x-com-goshawktrades#c22"
+      "2026-09-24T044452--expand-research-from-twitter-link-https-x-com-goshawktrades#c22",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c12"
     ],
     "bloomberglinea.com": [
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c32"
@@ -3672,7 +3692,12 @@
     ],
     "engadget.com": [
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c13",
-      "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c2"
+      "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c2",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c12"
+    ],
+    "engineering.berkeley.edu": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c3",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c7"
     ],
     "engineering.columbia.edu": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c5"
@@ -3806,7 +3831,9 @@
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c9"
     ],
     "eweek.com": [
-      "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c23"
+      "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c23",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c15",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c16"
     ],
     "explainx.ai": [
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c15"
@@ -4271,7 +4298,8 @@
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c1",
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c18",
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c2",
-      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c4"
+      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c4",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c8"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -5094,6 +5122,9 @@
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c27",
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c19"
     ],
+    "lite.berkeley-humanoid.org": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c9"
+    ],
     "littletech.org": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c24",
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c15"
@@ -5300,6 +5331,9 @@
       "2026-08-01T195437--alphabet-s-43-8b-tpu-lease-backstops-the-off-balance-sheet-l#c12",
       "2026-08-01T195437--alphabet-s-43-8b-tpu-lease-backstops-the-off-balance-sheet-l#c28"
     ],
+    "mmscience.eu": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17"
+    ],
     "modlabupenn.org": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c17"
     ],
@@ -5459,7 +5493,8 @@
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c43",
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c10",
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c15",
-      "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c15"
+      "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c15",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c18"
     ],
     "newsletter.semianalysis.com": [
       "2026-05-27T035557--800-vdc-architecture#c7",
@@ -6259,6 +6294,9 @@
     "robostrategy.co": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c16"
     ],
+    "roboticsproceedings.org": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c1"
+    ],
     "robotmetabolism.github.io": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c1",
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c26"
@@ -6955,7 +6993,8 @@
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c23",
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c24",
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c13",
-      "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c26"
+      "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c26",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c14"
     ],
     "techflowpost.com": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c20",
@@ -7215,7 +7254,9 @@
     ],
     "therobotreport.com": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c2",
-      "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c12"
+      "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c12",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c13",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c15"
     ],
     "thessdguy.com": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c37"
@@ -7798,7 +7839,8 @@
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c1",
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c1",
       "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c1",
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c1"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c1",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c10"
     ],
     "xbow.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c34",
@@ -8609,6 +8651,9 @@
     "https://arxiv.org/abs/2211.13221": [
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c36"
     ],
+    "https://arxiv.org/abs/2302.11240": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17"
+    ],
     "https://arxiv.org/abs/2303.13408": [
       "2026-08-11T084945--eu-ai-act-article-50-2-claude-s-text-watermark-the-six-signa#c17"
     ],
@@ -8721,6 +8766,9 @@
     "https://arxiv.org/abs/2407.21530": [
       "2026-06-26T051353--cursor-eval-integrity-research-opus-4-8-and-composer-2-5#c15"
     ],
+    "https://arxiv.org/abs/2407.21781": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c11"
+    ],
     "https://arxiv.org/abs/2407.21783": [
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c12"
     ],
@@ -8825,6 +8873,9 @@
     "https://arxiv.org/abs/2504.13837": [
       "2026-06-15T070337--harvey-nemotron-open-weight-legal-post-training#c11",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c44"
+    ],
+    "https://arxiv.org/abs/2504.17249": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c1"
     ],
     "https://arxiv.org/abs/2504.17950": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c16"
@@ -9150,6 +9201,14 @@
     "https://arxiv.org/html/2504.16054": [
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c20"
     ],
+    "https://arxiv.org/html/2504.17249v1": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c2",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c3",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c4",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c5",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c6",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c7"
+    ],
     "https://arxiv.org/html/2506.02634v3": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c25"
     ],
@@ -9315,6 +9374,9 @@
     ],
     "https://arxiv.org/pdf/1911.11793": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c18"
+    ],
+    "https://arxiv.org/pdf/2202.12395": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17"
     ],
     "https://arxiv.org/pdf/2208.06046": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c21"
@@ -10673,6 +10735,10 @@
     "https://energynews.pro/en/south-korea-9-7-industrial-electricity-rate-hike-to-reduce-kepcos-losses": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c9"
     ],
+    "https://engineering.berkeley.edu/news/2025/06/berkeley-engineers-develop-customizable-3d-printed-robot-for-tech-newbies": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c3",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c7"
+    ],
     "https://engineering.fb.com/2024/10/15/data-infrastructure/metas-open-ai-hardware-vision": [
       "2026-05-27T035557--800-vdc-architecture#c39"
     ],
@@ -11263,6 +11329,9 @@
     "https://github.com/Ensembl/VEP_plugins/blob/release/116/AVI.pm": [
       "2026-09-08T174432--alphagenome-atlas-what-9-billion-predicted-single-nucleotide#c28",
       "2026-09-08T174432--alphagenome-atlas-what-9-billion-predicted-single-nucleotide#c3"
+    ],
+    "https://github.com/HybridRobotics/Berkeley-Humanoid-Lite": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c8"
     ],
     "https://github.com/MoonshotAI/Kimi-K2": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c19"
@@ -12185,6 +12254,9 @@
     "https://link.springer.com/chapter/10.1007/978-1-4757-5055-3_27": [
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c11"
     ],
+    "https://lite.berkeley-humanoid.org": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c9"
+    ],
     "https://littletech.org": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c24",
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c15"
@@ -12360,6 +12432,9 @@
     "https://mlq.ai/news/zuckerberg-says-meta-cloud-business-is-definitely-on-the-table-as-ai-capex-hits-145-billion": [
       "2026-07-02T105627--meta-compute-meta-selling-surplus-ai-capacity-and-the-neoclo#c3"
     ],
+    "https://mmscience.eu/journal/issues/march-2021/articles/experimental-analysis-of-temperature-resistance-of-3d-printed-pla-components/download": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17"
+    ],
     "https://money.usnews.com/investing/articles/tokenized-stocks-what-they-are-and-what-investors-should-know-now": [
       "2026-09-01T072226--expand-research-from-twitter-link-https-x-com-runecrypto-sta#c18"
     ],
@@ -12476,6 +12551,9 @@
     "https://news.ycombinator.com/item?id=43773563": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c10",
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c15"
+    ],
+    "https://news.ycombinator.com/item?id=43800002": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c18"
     ],
     "https://news.ycombinator.com/item?id=48451723": [
       "2026-07-25T150015--claude-opus-5-launch-the-non-monotonic-effort-scaling-anomal#c6"
@@ -13466,6 +13544,9 @@
     "https://robostrategy.co/portfolio": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c16"
     ],
+    "https://roboticsproceedings.org/rss21/p062.html": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c1"
+    ],
     "https://robotmetabolism.github.io": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c1",
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c26"
@@ -14007,6 +14088,9 @@
     ],
     "https://techcrunch.com/2025/05/22/anthropics-new-claude-4-ai-models-can-reason-over-many-steps": [
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c25"
+    ],
+    "https://techcrunch.com/2025/05/29/hugging-face-unveils-two-new-humanoid-robots": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c14"
     ],
     "https://techcrunch.com/2025/06/17/sam-altman-says-meta-tried-and-failed-to-poach-openais-talent-with-100m-offers": [
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c13"
@@ -15093,6 +15177,9 @@
     "https://www.bloomberg.com/news/articles/2025-07-09/openai-closes-6-5-billion-deal-to-buy-jony-ive-s-device-startup": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c34"
     ],
+    "https://www.bloomberg.com/news/articles/2025-07-25/china-s-unitree-r1-is-a-humanoid-robot-costing-less-than-6-000": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c12"
+    ],
     "https://www.bloomberg.com/news/articles/2025-07-30/scale-rival-surge-ai-in-talks-for-funding-at-25-billion-value": [
       "2026-06-22T061332--frontier-ai-data-supply-chain#c5"
     ],
@@ -16065,6 +16152,9 @@
     "https://www.engadget.com/2267975/google-is-sending-a-teensy-tiny-ai-data-center-to-space": [
       "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c2"
     ],
+    "https://www.engadget.com/ai/this-humanoid-robot-can-do-cartwheels-handstands-and-roundhouse-kicks-at-less-than-6000-184500276": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c12"
+    ],
     "https://www.engineering.columbia.edu/about/news/robots-grow-consuming-other-robots": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c5"
     ],
@@ -16110,6 +16200,10 @@
     ],
     "https://www.everycrsreport.com/files/2026-07-06_IF13197_040ec0186a0ab2f122d18ba43dc6b3c14e7f285e.html": [
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c9"
+    ],
+    "https://www.eweek.com/news/menlo-research-asimov-diy-humanoid-robot-kit": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c15",
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c16"
     ],
     "https://www.eweek.com/security/anthropic-deepseek-moonshot-minimax-targeted-claude": [
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c23"
@@ -18171,6 +18265,12 @@
     "https://www.theregister.com/2026/04/24/deepseek_v4": [
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c25"
     ],
+    "https://www.therobotreport.com/6-lessons-learned-watching-a-robotics-startup-die-from-the-inside": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c15"
+    ],
+    "https://www.therobotreport.com/unitree-ipo-shows-a-real-hardware-business-the-humanoid-case-is-still-early": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c13"
+    ],
     "https://www.therobotreport.com/unitree-robotics-unveils-g1-humanoid-for-16k": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c2",
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c12"
@@ -18920,6 +19020,9 @@
     "https://x.com/nickevanjoseph/status/2056760504949842219": [
       "2026-07-13T201149--expand-research-from-twitter-link-https-x-com-guilleflorvs-s#c2"
     ],
+    "https://x.com/oliviscusAI/status/2125961372559454527": [
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c10"
+    ],
     "https://x.com/ollobrains/status/2065753665009516636": [
       "2026-06-29T045739--grok-4-5-spacex-s-monthly-from-scratch-1-5t-v9-cadence-and-t#c15",
       "2026-06-29T045739--grok-4-5-spacex-s-monthly-from-scratch-1-5t-v9-cadence-and-t#c19"
@@ -19067,7 +19170,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3478,
+  "claim_count": 3496,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -101408,9 +101511,443 @@
         "https://www.federalreserve.gov/econres/feds/the-price-of-residential-land-in-large-us-cities.htm"
       ],
       "type": "metric"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2025-04-24",
+      "claim": "Berkeley Humanoid Lite paper (arXiv 2504.17249, submitted 24 Apr 2025, RSS XXI 2025) claims an open-source 3D-printed humanoid with total hardware cost under $5,000 at US market prices.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org",
+        "roboticsproceedings.org"
+      ],
+      "id": "c1",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic",
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2504.17249",
+        "https://roboticsproceedings.org/rss21/p062.html"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2026-11-26",
+      "claim": "Seed tweet by @oliviscusAI, 2026-11-26, announces build of Berkeley Humanoid Lite, claims 3D-printed modular gearboxes, off-the-shelf parts, CAD/firmware/training code, 'five-figure parts order'; 102,540 views at fetch time.",
+      "confidence": "medium",
+      "hosts": [
+        "x.com"
+      ],
+      "id": "c10",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c10",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "opinion"
+      ],
+      "source_urls": [
+        "https://x.com/oliviscusAI/status/2125961372559454527"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2024-07-31",
+      "claim": "Original Berkeley Humanoid (arXiv 2407.21781, 31 Jul 2024) is a separate research platform for learning-based control.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c11",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2407.21781"
+      ],
+      "type": "definition"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2025-07-25",
+      "claim": "Unitree R1 launched 2025-07-25 at 39,900 yuan (~$5,900), 121 cm, 25 kg, 26 joints, without working hands; G1 starts at $16,000.",
+      "confidence": "medium",
+      "hosts": [
+        "bloomberg.com",
+        "engadget.com"
+      ],
+      "id": "c12",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c12",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.engadget.com/ai/this-humanoid-robot-can-do-cartwheels-handstands-and-roundhouse-kicks-at-less-than-6000-184500276",
+        "https://www.bloomberg.com/news/articles/2025-07-25/china-s-unitree-r1-is-a-humanoid-robot-costing-less-than-6-000"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2026-03-25",
+      "claim": "Unitree IPO filing: humanoid ASP fell from ~$85,000 (2023) to ~$25,000 (9M 2025); 3,551 humanoids sold in 9M 2025; 73.6% of humanoid revenue from research and education.",
+      "confidence": "medium",
+      "hosts": [
+        "therobotreport.com"
+      ],
+      "id": "c13",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c13",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.therobotreport.com/unitree-ipo-shows-a-real-hardware-business-the-humanoid-case-is-still-early"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2025-05-29",
+      "claim": "Hugging Face announced HopeJR on 2025-05-29: ~$3,000 estimate, 66 actuated DoF, co-designed with The Robot Studio; tele-operated in the demo.",
+      "confidence": "medium",
+      "hosts": [
+        "techcrunch.com"
+      ],
+      "id": "c14",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c14",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://techcrunch.com/2025/05/29/hugging-face-unveils-two-new-humanoid-robots"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2026-05-20",
+      "claim": "K-Scale Labs shut down in late 2025 after failing to close a Series A; K-Bot Founder's Edition was $8,999; IP released as open source.",
+      "confidence": "medium",
+      "hosts": [
+        "eweek.com",
+        "therobotreport.com"
+      ],
+      "id": "c15",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c15",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.therobotreport.com/6-lessons-learned-watching-a-robotics-startup-die-from-the-inside",
+        "https://www.eweek.com/news/menlo-research-asimov-diy-humanoid-robot-kit"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2026-05-20",
+      "claim": "Menlo Research Asimov kit: $15,000 target price unassembled, 1.20 m, 35 kg, >25 DoF, mostly MJF-printed structure (reported 2026-05-20).",
+      "confidence": "medium",
+      "hosts": [
+        "eweek.com"
+      ],
+      "id": "c16",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c16",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.eweek.com/news/menlo-research-asimov-diy-humanoid-robot-kit"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2023-02-21",
+      "claim": "PLA softens near its ~60 C glass transition and can creep well below it; an open-source printed legged-robot actuator uses high-temp resin for parts near the motor.",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org",
+        "mmscience.eu"
+      ],
+      "id": "c17",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic",
+        "academic",
+        "academic"
+      ],
+      "source_urls": [
+        "https://mmscience.eu/journal/issues/march-2021/articles/experimental-analysis-of-temperature-resistance-of-3d-printed-pla-components/download",
+        "https://arxiv.org/abs/2302.11240",
+        "https://arxiv.org/pdf/2202.12395"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2026-11-29",
+      "claim": "HN commenter reported performance factor 0.14 for Lite vs 0.36 for the original Berkeley Humanoid; another engineer called the chart silly.",
+      "confidence": "low",
+      "hosts": [
+        "news.ycombinator.com"
+      ],
+      "id": "c18",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c18",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "opinion"
+      ],
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=43800002"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2025-04-24",
+      "claim": "Itemized BOM totals $4,312 (US prices) and $3,236 (China prices); 10 x 6512 actuators cost $1,880 US and 12 x 5010 actuators cost $1,632 US.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c2",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/html/2504.17249v1"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2025-06-25",
+      "claim": "Paper states the robot weighs 16 kg and stands 0.8 m tall; Berkeley news and the abstract-level coverage say about 1 m.",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org",
+        "engineering.berkeley.edu"
+      ],
+      "id": "c3",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c3",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "academic",
+        "primary"
+      ],
+      "source_urls": [
+        "https://arxiv.org/html/2504.17249v1",
+        "https://engineering.berkeley.edu/news/2025/06/berkeley-engineers-develop-customizable-3d-printed-robot-for-tech-newbies"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2025-04-24",
+      "claim": "Mechanical efficiency about 90%; 6512 transmission stiffness 319.49 Nm/rad vs ~1468 Nm/rad for a cited reference; max backlash 0.0229 rad over six units.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c4",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/html/2504.17249v1"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2025-04-24",
+      "claim": "Durability test: 60 hours of a pendulum swung at 0.5 Hz; efficiency dipped then recovered, backlash increased slightly; no numeric wear values; thermal effects on printed structure insufficiently studied.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c5",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/html/2504.17249v1"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2025-04-24",
+      "claim": "Locomotion trained with PPO in Isaac Gym, zero-shot transfer, MLP policy at 25 Hz, walking used only 30% of actuator torque limit.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c6",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/html/2504.17249v1"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2025-06-25",
+      "claim": "Lead times: parts ship within a week, printing about a week, assembly about three days; Chi estimates about one week for a beginner.",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org",
+        "engineering.berkeley.edu"
+      ],
+      "id": "c7",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c7",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "academic",
+        "primary"
+      ],
+      "source_urls": [
+        "https://arxiv.org/html/2504.17249v1",
+        "https://engineering.berkeley.edu/news/2025/06/berkeley-engineers-develop-customizable-3d-printed-robot-for-tech-newbies"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2026-11-29",
+      "claim": "GitHub repo is MIT-licensed code with CC BY-SA 4.0 for other assets, ~2.2k stars, 351 forks, 8 open issues at time of fetch.",
+      "confidence": "medium",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c8",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c8",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/HybridRobotics/Berkeley-Humanoid-Lite"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st",
+      "article_created_at": "2026-11-29T08:13:31Z",
+      "article_title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports",
+      "as_of": "2026-11-29",
+      "claim": "Project funded by NSF grants 2303735 and 2238346 and the Robotics and AI Institute; Sreenath has a financial interest in that institute.",
+      "confidence": "high",
+      "hosts": [
+        "lite.berkeley-humanoid.org"
+      ],
+      "id": "c9",
+      "key": "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://lite.berkeley-humanoid.org"
+      ],
+      "type": "other"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1640,
+  "reusable_count": 1647,
   "schema_version": 1
 }
