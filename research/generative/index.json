@@ -3830,5 +3830,19 @@
     "tags": [
       "twitter-seed"
     ]
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-sweis-status-2",
+    "file": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-29T11:53:38Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/sweis/status/2126956656768799014\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
