@@ -3858,5 +3858,19 @@
     "tags": [
       "twitter-seed"
     ]
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+    "file": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-29T21:09:14Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/AndrewCurran_/status/2127127873802911864\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
