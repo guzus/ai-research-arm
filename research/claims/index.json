@@ -1,5 +1,5 @@
 {
-  "article_count": 123,
+  "article_count": 124,
   "articles": [
     {
       "claim_count": 18,
@@ -1171,6 +1171,16 @@
         "twitter-seed"
       ],
       "title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known"
+    },
+    {
+      "claim_count": 20,
+      "created_at": "2026-11-29T12:08:10Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "stem": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven"
     }
   ],
   "by_host": {
@@ -1686,6 +1696,9 @@
     ],
     "app.usd.ai": [
       "2026-08-20T161810--expand-research-from-twitter-link-https-x-com-crypto-mckenna#c4"
+    ],
+    "apple.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c16"
     ],
     "aptible.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c21"
@@ -2742,6 +2755,9 @@
     "cls.cn": [
       "2026-07-13T181948--cxmt#c5"
     ],
+    "club386.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c12"
+    ],
     "cmegroup.com": [
       "2026-06-24T160453--test-ornn-com-codex-2#C14"
     ],
@@ -3329,6 +3345,9 @@
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c5",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c6"
     ],
+    "devblogs.microsoft.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14"
+    ],
     "developer.meta.com": [
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c32"
     ],
@@ -3649,6 +3668,9 @@
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c20",
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c25"
     ],
+    "en.gamegpu.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c5"
+    ],
     "en.ilsole24ore.com": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c19"
     ],
@@ -3695,7 +3717,11 @@
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c24",
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c22",
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c17",
-      "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c11"
+      "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c11",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c17",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c19",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c8",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c9"
     ],
     "encyclopediaofmath.org": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c2"
@@ -4180,6 +4206,9 @@
     "gale.finance": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c17"
     ],
+    "gamersnexus.net": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c11"
+    ],
     "gamma-api.polymarket.com": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c35",
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c20",
@@ -4324,7 +4353,9 @@
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c2",
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c4",
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c8",
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c18",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c3"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -4404,6 +4435,9 @@
       "2026-08-26T061124--uniswap-continuous-clearing-auctions-cca-how-the-mechanism-w#c26",
       "2026-08-26T061124--uniswap-continuous-clearing-auctions-cca-how-the-mechanism-w#c27",
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c23"
+    ],
+    "gpuopen.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14"
     ],
     "grandviewresearch.com": [
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c21"
@@ -5088,6 +5122,10 @@
     "learn.chatgpt.com": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c17"
     ],
+    "learn.microsoft.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c15"
+    ],
     "legifrance.gouv.fr": [
       "2026-08-11T084945--eu-ai-act-article-50-2-claude-s-text-watermark-the-six-signa#c26"
     ],
@@ -5517,6 +5555,9 @@
     "news.todayindefi.com": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c16"
     ],
+    "news.xbox.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c7"
+    ],
     "news.ycombinator.com": [
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c15",
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c39",
@@ -5618,7 +5659,9 @@
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c16"
     ],
     "notebookcheck.net": [
-      "2026-07-13T181948--cxmt#c26"
+      "2026-07-13T181948--cxmt#c26",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c2",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c4"
     ],
     "notes.designarena.ai": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c17"
@@ -5643,7 +5686,9 @@
     ],
     "nvidia.com": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c30",
-      "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c9"
+      "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c9",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c10",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c16"
     ],
     "nvidianews.nvidia.com": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c1",
@@ -5873,6 +5918,9 @@
     ],
     "pay.ethena.fi": [
       "2026-09-25T145149--expand-research-from-twitter-link-https-x-com-ethena-status#c12"
+    ],
+    "pcguide.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c13"
     ],
     "pdf.dfcfw.com": [
       "2026-08-06T125446--globalwafers-flags-a-300mm-silicon-shortage-spot-prices-turn#c35"
@@ -6863,6 +6911,9 @@
     "storagereview.com": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c23"
     ],
+    "store.steampowered.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c13"
+    ],
     "stripe.com": [
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c34",
       "2026-10-29T052144--expand-research-from-twitter-link-https-x-com-link-status-21#c6",
@@ -6927,6 +6978,10 @@
       "2026-08-06T125446--globalwafers-flags-a-300mm-silicon-shortage-spot-prices-turn#c26",
       "2026-08-06T125446--globalwafers-flags-a-300mm-silicon-shortage-spot-prices-turn#c3",
       "2026-08-06T125446--globalwafers-flags-a-300mm-silicon-shortage-spot-prices-turn#c37"
+    ],
+    "take2games.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c20",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c6"
     ],
     "tanayj.com": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c15"
@@ -7876,7 +7931,8 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c1",
       "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c1",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c1",
-      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c10"
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c10",
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c1"
     ],
     "xbow.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c34",
@@ -7886,6 +7942,9 @@
       "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c2",
       "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c3",
       "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c4"
+    ],
+    "xbox.com": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c7"
     ],
     "xenaproject.wordpress.com": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c38",
@@ -10367,6 +10426,9 @@
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c5",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c6"
     ],
+    "https://devblogs.microsoft.com/directx/preview-agility-sdk-1-710-0": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14"
+    ],
     "https://developer.meta.com/ai/resources/blog/build-with-muse-code": [
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c32"
     ],
@@ -10700,6 +10762,12 @@
     "https://en.cryptonomist.ch/2026/08/23/term-labs-governance-exploit": [
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c20"
     ],
+    "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-s-xbox-series-x-zapustili-s-windows-11-na-geforce-rtx-5080-i-25-fps": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c5"
+    ],
+    "https://en.gamegpu.com/news/igry/sborka-gta-vi-iz-utekshej-sborki-dlya-xbox-zarabotala-na-pk-s-potrebleniem-okolo-38-gb-ozu": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c5"
+    ],
     "https://en.ilsole24ore.com/art/china-is-considering-stricter-controls-on-exports-of-more-advanced-models-AJPV8pQ": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c19"
     ],
@@ -10731,6 +10799,9 @@
     "https://en.wikipedia.org/wiki/Bernstein_v._United_States": [
       "2026-06-13T065002--us-export-controls-reach-a-frontier-model-anthropic-s-forced#c15"
     ],
+    "https://en.wikipedia.org/wiki/DDR5_SDRAM": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c9"
+    ],
     "https://en.wikipedia.org/wiki/DRW_Trading_Group": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c27"
     ],
@@ -10739,6 +10810,9 @@
     ],
     "https://en.wikipedia.org/wiki/Gemini_(language_model)": [
       "2026-06-22T101547--shazeer-google-openai-talent-moat#c12"
+    ],
+    "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c17"
     ],
     "https://en.wikipedia.org/wiki/Hod_Lipson": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c22"
@@ -10768,8 +10842,17 @@
       "2026-06-14T221424--openai-42-state-ag-subpoena#c25",
       "2026-06-14T221424--openai-42-state-ag-subpoena#c27"
     ],
+    "https://en.wikipedia.org/wiki/PCI_Express": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c9"
+    ],
     "https://en.wikipedia.org/wiki/Pause_Giant_AI_Experiments:_An_Open_Letter": [
       "2026-07-26T143408--nvidia-s-open-weights-letter-google-and-amd-sign-on-leaving#c24"
+    ],
+    "https://en.wikipedia.org/wiki/PlayStation_5": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c8"
+    ],
+    "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c17"
     ],
     "https://en.wikipedia.org/wiki/Self-reconfigurable_robot": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c12",
@@ -10780,6 +10863,9 @@
     ],
     "https://en.wikipedia.org/wiki/Sowood_Capital": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c25"
+    ],
+    "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_I": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c19"
     ],
     "https://en.wikipedia.org/wiki/United_States_v._Google_LLC_(2023)": [
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c22"
@@ -11348,6 +11434,9 @@
     "https://futurism.com/artificial-intelligence/openai-researcher-deletes-tweet": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c24"
     ],
+    "https://gamersnexus.net/index.php/gpus/nvidia-rtx-5090-pcie-50-vs-40-vs-30-x16-scaling-benchmarks": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c11"
+    ],
     "https://gamma-api.polymarket.com/events?slug=next-google-gemini-pro-model-released-byptptpt": [
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c20",
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c21",
@@ -11506,6 +11595,9 @@
     "https://github.com/ggml-org/llama.cpp/blob/master/src/llama-arch.cpp": [
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c27"
     ],
+    "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c3"
+    ],
     "https://github.com/gnosis/ido-contracts": [
       "2026-08-26T061124--uniswap-continuous-clearing-auctions-cca-how-the-mechanism-w#c31"
     ],
@@ -11618,8 +11710,14 @@
     "https://github.com/seitanism/ComfyUI-H3-Motion-Context-MultiRef": [
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c31"
     ],
+    "https://github.com/shadps4-emu/shadPS4": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c18"
+    ],
     "https://github.com/sinanuozdemir/decision-index": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c8"
+    ],
+    "https://github.com/sonicnext-dev/XenonRecomp": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c18"
     ],
     "https://github.com/stripe/link-cli": [
       "2026-10-30T161254--expand-research-from-twitter-link-https-x-com-khushjammu-sta#c11"
@@ -11725,6 +11823,9 @@
     ],
     "https://governmentcontractsnavigator.com/2026/07/22/dow-updates-section-1260h-list-expanding-compliance-obligations-for-government-contractors": [
       "2026-08-03T212425--qwen3-8-max-alibaba-s-2-4t-95b-flagship-at-2-6-the-first-max#c27"
+    ],
+    "https://gpuopen.com/learn/using-d3d12-heap-type-gpu-upload": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14"
     ],
     "https://graphite.io/five-percent/research/ai-now-writes-as-many-online-articles-as-humans-do": [
       "2026-08-11T084945--eu-ai-act-article-50-2-claude-s-text-watermark-the-six-signa#c33"
@@ -12288,6 +12389,12 @@
     "https://learn.chatgpt.com/docs/agent-configuration/subagents": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c17"
     ],
+    "https://learn.microsoft.com/en-us/gaming/gdk/docs/gdk-dev/intro/introduction": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c15"
+    ],
+    "https://learn.microsoft.com/en-us/windows-hardware/drivers/display/resizable-bar-support": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14"
+    ],
     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c21"
     ],
@@ -12617,6 +12724,9 @@
     ],
     "https://news.todayindefi.com/p/farm-robinhood-chains-best-yields": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c16"
+    ],
+    "https://news.xbox.com/en-us/2020/03/16/xbox-series-x-tech": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c7"
     ],
     "https://news.ycombinator.com/item?id=43772582": [
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c15"
@@ -14049,6 +14159,9 @@
     "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/updating-the-frontier-safety-framework/Frontier%20Safety%20Framework%202.0.pdf": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c7"
     ],
+    "https://store.steampowered.com/hwsurvey": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c13"
+    ],
     "https://stripe.com/blog/giving-agents-the-ability-to-pay": [
       "2026-10-29T052144--expand-research-from-twitter-link-https-x-com-link-status-21#c7"
     ],
@@ -15113,6 +15226,9 @@
     "https://www.apolloresearch.ai/press": [
       "2026-07-25T150015--claude-opus-5-launch-the-non-monotonic-effort-scaling-anomal#c19"
     ],
+    "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c16"
+    ],
     "https://www.aptible.com/blog/annual-pentest-continuous-security": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c21"
     ],
@@ -15525,6 +15641,9 @@
     ],
     "https://www.cls.cn/detail/2373552": [
       "2026-07-13T181948--cxmt#c5"
+    ],
+    "https://www.club386.com/amd-rx-9060-xt-8gb-performance-drops-by-up-to-50-using-older-pcie-slots": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c12"
     ],
     "https://www.cmegroup.com/media-room/press-releases/2026/5/12/cme_group_and_silicondatapartnertolaunchfirstcomputefutures.html": [
       "2026-06-24T160453--test-ornn-com-codex-2#C14"
@@ -17359,6 +17478,12 @@
     "https://www.nobelprize.org/prizes/chemistry/2024/press-release": [
       "2026-06-22T094856--john-jumper-deepmind-anthropic-science-bet#c3"
     ],
+    "https://www.notebookcheck.net/Can-Cyberleek-s-leaked-GTA-6-Xbox-build-become-a-PC-port-Three-GitHub-projects-are-trying-without-the-executable.1456848.0.html": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c4"
+    ],
+    "https://www.notebookcheck.net/Cyberleek-releases-GTA-6-Xbox-build-making-playable-PC-port-more-realistic.1454770.0.html": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c2"
+    ],
     "https://www.notebookcheck.net/DRAM-crisis-Analysts-expect-drastic-price-drop-in-2028.1337992.0.html": [
       "2026-07-13T181948--cxmt#c26"
     ],
@@ -17383,6 +17508,12 @@
     ],
     "https://www.nvidia.com/en-us/data-center/h100": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c30"
+    ],
+    "https://www.nvidia.com/en-us/geforce/news/rtx-50-series-graphics-cards-gpu-laptop-announcements": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c10"
+    ],
+    "https://www.nvidia.com/en-us/products/workstations/dgx-spark": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c16"
     ],
     "https://www.nysenate.gov/legislation/bills/2025/S6953": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c22"
@@ -17424,6 +17555,9 @@
     ],
     "https://www.paradigm.xyz/writing/swarm-riders-and-swarm-native-companies": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c2"
+    ],
+    "https://www.pcguide.com/news/16gb-vram-continues-to-grow-in-latest-steam-survey-widening-the-gap-to-12gb-and-8gb-graphics-card-owners": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c13"
     ],
     "https://www.pearlcohen.com/anthropic-sues-department-of-defense-over-supply-chain-risk-designation": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c9"
@@ -18110,6 +18244,15 @@
     "https://www.taipeitimes.com/News/biz/archives/2026/08/06/2003862000": [
       "2026-08-06T125446--globalwafers-flags-a-300mm-silicon-shortage-spot-prices-turn#c37"
     ],
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c6"
+    ],
+    "https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c6"
+    ],
+    "https://www.take2games.com/ir/news/take-two-interactive-software-inc-reports-results-fiscal-4": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c20"
+    ],
     "https://www.tanayj.com/p/unitrees-ipo-filing-the-state-of": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c15"
     ],
@@ -18679,6 +18822,9 @@
     "https://www.wsj.com/tech/ai/meta-ai-recruiting-mark-zuckerberg-5c231f75": [
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c13"
     ],
+    "https://www.xbox.com/en-US/consoles/xbox-series-s": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c7"
+    ],
     "https://www.ycombinator.com/companies/cua": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c10"
     ],
@@ -18941,6 +19087,9 @@
     ],
     "https://x.com/banteg/status/2123449380921594315": [
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c1"
+    ],
+    "https://x.com/banteg/status/2126990275000029522": [
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c1"
     ],
     "https://x.com/baoshu88/status/2066756006818779300": [
       "2026-06-28T192953--deepseek-s-7-4b-round-at-50b-cap-table-asymmetry-the-state-f#c2",
@@ -19253,7 +19402,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3510,
+  "claim_count": 3530,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -102358,9 +102507,494 @@
         "https://eprint.iacr.org/2024/555"
       ],
       "type": "event"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-29",
+      "claim": "banteg's tweet (2026-11-29) says unofficial GTA 6 PC ports hit an architectural wall: Xbox Series X and PS5 use unified memory (450-560 GB/s shared pools) where CPU/GPU sync is often a shared allocation, while a PC splits RAM and VRAM across PCIe; text is truncated at '32' in the retrieved copy.",
+      "confidence": "medium",
+      "hosts": [
+        "x.com"
+      ],
+      "id": "c1",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c1",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://x.com/banteg/status/2126990275000029522"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2025-01-06",
+      "claim": "NVIDIA lists RTX 5080 at 16 GB and up to 960 GB/s and RTX 5070 at 672 GB/s.",
+      "confidence": "high",
+      "hosts": [
+        "nvidia.com"
+      ],
+      "id": "c10",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c10",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.nvidia.com/en-us/geforce/news/rtx-50-series-graphics-cards-gpu-laptop-announcements"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2025-02-13",
+      "claim": "GamersNexus measured 1-4% between PCIe Gen5 and Gen3 x16 on an RTX 5090.",
+      "confidence": "high",
+      "hosts": [
+        "gamersnexus.net"
+      ],
+      "id": "c11",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://gamersnexus.net/index.php/gpus/nvidia-rtx-5090-pcie-50-vs-40-vs-30-x16-scaling-benchmarks"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2025-06-12",
+      "claim": "On an 8 GB RX 9060 XT, Hardware Unboxed data reported Indiana Jones dropping from 92 fps to 65 fps on PCIe 4.0 x16 and 46 fps on PCIe 3.0 x16 when VRAM spills.",
+      "confidence": "medium",
+      "hosts": [
+        "club386.com"
+      ],
+      "id": "c12",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c12",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.club386.com/amd-rx-9060-xt-8gb-performance-drops-by-up-to-50-using-older-pcie-slots"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-10-31",
+      "claim": "Steam Hardware Survey (Oct 2026) shows 8 GB and 16 GB VRAM each near 26% of surveyed GPUs and 12 GB near 13%.",
+      "confidence": "medium",
+      "hosts": [
+        "pcguide.com",
+        "store.steampowered.com"
+      ],
+      "id": "c13",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c13",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/hwsurvey",
+        "https://www.pcguide.com/news/16gb-vram-continues-to-grow-in-latest-steam-survey-widening-the-gap-to-12gb-and-8gb-graphics-card-owners"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2024-06-26",
+      "claim": "D3D12 GPU upload heaps let the CPU write directly into VRAM without a staging copy; discrete GPUs need Resizable BAR.",
+      "confidence": "high",
+      "hosts": [
+        "devblogs.microsoft.com",
+        "gpuopen.com",
+        "learn.microsoft.com"
+      ],
+      "id": "c14",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://devblogs.microsoft.com/directx/preview-agility-sdk-1-710-0",
+        "https://gpuopen.com/learn/using-d3d12-heap-type-gpu-upload",
+        "https://learn.microsoft.com/en-us/windows-hardware/drivers/display/resizable-bar-support"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-07-07",
+      "claim": "Microsoft's GDK uses D3D12 on PC and D3D12.x on Xbox; the GDK page states restricting PC is not a goal.",
+      "confidence": "high",
+      "hosts": [
+        "learn.microsoft.com"
+      ],
+      "id": "c15",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c15",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/gaming/gdk/docs/gdk-dev/intro/introduction"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2025-03-05",
+      "claim": "Apple M4 Max offers up to 546 GB/s and M3 Ultra over 800 GB/s; NVIDIA DGX Spark lists 273 GB/s coherent unified memory.",
+      "confidence": "high",
+      "hosts": [
+        "apple.com",
+        "nvidia.com"
+      ],
+      "id": "c16",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c16",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max",
+        "https://www.nvidia.com/en-us/products/workstations/dgx-spark"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-29",
+      "claim": "GTA V reached PC about 19 months after its September 2013 console launch (14 April 2015) and RDR2 reached PC on 5 Nov 2019, about 12 months after console.",
+      "confidence": "high",
+      "hosts": [
+        "en.wikipedia.org"
+      ],
+      "id": "c17",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c17",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+        "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-29",
+      "claim": "shadPS4 emulates a modern AMD GPU with a Vulkan backend; XenonRecomp recompiles Xbox 360 executables and explicitly provides no runtime.",
+      "confidence": "medium",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c18",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c18",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/shadps4-emu/shadPS4",
+        "https://github.com/sonicnext-dev/XenonRecomp"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2023-03-28",
+      "claim": "The Last of Us Part I PC port (March 2023) launched to Metacritic 59 and Steam mostly negative amid crash and memory complaints.",
+      "confidence": "medium",
+      "hosts": [
+        "en.wikipedia.org"
+      ],
+      "id": "c19",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c19",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_I"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-23",
+      "claim": "Cyberleek released a roughly 209 GB decrypted Xbox build of GTA VI; the executable was initially absent.",
+      "confidence": "medium",
+      "hosts": [
+        "notebookcheck.net"
+      ],
+      "id": "c2",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c2",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.notebookcheck.net/Cyberleek-releases-GTA-6-Xbox-build-making-playable-PC-port-more-realistic.1454770.0.html"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-09",
+      "claim": "Take-Two's Q2 FY27 release (2026-11-09) reiterated FY27 net bookings of $8.0-8.2B and said GTA VI launch was ten days away.",
+      "confidence": "high",
+      "hosts": [
+        "take2games.com"
+      ],
+      "id": "c20",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c20",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.take2games.com/ir/news/take-two-interactive-software-inc-reports-results-fiscal-4"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-24",
+      "claim": "Take-Two's DMCA notice dated 2026-11-24 led GitHub to disable Leonida and its network of 3,007 repositories.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c3",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "legal"
+      ],
+      "source_urls": [
+        "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-24",
+      "claim": "Notebookcheck's survey of three GitHub efforts reports 26,503 shaders translated by Leonida, 851 of 12,101 pixel shaders verified by Xbox2Windows, 21,545 wave64 shaders, and no mention of memory.",
+      "confidence": "medium",
+      "hosts": [
+        "notebookcheck.net"
+      ],
+      "id": "c4",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c4",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.notebookcheck.net/Can-Cyberleek-s-leaked-GTA-6-Xbox-build-become-a-PC-port-Three-GitHub-projects-are-trying-without-the-executable.1456848.0.html"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-24",
+      "claim": "A clip of the leaked build on an RTX 5080 showed 24-25 FPS with 11-12 GB VRAM used; an early boot test showed 37.7-38.5 GB system RAM use on a 64 GB machine.",
+      "confidence": "low",
+      "hosts": [
+        "en.gamegpu.com"
+      ],
+      "id": "c5",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c5",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-s-xbox-series-x-zapustili-s-windows-11-na-geforce-rtx-5080-i-25-fps",
+        "https://en.gamegpu.com/news/igry/sborka-gta-vi-iz-utekshej-sborki-dlya-xbox-zarabotala-na-pk-s-potrebleniem-okolo-38-gb-ozu"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-20",
+      "claim": "GTA VI launched on PS5 and Xbox Series X|S on 2026-11-19, with no PC version announced; day-one retail sales were $3.79B.",
+      "confidence": "high",
+      "hosts": [
+        "take2games.com"
+      ],
+      "id": "c6",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available",
+        "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2020-03-16",
+      "claim": "Xbox Series X has 16 GB GDDR6 on a 320-bit bus: 10 GB at 560 GB/s and 6 GB at 336 GB/s; Series S has 10 GB: 8 GB at 224 GB/s and 2 GB at 56 GB/s.",
+      "confidence": "high",
+      "hosts": [
+        "news.xbox.com",
+        "xbox.com"
+      ],
+      "id": "c7",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://news.xbox.com/en-us/2020/03/16/xbox-series-x-tech",
+        "https://www.xbox.com/en-US/consoles/xbox-series-s"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-29",
+      "claim": "PS5 has 16 GB GDDR6 on a 256-bit interface with 448 GB/s peak bandwidth.",
+      "confidence": "high",
+      "hosts": [
+        "en.wikipedia.org"
+      ],
+      "id": "c8",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c8",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/PlayStation_5"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2",
+      "article_created_at": "2026-11-29T12:08:10Z",
+      "article_title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven",
+      "as_of": "2026-11-29",
+      "claim": "PCIe 4.0 x16 is about 31.5 GB/s per direction and PCIe 5.0 x16 about 63 GB/s; DDR5-6000 is 48 GB/s per channel.",
+      "confidence": "high",
+      "hosts": [
+        "en.wikipedia.org"
+      ],
+      "id": "c9",
+      "key": "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/PCI_Express",
+        "https://en.wikipedia.org/wiki/DDR5_SDRAM"
+      ],
+      "type": "technical"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1651,
+  "reusable_count": 1666,
   "schema_version": 1
 }

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "claim_id": "c1",
+      "claim_text": "every documented obstacle in the sources we could read is the GPU instruction set, the shader compiler, or missing platform libraries; none of those trackers attributes a failure to memory.",
+      "contradicting_url": "https://windowsforum.com/news/gta-6-xbox-leak-sparks-windows-emulation-efforts-scarlettx-leonida-and-malware-risks.453563/",
+      "contradicting_quote": "Xbox unified memory (MEM_GRAPHICS and 64 KB / 4 MB physical-virtual aliasing) listed as a subsystem still at 0% in ScarlettX. (search-summary paraphrase; page returned 403)",
+      "severity": "low",
+      "no_contradiction_found": false
+    },
+    {
+      "claim_id": "c2",
+      "claim_text": "One early boot clip used about 38 GB of system RAM on a 64 GB machine.",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    },
+    {
+      "claim_id": "c3",
+      "claim_text": "Take-Two has announced no PC version.",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    }
+  ]
+}
