@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-11-28T21:51:00Z",
+  "updated_at": "2026-11-29T03:12:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -26,8 +26,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-28T21:51:00Z",
-        "attempts": 1
+        "checked_at": "2026-11-29T03:12:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -53,8 +53,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-28T21:51:00Z",
-        "attempts": 2
+        "checked_at": "2026-11-29T03:12:00Z",
+        "attempts": 3
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-28T21:51:00Z",
-        "attempts": 2
+        "checked_at": "2026-11-29T03:12:00Z",
+        "attempts": 3
       },
       "excerpts": [],
       "description": ""
@@ -136,8 +136,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-28T13:31:00Z",
-        "attempts": 3
+        "checked_at": "2026-11-29T03:12:00Z",
+        "attempts": 4
       },
       "excerpts": [],
       "description": ""
