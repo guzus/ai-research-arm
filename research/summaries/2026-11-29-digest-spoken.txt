@@ -1,0 +1,11 @@
+Speaker 1: Sunday, November twenty-ninth, twenty twenty-six.
+Speaker 2: [high_energy] Google is reportedly routing its Workspace agents through the official Model Context Protocol starting February first, twenty twenty-seven, which would make MCP the front door to Gmail, Docs, and the rest of the suite.
+Speaker 1: That is a big vote of confidence in an open standard from one of the biggest platforms out there.
+Speaker 2: Meanwhile in Tokyo, Sakana AI has started pre-training its own foundation model, called Sawara, a real shift for a lab known for evolving and merging other people's models.
+Speaker 1: Now the eyebrow-raiser of the day, a letter from Leopold Aschenbrenner forecasting Anthropic annual recurring revenue of [emphasis] six hundred forty billion dollars [/emphasis] by the end of twenty twenty-seven.
+Speaker 2: And skeptics are pushing back hard, because that number would be [dramatic_pause] bigger than almost any company's revenue on the planet today.
+Speaker 1: Some quick numbers. Taiwan raised its twenty twenty-six GDP growth forecast to [emphasis] thirteen point two eight percent [/emphasis], up from eleven point zero five, riding the AI hardware boom.
+Speaker 2: Azure AI Gateway now spans seventeen regions with routing across multiple model providers.
+Speaker 1: And an unverified OS-Omni benchmark claims Gemini four Argon scores ninety-five point eight percent on Linux tasks but just eighteen point eight on iOS.
+Speaker 2: Worth noting what is trending, an unsourced claim that AI proved the Riemann Hypothesis, so treat that one with serious caution until real evidence shows up.
+Speaker 1: That is your ARA broadcast, full digest on GitHub.
