@@ -1,0 +1,11 @@
+{"claims":[
+{"id":"c1","text":"Its strongest agent autonomously resolved 9 of 353 open Erdős problems at \"a few hundred dollars\" per problem, and proved 44 of 492 OEIS conjectures","verdict":"supported","citation":"https://arxiv.org/abs/2605.22763"},
+{"id":"c2","text":"At launch GPT-6 Astra scored 3% (2 of 68, disproving problem 74 and proving 126)","verdict":"supported","citation":"https://epoch.ai/latest/announcing-frontiermath-erdos"},
+{"id":"c3","text":"By 29 October 2026, 17 of the 68 had been solved by anyone","verdict":"supported","citation":"https://epoch.ai/benchmarks/frontiermath-erdos"},
+{"id":"c4","text":"It lists 62,611 problems, 55,834 of them open","verdict":"supported","citation":"https://lefttosolve.com"},
+{"id":"c5","text":"Its repository README gives yet another pair, 54,956 problems and 52,983 open","verdict":"supported","citation":"https://github.com/lefttosolve2/open-math-agents"},
+{"id":"c6","text":"reports 7,559 formalized statements: 1,642 open research conjectures, 2,923 solved problems used for autoformalization, and 2,994 supporting statements","verdict":"supported","citation":"https://arxiv.org/abs/2605.13171"},
+{"id":"c7","text":"Of 13 problems addressed, 5 were seemingly novel autonomous solutions","verdict":"supported","citation":"https://arxiv.org/abs/2601.22401"},
+{"id":"c8","text":"the AI solved the easier one, posed by Erdős alone in two obscure 1997 collections","verdict":"supported","citation":"https://leanprover-community.github.io/archive/stream/219941-Machine-Learning-for-Theorem-Proving/topic/Erdos.20124.20AI.20Solution.html"},
+{"id":"c9","text":"The standalone repo is archived and its functionality moved into Lean core as `lake comparator`","verdict":"supported","citation":"https://github.com/leanprover/comparator"}
+]}
