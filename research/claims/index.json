@@ -1,5 +1,5 @@
 {
-  "article_count": 122,
+  "article_count": 123,
   "articles": [
     {
       "claim_count": 18,
@@ -1161,6 +1161,16 @@
         "twitter-seed"
       ],
       "title": "Build a humanoid for under $5,000? What the Berkeley Humanoid Lite paper actually supports"
+    },
+    {
+      "claim_count": 14,
+      "created_at": "2026-11-29T11:53:38Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "stem": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known"
     }
   ],
   "by_host": {
@@ -1573,7 +1583,8 @@
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c3",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c25",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c26",
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c27"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c27",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c5"
     ],
     "anthropiccopyrightsettlement.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c7"
@@ -2102,7 +2113,8 @@
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c4",
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c5",
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c6",
-      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c7"
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c7",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c7"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -2288,7 +2300,8 @@
       "2026-06-22T101547--shazeer-google-openai-talent-moat#c8"
     ],
     "blog.cloudflare.com": [
-      "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c5"
+      "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c5",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c11"
     ],
     "blog.comfy.org": [
       "2026-08-04T171206--comfyui-company#c1",
@@ -2303,7 +2316,8 @@
       "2026-08-04T171206--comfyui-company#c6"
     ],
     "blog.computationalcomplexity.org": [
-      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c16"
+      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c16",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c14"
     ],
     "blog.ethereum.org": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c23"
@@ -2666,6 +2680,10 @@
     "circle.com": [
       "2026-10-30T161254--expand-research-from-twitter-link-https-x-com-khushjammu-sta#c15"
     ],
+    "cirg.org": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c1",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c2"
+    ],
     "citadelsecurities.com": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c13"
     ],
@@ -2844,7 +2862,8 @@
     ],
     "cognition.com": [
       "2026-07-25T150015--claude-opus-5-launch-the-non-monotonic-effort-scaling-anomal#c6",
-      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c38"
+      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c38",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c13"
     ],
     "coincentral.com": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c5",
@@ -3088,6 +3107,9 @@
     ],
     "csoonline.com": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c11"
+    ],
+    "csrc.nist.gov": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c10"
     ],
     "ctee.com.tw": [
       "2026-08-06T125446--globalwafers-flags-a-300mm-silicon-shortage-spot-prices-turn#c44"
@@ -3770,7 +3792,9 @@
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c5",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c6",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c8",
-      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c9"
+      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c9",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c8",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c9"
     ],
     "eqs-news.com": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c14"
@@ -4299,7 +4323,8 @@
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c18",
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c2",
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c4",
-      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c8"
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c8",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -5173,6 +5198,9 @@
       "2026-07-13T181948--cxmt#c20",
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c36"
     ],
+    "madrobot.blog": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6"
+    ],
     "manifold.markets": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c14"
     ],
@@ -5482,6 +5510,9 @@
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c20",
       "2026-07-31T051841--situational-awareness-lp-collapse#c51",
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c33"
+    ],
+    "news.sulat.com": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c4"
     ],
     "news.todayindefi.com": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c16"
@@ -5984,7 +6015,8 @@
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c13",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c14",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c19",
-      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c3"
+      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c3",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c10"
     ],
     "power-eng.com": [
       "2026-07-02T105627--meta-compute-meta-selling-surplus-ai-capacity-and-the-neoclo#c14"
@@ -6245,6 +6277,9 @@
     "research.4pillars.io": [
       "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c40"
     ],
+    "research.glassnode.com": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c12"
+    ],
     "research.google": [
       "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c4",
       "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c6"
@@ -6441,7 +6476,8 @@
       "2026-08-20T152813--unitree-star-market-ipo-debut#c4"
     ],
     "scottaaronson.blog": [
-      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c17"
+      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c17",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c3"
     ],
     "scworld.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c27"
@@ -8621,6 +8657,9 @@
     "https://arxiv.org/abs/1904.03815": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c10"
     ],
+    "https://arxiv.org/abs/1905.09749": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c7"
+    ],
     "https://arxiv.org/abs/1906.08237": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c2"
     ],
@@ -8887,6 +8926,9 @@
     ],
     "https://arxiv.org/abs/2505.05115": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c27"
+    ],
+    "https://arxiv.org/abs/2505.15917": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c7"
     ],
     "https://arxiv.org/abs/2505.19395": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c12"
@@ -9542,6 +9584,9 @@
     "https://blog.cloudflare.com/clef-decision-models": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c5"
     ],
+    "https://blog.cloudflare.com/post-quantum-visibility": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c11"
+    ],
     "https://blog.comfy.org/p/comfy-mcp-turn-your-agent-into-a": [
       "2026-08-04T171206--comfyui-company#c25"
     ],
@@ -9565,7 +9610,8 @@
       "2026-08-04T171206--comfyui-company#c22"
     ],
     "https://blog.computationalcomplexity.org/2026/11/vp-vnp.html": [
-      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c16"
+      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c16",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c14"
     ],
     "https://blog.ethereum.org/2026/04/10/checkpoint-9": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c23"
@@ -9838,6 +9884,12 @@
     "https://cims.nyu.edu/~regev/papers/cvpconp.pdf": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c20"
     ],
+    "https://cirg.org": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c1"
+    ],
+    "https://cirg.org/statements/1": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c2"
+    ],
     "https://cj.sina.com.cn/articles/view/7746112051/1cdb44a3300101qizg": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c3"
     ],
@@ -9901,6 +9953,9 @@
     ],
     "https://cognition.com/blog/dont-build-multi-agents": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c38"
+    ],
+    "https://cognition.com/blog/factoring-rsa-260": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c13"
     ],
     "https://cognition.com/blog/frontier-code": [
       "2026-07-25T150015--claude-opus-5-launch-the-non-monotonic-effort-scaling-anomal#c6"
@@ -10082,6 +10137,9 @@
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c10",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c11",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c9"
+    ],
+    "https://csrc.nist.gov/pubs/ir/8547/final": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c10"
     ],
     "https://cua.ai/docs/how-to-guides/driver/use-computer-history": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c2",
@@ -10848,9 +10906,15 @@
     "https://eprint.iacr.org/2012/477": [
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c9"
     ],
+    "https://eprint.iacr.org/2024/555": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c9"
+    ],
     "https://eprint.iacr.org/2025/928": [
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c5",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c6"
+    ],
+    "https://eprint.iacr.org/2026/625": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c8"
     ],
     "https://ethcc.io/speakers/kubi-mensah": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c31"
@@ -11454,6 +11518,9 @@
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c2",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c3",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c7"
+    ],
+    "https://github.com/google-research/google-research/tree/master/cogentic_research_papers": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6"
     ],
     "https://github.com/google/oss-fuzz": [
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c18"
@@ -12293,6 +12360,9 @@
     "https://m.techflowpost.com/article/32431": [
       "2026-07-13T181948--cxmt#c8"
     ],
+    "https://madrobot.blog/2026/11/26/google-cogentic-ai-factoring-proof-six-papers": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6"
+    ],
     "https://manifold.markets/AdamK/will-an-ai-minecraft-agent-defeat-t-609shENQnu": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c14"
     ],
@@ -12541,6 +12611,9 @@
     ],
     "https://news.skhynix.com/sk-hynix-announces-fy25-financial-results": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c20"
+    ],
+    "https://news.sulat.com/2026/11/29/coinbase-ai-cryptography": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c4"
     ],
     "https://news.todayindefi.com/p/farm-robinhood-chains-best-yields": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c16"
@@ -13222,6 +13295,9 @@
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c14",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c3"
     ],
+    "https://postquantum.com/security-pqc/nist-ir-8547-final": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c10"
+    ],
     "https://postquantum.com/security-pqc/us-pqc-regulatory-framework-2026": [
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c19"
     ],
@@ -13515,6 +13591,9 @@
     "https://research.4pillars.io/en/research/morpho-the-apollo-pump-is-your-exit": [
       "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c40"
     ],
+    "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c12"
+    ],
     "https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design": [
       "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c4",
       "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c6"
@@ -13676,6 +13755,9 @@
     ],
     "https://scottaaronson.blog/?p=10362": [
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c17"
+    ],
+    "https://scottaaronson.blog/?p=10379": [
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c3"
     ],
     "https://sd11.senate.ca.gov/node/1387": [
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c13"
@@ -14984,7 +15066,8 @@
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c10",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c11",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c12",
-      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c7"
+      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c7",
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c5"
     ],
     "https://www.anthropic.com/research/emergent-misalignment-reward-hacking": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c29",
@@ -19170,7 +19253,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3496,
+  "claim_count": 3510,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -101945,9 +102028,339 @@
         "https://lite.berkeley-humanoid.org"
       ],
       "type": "other"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-11-29",
+      "claim": "cirg.org lists 21 named cryptographers who describe aiming to review and help navigate cryptanalytic advances, serving in a personal capacity.",
+      "confidence": "high",
+      "hosts": [
+        "cirg.org"
+      ],
+      "id": "c1",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c1",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cirg.org"
+      ],
+      "type": "definition"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-10-27",
+      "claim": "NIST IR 8547 final published 2026-10-27; 2030 deprecation and 2035 disallow dates retained.",
+      "confidence": "medium",
+      "hosts": [
+        "csrc.nist.gov",
+        "postquantum.com"
+      ],
+      "id": "c10",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c10",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://csrc.nist.gov/pubs/ir/8547/final",
+        "https://postquantum.com/security-pqc/nist-ir-8547-final"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-09-29",
+      "claim": "About 70% of browser-generated traffic to Cloudflare uses hybrid ML-KEM as of 2026-09-29.",
+      "confidence": "medium",
+      "hosts": [
+        "blog.cloudflare.com"
+      ],
+      "id": "c11",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c11",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://blog.cloudflare.com/post-quantum-visibility"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-05-20",
+      "claim": "Glassnode: 6.04M BTC (30.2% of supply) has an exposed public key.",
+      "confidence": "medium",
+      "hosts": [
+        "research.glassnode.com"
+      ],
+      "id": "c12",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c12",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "market-data"
+      ],
+      "source_urls": [
+        "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-09-09",
+      "claim": "RSA-260 was factored 2026-09-03 using GPU CADO-NFS, about 4,900 GPU-days and about $400k, with AI agents doing engineering and essentially no algorithmic advancements.",
+      "confidence": "high",
+      "hosts": [
+        "cognition.com"
+      ],
+      "id": "c13",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c13",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cognition.com/blog/factoring-rsa-260"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-11-24",
+      "claim": "Fortnow called the Anthropic VP != VNP result the most important complexity result of the year, for now, and said P vs NP remains far out of reach.",
+      "confidence": "high",
+      "hosts": [
+        "blog.computationalcomplexity.org"
+      ],
+      "id": "c14",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c14",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "opinion"
+      ],
+      "source_urls": [
+        "https://blog.computationalcomplexity.org/2026/11/vp-vnp.html"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-11-29",
+      "claim": "CIRG statement 1 reads 'This statement has not been published yet.'",
+      "confidence": "high",
+      "hosts": [
+        "cirg.org"
+      ],
+      "id": "c2",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cirg.org/statements/1"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-11-25",
+      "claim": "Aaronson wrote on 2026-11-25 he is virtually certain, from multiple reliable sources, that AI labs hold one or more bombshells in cryptanalysis, and much less confident about their nature.",
+      "confidence": "high",
+      "hosts": [
+        "scottaaronson.blog"
+      ],
+      "id": "c3",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c3",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "opinion"
+      ],
+      "source_urls": [
+        "https://scottaaronson.blog/?p=10379"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-11-28",
+      "claim": "Coinbase said on 2026-11-28 that no one has publicly demonstrated a practical break of any major blockchain's signature scheme (relayed by a secondary outlet).",
+      "confidence": "medium",
+      "hosts": [
+        "news.sulat.com"
+      ],
+      "id": "c4",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c4",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://news.sulat.com/2026/11/29/coinbase-ai-cryptography"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-07-28",
+      "claim": "Anthropic reported HAWK-256 estimated attack cost falling from about 2^64 to 2^38 and a 200-800x speedup on a 7-round AES-128 attack, about $100,000 API spend each.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c5",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-11-26",
+      "claim": "Google Cogentic papers claim unconditional factoring in expected time L_N[1/3,105], not peer reviewed, Lean formalization forthcoming.",
+      "confidence": "medium",
+      "hosts": [
+        "github.com",
+        "madrobot.blog"
+      ],
+      "id": "c6",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://madrobot.blog/2026/11/26/google-cogentic-ai-factoring-proof-six-papers",
+        "https://github.com/google-research/google-research/tree/master/cogentic_research_papers"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2025-05-21",
+      "claim": "Gidney 2025 estimates RSA-2048 factoring with under one million noisy qubits in under a week; Gidney-Ekera 2019 estimated 20 million qubits and 8 hours.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c7",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic",
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2505.15917",
+        "https://arxiv.org/abs/1905.09749"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2026-04-15",
+      "claim": "Google Quantum AI estimated secp256k1 ECDLP needs under 500,000 physical qubits, circuits withheld.",
+      "confidence": "medium",
+      "hosts": [
+        "eprint.iacr.org"
+      ],
+      "id": "c8",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c8",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/625"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2",
+      "article_created_at": "2026-11-29T11:53:38Z",
+      "article_title": "A Review Group Before the Incident: What the Cryptography Incident Review Group Is, and What Is Actually Known",
+      "as_of": "2024-04-19",
+      "claim": "Chen's quantum LWE claim posted 2024-04-10 was found to have a bug in Step 9 and withdrawn by 2024-04-19.",
+      "confidence": "high",
+      "hosts": [
+        "eprint.iacr.org"
+      ],
+      "id": "c9",
+      "key": "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2024/555"
+      ],
+      "type": "event"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1647,
+  "reusable_count": 1651,
   "schema_version": 1
 }
