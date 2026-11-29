@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-11-29T03:12:00Z",
+  "updated_at": "2026-11-29T13:43:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -26,8 +26,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T03:12:00Z",
-        "attempts": 2
+        "checked_at": "2026-11-29T13:43:00Z",
+        "attempts": 3
       },
       "excerpts": [],
       "description": ""
@@ -53,8 +53,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T03:12:00Z",
-        "attempts": 3
+        "checked_at": "2026-11-29T13:43:00Z",
+        "attempts": 4
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T03:12:00Z",
-        "attempts": 3
+        "checked_at": "2026-11-29T13:43:00Z",
+        "attempts": 4
       },
       "excerpts": [],
       "description": ""
@@ -109,8 +109,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-28T21:51:00Z",
-        "attempts": 4
+        "checked_at": "2026-11-29T13:43:00Z",
+        "attempts": 5
       },
       "excerpts": [],
       "description": ""
@@ -7997,33 +7997,6 @@
         }
       ],
       "description": "Anthropic, one of the world leaders in A.I. and the company behind Claude, released its S-1 filing this week, providing the clearest view yet into the business side of the A.I. boom and setting the stage for what could be the largest initial public offering in history. We speak to Erin Griffith, a tech reporter at The New York Times, about what Anthropic's I.P.O. means for the tech industry, the economy and maybe even the long-term future of humanity. Then"
-    },
-    {
-      "id": "ai-daily-brief:Dz4_db_rRDE",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "Gemini 4 Carbon Takes the Top Spot After a Major Benchmark Overhaul",
-      "url": "https://www.youtube.com/watch?v=Dz4_db_rRDE",
-      "video_id": "Dz4_db_rRDE",
-      "audio_url": null,
-      "published_at": "2026-10-30T10:44:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 1605,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-02T09:55:00Z",
-        "attempts": 8
-      },
-      "excerpts": [],
-      "description": "Artificial Analysis overhauls the Intelligence Index with version five, and the new benchmarks reshuffle the AI model leaderboard. NLW breaks down what changed, why private datasets and agentic tasks matter, and how the gap between US and open weight models widened. In the headlines: Google’s Gemini 4 Carbon takes the top spot, Google and Microsoft cloud earnings, and a broader DOJ probe into NVIDIA. The AI Daily Brief helps you understand the most important news and discussions in AI."
     }
   ]
 }
