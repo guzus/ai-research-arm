@@ -1,0 +1,5 @@
+{"findings":[
+{"claim_id":"c1","claim_text":"Its strongest agent autonomously resolved 9 of 353 open Erdős problems at a cost of a few hundred dollars per problem.","contradicting_url":"https://buttondown.com/anatol/archive/deepminds-alphaproof-nexus/","contradicting_quote":"Commentary argues some 'open' problems were already closed because the database was not updated (search snippet only).","severity":"low","no_contradiction_found":false},
+{"claim_id":"c2","claim_text":"At launch GPT-6 Astra scored 3% (2 of 68, disproving problem 74 and proving 126), and GPT-5.6 Sol, GPT-5.5, Claude Fable 5.1 and Claude Fable 5 scored 0%.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c3","claim_text":"The site reports different totals on three surfaces (52,979, 55,917, 62,611).","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true}
+]}

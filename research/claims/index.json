@@ -1,5 +1,5 @@
 {
-  "article_count": 125,
+  "article_count": 126,
   "articles": [
     {
       "claim_count": 18,
@@ -1191,6 +1191,16 @@
         "twitter-seed"
       ],
       "title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish"
+    },
+    {
+      "claim_count": 10,
+      "created_at": "2026-11-29T21:18:22Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "stem": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove"
     }
   ],
   "by_host": {
@@ -2141,7 +2151,10 @@
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c5",
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c6",
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c7",
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c7"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c7",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c1",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c6",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c7"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -2748,6 +2761,9 @@
       "2026-10-29T052144--expand-research-from-twitter-link-https-x-com-link-status-21#c10",
       "2026-11-02T113633--expand-research-from-twitter-link-https-x-com-deepseekharnes#c8",
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c23"
+    ],
+    "claymath.org": [
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c10"
     ],
     "clinicalgenome.org": [
       "2026-09-08T174432--alphagenome-atlas-what-9-billion-predicted-single-nucleotide#c40"
@@ -3826,7 +3842,9 @@
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c11",
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c14",
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c21",
-      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c34"
+      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c34",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c2",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c3"
     ],
     "epochai.substack.com": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c35"
@@ -4376,7 +4394,9 @@
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c8",
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6",
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c18",
-      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c3"
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c3",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c5",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c9"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -5141,7 +5161,8 @@
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c13"
     ],
     "leanprover-community.github.io": [
-      "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c35"
+      "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c35",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c8"
     ],
     "learn.chatgpt.com": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c17"
@@ -5149,6 +5170,9 @@
     "learn.microsoft.com": [
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14",
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c15"
+    ],
+    "lefttosolve.com": [
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c4"
     ],
     "legifrance.gouv.fr": [
       "2026-08-11T084945--eu-ai-act-article-50-2-claude-s-text-watermark-the-six-signa#c26"
@@ -9132,6 +9156,9 @@
     "https://arxiv.org/abs/2512.23614": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c13"
     ],
+    "https://arxiv.org/abs/2601.22401": [
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c7"
+    ],
     "https://arxiv.org/abs/2601.22921": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c13"
     ],
@@ -9195,7 +9222,8 @@
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c5"
     ],
     "https://arxiv.org/abs/2605.13171": [
-      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c15"
+      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c15",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c6"
     ],
     "https://arxiv.org/abs/2605.16626": [
       "2026-10-31T124802--anthropic-s-automated-red-teaming-claude-agents-wrote-benign#c12"
@@ -9207,7 +9235,8 @@
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c26"
     ],
     "https://arxiv.org/abs/2605.22763": [
-      "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c25"
+      "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c25",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c1"
     ],
     "https://arxiv.org/abs/2606.19890": [
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c30"
@@ -10961,6 +10990,9 @@
     "https://enterprisedna.co/resources/news/salesforce-300m-anthropic-tokens-engineer-hiring-freeze-2026": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c22"
     ],
+    "https://epoch.ai/benchmarks/frontiermath-erdos": [
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c3"
+    ],
     "https://epoch.ai/benchmarks/hle/review": [
       "2026-09-22T181309--xiaomi-s-mimo-v2-6-pro-scored-46-on-the-aa-intelligence-inde#c27"
     ],
@@ -11020,6 +11052,9 @@
     "https://epoch.ai/gradient-updates/why-benchmarking-is-hard": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c11",
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c14"
+    ],
+    "https://epoch.ai/latest/announcing-frontiermath-erdos": [
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c2"
     ],
     "https://epoch.ai/models/claude-opus-5": [
       "2026-07-25T150015--claude-opus-5-launch-the-non-monotonic-effort-scaling-anomal#c4"
@@ -11703,13 +11738,17 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c20"
     ],
     "https://github.com/leanprover/comparator": [
-      "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c18"
+      "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c18",
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c9"
     ],
     "https://github.com/leanprover/lean4/blob/master/src/Init/Core.lean": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c34"
     ],
     "https://github.com/leanprover/lean4/issues/14576": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c33"
+    ],
+    "https://github.com/lefttosolve2/open-math-agents": [
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c5"
     ],
     "https://github.com/liobaheimbach/No-Place-to-Hide-An-Analysis-on-Protected-Order-Flow-Sandwich-Attacks": [
       "2026-09-24T205227--expand-research-from-twitter-link-https-x-com-liobaheimbach#c19"
@@ -12444,6 +12483,9 @@
     "https://lean-lang.org/doc/reference/latest/releases/v4.32.2": [
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c13"
     ],
+    "https://leanprover-community.github.io/archive/stream/219941-Machine-Learning-for-Theorem-Proving/topic/Erdos.20124.20AI.20Solution.html": [
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c8"
+    ],
     "https://leanprover-community.github.io/mathlib_stats.html": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c35"
     ],
@@ -12455,6 +12497,9 @@
     ],
     "https://learn.microsoft.com/en-us/windows-hardware/drivers/display/resizable-bar-support": [
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14"
+    ],
+    "https://lefttosolve.com": [
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c4"
     ],
     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c21"
@@ -15709,6 +15754,9 @@
     ],
     "https://www.clarkhill.com/news-events/news/nj-supreme-court-daniels-law-atlas-data-privacy-decision": [
       "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c14"
+    ],
+    "https://www.claymath.org/millennium-problems": [
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c10"
     ],
     "https://www.cls.cn/detail/2373552": [
       "2026-07-13T181948--cxmt#c5"
@@ -19486,7 +19534,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3544,
+  "claim_count": 3554,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -103416,9 +103464,239 @@
         "https://csrc.nist.gov/Projects/pqc-dig-sig/round-3-additional-signatures"
       ],
       "type": "regulatory"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2026-06-08",
+      "claim": "DeepMind's strongest agent autonomously resolved 9 of 353 open Erdős problems and proved 44 of 492 OEIS conjectures.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c1",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c1",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2605.22763"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2026-11-30",
+      "claim": "Clay Millennium Prize: seven problems, $1 million each, only Poincaré solved.",
+      "confidence": "high",
+      "hosts": [
+        "claymath.org"
+      ],
+      "id": "c10",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c10",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.claymath.org/millennium-problems"
+      ],
+      "type": "definition"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2026-09-01",
+      "claim": "FrontierMath Erdős has 68 problems; GPT-6 Astra scored 3% (2 of 68) and the other listed models 0% at launch.",
+      "confidence": "high",
+      "hosts": [
+        "epoch.ai"
+      ],
+      "id": "c2",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://epoch.ai/latest/announcing-frontiermath-erdos"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2026-10-29",
+      "claim": "17 of the 68 FrontierMath Erdős problems have been solved by anyone as of the 2026-10-29 refresh.",
+      "confidence": "medium",
+      "hosts": [
+        "epoch.ai"
+      ],
+      "id": "c3",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c3",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://epoch.ai/benchmarks/frontiermath-erdos"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2026-11-30",
+      "claim": "Left to Solve front page lists 62,611 problems, 55,834 open, 20,217 open and Lean-stated, 35,617 awaiting a Lean statement.",
+      "confidence": "medium",
+      "hosts": [
+        "lefttosolve.com"
+      ],
+      "id": "c4",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c4",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://lefttosolve.com"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2026-11-30",
+      "claim": "The Left to Solve repository README lists 54,956 problems, 52,983 open.",
+      "confidence": "medium",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c5",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c5",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/lefttosolve2/open-math-agents"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2026-11-11",
+      "claim": "Formal Conjectures benchmark has 7,559 statements: 1,642 open, 2,923 solved, 2,994 supporting.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c6",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c6",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2605.13171"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2026-02-05",
+      "claim": "Aletheia screened 700 open Erdős entries: 13 addressed, 5 seemingly novel, 8 found in literature.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c7",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c7",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2601.22401"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2025-11-30",
+      "claim": "Erdős 124: the AI solved the easier version; the harder 1996 version appears untouched (Bloom, Zulip).",
+      "confidence": "medium",
+      "hosts": [
+        "leanprover-community.github.io"
+      ],
+      "id": "c8",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c8",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://leanprover-community.github.io/archive/stream/219941-Machine-Learning-for-Theorem-Proving/topic/Erdos.20124.20AI.20Solution.html"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins",
+      "article_created_at": "2026-11-29T21:18:22Z",
+      "article_title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove",
+      "as_of": "2026-11-30",
+      "claim": "Comparator checks identical statements, permitted axioms and kernel acceptance; standalone repo is archived and moved to Lean core.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c9",
+      "key": "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/leanprover/comparator"
+      ],
+      "type": "technical"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1675,
+  "reusable_count": 1677,
   "schema_version": 1
 }
