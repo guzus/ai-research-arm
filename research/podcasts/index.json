@@ -1,9 +1,37 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-11-29T13:43:00Z",
+  "updated_at": "2026-11-29T21:54:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "latent-space:FE8To1gW1Jw",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "⚡️How BabyAGI Got Inside Qwen — Yohei Nakajima, Untapped Capital",
+      "url": "https://www.youtube.com/watch?v=FE8To1gW1Jw",
+      "video_id": "FE8To1gW1Jw",
+      "audio_url": null,
+      "published_at": "2026-11-29T20:24:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-11-29T21:54:00Z",
+      "duration_s": 1592,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-11-29T21:54:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "interconnects-interviews:Ud4sQz-5TOk",
       "show_id": "interconnects-interviews",
@@ -26,8 +54,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T13:43:00Z",
-        "attempts": 3
+        "checked_at": "2026-11-29T21:54:00Z",
+        "attempts": 4
       },
       "excerpts": [],
       "description": ""
@@ -53,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T13:43:00Z",
-        "attempts": 4
+        "checked_at": "2026-11-29T21:54:00Z",
+        "attempts": 5
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +109,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T13:43:00Z",
-        "attempts": 4
+        "checked_at": "2026-11-29T21:54:00Z",
+        "attempts": 5
       },
       "excerpts": [],
       "description": ""
@@ -7695,308 +7723,6 @@
         }
       ],
       "description": "What does it take to build AI for finance on top of a general-purpose model? Joseph Kim, who leads work on ChatGPT for Financial Services at OpenAI, joins swyx and Richard at AI Engineer New York to discuss the decisions behind the product: training financial reasoning into a shared model, connecting market data, and building workflows financial professionals can review and trust. Joseph explains why OpenAI bundled financial data even when connectors already existed, what startups can build with the"
-    },
-    {
-      "id": "all-in:p1Dy4e4ff0s",
-      "show_id": "all-in",
-      "show": "All-In Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Anthropic S-1 Shocker, Greatest Business Ever? Google’s $500B Wipeout, Midterm Predictions",
-      "url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s",
-      "video_id": "p1Dy4e4ff0s",
-      "audio_url": null,
-      "published_at": "2026-10-30T21:44:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 5147,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 14679,
-        "checked_at": "2026-10-31T15:51:00Z",
-        "attempts": 2
-      },
-      "excerpts": [
-        {
-          "text": "In other words, like 3 months computing power. And it will do. its largest IPO in history, surpassing SpaceX. They attracted 85 billion dollars in June if remember. And Polymarket, our wonderful partners, say there is a 78% probability that Anthropic will attract at least 95 billion. Rating—1.5 to 2 trillions. Here is your Polymarket.",
-          "at_s": 244,
-          "url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=244s"
-        },
-        {
-          "text": "these chips? So, for every dollar cost, every dollar spent Nvidia, turns into $4 of revenue for Nvidia, i.e. a margin of 75%. Then it is sold to SpaceX, and SpaceX with on its part receives, you know, 83% of the margin on these chip costs because they They are counting on a five-year depreciation.",
-          "at_s": 780,
-          "url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=780s"
-        },
-        {
-          "text": "So there are about 40 million people and small businesses that spend less 100 thousand. 40 million. Then there are about 10,000, who spend from 100 thousand to a million . There are about 1,650 who spend from 1 up to 10 million. And only 250 customers spend 10 million or more. So, regarding your argument, I think Friedberg right.",
-          "at_s": 1631,
-          "url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=1631s"
-        },
-        {
-          "text": "When 100 or 200 million office employees will sign, say, on office suite, right? If in corporate Something like The Office will happen to America 365 and everyone will have five working agents, I think, the use of these tools will increase 500 times. Token usage will increase 500 times . This means that we will have Yes.",
-          "at_s": 2113,
-          "url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=2113s"
-        },
-        {
-          "text": "So, how only the Chamat cyber threat will be eliminated , the number of daily users will increase from 10% to 60, 70, 80%. There is still a huge potential for growth when everyone the employee will have his own agent. I saw, just last week Uber acquired Open AI ChatGPT for everyone employee.",
-          "at_s": 3568,
-          "url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=3568s"
-        },
-        {
-          "text": "So it is true that the relative proportion Google searches have decreased, but the absolute income still increased. If you look at search revenue Google in annual terms, it's all increased by 12%. It increased from 56 billion to 63 billion. That is, this approximately 7 billion dollars in growth in Google's search business per year.",
-          "at_s": 4320,
-          "url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=4320s"
-        }
-      ],
-      "description": "Bestie Intros Anthropic S-1 Breakdown: Greatest Business Ever? AI's Biggest Problem and Anthropic's Doomer Showdown Google Sheds $500B Market Cap in Worst Day Ever: What Went Wrong? Final Midterms Predictions and Scenarios Referenced in the show:"
-    },
-    {
-      "id": "nvidia:ndtnt5kWT5A",
-      "show_id": "nvidia",
-      "show": "NVIDIA",
-      "kind": "video",
-      "priority": "P1",
-      "tags": [
-        "official",
-        "compute"
-      ],
-      "title": "NVIDIA Halos SAFE: Autonomous Vehicle Safety Evaluation From Road Testing to Simulation",
-      "url": "https://www.youtube.com/watch?v=ndtnt5kWT5A",
-      "video_id": "ndtnt5kWT5A",
-      "audio_url": null,
-      "published_at": "2026-10-30T19:44:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 158,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 296,
-        "checked_at": "2026-10-31T03:14:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Safety isn't easy. And it needs to be proven. That takes evidence. Today, we're announcing NVIDIA Halos SAFE, the Safety Assurance Framework for Evaluation. It connects road testing, simulation, and fleet data in one safety loop. Halos SAFE provides test suites for NCAP testing worldwide, and safety evaluations from L2 driver assistance to L4 robotaxis.",
-          "at_s": 9,
-          "url": "https://www.youtube.com/watch?v=ndtnt5kWT5A&t=9s"
-        },
-        {
-          "text": "This is NVIDIA Halos SAFE. Continuous safety validation, evidence for certification across markets. So, every new version can be proven safe and deployed with confidence around the world.",
-          "at_s": 134,
-          "url": "https://www.youtube.com/watch?v=ndtnt5kWT5A&t=134s"
-        }
-      ],
-      "description": "See how NVIDIA Halos SAFE AV connects real-world testing, simulation, and vehicle hardware to evaluate autonomous vehicle safety in one continuous loop. Discover how NVIDIA Omniverse NuRec reconstructs real driving scenarios and NVIDIA Cosmos generates variations across traffic, weather, and edge cases."
-    },
-    {
-      "id": "cognitive-revolution-live:1FdJvaAft5E",
-      "show_id": "cognitive-revolution-live",
-      "show": "The Cognitive Revolution (live)",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "livestream"
-      ],
-      "title": "Mistral Large 4: The West’s Best Open Model? | AI Cyber Threats",
-      "url": "https://www.youtube.com/watch?v=1FdJvaAft5E",
-      "video_id": "1FdJvaAft5E",
-      "audio_url": null,
-      "published_at": "2026-10-30T18:44:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 9441,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 27656,
-        "checked_at": "2026-10-31T20:15:00Z",
-        "attempts": 3
-      },
-      "excerpts": [
-        {
-          "text": "The Wall Street banks are funding other people. Uh all of the exchanges, Galaxy, Gemini, uh Coinbase, they all do Bitcoin as back loans. Uh so I think collateralization is like 3:1 collateralization or 4 to1 collateralization. Uh so you put in 100 mil and you get out 25 mil.",
-          "at_s": 1617,
-          "url": "https://www.youtube.com/watch?v=1FdJvaAft5E&t=1617s"
-        },
-        {
-          "text": "So it's the largest model that we've open sourced uh open sourced ever. So it's 1 trillion parameters and it's trained with 1 25 flops. Uh flops being the amount of compute that you put into it. And this has been a key milestone both for us and in general for most AI labs.",
-          "at_s": 4724,
-          "url": "https://www.youtube.com/watch?v=1FdJvaAft5E&t=4724s"
-        },
-        {
-          "text": "uh on the sort of AA index which is uh a respected third party eval on the coding subset of that we're finding ourselves to be the best open source model just tied with GLM 5.3 but requiring 50% less tokens and then on these critical capabilities to ourselves and and our customers.",
-          "at_s": 4844,
-          "url": "https://www.youtube.com/watch?v=1FdJvaAft5E&t=4844s"
-        },
-        {
-          "text": "I mean if you look say for example GPT3 this was a dense model trained with 3x the number of active parameters as the current mistral large 4 particularly GPT3 was trained with 175B parameters total but it was a dense model so all parameters were activated uh for each token whereas uh ML4 is a sparse mixture of experts",
-          "at_s": 5040,
-          "url": "https://www.youtube.com/watch?v=1FdJvaAft5E&t=5040s"
-        },
-        {
-          "text": "So uh maybe just to switch gears a little bit, Mistral Large 4 was trained on 3,800 uh Blackwell GPUs, I believe. I I saw that I saw that number uh somewhere. Um and then you hear about, you know, Elon talking about 100,000 million million GPUs, etc. Uh and yet you guys are not that far off, right? Right.",
-          "at_s": 7281,
-          "url": "https://www.youtube.com/watch?v=1FdJvaAft5E&t=7281s"
-        },
-        {
-          "text": "The other thing that struck me from that was just like boy the compute deficit is going to be really tough. I mean, yeah, 3,800 GPUs, flat coil GPUs, right? That's because I I I looked at that number and I was like, wow. Like, you know, because Elon is literally talking about a million million GPUs.",
-          "at_s": 8203,
-          "url": "https://www.youtube.com/watch?v=1FdJvaAft5E&t=8203s"
-        }
-      ],
-      "description": ""
-    },
-    {
-      "id": "interconnects:pod-3q0udzvxeem1b",
-      "show_id": "interconnects",
-      "show": "Interconnects (narrated essays)",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "research",
-        "audio-only"
-      ],
-      "title": "Was I wrong about open models & cyber risks?",
-      "url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/222715088/4f85e93f3a0b4991d5d73a09590320f8.mp3",
-      "video_id": null,
-      "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/222715088/4f85e93f3a0b4991d5d73a09590320f8.mp3",
-      "published_at": "2026-10-30T17:36:00Z",
-      "published_precision": "exact",
-      "first_seen_at": "2026-11-02T01:47:00Z",
-      "duration_s": 587,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": null,
-        "attempts": 0
-      },
-      "excerpts": [],
-      "description": "Last week coined the term “Black October“ after an onslaught of critical vulnerability disclosures, including PHP2Shell and a long-standing GitLab bug, signified the moment when the cyber risks of AI models started to materialize. It seemed like the news cycle had stabilized a bit when I started writing this, but then there was news about another major crypto security incident at Binance. The crypto industry has a very long history of hacks, so it’s not the best industry to indicate"
-    },
-    {
-      "id": "a16z:iRMmPjunm3Q",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Why the Next Great Law Firm Could Run Like a Software Company",
-      "url": "https://www.youtube.com/watch?v=iRMmPjunm3Q",
-      "video_id": "iRMmPjunm3Q",
-      "audio_url": null,
-      "published_at": "2026-10-30T14:44:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 3131,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 9397,
-        "checked_at": "2026-11-01T06:47:00Z",
-        "attempts": 5
-      },
-      "excerpts": [
-        {
-          "text": "And AI does, to some extent, free us from these market failures. Because, um, you mentioned giving David a bigger sling. Because it often happens that David just... Well, first of all, if I have $1,000 in damages, I definitely can't pay $1,200 per hour to a lawyer. So, I'm in a hurry. Well, here comes the success fee.",
-          "at_s": 295,
-          "url": "https://www.youtube.com/watch?v=iRMmPjunm3Q&t=295s"
-        },
-        {
-          "text": "And while they're spending all this time, they might realize, \"Hey, this isn't even going to make me $5,000.\" Yes. Therefore, 96% of cases, for example, in the field of labor law, are dismissed. Yes. So you will never be able to find someone to introduce you.",
-          "at_s": 499,
-          "url": "https://www.youtube.com/watch?v=iRMmPjunm3Q&t=499s"
-        },
-        {
-          "text": "Regardless of who is doing the work on the representation, it can be assumed that it is 99% AI, maybe 99.9% AI. There will always be that small part that is the human factor, right? And we believe that people will positively influence the outcome of the case. And that's exactly what you have, isn't it?",
-          "at_s": 1761,
-          "url": "https://www.youtube.com/watch?v=iRMmPjunm3Q&t=1761s"
-        },
-        {
-          "text": "Let's say you have a settlement for $25,000. The lawyer receives perhaps a third of this amount. Well, let's call it 8,000 for simplicity's sake. And you know, of these 8,000, about half goes to wages. 30% goes to marketing, and the rest is probably profit. Yes? This is the kind of business that exists today.",
-          "at_s": 2203,
-          "url": "https://www.youtube.com/watch?v=iRMmPjunm3Q&t=2203s"
-        },
-        {
-          "text": "It's like $79, $99 , $129 a month, you know—tall, grande, venti. And that was for a workplace. Mhm. Look at a company like Zendesk , which had $2 billion in annual revenue when it was a public company. They were bought out by Permira and Hellman & Friedman. And now they're like, \"Oh, how many jobs do you need?\"",
-          "at_s": 2373,
-          "url": "https://www.youtube.com/watch?v=iRMmPjunm3Q&t=2373s"
-        },
-        {
-          "text": "We've talked, for example, about how plaintiffs' lawyers are constrained by supply , not demand, or at least many of them are, because they have an endless stream of clients they can't serve because the math doesn't add up— you know, costs versus revenue, customer acquisition cost (CAC) versus lifetime value (LTV). This is an old thing for any business.",
-          "at_s": 2768,
-          "url": "https://www.youtube.com/watch?v=iRMmPjunm3Q&t=2768s"
-        }
-      ],
-      "description": "What happens when AI makes legal work cheap enough to take cases lawyers couldn't afford to touch before? Eve CEO Jay Madheswaran argues that AI won't just cut costs for law firms. It could expand access to legal representation by making an entirely new class of cases economically viable. Jay joins a16z General Partner Alex Rampell to explain how Eve is automating plaintiff law from the first client call through settlement, and why some firms are already using it to"
-    },
-    {
-      "id": "hard-fork:EGC7jht_mis",
-      "show_id": "hard-fork",
-      "show": "Hard Fork",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "How Anthropic's Business Really Works | Hard Fork",
-      "url": "https://www.youtube.com/watch?v=EGC7jht_mis",
-      "video_id": "EGC7jht_mis",
-      "audio_url": null,
-      "published_at": "2026-10-30T13:44:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T03:14:00Z",
-      "duration_s": 3174,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 11046,
-        "checked_at": "2026-10-31T03:14:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "I mean, it's interesting because on the one hand, the S1 seems to confirm that there's an enormous amount of demand. I mean, we're talking about $6.3 billion in revenue for the first half of 2026. And that is an enormous amount of growth, too. like it, you know, it's we're seeing a company grow 14x.",
-          "at_s": 358,
-          "url": "https://www.youtube.com/watch?v=EGC7jht_mis&t=358s"
-        },
-        {
-          "text": "Um there was a uh Wall Street Journal headline arguing the headline is the bullc case for AI Armageddon for investors mulling exactly for investors mulling the anthropic share offering a 10% chance of extinction may be a 90% win for your portfolio.",
-          "at_s": 1198,
-          "url": "https://www.youtube.com/watch?v=EGC7jht_mis&t=1198s"
-        },
-        {
-          "text": "I've looked at, you know, a million polls and uh AI usually ranks like 22 out of 39 issues. Oh my god. It's like even in states like Ohio or Pennsylvania where data centers are a big issue. Um I think it's usually something like between 1 or 5% of voters will list it as their number one thing.",
-          "at_s": 1457,
-          "url": "https://www.youtube.com/watch?v=EGC7jht_mis&t=1457s"
-        },
-        {
-          "text": "And um are JD Vance and Marco Rubio going to break from Donald Trump's extremely extremely unpopular positions on AI regulation in data centers, right? Like in spite of the vast like the majority of Republican voters do want to regulate AI, they would prefer slower with more safeguards versus some kind of abstract immaterial beat China narrative.",
-          "at_s": 1779,
-          "url": "https://www.youtube.com/watch?v=EGC7jht_mis&t=1779s"
-        },
-        {
-          "text": "Um but and just to be clear, um buyout packages doesn't mean 60,000 people are going to take them. They expect three to three 3 to 5% of their employees to actually take them. So in reality, it's going to be like at most probably 3,000 layoffs, but that's still so many.",
-          "at_s": 2592,
-          "url": "https://www.youtube.com/watch?v=EGC7jht_mis&t=2592s"
-        },
-        {
-          "text": "And what they found was that not only did the experts uh I think over 80% of the time make the same decision as the AI, which are split half, they also over 70% of the time use the AI's arguments to justify their decision, but only 15% of the time did they say, \"Oh yeah, I was influenced by",
-          "at_s": 2927,
-          "url": "https://www.youtube.com/watch?v=EGC7jht_mis&t=2927s"
-        }
-      ],
-      "description": "Anthropic, one of the world leaders in A.I. and the company behind Claude, released its S-1 filing this week, providing the clearest view yet into the business side of the A.I. boom and setting the stage for what could be the largest initial public offering in history. We speak to Erin Griffith, a tech reporter at The New York Times, about what Anthropic's I.P.O. means for the tech industry, the economy and maybe even the long-term future of humanity. Then"
     }
   ]
 }
