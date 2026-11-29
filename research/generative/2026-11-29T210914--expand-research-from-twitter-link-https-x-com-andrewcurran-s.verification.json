@@ -1,0 +1,9 @@
+{"claims":[
+{"id":"v1","text":"Steve Weis, an Anthropic engineer who announced the site, wrote that CIRG \"is an independent review group for cryptography work, not an Anthropic group,\"","verdict":"supported","citation":"https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"},
+{"id":"v2","text":"On 2026-07-28 Anthropic's Frontier Red Team reported that Claude Mythos Preview found a key-recovery attack on HAWK-256","verdict":"supported","citation":"https://anthropic.com/research/discovering-cryptographic-weaknesses"},
+{"id":"v3","text":"nine candidates entered round 3 on 2026-05-14, and the HAWK team withdrew on 2026-07-29 after Anthropic's announcement","verdict":"supported","citation":"https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc"},
+{"id":"v4","text":"In a post dated 2026-11-27 he writes that he has \"specific information\" that the labs will soon release a major breakthrough in theoretical cryptanalysis","verdict":"supported","citation":"https://scottaaronson.blog/?p=10387"},
+{"id":"v5","text":"CyberScoop reports that CIRG's website lists 21 members from universities, research institutions and industry in the US, Europe and Asia","verdict":"supported","citation":"https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"},
+{"id":"v6","text":"Coinbase's CEO said on the November earnings call that quantum computing is a bigger long-term threat to crypto than AI","verdict":"weak","citation":"https://thequantuminsider.com/2026/11/03/when-not-if-coinbase-chief-sees-quantum-not-ai-as-the-biggest-threat-to-crypto/"},
+{"id":"v7","text":"A secondary source reports the finalized standards ML-KEM, ML-DSA and SLH-DSA unaffected by that result.","verdict":"weak","citation":"https://csrc.nist.gov/Projects/pqc-dig-sig/round-3-additional-signatures"}
+]}

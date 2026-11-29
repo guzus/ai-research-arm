@@ -1,0 +1,5 @@
+{"findings":[
+{"claim_id":"c1","claim_text":"CIRG exists with 21 members and is not an Anthropic group","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c2","claim_text":"HAWK-256 key-recovery cost fell from 2^64 to 2^38","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c3","claim_text":"Aaronson says labs will soon release a theoretical cryptanalysis result with no imminent danger","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true}
+]}

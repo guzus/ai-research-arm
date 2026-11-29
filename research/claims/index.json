@@ -1,5 +1,5 @@
 {
-  "article_count": 124,
+  "article_count": 125,
   "articles": [
     {
       "claim_count": 18,
@@ -1181,6 +1181,16 @@
         "twitter-seed"
       ],
       "title": "Is unified memory the wall for unofficial GTA 6 PC ports? The hardware claim is right, the diagnosis isn't proven"
+    },
+    {
+      "claim_count": 14,
+      "created_at": "2026-11-29T21:09:14Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "stem": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish"
     }
   ],
   "by_host": {
@@ -1594,7 +1604,11 @@
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c25",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c26",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c27",
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c5"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c5",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c12",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c6",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c8"
     ],
     "anthropiccopyrightsettlement.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c7"
@@ -3125,7 +3139,8 @@
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c11"
     ],
     "csrc.nist.gov": [
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c10"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c10",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c9"
     ],
     "ctee.com.tw": [
       "2026-08-06T125446--globalwafers-flags-a-300mm-silicon-shortage-spot-prices-turn#c44"
@@ -3166,7 +3181,9 @@
     ],
     "cyberscoop.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c33",
-      "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c3"
+      "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c3",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c2",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c3"
     ],
     "cybersecuritynews.com": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c5",
@@ -3830,6 +3847,9 @@
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c22",
       "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c17"
     ],
+    "esecurityplanet.com": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7"
+    ],
     "esma.europa.eu": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c4"
     ],
@@ -3886,7 +3906,8 @@
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c16"
     ],
     "explainx.ai": [
-      "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c15"
+      "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c15",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c2"
     ],
     "explore.jobs.netflix.net": [
       "2026-08-04T171206--comfyui-company#c18"
@@ -4447,7 +4468,8 @@
     ],
     "groups.google.com": [
       "2026-09-08T174432--alphagenome-atlas-what-9-billion-predicted-single-nucleotide#c8",
-      "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c14"
+      "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c14",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c11"
     ],
     "gsa.gov": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c12",
@@ -4653,7 +4675,9 @@
     ],
     "huggingnews.com": [
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-5",
-      "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-6"
+      "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-6",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c13"
     ],
     "humanoid.guide": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c11",
@@ -5647,7 +5671,8 @@
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c8",
       "2026-10-03T213914--aleph-alpha-kolibri-a-78b-3-46b-active-apache-2-0-moe-and-wh#c17",
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c10",
-      "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c20"
+      "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c20",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c9"
     ],
     "nngroup.com": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c36"
@@ -6525,7 +6550,9 @@
     ],
     "scottaaronson.blog": [
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c17",
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c3"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c3",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c4",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c5"
     ],
     "scworld.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c27"
@@ -7208,7 +7235,8 @@
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c18",
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c4",
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c5",
-      "2026-10-17T111018--deepseek-v4-1-flash-1017-do-self-reported-deepswe-77-0-and-t#c6"
+      "2026-10-17T111018--deepseek-v4-1-flash-1017-do-self-reported-deepswe-77-0-and-t#c6",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c3"
     ],
     "the-decoder.de": [
       "2026-10-03T213914--aleph-alpha-kolibri-a-78b-3-46b-active-apache-2-0-moe-and-wh#c20"
@@ -7337,6 +7365,9 @@
     "theplanettools.ai": [
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c17"
     ],
+    "thequantuminsider.com": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c14"
+    ],
     "theregister.com": [
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c11",
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c25",
@@ -7351,6 +7382,9 @@
     ],
     "thessdguy.com": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c37"
+    ],
+    "thestack.technology": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c10"
     ],
     "thestreet.com": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c21",
@@ -7540,6 +7574,9 @@
     "unitree.com": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c2",
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c11"
+    ],
+    "universiteitleiden.nl": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c10"
     ],
     "usagepricing.com": [
       "2026-10-29T232159--expand-research-from-twitter-link-https-x-com-sui414-status#c7"
@@ -7932,7 +7969,8 @@
       "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c1",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c1",
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c10",
-      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c1"
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c1",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1"
     ],
     "xbow.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c34",
@@ -8306,6 +8344,12 @@
       "2026-06-27T050233--gpt-5-6-sol-terra-luna-openai-s-three-tier-launch-under-fede#c12",
       "2026-06-29T045739--grok-4-5-spacex-s-monthly-from-scratch-1-5t-v9-cadence-and-t#c13",
       "2026-06-29T045739--grok-4-5-spacex-s-monthly-from-scratch-1-5t-v9-cadence-and-t#c25"
+    ],
+    "https://anthropic.com/research/discovering-cryptographic-weaknesses": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c12",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c6",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c8"
     ],
     "https://antigravity.google/blog/gemini-4-carbon-in-google-antigravity": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c13"
@@ -10197,6 +10241,9 @@
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c11",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c9"
     ],
+    "https://csrc.nist.gov/Projects/pqc-dig-sig/round-3-additional-signatures": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c9"
+    ],
     "https://csrc.nist.gov/pubs/ir/8547/final": [
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c10"
     ],
@@ -10246,6 +10293,10 @@
     ],
     "https://cybernews.com/ai-news/us-accuses-china-moonshot-fable-distillation": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c11"
+    ],
+    "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c2",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c3"
     ],
     "https://cyberscoop.com/darpa-ai-cyber-challenge-winners-def-con-2025": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c33"
@@ -11042,6 +11093,9 @@
     "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=clinvar&term=%22clinsig+vus%22%5BProperties%5D&retmode=json": [
       "2026-09-08T174432--alphagenome-atlas-what-9-billion-predicted-single-nucleotide#c21"
     ],
+    "https://explainx.ai/blog/cryptography-incident-review-group-cirg-21-cryptographers-november-2026": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c2"
+    ],
     "https://explainx.ai/blog/semianalysis-gdpx-benchmark-opus-5-5-12-percent-agents-fail-2026": [
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c15"
     ],
@@ -11833,6 +11887,9 @@
     "https://groups.google.com/a/chromium.org/g/security-dev/c/q2r512CzLio": [
       "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c14"
     ],
+    "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2r2u6SbHun4/m/JXBDCsVLBAAJ": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c11"
+    ],
     "https://groups.google.com/g/exac_data_announcements/c/cdz1BNHe01w": [
       "2026-09-08T174432--alphagenome-atlas-what-9-billion-predicted-single-nucleotide#c8"
     ],
@@ -12085,6 +12142,10 @@
     "https://huggingnews.com/ai/ox-alpha-scores-584percent-on-deepswe-matching-claude-opus-48-performanc-4992e222": [
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-5",
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-6"
+    ],
+    "https://huggingnews.com/ai/private-mit-workshop-links-anthropic-cryptanalysis-claims-to-new-encrypt-a616eab8": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c13"
     ],
     "https://huggingnews.com/ai/update-ox-alpha-hits-80percent-on-full-deepswe-benchmark-first-run-of-al-18a12436": [
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-5"
@@ -13869,6 +13930,10 @@
     "https://scottaaronson.blog/?p=10379": [
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c3"
     ],
+    "https://scottaaronson.blog/?p=10387": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c4",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c5"
+    ],
     "https://sd11.senate.ca.gov/node/1387": [
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c13"
     ],
@@ -14487,6 +14552,9 @@
     "https://tempo.xyz/developers/docs/quickstart/connection-details.md": [
       "2026-10-30T161254--expand-research-from-twitter-link-https-x-com-khushjammu-sta#c6"
     ],
+    "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c3"
+    ],
     "https://the-decoder.com/alibabas-open-weight-qwen3-8-max-takes-on-long-horizon-ai-tasks-with-2-4-trillion-parameters": [
       "2026-08-03T212425--qwen3-8-max-alibaba-s-2-4t-95b-flagship-at-2-6-the-first-max#c15",
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c16"
@@ -14634,6 +14702,9 @@
     ],
     "https://theplanettools.ai/compare/glm-5-2-vs-deepseek-v4": [
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c17"
+    ],
+    "https://thequantuminsider.com/2026/11/03/when-not-if-coinbase-chief-sees-quantum-not-ai-as-the-biggest-threat-to-crypto": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c14"
     ],
     "https://thessdguy.com/100-million-iops-ssds-you-must-be-kidding": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c37"
@@ -16379,6 +16450,9 @@
     "https://www.erdosproblems.com/forum/thread/blog:9": [
       "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c17"
     ],
+    "https://www.esecurityplanet.com/artificial-intelligence/news-claude-mythos-hawk-reduced-round-aes-attacks": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7"
+    ],
     "https://www.esma.europa.eu/sites/default/files/2025-07/ESMA50-481369926-29744_Maximal_Extractable_Value_Implications_for_crypto_markets.pdf": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c4"
     ],
@@ -17470,7 +17544,8 @@
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c20"
     ],
     "https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc": [
-      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c4"
+      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c4",
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c9"
     ],
     "https://www.nngroup.com/articles/response-times-3-important-limits": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c36"
@@ -18501,6 +18576,9 @@
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c2",
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c12"
     ],
+    "https://www.thestack.technology/ai-moment-not-danger-cryptography-yet": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c10"
+    ],
     "https://www.thestreet.com/investing/michael-burrys-newest-short-reveals-what-really-worries-him-about-ai": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c21"
     ],
@@ -18681,6 +18759,9 @@
     "https://www.unitree.com/g1": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c2",
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c11"
+    ],
+    "https://www.universiteitleiden.nl/en/news/2026/08/ai-helps-uncover-weakness-in-cryptographic-method-of-leiden-researchers": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c10"
     ],
     "https://www.usenix.org/system/files/soups2025-detsika.pdf": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c31"
@@ -18864,6 +18945,9 @@
     "https://x.com/Ananth7e/status/2091165181976174701": [
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-11",
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-5"
+    ],
+    "https://x.com/AndrewCurran_/status/2127127873802911864": [
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1"
     ],
     "https://x.com/AnthropicAI/status/2065597531644743999": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c11"
@@ -19402,7 +19486,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3530,
+  "claim_count": 3544,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -102992,9 +103076,349 @@
         "https://en.wikipedia.org/wiki/DDR5_SDRAM"
       ],
       "type": "technical"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-11-29",
+      "claim": "Curran's tweet of 2026-11-29 claims Anthropic presented a theoretical cryptanalysis breakthrough at a closed Lattice Frontier Workshop at MIT CSAIL on Nov 17",
+      "confidence": "low",
+      "hosts": [
+        "huggingnews.com",
+        "x.com"
+      ],
+      "id": "c1",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "opinion",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://x.com/AndrewCurran_/status/2127127873802911864",
+        "https://huggingnews.com/ai/private-mit-workshop-links-anthropic-cryptanalysis-claims-to-new-encrypt-a616eab8"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-08-31",
+      "claim": "Ducas says HAWK was not completely broken, that AI breaking all cryptography does not make sense to him, and a human reached similar results later that week",
+      "confidence": "medium",
+      "hosts": [
+        "thestack.technology",
+        "universiteitleiden.nl"
+      ],
+      "id": "c10",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c10",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.universiteitleiden.nl/en/news/2026/08/ai-helps-uncover-weakness-in-cryptographic-method-of-leiden-researchers",
+        "https://www.thestack.technology/ai-moment-not-danger-cryptography-yet"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-07-29",
+      "claim": "A reply on the NIST pqc-forum confirmed the attack approximately halves the block size required in lattice reduction",
+      "confidence": "medium",
+      "hosts": [
+        "groups.google.com"
+      ],
+      "id": "c11",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2r2u6SbHun4/m/JXBDCsVLBAAJ"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-07-28",
+      "claim": "Anthropic says two researchers needed nearly a month to verify the AES result and predicts human verification becomes the bottleneck",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c12",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c12",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://anthropic.com/research/discovering-cryptographic-weaknesses"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-11-28",
+      "claim": "Vaikuntanathan reportedly said some rumors are blown up and others flat out wrong",
+      "confidence": "low",
+      "hosts": [
+        "huggingnews.com"
+      ],
+      "id": "c13",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c13",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://huggingnews.com/ai/private-mit-workshop-links-anthropic-cryptanalysis-claims-to-new-encrypt-a616eab8"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-11-03",
+      "claim": "Coinbase CEO said quantum is a bigger long-term threat to crypto than AI and expressed little concern about AI breaking elliptic-curve cryptography",
+      "confidence": "medium",
+      "hosts": [
+        "thequantuminsider.com"
+      ],
+      "id": "c14",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c14",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://thequantuminsider.com/2026/11/03/when-not-if-coinbase-chief-sees-quantum-not-ai-as-the-biggest-threat-to-crypto"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-11-29",
+      "claim": "CIRG exists, lists 21 members in a personal capacity, and its statement page reads Forthcoming statement",
+      "confidence": "high",
+      "hosts": [
+        "cyberscoop.com",
+        "explainx.ai"
+      ],
+      "id": "c2",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
+        "https://explainx.ai/blog/cryptography-incident-review-group-cirg-21-cryptographers-november-2026"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-11-29",
+      "claim": "Steve Weis of Anthropic said CIRG is an independent review group, not an Anthropic group, and his post was not an announcement",
+      "confidence": "high",
+      "hosts": [
+        "cyberscoop.com",
+        "the-decoder.com"
+      ],
+      "id": "c3",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
+        "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-11-27",
+      "claim": "Aaronson wrote on 2026-11-27 that he has specific information the labs will soon release a theoretical cryptanalysis breakthrough that will not endanger deployed cryptosystems",
+      "confidence": "high",
+      "hosts": [
+        "scottaaronson.blog"
+      ],
+      "id": "c4",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c4",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "opinion"
+      ],
+      "source_urls": [
+        "https://scottaaronson.blog/?p=10387"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-11-27",
+      "claim": "Aaronson's post is a satirical dialogue with a serious update",
+      "confidence": "medium",
+      "hosts": [
+        "scottaaronson.blog"
+      ],
+      "id": "c5",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "opinion"
+      ],
+      "source_urls": [
+        "https://scottaaronson.blog/?p=10387"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-07-28",
+      "claim": "On 2026-07-28 Anthropic published HAWK-256 key recovery lowering cost from 2^64 to 2^38 in about 60 hours of work",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c6",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://anthropic.com/research/discovering-cryptographic-weaknesses"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-07-28",
+      "claim": "Anthropic reports a 200-800x speedup of an attack on seven-round AES-128, versus 10 rounds in production AES",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com",
+        "esecurityplanet.com"
+      ],
+      "id": "c7",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://anthropic.com/research/discovering-cryptographic-weaknesses",
+        "https://www.esecurityplanet.com/artificial-intelligence/news-claude-mythos-hawk-reduced-round-aes-attacks"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-07-28",
+      "claim": "Anthropic says no production software has to change and the HAWK attack is specific to HAWK",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c8",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c8",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://anthropic.com/research/discovering-cryptographic-weaknesses"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s",
+      "article_created_at": "2026-11-29T21:09:14Z",
+      "article_title": "\"Nothing is safe\"? What the Anthropic lattice-cryptanalysis rumor does and does not establish",
+      "as_of": "2026-07-29",
+      "claim": "NIST selected nine candidates for round 3 on 2026-05-14 and the HAWK team withdrew on 2026-07-29, leaving no lattice candidate",
+      "confidence": "high",
+      "hosts": [
+        "csrc.nist.gov",
+        "nist.gov"
+      ],
+      "id": "c9",
+      "key": "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc",
+        "https://csrc.nist.gov/Projects/pqc-dig-sig/round-3-additional-signatures"
+      ],
+      "type": "regulatory"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1666,
+  "reusable_count": 1675,
   "schema_version": 1
 }
