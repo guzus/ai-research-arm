@@ -3,7 +3,7 @@ slug: tbc-mischief-1-2026-11
 title: "The Biological Computing Co. ships Mischief 1, a neuron-informed video model, on fal"
 company: The Biological Computing Co. (TBC)
 model: Mischief 1
-status: released
+status: closed
 status_note: |
   **Single secondary article.** @DavidBorish (2026-11-02 15:02 UTC), "The Biological Computing Co. Ships Its
   First Product, a Neuron-Informed Video Model". Preview text: "On fal, Mischief 1 is priced at $0.005 per
@@ -21,12 +21,14 @@ verification: unverified
 sources:
   - "https://x.com/DavidBorish/status/2117271021334003736"
 created_at: 2026-11-02
-updated_at: 2026-11-02
-closed_at: null
-closed_reason: null
+updated_at: 2026-11-30
+closed_at: 2026-11-30
+closed_reason: released-and-aged
 history:
   - ts: 2026-11-02
     change: "Created — RELEASED / unverified. An article shared by @DavidBorish (2026-11-02 15:02 UTC) reports The Biological Computing Co., a San Francisco startup, shipped its first product: Mischief 1, a 'neuron-informed' video model, on fal at $0.005/s (480p) and $0.01/s (720p), about 2.5 cents for a five-second 480p clip. Single secondary source; no TBC or fal post captured."
+  - ts: 2026-11-30
+    change: "Closed — released-and-aged. Mischief 1 was reported available on fal on 2026-11-02, four weeks ago. Verification stayed unverified: the only source remains one secondary article, and no TBC or fal post was captured. No new signal in today's run (all feeds empty)."
 ---
 
 TBC's first product is a cheap video model sold through fal. The reported price, 2.5 cents for a
