@@ -1,0 +1,5 @@
+{"findings":[
+{"claim_id":"c1","claim_text":"Jito's protocol revenue fell to about $1.28M in Q2 2026, down 45% from Q1 2026 and from a $26.1M peak in Q1 2025.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c2","claim_text":"Jito ended ShredStream on 5 September 2026 and pointed users to DoubleZero Edge.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c3","claim_text":"Classified bots failed 58.43% of their transactions versus 6.22% for classified humans.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true}
+]}

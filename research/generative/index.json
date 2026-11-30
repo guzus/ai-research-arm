@@ -3886,5 +3886,19 @@
     "tags": [
       "twitter-seed"
     ]
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+    "file": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-30T11:43:32Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/0xpsyche1/status/2127321739936080022\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
