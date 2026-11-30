@@ -1,0 +1,11 @@
+Speaker 1: Monday, November thirtieth, twenty twenty-six.
+Speaker 2: [high_energy] The big story is a rumor. Word is spreading that Anthropic has a result in lattice cryptanalysis, but so far there's no paper and no confirmation.
+Speaker 1: Lattice schemes underpin a lot of post-quantum cryptography, so people are paying close attention. A thread from Curran about it has picked up roughly eight point four thousand likes.
+Speaker 2: And a new body, the Cryptography Incident Review Group, launched on November twenty-eighth with [emphasis] twenty-one members [/emphasis]. It has promised a forthcoming statement.
+Speaker 1: That statement is the thing to watch, since it's the first chance anyone has to confirm or kill the rumor.
+Speaker 2: On hardware, Amazon is reportedly getting ready to sell its Trainium chips directly, instead of only renting them out through its cloud.
+Speaker 1: That would put Amazon in more direct competition with the established chip vendors. Over in Europe, Meta's Muse agent has launched in the United Kingdom.
+Speaker 2: It arrives with scrutiny from both the ICO and the CMA, the UK's privacy and competition regulators.
+Speaker 1: Now a privacy story. More than [emphasis] twenty-one million [/emphasis] Character AI chat histories are reportedly up for auction.
+Speaker 2: [dramatic_pause] And [emphasis] forty-two [/emphasis] state attorneys general have formally objected to the sale.
+Speaker 1: That is your ARA broadcast, full digest on GitHub.
