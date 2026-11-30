@@ -1,42 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "policy",
-    "delivered_at": "2026-06-02 13:00 UTC",
-    "headline": "ELON MUSK AMPLIFIES 404 MEDIA META-AI INSTAGRAM-HIJACK STORY \u2014 CHATBOT CHANGED ACCOUNT EMAILS WITHOUT ID VERIFICATION; SPACE FORCE, SEPHORA HIT",
-    "source": "@404mediaco",
-    "source_file": "research/summaries/2026-06-02-twitter-13h-headlines.json",
-    "url": "https://x.com/404mediaco/status/2061494153935208740"
-  },
-  {
-    "backfilled": true,
-    "category": "model",
-    "delivered_at": "2026-06-02 16:00 UTC",
-    "headline": "OPENAI SHIPS CODEX SITES, 6 ROLE-SPECIFIC PLUGINS, ANNOTATIONS \u2014 CODEX MERGING INTO CHATGPT WITHIN WEEKS",
-    "source": "@OpenAI",
-    "source_file": "research/summaries/2026-06-02-twitter-16h-headlines.json",
-    "url": "https://x.com/OpenAI/status/2061845949170045346"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-02 16:00 UTC",
-    "headline": "OPENAI: CODEX HITS 5M WEEKLY USERS, KNOWLEDGE WORKERS NOW 20% OF BASE GROWING 3X FASTER THAN DEVELOPERS",
-    "source": "@MadisonMills22",
-    "source_file": "research/summaries/2026-06-02-twitter-16h-headlines.json",
-    "url": "https://x.com/MadisonMills22/status/2061835091504980169"
-  },
-  {
-    "backfilled": true,
-    "category": "breaking",
-    "delivered_at": "2026-06-02 16:00 UTC",
-    "headline": "MICROSOFT BUILD 2026 KEYNOTE OPENS \u2014 SATYA NADELLA ON STAGE AT FORT MASON SF",
-    "source": "@CoreyNoles",
-    "source_file": "research/summaries/2026-06-02-twitter-16h-headlines.json",
-    "url": "https://x.com/CoreyNoles/status/2061849556304945551"
-  },
-  {
-    "backfilled": true,
     "category": "business",
     "delivered_at": "2026-06-02 16:00 UTC",
     "headline": "MARVELL OPENS NYSE +15% AFTER JENSEN 'TRILLION-DOLLAR' CALL \u2014 TERALYNX T100 102.4 TBPS SWITCH ANCHORS TRADE",
@@ -23136,5 +23100,33 @@
     "headline": "XAI'S GROK BUILD ADDS HEADLESS AGENT, MCP IMAGE OUTPUT AND REMOTE TERMINAL UPGRADES",
     "source": "@elonmusk",
     "url": "https://x.com/elonmusk/status/2126390700660920546"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-11-30 22:23:19 UTC",
+    "headline": "OPENAI PROPOSES LIMITS ON HOW MUCH SMARTER THAN PEOPLE SUPERINTELLIGENCE MAY BECOME",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2127474840118702200"
+  },
+  {
+    "category": "research",
+    "delivered_at": "2026-11-30 22:23:19 UTC",
+    "headline": "GUARDIAN: ANTHROPIC'S UNPUBLISHED QUANTUM LATTICE ALGORITHM AFFECTS ML-KEM POST-QUANTUM STANDARD",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2127488117431218559"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-11-30 22:23:19 UTC",
+    "headline": "ANTHROPIC SHIPS CLAUDE SECURITY AS GITHUB ACTION \u2014 PR VULNERABILITY REVIEW CAN BLOCK MERGES",
+    "source": "@ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2127487260300079139"
+  },
+  {
+    "category": "business",
+    "delivered_at": "2026-11-30 22:23:19 UTC",
+    "headline": "OPENROUTER: USERS SPENT MORE ON GOOGLE MODELS THAN ANTHROPIC FOR FIRST TIME IN 2026",
+    "source": "@OpenRouter",
+    "url": "https://x.com/demishassabis/status/2127473619194265676"
   }
 ]
