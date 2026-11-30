@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-11-29T21:54:00Z",
+  "updated_at": "2026-11-30T03:40:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -26,8 +26,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T21:54:00Z",
-        "attempts": 1
+        "checked_at": "2026-11-30T03:40:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -137,8 +137,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T13:43:00Z",
-        "attempts": 5
+        "checked_at": "2026-11-30T03:40:00Z",
+        "attempts": 6
       },
       "excerpts": [],
       "description": ""
@@ -164,8 +164,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T03:12:00Z",
-        "attempts": 4
+        "checked_at": "2026-11-30T03:40:00Z",
+        "attempts": 5
       },
       "excerpts": [],
       "description": ""
@@ -191,8 +191,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-28T02:56:00Z",
-        "attempts": 2
+        "checked_at": "2026-11-30T03:40:00Z",
+        "attempts": 3
       },
       "excerpts": [],
       "description": ""
@@ -7664,65 +7664,6 @@
       },
       "excerpts": [],
       "description": "Spawn’s ten-person team shipped 77,000 code changes in a month with an always-on fleet of AI agents. NLW breaks down the systems behind that output, why human taste and ambition still matter, and five practical lessons other businesses can apply. In the headlines: legal AI startup Crosby bids for Weil’s assets, tech stocks slide despite surging AI revenues, and Granola launches free dictation. The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "latent-space:v-d1WTqIULs",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "Building ChatGPT for Finance — Joseph Kim, OpenAI's Head of Financial Services",
-      "url": "https://www.youtube.com/watch?v=v-d1WTqIULs",
-      "video_id": "v-d1WTqIULs",
-      "audio_url": null,
-      "published_at": "2026-10-31T03:21:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T15:51:00Z",
-      "duration_s": 1655,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 6144,
-        "checked_at": "2026-11-01T06:47:00Z",
-        "attempts": 4
-      },
-      "excerpts": [
-        {
-          "text": "I truly believe that a billion dollar business will be built on the Chat GPT plugin . But 95% of what we created was something that any startup could do, any other company could do. At OpenAI, we faced pre- training issues and therefore had difficulty scaling the model. In 2026, we managed to solve many of these problems.",
-          "at_s": 1,
-          "url": "https://www.youtube.com/watch?v=v-d1WTqIULs&t=1s"
-        },
-        {
-          "text": "Some of the MCPs we connected had error rates of over 40% for some well-known companies , right? So MCP is one of those things that looks like a lot on paper, but you have to look at the data and see what's actually happening. So we say to the data, “Hey, look, this is really bad.",
-          "at_s": 367,
-          "url": "https://www.youtube.com/watch?v=v-d1WTqIULs&t=367s"
-        },
-        {
-          "text": "Hmm, he has a great memory. He has good skills. He's so , well, he's resilient . Hmm, there are a lot of great things about Codex, but my team's thesis was that Codex will help you about 80% of the time to create a product that will be successful in the market, but, you know, um, 20% is missing.",
-          "at_s": 488,
-          "url": "https://www.youtube.com/watch?v=v-d1WTqIULs&t=488s"
-        },
-        {
-          "text": "And it might help you get 30% of the way there, it might help you get 80% of the way there, depending on the task, but there's always this assumption that the people in the loop, uh, are driving this work.",
-          "at_s": 623,
-          "url": "https://www.youtube.com/watch?v=v-d1WTqIULs&t=623s"
-        },
-        {
-          "text": "And so, as I think about progress in 2027, I would say that I expect the model to get much better in the human taste component. And that's exactly what I meant in my keynote: I think the model will become much better at human taste in things that are softer objective functions.",
-          "at_s": 922,
-          "url": "https://www.youtube.com/watch?v=v-d1WTqIULs&t=922s"
-        },
-        {
-          "text": "Uh, the models have got, I would say, the coding is not completely solved, but let's say we're 80% of the way there, and we're moving on to the last 20%. Uh, coding is a combination of proven rewards and human taste, right? And so verified rewards are, you know , does the code compile? Are there any syntax errors?",
-          "at_s": 1045,
-          "url": "https://www.youtube.com/watch?v=v-d1WTqIULs&t=1045s"
-        }
-      ],
-      "description": "What does it take to build AI for finance on top of a general-purpose model? Joseph Kim, who leads work on ChatGPT for Financial Services at OpenAI, joins swyx and Richard at AI Engineer New York to discuss the decisions behind the product: training financial reasoning into a shared model, connecting market data, and building workflows financial professionals can review and trust. Joseph explains why OpenAI bundled financial data even when connectors already existed, what startups can build with the"
     }
   ]
 }
