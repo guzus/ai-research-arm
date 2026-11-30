@@ -1,0 +1,26 @@
+[
+  {
+    "headline": "OPENAI PROPOSES LIMITS ON HOW MUCH SMARTER THAN PEOPLE SUPERINTELLIGENCE MAY BECOME",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2127474840118702200",
+    "category": "policy"
+  },
+  {
+    "headline": "GUARDIAN: ANTHROPIC'S UNPUBLISHED QUANTUM LATTICE ALGORITHM AFFECTS ML-KEM POST-QUANTUM STANDARD",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2127488117431218559",
+    "category": "research"
+  },
+  {
+    "headline": "ANTHROPIC SHIPS CLAUDE SECURITY AS GITHUB ACTION — PR VULNERABILITY REVIEW CAN BLOCK MERGES",
+    "source": "@ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+    "category": "model"
+  },
+  {
+    "headline": "OPENROUTER: USERS SPENT MORE ON GOOGLE MODELS THAN ANTHROPIC FOR FIRST TIME IN 2026",
+    "source": "@OpenRouter",
+    "url": "https://x.com/demishassabis/status/2127473619194265676",
+    "category": "business"
+  }
+]
