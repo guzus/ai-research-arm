@@ -1,5 +1,5 @@
 {
-  "article_count": 126,
+  "article_count": 127,
   "articles": [
     {
       "claim_count": 18,
@@ -1201,6 +1201,16 @@
         "twitter-seed"
       ],
       "title": "Left to Solve: what a 55,000-problem 'AI agents vs. open math' leaderboard can and cannot prove"
+    },
+    {
+      "claim_count": 8,
+      "created_at": "2026-11-30T11:43:32Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "stem": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove"
     }
   ],
   "by_host": {
@@ -1618,7 +1628,8 @@
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c12",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c6",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7",
-      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c8"
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c8",
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c4"
     ],
     "anthropiccopyrightsettlement.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c7"
@@ -2154,7 +2165,10 @@
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c7",
       "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c1",
       "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c6",
-      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c7"
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c7",
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c1",
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c3",
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c8"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -2664,6 +2678,9 @@
     ],
     "chaincatcher.com": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c20"
+    ],
+    "chainstack.com": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c5"
     ],
     "chainwire.org": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c16"
@@ -3514,6 +3531,9 @@
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c12",
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c17",
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c19"
+    ],
+    "docs.anza.xyz": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c6"
     ],
     "docs.aws.amazon.com": [
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c14"
@@ -6802,6 +6822,10 @@
     "soko.banteg.xyz": [
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c2"
     ],
+    "solanacompass.com": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c2",
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c5"
+    ],
     "sonarsource.com": [
       "2026-09-23T054549--anthropic-s-opus-5-5-cost-claim-cursor-measured-40-less-per#c19"
     ],
@@ -7293,7 +7317,8 @@
       "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c18",
       "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c29",
       "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c30",
-      "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c4"
+      "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c4",
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c7"
     ],
     "thechinaacademy.org": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c1"
@@ -9046,6 +9071,9 @@
     "https://arxiv.org/abs/2504.17950": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c16"
     ],
+    "https://arxiv.org/abs/2504.18055": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c1"
+    ],
     "https://arxiv.org/abs/2504.20879": [
       "2026-06-22T061332--frontier-ai-data-supply-chain#c22",
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c12",
@@ -9238,6 +9266,9 @@
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c25",
       "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c1"
     ],
+    "https://arxiv.org/abs/2606.00720": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c3"
+    ],
     "https://arxiv.org/abs/2606.19890": [
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c30"
     ],
@@ -9309,6 +9340,9 @@
     ],
     "https://arxiv.org/abs/2610.22319": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c1"
+    ],
+    "https://arxiv.org/abs/2611.01656": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c8"
     ],
     "https://arxiv.org/html/2303.11341v2": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c34"
@@ -9992,6 +10026,9 @@
     "https://chainalysis.com/blog/x402-agentic-payments-adoption": [
       "2026-10-29T052144--expand-research-from-twitter-link-https-x-com-link-status-21#c13"
     ],
+    "https://chainstack.com/how-to-improve-solana-rpc-latency-with-shredstream": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c5"
+    ],
     "https://chainwire.org/2026/01/13/kbw-2026-returns-to-seoul-september-29-october-1-upbit-joins-as-main-sponsor": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c16"
     ],
@@ -10657,6 +10694,9 @@
     "https://docs.anthropic.com/en/docs/agents-and-tools/computer-use": [
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c11",
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c12"
+    ],
+    "https://docs.anza.xyz/proposals/versioned-transactions": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c6"
     ],
     "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html": [
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c14"
@@ -14074,6 +14114,12 @@
     "https://soko.banteg.xyz": [
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c2"
     ],
+    "https://solanacompass.com/news/doublezero-removes-unauthorized-shred-retransmitters-claims-70-plus-lead-over-all-competitors": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c5"
+    ],
+    "https://solanacompass.com/news/jito-q2-2026-protocol-revenue-falls-45-to-128m-as-bam-reaches-33-of-solana-stake": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c2"
+    ],
     "https://sources.news/p/sam-altman-on-openais-next-model": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c2"
     ],
@@ -15314,6 +15360,9 @@
     ],
     "https://www.anthropic.com/research/small-samples-poison": [
       "2026-10-31T124802--anthropic-s-automated-red-teaming-claude-agents-wrote-benign#c11"
+    ],
+    "https://www.anthropic.com/research/smart-contracts": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c4"
     ],
     "https://www.anthropic.com/research/statistical-approach-to-model-evals": [
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c13"
@@ -18554,6 +18603,9 @@
     "https://www.theblock.co/post/404111/morpho-raises-175m-paradigm-a16z-crypto-ribbit-capital": [
       "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c18"
     ],
+    "https://www.theblock.co/post/405464": [
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c7"
+    ],
     "https://www.theblock.co/post/74810/yam-token-market-cap-collapses-by-more-than-90-flaw": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c10"
     ],
@@ -19534,7 +19586,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3554,
+  "claim_count": 3562,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -103694,9 +103746,196 @@
         "https://github.com/leanprover/comparator"
       ],
       "type": "technical"
+    },
+    {
+      "article": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "article_created_at": "2026-11-30T11:43:32Z",
+      "article_title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove",
+      "as_of": "2025-04-25",
+      "claim": "Classified Solana bots failed 58.43% of transactions vs 6.22% for humans (453.5M failed vs 322.6M successful bot txs).",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c1",
+      "key": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2504.18055"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "article_created_at": "2026-11-30T11:43:32Z",
+      "article_title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove",
+      "as_of": "2026-08-10",
+      "claim": "Jito protocol revenue fell to about $1.28M in Q2 2026, down 45% QoQ, from a $26.1M peak in Q1 2025; BAM at 33% of stake.",
+      "confidence": "medium",
+      "hosts": [
+        "solanacompass.com"
+      ],
+      "id": "c2",
+      "key": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://solanacompass.com/news/jito-q2-2026-protocol-revenue-falls-45-to-128m-as-bam-reaches-33-of-solana-stake"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "article_created_at": "2026-11-30T11:43:32Z",
+      "article_title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove",
+      "as_of": "2026-08-04",
+      "claim": "On Base, probabilistic search is 23% of arbitrage activity, 95% of spam and 20% of gas.",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c3",
+      "key": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c3",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2606.00720"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "article_created_at": "2026-11-30T11:43:32Z",
+      "article_title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove",
+      "as_of": "2025-12-01",
+      "claim": "SCONE-bench: 207 of 405 contracts (51.11%) exploited, $550.1M simulated; zero-day sweep of 2,849 contracts cost $3,476 and netted $109 per exploit.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c4",
+      "key": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/research/smart-contracts"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "article_created_at": "2026-11-30T11:43:32Z",
+      "article_title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove",
+      "as_of": "2026-09-11",
+      "claim": "Jito ended ShredStream on 2026-09-05 and pointed users to DoubleZero Edge.",
+      "confidence": "medium",
+      "hosts": [
+        "chainstack.com",
+        "solanacompass.com"
+      ],
+      "id": "c5",
+      "key": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://chainstack.com/how-to-improve-solana-rpc-latency-with-shredstream",
+        "https://solanacompass.com/news/doublezero-removes-unauthorized-shred-retransmitters-claims-70-plus-lead-over-all-competitors"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "article_created_at": "2026-11-30T11:43:32Z",
+      "article_title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove",
+      "as_of": "2026-11-30",
+      "claim": "Solana lookup tables hold 256 addresses, need one slot to warm up, cannot hold signers, and remain usable during a deactivation cool-down.",
+      "confidence": "high",
+      "hosts": [
+        "docs.anza.xyz"
+      ],
+      "id": "c6",
+      "key": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://docs.anza.xyz/proposals/versioned-transactions"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "article_created_at": "2026-11-30T11:43:32Z",
+      "article_title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove",
+      "as_of": "2026-06-21",
+      "claim": "About $7.5M was drained from the jaredfromsubway.eth bot via 66 counterfeit tokens and open approvals in June 2026.",
+      "confidence": "medium",
+      "hosts": [
+        "theblock.co"
+      ],
+      "id": "c7",
+      "key": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c7",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.theblock.co/post/405464"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat",
+      "article_created_at": "2026-11-30T11:43:32Z",
+      "article_title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove",
+      "as_of": "2026-11-04",
+      "claim": "AIDA finds active arbitrage addresses quadrupled late 2024 to late 2026 while winning execution still depends on private order flow, latency and capital.",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c8",
+      "key": "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c8",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2611.01656"
+      ],
+      "type": "market-structure"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1677,
+  "reusable_count": 1681,
   "schema_version": 1
 }
