@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-11-30T03:40:00Z",
+  "updated_at": "2026-11-30T16:04:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -26,8 +26,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-30T03:40:00Z",
-        "attempts": 2
+        "checked_at": "2026-11-30T16:04:00Z",
+        "attempts": 3
       },
       "excerpts": [],
       "description": ""
@@ -54,8 +54,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T21:54:00Z",
-        "attempts": 4
+        "checked_at": "2026-11-30T16:04:00Z",
+        "attempts": 5
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T21:54:00Z",
-        "attempts": 5
+        "checked_at": "2026-11-30T16:04:00Z",
+        "attempts": 6
       },
       "excerpts": [],
       "description": ""
@@ -109,8 +109,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-11-29T21:54:00Z",
-        "attempts": 5
+        "checked_at": "2026-11-30T16:04:00Z",
+        "attempts": 6
       },
       "excerpts": [],
       "description": ""
@@ -7637,33 +7637,6 @@
         }
       ],
       "description": "Arca head of AI Aman Singh joins Latent Space head of editorial Richard MacManus at AI Engineer New York, to discuss how Arca is building an AI-native wealth management firm. Singh explains Arca's architecture, which includes a custom harness and persistent memory. He also digs into how Arca runs agentic workflows that span days, not hours. Chapters: Introducing Arca’s AI-native wealth management firm How AI supports human financial advisors Choosing models with internal benchmarks Building a custom harness and routing"
-    },
-    {
-      "id": "ai-daily-brief:A2DeaJXO6Fg",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "How the Most AI Pilled Company in the World Works",
-      "url": "https://www.youtube.com/watch?v=A2DeaJXO6Fg",
-      "video_id": "A2DeaJXO6Fg",
-      "audio_url": null,
-      "published_at": "2026-10-31T13:21:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-10-31T15:51:00Z",
-      "duration_s": 1835,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-02T20:29:00Z",
-        "attempts": 8
-      },
-      "excerpts": [],
-      "description": "Spawn’s ten-person team shipped 77,000 code changes in a month with an always-on fleet of AI agents. NLW breaks down the systems behind that output, why human taste and ambition still matter, and five practical lessons other businesses can apply. In the headlines: legal AI startup Crosby bids for Weil’s assets, tech stocks slide despite surging AI revenues, and Granola launches free dictation. The AI Daily Brief helps you understand the most important news and discussions in AI."
     }
   ]
 }
