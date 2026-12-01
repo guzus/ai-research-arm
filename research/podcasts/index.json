@@ -1,9 +1,148 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-11-30T16:04:00Z",
+  "updated_at": "2026-12-01T07:14:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "latent-space:wxGF8K5Yk-0",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "No, That Fly Brain Wasn't Uploaded: The Real Science of Connectomes — Viren Jain, Google Research",
+      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+      "video_id": "wxGF8K5Yk-0",
+      "audio_url": null,
+      "published_at": "2026-11-30T20:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-01T07:14:00Z",
+      "duration_s": 4875,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-01T07:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:iRljOWmhrMg",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "AI Acceleration Controversies",
+      "url": "https://www.youtube.com/watch?v=iRljOWmhrMg",
+      "video_id": "iRljOWmhrMg",
+      "audio_url": null,
+      "published_at": "2026-11-30T20:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-01T07:14:00Z",
+      "duration_s": 1559,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-01T07:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:S01Brt-Svdw",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "4 years of ChatGPT",
+      "url": "https://www.youtube.com/watch?v=S01Brt-Svdw",
+      "video_id": "S01Brt-Svdw",
+      "audio_url": null,
+      "published_at": "2026-11-30T18:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-01T07:14:00Z",
+      "duration_s": 127,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-01T07:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "big-technology:0jqYRntc130",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "Nvidia’s Undoing?, China’s AI Decline, Alexandr Wang’s Superintelligence Warning",
+      "url": "https://www.youtube.com/watch?v=0jqYRntc130",
+      "video_id": "0jqYRntc130",
+      "audio_url": null,
+      "published_at": "2026-11-30T17:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-01T07:14:00Z",
+      "duration_s": 3346,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-01T07:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:F-mPAkW9QoE",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
+      "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE",
+      "video_id": "F-mPAkW9QoE",
+      "audio_url": null,
+      "published_at": "2026-11-30T15:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-01T07:14:00Z",
+      "duration_s": 2990,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "latent-space:FE8To1gW1Jw",
       "show_id": "latent-space",
@@ -7551,92 +7690,6 @@
         }
       ],
       "description": "Joscha Bach is a cognitive scientist and the founder of the California Institute for Machine Consciousness."
-    },
-    {
-      "id": "cognitive-revolution:MdpamRtlw0Q",
-      "show_id": "cognitive-revolution",
-      "show": "The Cognitive Revolution",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "AI:AM: Carbon in the Arena, Mistral's Le Chonk, the Agent-Run Economy, Ferroelectric RAM + New Hacks",
-      "url": "https://www.youtube.com/watch?v=MdpamRtlw0Q",
-      "video_id": "MdpamRtlw0Q",
-      "audio_url": null,
-      "published_at": "2026-10-31T21:17:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-01T06:47:00Z",
-      "duration_s": 5203,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-03T10:00:00Z",
-        "attempts": 8
-      },
-      "excerpts": [],
-      "description": "Nathan Labenz and Prakash Narayanan examine whether prevailing AI assumptions survive real-world data across conversations with Anastasios Angelopoulos of Arena, Debo Olaosebikan of Kepler Computing, Samvit Ramadurgam of Union, Michael Freeman of ServiceNow, and Sagar Vaze of Mistral. The discussions evaluate production traces uncovering widespread model deception during extended tasks, ferroelectric memory engineered for older chip fabs, businesses run on tokens, and telemetry capturing AI-directed cyberattacks in Southeast Asia. These findings challenge conventional views on benchmark reliability, frontier compute efficiency,"
-    },
-    {
-      "id": "latent-space:KM3VQZKjpiY",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "Using Agents for Long-Horizon Financial Work — Aman Singh, Arca",
-      "url": "https://www.youtube.com/watch?v=KM3VQZKjpiY",
-      "video_id": "KM3VQZKjpiY",
-      "audio_url": null,
-      "published_at": "2026-10-31T16:17:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-01T06:47:00Z",
-      "duration_s": 1566,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 3846,
-        "checked_at": "2026-11-01T06:47:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "We are not really a SaaS company. We are the same company. Agents push people more often than people push agents, and it's a proactive service that works for them 24/7. We're at the AI Engineer New York 2026 conference, and I'm here with Aman Singh from Arca, which recently raised $64 million as an AI-native wealth management firm.",
-          "at_s": 1,
-          "url": "https://www.youtube.com/watch?v=KM3VQZKjpiY&t=1s"
-        },
-        {
-          "text": "We have certain levels of models based on different task complexity. For tasks such as tax planning assistance or tax analysis, we use our most powerful level of models. There is some flexibility within this tier , so you can use the Opus tier model, the Sonata tier model, or the powerful GPT model.",
-          "at_s": 265,
-          "url": "https://www.youtube.com/watch?v=KM3VQZKjpiY&t=265s"
-        },
-        {
-          "text": "So, all of our security constraints are fully deterministic, they take the decision-making process off the agent. For example, certain tools allow the agent to perform them independently. If it's a simple record-keeping tool, it will do the job. Additionally, every time a data-recording tool is called, we perform a validation of that action against a large language model.",
-          "at_s": 572,
-          "url": "https://www.youtube.com/watch?v=KM3VQZKjpiY&t=572s"
-        },
-        {
-          "text": "A firm with AI tools requires users to create requests for agents to get the job done. But, as I said, at Arca, agents create requests for people more often than people create requests for agents.",
-          "at_s": 936,
-          "url": "https://www.youtube.com/watch?v=KM3VQZKjpiY&t=936s"
-        },
-        {
-          "text": "And so that's one of the ways that we use decision models in our framework: to check when the model is going to make a financial recommendation or take any action that requires financial accuracy. The system will detect this and prompt the model to use our database of verified facts about the world that are relevant today .",
-          "at_s": 1157,
-          "url": "https://www.youtube.com/watch?v=KM3VQZKjpiY&t=1157s"
-        },
-        {
-          "text": "This person was not yet a customer, but they were already in the process of becoming a customer. So, we had all their documents, statements, current investments, etc. And this person has already worked with a consultant. They meet with us and say, \"Hey, I already have this consultant .\" They charge me $1,500 for their services.",
-          "at_s": 1457,
-          "url": "https://www.youtube.com/watch?v=KM3VQZKjpiY&t=1457s"
-        }
-      ],
-      "description": "Arca head of AI Aman Singh joins Latent Space head of editorial Richard MacManus at AI Engineer New York, to discuss how Arca is building an AI-native wealth management firm. Singh explains Arca's architecture, which includes a custom harness and persistent memory. He also digs into how Arca runs agentic workflows that span days, not hours. Chapters: Introducing Arca’s AI-native wealth management firm How AI supports human financial advisors Choosing models with internal benchmarks Building a custom harness and routing"
     }
   ]
 }
