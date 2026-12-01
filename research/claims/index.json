@@ -1,5 +1,5 @@
 {
-  "article_count": 127,
+  "article_count": 128,
   "articles": [
     {
       "claim_count": 18,
@@ -1211,6 +1211,16 @@
         "twitter-seed"
       ],
       "title": "Optimistic Spam, Deleted Lookup Tables and Watching Agents: What a Solana LST Arbitrage Duel Does and Does Not Prove"
+    },
+    {
+      "claim_count": 10,
+      "created_at": "2026-12-01T04:08:53Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "stem": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break"
     }
   ],
   "by_host": {
@@ -1629,7 +1639,8 @@
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c6",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c8",
-      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c4"
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c4",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c6"
     ],
     "anthropiccopyrightsettlement.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c7"
@@ -2168,7 +2179,8 @@
       "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c7",
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c1",
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c3",
-      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c8"
+      "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c8",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c7"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -2739,7 +2751,10 @@
     ],
     "cirg.org": [
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c1",
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c2"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c2",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c2",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c3",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c5"
     ],
     "citadelsecurities.com": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c13"
@@ -3875,7 +3890,8 @@
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c8",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c9",
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c8",
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c9"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c9",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c8"
     ],
     "eqs-news.com": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c14"
@@ -4416,7 +4432,8 @@
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c18",
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c3",
       "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c5",
-      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c9"
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c9",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -5618,7 +5635,9 @@
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c33"
     ],
     "news.sulat.com": [
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c4"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c4",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c10",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c4"
     ],
     "news.todayindefi.com": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c16"
@@ -5716,7 +5735,8 @@
       "2026-10-03T213914--aleph-alpha-kolibri-a-78b-3-46b-active-apache-2-0-moe-and-wh#c17",
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c10",
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c20",
-      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c9"
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c9",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c9"
     ],
     "nngroup.com": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c36"
@@ -6276,6 +6296,9 @@
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c40",
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c45",
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c27"
+    ],
+    "radar.cloudflare.com": [
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c10"
     ],
     "rand.org": [
       "2026-05-25T053654--ai-adoption-in-bio-industry#c17",
@@ -7415,7 +7438,8 @@
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c17"
     ],
     "thequantuminsider.com": [
-      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c14"
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c14",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c8"
     ],
     "theregister.com": [
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c11",
@@ -8019,7 +8043,8 @@
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c1",
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c10",
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c1",
-      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1"
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1"
     ],
     "xbow.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c34",
@@ -9083,7 +9108,8 @@
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c27"
     ],
     "https://arxiv.org/abs/2505.15917": [
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c7"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c7",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c7"
     ],
     "https://arxiv.org/abs/2505.19395": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c12"
@@ -10057,7 +10083,10 @@
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c1"
     ],
     "https://cirg.org/statements/1": [
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c2"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c2",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c2",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c3",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c5"
     ],
     "https://cj.sina.com.cn/articles/view/7746112051/1cdb44a3300101qizg": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c3"
@@ -11121,6 +11150,9 @@
     "https://eprint.iacr.org/2024/555": [
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c9"
     ],
+    "https://eprint.iacr.org/2024/555.pdf": [
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c8"
+    ],
     "https://eprint.iacr.org/2025/928": [
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c5",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c6"
@@ -11672,6 +11704,9 @@
     ],
     "https://github.com/anthropics/formal-math/commits/main": [
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c1"
+    ],
+    "https://github.com/anthropics/formal-math/tree/main/lattices": [
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1"
     ],
     "https://github.com/anthropics/formal-math/tree/main/vp-vnp": [
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c4"
@@ -12868,6 +12903,10 @@
     "https://news.sulat.com/2026/11/29/coinbase-ai-cryptography": [
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c4"
     ],
+    "https://news.sulat.com/2026/12/01/anthropic-lattice-cryptography": [
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c10",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c4"
+    ],
     "https://news.todayindefi.com/p/farm-robinhood-chains-best-yields": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c16"
     ],
@@ -13653,6 +13692,9 @@
     ],
     "https://qz.com/xi-jinping-waic-china-open-source-ai-governance-071726": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c45"
+    ],
+    "https://radar.cloudflare.com/post-quantum": [
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c10"
     ],
     "https://raport.valisluureamet.ee/2026/en/6-asia/6-3-chinese-artificial-intelligence-distorts-perceptions": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c43"
@@ -14794,6 +14836,9 @@
     "https://theplanettools.ai/compare/glm-5-2-vs-deepseek-v4": [
       "2026-07-16T225120--kimi-k3-moonshot-s-2-8t-parameter-model-its-lmarena-frontend#c17"
     ],
+    "https://thequantuminsider.com/2024/04/20/update-scientists-spot-mistake-in-proposed-pqc-cracking-algorithm": [
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c8"
+    ],
     "https://thequantuminsider.com/2026/11/03/when-not-if-coinbase-chief-sees-quantum-not-ai-as-the-biggest-threat-to-crypto": [
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c14"
     ],
@@ -15342,7 +15387,8 @@
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c11",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c12",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c7",
-      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c5"
+      "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c5",
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c6"
     ],
     "https://www.anthropic.com/research/emergent-misalignment-reward-hacking": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c29",
@@ -17632,6 +17678,9 @@
     "https://www.nist.gov/news-events/news/2025/01/us-department-commerce-announces-14-billion-final-awards-support-next": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c8"
     ],
+    "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption": [
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c9"
+    ],
     "https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c42",
       "2026-10-03T213914--aleph-alpha-kolibri-a-78b-3-46b-active-apache-2-0-moe-and-wh#c17",
@@ -19052,6 +19101,9 @@
     "https://x.com/AnthropicAI/status/2065597531644743999": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c11"
     ],
+    "https://x.com/AnthropicAI/status/2127538548119339339": [
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1"
+    ],
     "https://x.com/AravSrinivas/status/2105774153903268288": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c2"
     ],
@@ -19586,7 +19638,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3562,
+  "claim_count": 3572,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -103933,9 +103985,248 @@
         "https://arxiv.org/abs/2611.01656"
       ],
       "type": "market-structure"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2026-11-30",
+      "claim": "Anthropic released four theoretical lattice papers plus a Lean 4 formalization on 2026-11-30, found by an internal research Claude model.",
+      "confidence": "high",
+      "hosts": [
+        "github.com",
+        "x.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/anthropics/formal-math/tree/main/lattices",
+        "https://x.com/AnthropicAI/status/2127538548119339339"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2026-12-01",
+      "claim": "72% of human HTTPS requests over a year used post-quantum key agreement (Cloudflare).",
+      "confidence": "low",
+      "hosts": [
+        "news.sulat.com",
+        "radar.cloudflare.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c10",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary",
+        "market-data"
+      ],
+      "source_urls": [
+        "https://news.sulat.com/2026/12/01/anthropic-lattice-cryptography",
+        "https://radar.cloudflare.com/post-quantum"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2026-11-30",
+      "claim": "CIRG calls the attack galactic; even about 2^1000 quantum operations falls far below its cost against ML-KEM-512 and ML-DSA-44.",
+      "confidence": "high",
+      "hosts": [
+        "cirg.org"
+      ],
+      "id": "c2",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c2",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cirg.org/statements/1"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2026-11-30",
+      "claim": "ML-KEM and ML-DSA fix ring degree n at 256 and scale security via rank k; the speedup applies as n grows.",
+      "confidence": "high",
+      "hosts": [
+        "cirg.org"
+      ],
+      "id": "c3",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cirg.org/statements/1"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2026-12-01",
+      "claim": "Formal key-recovery theorem applies from degree 2^29; ML-KEM-512 sampling needs rank above 2^10400.",
+      "confidence": "medium",
+      "hosts": [
+        "news.sulat.com"
+      ],
+      "id": "c4",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c4",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://news.sulat.com/2026/12/01/anthropic-lattice-cryptography"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2026-11-30",
+      "claim": "Anthropic shared results with several CIRG members on 2026-11-16.",
+      "confidence": "high",
+      "hosts": [
+        "cirg.org"
+      ],
+      "id": "c5",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cirg.org/statements/1"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2026-07-28",
+      "claim": "HAWK-256 expected attack cost fell from 2^64 to 2^38; reduced-round AES-128 attack sped up 200-800x; roughly $100,000 API usage each.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c6",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2025-05-21",
+      "claim": "Gidney (2025) estimates RSA-2048 factoring in under a week with fewer than one million noisy qubits versus 20 million in 2019.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c7",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2505.15917"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2024-04-20",
+      "claim": "Yilei Chen's April 2024 LWE quantum algorithm claim had a bug (step 9) that he could not fix.",
+      "confidence": "medium",
+      "hosts": [
+        "eprint.iacr.org",
+        "thequantuminsider.com"
+      ],
+      "id": "c8",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c8",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "academic"
+      ],
+      "source_urls": [
+        "https://thequantuminsider.com/2024/04/20/update-scientists-spot-mistake-in-proposed-pqc-cracking-algorithm",
+        "https://eprint.iacr.org/2024/555.pdf"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st",
+      "article_created_at": "2026-12-01T04:08:53Z",
+      "article_title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+      "as_of": "2025-03-11",
+      "claim": "NIST selected HQC as a backup KEM in March 2025, final standard planned 2027.",
+      "confidence": "medium",
+      "hosts": [
+        "nist.gov"
+      ],
+      "id": "c9",
+      "key": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c9",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption"
+      ],
+      "type": "regulatory"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1681,
+  "reusable_count": 1687,
   "schema_version": 1
 }

@@ -3900,5 +3900,19 @@
     "tags": [
       "twitter-seed"
     ]
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-anthropicai-st",
+    "file": "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-01T04:08:53Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/AnthropicAI/status/2127538548119339339. Read the tweet, infer the research question, expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
