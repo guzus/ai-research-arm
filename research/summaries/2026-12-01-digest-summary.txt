@@ -1,0 +1,16 @@
+Daily AI Digest - 2026-12-01
+
+TOP STORIES:
+• Anthropic releases four lattice-cryptography papers; attack is "galactic", no practical threat to ML-KEM
+• OpenAI proposes limits on superintelligence; disclosed a September training pause
+• Anthropic delays next Claude pretraining six weeks, to January
+• Claude Security ships as a GitHub Action
+
+KEY NUMBERS:
+• 283-page lead paper; >2^1000 quantum ops to attack ML-KEM-512 (CIRG)
+• 132 main theorems formalized in Lean 4
+• Amazon Trainium direct sales reportedly from late 2027 (unconfirmed)
+
+TRENDING: "OpenAI and Anthropic call for limits on superintelligence" (~21K posts)
+
+Full digest on GitHub.
