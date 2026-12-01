@@ -1,0 +1,11 @@
+Speaker 1: Tuesday, December first, twenty twenty-six.
+Speaker 2: [high_energy] Anthropic just dropped four papers on lattice cryptography, and the lead one runs a whopping [emphasis] two hundred eighty-three pages [/emphasis].
+Speaker 1: And the headline is reassuring. The attack they describe is what cryptographers call galactic, so it poses no practical threat to ML-KEM.
+Speaker 2: Right, breaking ML-KEM five twelve would take more than [emphasis] two to the power of one thousand [/emphasis] quantum operations. That is not happening on any machine we can imagine.
+Speaker 1: Worth noting the rigor too, with one hundred thirty-two main theorems formalized in Lean four.
+Speaker 2: On the policy front, OpenAI is proposing limits on superintelligence, and it disclosed that it paused a training run back in September.
+Speaker 1: That call for limits is trending hard, with roughly twenty-one thousand posts pairing OpenAI and Anthropic on the issue.
+Speaker 2: Meanwhile Anthropic is pushing its next Claude pretraining run back [emphasis] six weeks [/emphasis], to January.
+Speaker 1: Some quick product news, Claude Security now ships as a GitHub Action.
+Speaker 2: And on hardware, Amazon reportedly plans direct sales of Trainium chips starting late twenty twenty-seven, though that is still unconfirmed.
+Speaker 1: That is your ARA broadcast, full digest on GitHub.
