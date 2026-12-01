@@ -1,42 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-02 16:00 UTC",
-    "headline": "MARVELL OPENS NYSE +15% AFTER JENSEN 'TRILLION-DOLLAR' CALL \u2014 TERALYNX T100 102.4 TBPS SWITCH ANCHORS TRADE",
-    "source": "@VestExchange",
-    "source_file": "research/summaries/2026-06-02-twitter-16h-headlines.json",
-    "url": "https://x.com/VestExchange/status/2061802629509059004"
-  },
-  {
-    "backfilled": true,
-    "category": "model",
-    "delivered_at": "2026-06-02 16:00 UTC",
-    "headline": "OPENAI CODEX SITES ROLLS OUT TO BUSINESS/ENTERPRISE FIRST \u2014 RBAC-GATED, BUILDS INTERACTIVE WEB APPS FROM PROMPTS",
-    "source": "@CodexReleases",
-    "source_file": "research/summaries/2026-06-02-twitter-16h-headlines.json",
-    "url": "https://x.com/CodexReleases/status/2061846140258033905"
-  },
-  {
-    "backfilled": true,
-    "category": "model",
-    "delivered_at": "2026-06-02 16:00 UTC",
-    "headline": "TIBO DAMPENER VALIDATED \u2014 OPENAI LIVESTREAM SHIPS ENTERPRISE PRODUCT SURFACE, NO NEW MODEL CARD, NO GPT-5.6",
-    "source": "@thsottiaux",
-    "source_file": "research/summaries/2026-06-02-twitter-16h-headlines.json",
-    "url": "https://x.com/thsottiaux/status/2061653778403881160"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-02 16:00 UTC",
-    "headline": "MARVELL TERALYNX T100 + FY2028 GUIDANCE RAISED TO $16.5B \u2014 SELL-SIDE PRICE TARGETS LIFTED TO $240-$275",
-    "source": "@VestExchange",
-    "source_file": "research/summaries/2026-06-02-twitter-16h-headlines.json",
-    "url": "https://x.com/VestExchange/status/2061802629509059004"
-  },
-  {
-    "backfilled": true,
     "category": "model",
     "delivered_at": "2026-06-02 19:00 UTC",
     "headline": "MICROSOFT AI SHIPS 7-MODEL MAI STACK AT BUILD \u2014 MAI-THINKING-1 CLAIMS OPUS 4.6 PARITY AT 53% SWE-BENCH PRO ON 35B MOE",
@@ -23128,5 +23092,33 @@
     "headline": "OPENROUTER: USERS SPENT MORE ON GOOGLE MODELS THAN ANTHROPIC FOR FIRST TIME IN 2026",
     "source": "@OpenRouter",
     "url": "https://x.com/demishassabis/status/2127473619194265676"
+  },
+  {
+    "category": "infra",
+    "delivered_at": "2026-12-01 15:54:30 UTC",
+    "headline": "CEREBRAS JUMPS ~27% ON NVIDIA INFERENCE DEAL \u2014 GB300 PROCESSES PROMPTS, CS-3 GENERATES RESPONSES",
+    "source": "@Defiantfrontier",
+    "url": "https://x.com/Defiantfrontier/status/2127793343845580824"
+  },
+  {
+    "category": "business",
+    "delivered_at": "2026-12-01 15:54:30 UTC",
+    "headline": "AWS TO RUN CLAUDE INSIDE CUSTOMERS' OWN DATA CENTERS; 3-6 MONTH ROLLOUT, NO GENERAL AVAILABILITY",
+    "source": "@DiarioBitcoin",
+    "url": "https://x.com/DiarioBitcoin/status/2127793387218612612"
+  },
+  {
+    "category": "infra",
+    "delivered_at": "2026-12-01 15:54:30 UTC",
+    "headline": "NVIDIA AND SPACEX REPORTED TO UNVEIL KYBER GALAXY, A COMPACT VERA RUBIN SYSTEM FOR ORBITAL DATA CENTERS",
+    "source": "@thewanderer764",
+    "url": "https://x.com/thewanderer764/status/2127792476253528463"
+  },
+  {
+    "category": "research",
+    "delivered_at": "2026-12-01 15:54:30 UTC",
+    "headline": "ANTHROPIC PUBLISHES LATTICE PAPERS: ML-KEM/ML-DSA ATTACK ONLY AT IMPRACTICAL KEY SIZES",
+    "source": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2127538548119339339"
   }
 ]
