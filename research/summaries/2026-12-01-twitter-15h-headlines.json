@@ -1,0 +1,26 @@
+[
+  {
+    "headline": "CEREBRAS JUMPS ~27% ON NVIDIA INFERENCE DEAL — GB300 PROCESSES PROMPTS, CS-3 GENERATES RESPONSES",
+    "source": "@Defiantfrontier",
+    "url": "https://x.com/Defiantfrontier/status/2127793343845580824",
+    "category": "infra"
+  },
+  {
+    "headline": "AWS TO RUN CLAUDE INSIDE CUSTOMERS' OWN DATA CENTERS; 3-6 MONTH ROLLOUT, NO GENERAL AVAILABILITY",
+    "source": "@DiarioBitcoin",
+    "url": "https://x.com/DiarioBitcoin/status/2127793387218612612",
+    "category": "business"
+  },
+  {
+    "headline": "NVIDIA AND SPACEX REPORTED TO UNVEIL KYBER GALAXY, A COMPACT VERA RUBIN SYSTEM FOR ORBITAL DATA CENTERS",
+    "source": "@thewanderer764",
+    "url": "https://x.com/thewanderer764/status/2127792476253528463",
+    "category": "infra"
+  },
+  {
+    "headline": "ANTHROPIC PUBLISHES LATTICE PAPERS: ML-KEM/ML-DSA ATTACK ONLY AT IMPRACTICAL KEY SIZES",
+    "source": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+    "category": "research"
+  }
+]
