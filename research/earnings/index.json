@@ -1,8 +1,18 @@
 {
   "lane": "earnings",
   "schema": 1,
-  "count": 31,
+  "count": 32,
   "events": [
+    {
+      "file": "2026-12-01-MRVL-FY27Q3.md",
+      "date": "2026-12-01",
+      "ticker": "MRVL",
+      "period": "FY27Q3",
+      "issuer": "Marvell Technology, Inc.",
+      "form": "8-K",
+      "accession": "0001104659-26-133339",
+      "transcript": false
+    },
     {
       "file": "2026-11-24-DELL-FY27Q3.md",
       "date": "2026-11-24",
