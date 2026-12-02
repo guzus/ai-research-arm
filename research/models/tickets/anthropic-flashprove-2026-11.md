@@ -3,7 +3,7 @@ slug: anthropic-flashprove-2026-11
 title: "Anthropic FlashProve — open-source prototype for cryptographically proving which model produced a response"
 company: Anthropic
 model: FlashProve
-status: released
+status: closed
 status_note: |
   **Secondary reports, 2026-11-03.** @TheBlockCo (14:16 UTC), quoting @TheLatentCo: "Anthropic
   unveiled FlashProve, an open-source prototype that uses cryptographic proofs to verify whether AI
@@ -31,12 +31,14 @@ sources:
   - "https://x.com/kudodefi/status/2117621215124942936"
   - "@TheLatentCo"
 created_at: 2026-11-03
-updated_at: 2026-11-03
-closed_at: null
-closed_reason: null
+updated_at: 2026-12-02
+closed_at: 2026-12-02
+closed_reason: released-and-aged
 history:
   - ts: 2026-11-03
     change: "Created — RELEASED / partial. Several secondary accounts on 2026-11-03 (@TheBlockCo quoting @TheLatentCo, @matteoikari, @kudodefi) report that Anthropic unveiled FlashProve. It is an open-source prototype that uses zero-knowledge proofs to show a response came from the claimed model without revealing the weights. It was built with help from Claude and with contributions from StarkWare co-founder Alessandro Chiesa, and is linked to Anthropic's research 'Progress on provable inference for large language models'. No first-party Anthropic post is in this run's signal, so verification is partial."
+  - ts: 2026-12-02
+    change: "Closed — released-and-aged. FlashProve was reported released as an open-source prototype on 2026-11-03, 29 days ago. Verification stayed partial: no first-party Anthropic post or repository link was captured. No new signal in today's run (all feeds empty)."
 ---
 
 FlashProve addresses a known problem: users cannot verify which model actually answered. Resellers
