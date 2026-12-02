@@ -3,42 +3,6 @@
     "backfilled": true,
     "category": "model",
     "delivered_at": "2026-06-02 19:00 UTC",
-    "headline": "MICROSOFT AI SHIPS 7-MODEL MAI STACK AT BUILD \u2014 MAI-THINKING-1 CLAIMS OPUS 4.6 PARITY AT 53% SWE-BENCH PRO ON 35B MOE",
-    "source": "@mustafasuleyman",
-    "source_file": "research/summaries/2026-06-02-twitter-19h-headlines.json",
-    "url": "https://x.com/mustafasuleyman/status/2061880164498428188"
-  },
-  {
-    "backfilled": true,
-    "category": "infra",
-    "delivered_at": "2026-06-02 19:00 UTC",
-    "headline": "MICROSOFT MAIA 200 SILICON CLAIMS 30% BETTER PERF-PER-DOLLAR AND 1.4X PERF-PER-WATT VS NVIDIA GB200 ON MAI MODELS",
-    "source": "@mustafasuleyman",
-    "source_file": "research/summaries/2026-06-02-twitter-19h-headlines.json",
-    "url": "https://x.com/mustafasuleyman/status/2061880164498428188"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-02 19:00 UTC",
-    "headline": "MCKINSEY-TUNED MAI BEATS GPT-5.5 ON QUALITY AT 10X LOWER COST \u2014 MICROSOFT FRONTIER TUNING IS THE NEW ENTERPRISE LANE",
-    "source": "@mustafasuleyman",
-    "source_file": "research/summaries/2026-06-02-twitter-19h-headlines.json",
-    "url": "https://x.com/mustafasuleyman/status/2061880164498428188"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-02 19:00 UTC",
-    "headline": "MICROSOFT AND MAYO CLINIC TO JOINTLY TRAIN A FRONTIER HEALTHCARE AI MODEL ON RECORDS, RESEARCH AND CLINICIAN EXPERTISE",
-    "source": "@mustafasuleyman",
-    "source_file": "research/summaries/2026-06-02-twitter-19h-headlines.json",
-    "url": "https://x.com/mustafasuleyman/status/2061880164498428188"
-  },
-  {
-    "backfilled": true,
-    "category": "model",
-    "delivered_at": "2026-06-02 19:00 UTC",
     "headline": "SATYA NADELLA ANNOUNCES MICROSOFT AUTOPILOTS AS 'ENTERPRISE-GRADE CLAWS' \u2014 DELIBERATE ANTHROPIC-CODED COUNTER-POSITIONING",
     "source": "@satyanadella",
     "source_file": "research/summaries/2026-06-02-twitter-19h-headlines.json",
@@ -23120,5 +23084,33 @@
     "headline": "ANTHROPIC PUBLISHES LATTICE PAPERS: ML-KEM/ML-DSA ATTACK ONLY AT IMPRACTICAL KEY SIZES",
     "source": "@AnthropicAI",
     "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+  },
+  {
+    "category": "breaking",
+    "delivered_at": "2026-12-02 15:01:59 UTC",
+    "headline": "NVIDIA'S HUANG REPORTEDLY ACKNOWLEDGES UNDER OATH SOME AI CHIPS WERE DIVERTED TO CHINA; NVDA DOWN 2.6% AT OPEN",
+    "source": "@coinbureau",
+    "url": "https://x.com/coinbureau/status/2128141840193048841"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-02 15:01:59 UTC",
+    "headline": "OPENAI OPENS DOTS AGENT TO PLUS, BUSINESS AND ENTERPRISE WORLDWIDE, INCLUDING EU AND UK",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2128136924430991456"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-02 15:01:59 UTC",
+    "headline": "SANDERS TO CALL AI A 'NATIONAL EMERGENCY' ON SENATE FLOOR, CITING EXTINCTION RISK",
+    "source": "@econographs",
+    "url": "https://x.com/econographs/status/2128142196700315994"
+  },
+  {
+    "category": "infra",
+    "delivered_at": "2026-12-02 15:01:59 UTC",
+    "headline": "TESLA HELD EARLY TALKS WITH INTEL ON FOUNDRY PRODUCTION OF CUSTOM AI CHIPS \u2014 THE INFORMATION",
+    "source": "@luis25483916",
+    "url": "https://x.com/luis25483916/status/2128142636582338687"
   }
 ]
