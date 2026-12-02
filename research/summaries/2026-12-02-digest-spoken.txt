@@ -1,0 +1,11 @@
+Speaker 1: Wednesday, December second, twenty twenty-six.
+Speaker 2: [high_energy] Nvidia is in the spotlight today, with reports that Jensen Huang admitted some Nvidia chips did reach China, though that has not been confirmed.
+Speaker 1: And there is a second Nvidia report, that it is pairing GB three hundred systems with Cerebras for inference.
+Speaker 2: The market reacted fast, with Cerebras shares up about [emphasis] twenty-seven percent [/emphasis] while Nvidia slipped two point six percent at the open.
+Speaker 1: Over at OpenAI, the Dots agent is now open to Plus, Business, and Enterprise users, and that includes the EU and the UK.
+Speaker 2: Worth noting the European rollout, since agent launches often skip those regions at first.
+Speaker 1: Some quick numbers. Marvell posted third-quarter revenue of three point one five five billion dollars, up fifty-two percent from a year ago.
+Speaker 2: And data center revenue grew [emphasis] seventy-five percent [/emphasis], which shows how much of Marvell's growth is coming from AI infrastructure.
+Speaker 1: Amazon's Ergo model has one point one trillion parameters, with fifty-five billion active and a [emphasis] one million token [/emphasis] context window.
+Speaker 2: On the policy front, Senator Sanders plans to call AI a [dramatic_pause] national emergency on the Senate floor.
+Speaker 1: That is your ARA broadcast, full digest on GitHub.
