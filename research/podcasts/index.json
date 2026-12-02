@@ -1,9 +1,455 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-01T07:14:00Z",
+  "updated_at": "2026-12-02T06:05:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "ai-daily-brief:ZwmxdMyfEkU",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "People Must Remain in Control of the Future",
+      "url": "https://www.youtube.com/watch?v=ZwmxdMyfEkU",
+      "video_id": "ZwmxdMyfEkU",
+      "audio_url": null,
+      "published_at": "2026-12-02T00:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 1813,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-02T06:05:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "microsoft-research:DA2vKlt0TP0",
+      "show_id": "microsoft-research",
+      "show": "Microsoft Research",
+      "kind": "video",
+      "priority": "P2",
+      "tags": [
+        "official",
+        "research"
+      ],
+      "title": "Imaging at the Edge of Science: Integrating Scientific Knowledge and AI to Recover Hidden Structure",
+      "url": "https://www.youtube.com/watch?v=DA2vKlt0TP0",
+      "video_id": "DA2vKlt0TP0",
+      "audio_url": null,
+      "published_at": "2026-12-01T23:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 2963,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-02T06:05:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:aW-ehZLLXQY",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "NVIDIA Foundational Technology Montage | GTC Washington, D.C. 2026 Edition",
+      "url": "https://www.youtube.com/watch?v=aW-ehZLLXQY",
+      "video_id": "aW-ehZLLXQY",
+      "audio_url": null,
+      "published_at": "2026-12-01T22:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 180,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-02T06:05:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "twiml:MZazviFINDQ",
+      "show_id": "twiml",
+      "show": "The TWIML AI Podcast",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "research"
+      ],
+      "title": "The Hidden Cost of Disaggregated Inference",
+      "url": "https://www.youtube.com/watch?v=MZazviFINDQ",
+      "video_id": "MZazviFINDQ",
+      "audio_url": null,
+      "published_at": "2026-12-01T21:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 3662,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:LmvFi7__9fc",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Codex Cloud Updates",
+      "url": "https://www.youtube.com/watch?v=LmvFi7__9fc",
+      "video_id": "LmvFi7__9fc",
+      "audio_url": null,
+      "published_at": "2026-12-01T21:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 95,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-02T06:05:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:_2VmshgnBWQ",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "Super Agents Put Enterprise Expertise to Work With NVIDIA Agent Toolkit",
+      "url": "https://www.youtube.com/watch?v=_2VmshgnBWQ",
+      "video_id": "_2VmshgnBWQ",
+      "audio_url": null,
+      "published_at": "2026-12-01T21:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 133,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:25I8ht0uqmg",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "How American Workers Are Powering a Manufacturing Comeback",
+      "url": "https://www.youtube.com/watch?v=25I8ht0uqmg",
+      "video_id": "25I8ht0uqmg",
+      "audio_url": null,
+      "published_at": "2026-12-01T21:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 145,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:c_D02NbFzhk",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "Who Decides What an Agent Can Do?",
+      "url": "https://www.youtube.com/watch?v=c_D02NbFzhk",
+      "video_id": "c_D02NbFzhk",
+      "audio_url": null,
+      "published_at": "2026-12-01T20:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 164,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "lex-fridman:69lmLakvDdE",
+      "show_id": "lex-fridman",
+      "show": "Lex Fridman Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "video_id": "69lmLakvDdE",
+      "audio_url": null,
+      "published_at": "2026-12-01T20:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 13202,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "latent-space:RxhG9QCs7bI",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "How Google Trains Gemini 4 to Ship Code You’d Actually Merge",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "video_id": "RxhG9QCs7bI",
+      "audio_url": null,
+      "published_at": "2026-12-01T20:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 1739,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:JlOGuapN_5k",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Cooking with Codex: Ep. 2",
+      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+      "video_id": "JlOGuapN_5k",
+      "audio_url": null,
+      "published_at": "2026-12-01T19:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 430,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:9gyWzBiJyHA",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "NVIDIA DSX POD: Faster Deployment With Factory-Built Containers",
+      "url": "https://www.youtube.com/watch?v=9gyWzBiJyHA",
+      "video_id": "9gyWzBiJyHA",
+      "audio_url": null,
+      "published_at": "2026-12-01T19:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 150,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:YBcc-ozb5y4",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "Official Opening Video | NVIDIA GTC Washington, D.C. 2026",
+      "url": "https://www.youtube.com/watch?v=YBcc-ozb5y4",
+      "video_id": "YBcc-ozb5y4",
+      "audio_url": null,
+      "published_at": "2026-12-01T18:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 174,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "big-technology:9Nbsuws0OPM",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "Is AI Racing Toward Disaster? — With Tristan Harris",
+      "url": "https://www.youtube.com/watch?v=9Nbsuws0OPM",
+      "video_id": "9Nbsuws0OPM",
+      "audio_url": null,
+      "published_at": "2026-12-01T17:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 3822,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-deepmind:OMJP67YRNXc",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "CellGemma: Predicting how cells respond to drugs with AI",
+      "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+      "video_id": "OMJP67YRNXc",
+      "audio_url": null,
+      "published_at": "2026-12-01T16:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 229,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:5SLCzk56hb8",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "How Spawn Uses Claude to Build Games and Run the Company",
+      "url": "https://www.youtube.com/watch?v=5SLCzk56hb8",
+      "video_id": "5SLCzk56hb8",
+      "audio_url": null,
+      "published_at": "2026-12-01T15:35:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-02T06:05:00Z",
+      "duration_s": 2657,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "latent-space:wxGF8K5Yk-0",
       "show_id": "latent-space",
@@ -7631,65 +8077,6 @@
         }
       ],
       "description": "Erik Bernhardsson is the Co-Founder and CEO of Modal, the AI infrastructure platform for training models, running inference and powering AI agents. Modal has raised over $1.2 billion, including a recent $750 million Series D led by Accel at a $15.75BN valuation. The company has surpassed $1BN in ARR, growing more than 15x year-on-year. Previously, Erik built Spotify's original music recommendation system. Timestamps: Intro How Erik Fell in Love With Coding at Eight Years Old Why Erik Rejects the “Eating"
-    },
-    {
-      "id": "mlst:yW_ngvMFlYs",
-      "show_id": "mlst",
-      "show": "Machine Learning Street Talk",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "research"
-      ],
-      "title": "Why Consciousness Might Not Be Hard At All (Joscha Bach)",
-      "url": "https://www.youtube.com/watch?v=yW_ngvMFlYs",
-      "video_id": "yW_ngvMFlYs",
-      "audio_url": null,
-      "published_at": "2026-11-02T03:25:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-02T09:55:00Z",
-      "duration_s": 5828,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 17194,
-        "checked_at": "2026-11-02T09:55:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Joscha and his co author Hikari Sorensen wrote their own Genesis. It's in his paper, page 20. In the beginning, the mind creates two separate domains of models. The external world and the ideas. Consciousness finds itself hovering over the substrate while the world is void and without form and structure.",
-          "at_s": 378,
-          "url": "https://www.youtube.com/watch?v=yW_ngvMFlYs&t=378s"
-        },
-        {
-          "text": "Whereas von Neumann computer, the computers that we are currently mostly using in AI research or for writing Python programs and so on could never be conscious because its phi is always too low. Now computer scientists have something that's called the Church Turing thesis. It's the insight that every computer can emulate every other computer.",
-          "at_s": 744,
-          "url": "https://www.youtube.com/watch?v=yW_ngvMFlYs&t=744s"
-        },
-        {
-          "text": "And inside of this model, have a representation that experiences itself as real. And now today, we have these LLMs which sometimes say that they are conscious. And it's a very interesting question whether this consciousness in the LLM is much more simulated than ours. Right?",
-          "at_s": 1170,
-          "url": "https://www.youtube.com/watch?v=yW_ngvMFlYs&t=1170s"
-        },
-        {
-          "text": "Or vice versa, there is a lot of stuff that is easy to run on a GPU and almost impossible to run on the brain, but the brain is going to use workarounds. In fact, I believe that our GPUs are more powerful than brains.",
-          "at_s": 2650,
-          "url": "https://www.youtube.com/watch?v=yW_ngvMFlYs&t=2650s"
-        },
-        {
-          "text": "And so you have relatively few parameters that you need to optimize and you set up the model in such a way that most of the parameters that you playing with are meaningful. On the other hand, it's limited because you're not going to get Picbreeder to produce something that looks arbitrarily complicated.",
-          "at_s": 2885,
-          "url": "https://www.youtube.com/watch?v=yW_ngvMFlYs&t=2885s"
-        },
-        {
-          "text": "And now you give them an LLM. How is the environment going to change? Right? Once they talk more to LLMs than they talk to other human beings because the LLM is such a useful tool for them to do their prompt completion, what's going to happen to them?",
-          "at_s": 3532,
-          "url": "https://www.youtube.com/watch?v=yW_ngvMFlYs&t=3532s"
-        }
-      ],
-      "description": "Joscha Bach is a cognitive scientist and the founder of the California Institute for Machine Consciousness."
     }
   ]
 }
