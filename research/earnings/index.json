@@ -1,8 +1,18 @@
 {
   "lane": "earnings",
   "schema": 1,
-  "count": 32,
+  "count": 33,
   "events": [
+    {
+      "file": "2026-12-02-CRM-FY27Q3.md",
+      "date": "2026-12-02",
+      "ticker": "CRM",
+      "period": "FY27Q3",
+      "issuer": "Salesforce, Inc.",
+      "form": "8-K",
+      "accession": "0001108524-26-000258",
+      "transcript": false
+    },
     {
       "file": "2026-12-01-MRVL-FY27Q3.md",
       "date": "2026-12-01",
