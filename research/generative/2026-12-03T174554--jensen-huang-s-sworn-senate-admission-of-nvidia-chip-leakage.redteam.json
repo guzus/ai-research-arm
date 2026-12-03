@@ -1,0 +1,7 @@
+{
+  "findings": [
+    {"claim_id": "c1", "claim_text": "Before the Senate Banking Committee on December 3, Huang told Chairman Tim Scott: \"Regretfully, I do believe that computers are being smuggled, with our chips in it\"[^3,2].", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true},
+    {"claim_id": "c2", "claim_text": "The New York Times, using ImportGenius trade data, reported that \"a Megaspeed subsidiary in Malaysia received more than $800 million in Nvidia A.I. technology … almost all of it listed as containing Blackwell chips\" between October 2025 and February 2026, after the block.", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true},
+    {"claim_id": "c3", "claim_text": "In the fiscal 2025 10-K, Nvidia wrote that \"Singapore represented 18% of fiscal year 2025 total revenue based upon customer billing location.\"", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true}
+  ]
+}

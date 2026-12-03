@@ -1,5 +1,5 @@
 {
-  "article_count": 128,
+  "article_count": 129,
   "articles": [
     {
       "claim_count": 18,
@@ -1221,6 +1221,14 @@
         "twitter-seed"
       ],
       "title": "Galactic, not imminent: what Anthropic's four lattice papers do and do not break"
+    },
+    {
+      "claim_count": 22,
+      "created_at": "2026-12-03T17:45:54Z",
+      "slug": "jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "stem": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "tags": [],
+      "title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement"
     }
   ],
   "by_host": {
@@ -2455,7 +2463,8 @@
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c23",
       "2026-07-26T143408--nvidia-s-open-weights-letter-google-and-amd-sign-on-leaving#c13",
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c1",
-      "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c14"
+      "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c14",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c11"
     ],
     "bloomberg.com": [
       "2026-05-27T035557--800-vdc-architecture#c43",
@@ -2625,7 +2634,9 @@
       "2026-06-22T061332--frontier-ai-data-supply-chain#c10",
       "2026-06-22T101547--shazeer-google-openai-talent-moat#c10",
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c8",
-      "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c8"
+      "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c8",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c1",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c3"
     ],
     "ccir.io": [
       "2026-08-01T195437--alphabet-s-43-8b-tpu-lease-backstops-the-off-balance-sheet-l#c25",
@@ -2823,6 +2834,9 @@
     "cmegroup.com": [
       "2026-06-24T160453--test-ornn-com-codex-2#C14"
     ],
+    "cnas.org": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c17"
+    ],
     "cnbc.com": [
       "2026-05-27T035557--800-vdc-architecture#c50",
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c20",
@@ -2908,7 +2922,8 @@
       "2026-08-20T152813--unitree-star-market-ipo-debut#c17",
       "2026-08-20T152813--unitree-star-market-ipo-debut#c25",
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c29",
-      "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c20"
+      "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c20",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c2"
     ],
     "cnenergynews.cn": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c1"
@@ -3177,7 +3192,8 @@
     "cset.georgetown.edu": [
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c10",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c11",
-      "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c9"
+      "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c9",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c14"
     ],
     "csis.org": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c2",
@@ -3541,6 +3557,9 @@
     "dlnews.com": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c28"
     ],
+    "dnyuz.com": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c6"
+    ],
     "docs.anthropic.com": [
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c11",
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c12",
@@ -3594,7 +3613,8 @@
     "docs.nvidia.com": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c2",
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c25",
-      "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c26"
+      "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c26",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c13"
     ],
     "docs.perplexity.ai": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c2"
@@ -3879,7 +3899,8 @@
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c21",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c34",
       "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c2",
-      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c3"
+      "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c3",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c22"
     ],
     "epochai.substack.com": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c35"
@@ -3966,6 +3987,9 @@
     "explore.jobs.netflix.net": [
       "2026-08-04T171206--comfyui-company#c18"
     ],
+    "exportcompliancedaily.com": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c18"
+    ],
     "fab.cba.mit.edu": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c9"
     ],
@@ -4006,7 +4030,8 @@
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c41",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c10",
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c1",
-      "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c2"
+      "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c2",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c8"
     ],
     "federalreserve.gov": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c42",
@@ -4253,6 +4278,9 @@
     "fredgao.com": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c1",
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c2"
+    ],
+    "freemalaysiatoday.com": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c4"
     ],
     "ftc.gov": [
       "2026-06-22T101547--shazeer-google-openai-talent-moat#c18",
@@ -4534,7 +4562,8 @@
     ],
     "gtlaw.com": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c22",
-      "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c19"
+      "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c19",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c21"
     ],
     "gulfnews.com": [
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c20"
@@ -5028,7 +5057,9 @@
     "justice.gov": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c23",
       "2026-08-04T171206--comfyui-company#c31",
-      "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c22"
+      "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c22",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c15",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c16"
     ],
     "justsecurity.org": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c1",
@@ -5526,6 +5557,9 @@
     "motherduck.com": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c11"
     ],
+    "mothership.sg": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c20"
+    ],
     "msn.com": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c10"
     ],
@@ -5793,7 +5827,8 @@
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c1",
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c2",
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c3",
-      "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c27"
+      "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c27",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c12"
     ],
     "nysenate.gov": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c22"
@@ -6134,6 +6169,9 @@
     ],
     "podscan.fm": [
       "2026-09-24T044452--expand-research-from-twitter-link-https-x-com-goshawktrades#c4"
+    ],
+    "police.gov.sg": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c20"
     ],
     "policylayer.com": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c30"
@@ -6717,7 +6755,10 @@
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c6",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c35",
       "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c2",
-      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c3"
+      "2026-11-28T231504--expand-research-from-twitter-link-https-x-com-majmudaradam-s#c3",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c10",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c19",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c9"
     ],
     "securityaffairs.com": [
       "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c8"
@@ -7388,7 +7429,8 @@
     "thehill.com": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c16",
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c19",
-      "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c11"
+      "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c11",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c5"
     ],
     "theindustryspread.com": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c28"
@@ -7426,7 +7468,10 @@
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c8",
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c9",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c35",
-      "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c2"
+      "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c2",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c1",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c5",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c7"
     ],
     "thenota.com": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c13"
@@ -9931,6 +9976,9 @@
     "https://blogs.nvidia.com/blog/microsoft-nvidia-anthropic-announce-partnership": [
       "2026-07-26T143408--nvidia-s-open-weights-letter-google-and-amd-sign-on-leaving#c13"
     ],
+    "https://blogs.nvidia.com/blog/optional-data-center-fleet-management-software": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c11"
+    ],
     "https://blogs.nvidia.com/blog/starcloud": [
       "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c14"
     ],
@@ -10005,6 +10053,9 @@
     ],
     "https://causvid.github.io": [
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c36"
+    ],
+    "https://cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c3"
     ],
     "https://ccir.io/research/big-tech-hidden-debt": [
       "2026-08-01T195437--alphabet-s-43-8b-tpu-lease-backstops-the-off-balance-sheet-l#c25",
@@ -10335,6 +10386,9 @@
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c10",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c11",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c9"
+    ],
+    "https://cset.georgetown.edu/publication/tracking-ai-chips": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c14"
     ],
     "https://csrc.nist.gov/Projects/pqc-dig-sig/round-3-additional-signatures": [
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c9"
@@ -10716,6 +10770,9 @@
     "https://dl.acm.org/doi/full/10.1145/3596512": [
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c5"
     ],
+    "https://dnyuz.com/?p=348793": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c6"
+    ],
     "https://docs.anthropic.com/en/docs/about-claude/pricing": [
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c17",
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c19"
@@ -10781,6 +10838,9 @@
     ],
     "https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/compute-capabilities.html": [
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c26"
+    ],
+    "https://docs.nvidia.com/fleet-intel/agent/overview": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c13"
     ],
     "https://docs.nvidia.com/gpudirect-storage/api-reference-guide/index.html": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c2"
@@ -11128,6 +11188,9 @@
     "https://epoch.ai/models/claude-opus-5": [
       "2026-07-25T150015--claude-opus-5-launch-the-non-monotonic-effort-scaling-anomal#c4"
     ],
+    "https://epoch.ai/publications/chip-smuggling": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c22"
+    ],
     "https://epoch.ai/publications/huaweis-roadmap-to-2031": [
       "2026-09-22T181309--xiaomi-s-mimo-v2-6-pro-scored-46-on-the-aa-intelligence-inde#c35"
     ],
@@ -11208,6 +11271,9 @@
     ],
     "https://explore.jobs.netflix.net/careers/job/790314754913-technical-director-inkubator-los-angeles-california-united-states-of-america": [
       "2026-08-04T171206--comfyui-company#c18"
+    ],
+    "https://exportcompliancedaily.com/article/2025/07/18/house-bill-would-add-export-control-officers-at-bis-2507170023": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c18"
     ],
     "https://fab.cba.mit.edu/classes/865.18/motion/papers/mit-cheetah-actuator.pdf": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c9"
@@ -12006,6 +12072,9 @@
     ],
     "https://groups.google.com/g/exac_data_announcements/c/cdz1BNHe01w": [
       "2026-09-08T174432--alphagenome-atlas-what-9-billion-predicted-single-nucleotide#c8"
+    ],
+    "https://gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c21"
     ],
     "https://gulfnews.com/world/americas/anthropic-on-track-to-top-100-billion-revenue-pace-ahead-of-potential-ipo-1.500680887": [
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c20"
@@ -12825,6 +12894,9 @@
     "https://motherduck.com/blog/motherduck-supports-jev": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c11"
     ],
+    "https://mothership.sg/2026/11/mha-alice-huang-megaspeed": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c20"
+    ],
     "https://natlawreview.com/article/fcc-adds-foreign-produced-advanced-robotic-devices-covered-list-five-things-know": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c11"
     ],
@@ -13055,6 +13127,9 @@
     ],
     "https://nvidianews.nvidia.com/news/nvidia-and-corning-announce-long-term-partnership-to-strengthen-us-manufacturing-for-ai-infrastructure": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c27"
+    ],
+    "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c12"
     ],
     "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c17"
@@ -14796,6 +14871,9 @@
     "https://thehill.com/policy/technology/5986143-china-defends-ai-development": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c11"
     ],
+    "https://thehill.com/policy/technology/6224649-us-investigates-megaspeed-nvidia-chips/amp": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c5"
+    ],
     "https://theindustryspread.com/eu-pfof-ban-mifir-article-39a-june-2026-vs-us-uk": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c28"
     ],
@@ -14821,6 +14899,9 @@
     "https://thenextweb.com/news/inkling-2-mini-thinking-machines-looped-open-weights-laptop": [
       "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c2"
     ],
+    "https://thenextweb.com/news/jensen-huang-senate-testimony-nvidia-chip-smuggling": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c1"
+    ],
     "https://thenextweb.com/news/john-jumper-nobel-deepmind-leaves-anthropic-alphafold": [
       "2026-06-22T094856--john-jumper-deepmind-anthropic-science-bet#c2"
     ],
@@ -14829,6 +14910,10 @@
     ],
     "https://thenextweb.com/news/meta-cloud-business-excess-ai-compute": [
       "2026-07-02T105627--meta-compute-meta-selling-surplus-ai-capacity-and-the-neoclo#c19"
+    ],
+    "https://thenextweb.com/news/nvidia-megaspeed-ban-gb300-imports-bloomberg": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c5",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c7"
     ],
     "https://thenota.com/post/2024/mar/20/moonshot-ai-chatbot-kimi-can-handle-2-million-chinese-characters": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c13"
@@ -15748,6 +15833,9 @@
     "https://www.caproasia.com/2025/12/31/china-artificial-intelligence-startup-zhipu-ai-hong-kong-ipo-to-raise-640-million-at-6-7-billion-valuation-with-expected-ipo-listing-on-8th-january-2026-founded-in-2019-by-tsinghua-university-profe": [
       "2026-06-22T052035--zhipu-ai-glm#c2"
     ],
+    "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c1"
+    ],
     "https://www.cbsnews.com/news/ai-work-kenya-exploitation-60-minutes": [
       "2026-06-22T061332--frontier-ai-data-supply-chain#c10"
     ],
@@ -15861,6 +15949,9 @@
     ],
     "https://www.cmegroup.com/media-room/press-releases/2026/5/12/cme_group_and_silicondatapartnertolaunchfirstcomputefutures.html": [
       "2026-06-24T160453--test-ornn-com-codex-2#C14"
+    ],
+    "https://www.cnas.org/publications/reports/countering-ai-chip-smuggling-has-become-a-national-security-priority": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c17"
     ],
     "https://www.cnbc.com/2021/01/28/huawei-q4-smartphone-shipments-plunge-41percent-as-us-sanctions-bite.html": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c35"
@@ -16085,6 +16176,9 @@
     ],
     "https://www.cnbc.com/2026/08/20/unitree-humanoid-robots-chatgpt-moment.html": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c17"
+    ],
+    "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c2"
     ],
     "https://www.cnbc.com/amp/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html": [
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c16"
@@ -16666,6 +16760,9 @@
     "https://www.federalregister.gov/documents/full_text/text/2026/04/23/2026-07900.txt": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c41"
     ],
+    "https://www.federalregister.gov/documents/full_text/xml/2026/11/25/2026-23999.xml": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c8"
+    ],
     "https://www.federalregister.gov/public-inspection/raw_text/202/621/447.txt": [
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c1",
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c2"
@@ -16807,6 +16904,9 @@
     "https://www.fredgao.com/p/deepseeks-liang-wenfeng-breaks-his": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c1",
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c2"
+    ],
+    "https://www.freemalaysiatoday.com/category/business/2025/05/17/nvidia-ceo-sees-no-evidence-of-ai-chip-diversion-into-china": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c4"
     ],
     "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business": [
       "2026-08-20T103407--expand-research-from-twitter-link-https-x-com-fin465-status#c14"
@@ -17218,6 +17318,12 @@
     ],
     "https://www.judiciary.uk/judgments/getty-images-v-stability-ai": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c34"
+    ],
+    "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c15"
+    ],
+    "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c16"
     ],
     "https://www.justice.gov/usao-cdca/pr/santa-clarita-man-agrees-plead-guilty-hacking-disney-employees-computer-downloading": [
       "2026-08-04T171206--comfyui-company#c31"
@@ -17783,6 +17889,9 @@
     "https://www.pearlcohen.com/anthropic-sues-department-of-defense-over-supply-chain-risk-designation": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c9"
     ],
+    "https://www.police.gov.sg/media-hub/news/2026/10/20261030_clarification_statement_on_wall_street_journals_article": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c20"
+    ],
     "https://www.politico.com/news/2026/07/22/startup-founders-urge-trump-not-to-shut-off-chinese-open-weight-ai-01008992": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c22"
     ],
@@ -18054,10 +18163,12 @@
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c20"
     ],
     "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm": [
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c35"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c35",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c19"
     ],
     "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm": [
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c35"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c35",
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c19"
     ],
     "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026003942/meta-20251231.htm": [
       "2026-07-02T105627--meta-compute-meta-selling-surplus-ai-capacity-and-the-neoclo#c5"
@@ -18115,8 +18226,17 @@
     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c30"
     ],
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/R25.htm": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c9"
+    ],
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/R85.htm": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c10"
+    ],
     "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm": [
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c31"
+    ],
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R84.htm": [
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c10"
     ],
     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm": [
       "2026-06-24T160453--test-ornn-com-codex-2#C10",
@@ -19638,7 +19758,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3572,
+  "claim_count": 3594,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -104224,9 +104344,528 @@
         "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption"
       ],
       "type": "regulatory"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-12-03",
+      "claim": "At the Dec 3, 2026 Senate Banking hearing Jensen Huang said: 'Regretfully, I do believe that computers are being smuggled, with our chips in it.'",
+      "confidence": "high",
+      "hosts": [
+        "cbsnews.com",
+        "thenextweb.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://thenextweb.com/news/jensen-huang-senate-testimony-nvidia-chip-smuggling",
+        "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-02-25",
+      "claim": "On a headquarters basis Nvidia's FY2025 China revenue was $25,048M versus $17,108M on a billing basis.",
+      "confidence": "high",
+      "hosts": [
+        "sec.gov"
+      ],
+      "id": "c10",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c10",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R84.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/R85.htm"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2025-12-10",
+      "claim": "Fleet Intelligence was introduced in December 2025 as an opt-in, customer-installed service and Nvidia said its GPUs have no hardware tracking technology.",
+      "confidence": "high",
+      "hosts": [
+        "blogs.nvidia.com"
+      ],
+      "id": "c11",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://blogs.nvidia.com/blog/optional-data-center-fleet-management-software"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-11-30",
+      "claim": "On Nov 30, 2026 Nvidia required Fleet Intelligence for non-US neocloud providers; it covers over 100,000 datacenter GPUs.",
+      "confidence": "high",
+      "hosts": [
+        "nvidianews.nvidia.com"
+      ],
+      "id": "c12",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c12",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-12-03",
+      "claim": "Fleet Intelligence attestation is only supported on Vera Rubin and Blackwell.",
+      "confidence": "high",
+      "hosts": [
+        "docs.nvidia.com"
+      ],
+      "id": "c13",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c13",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://docs.nvidia.com/fleet-intel/agent/overview"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-09-01",
+      "claim": "CSET finds ping-based location verification cannot detect diversion to an unauthorized user where the chip's physical location is unchanged.",
+      "confidence": "high",
+      "hosts": [
+        "cset.georgetown.edu"
+      ],
+      "id": "c14",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c14",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://cset.georgetown.edu/publication/tracking-ai-chips"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-03-19",
+      "claim": "DOJ charged three people with diverting at least about $510 million of servers with Nvidia GPUs to China.",
+      "confidence": "high",
+      "hosts": [
+        "justice.gov"
+      ],
+      "id": "c15",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c15",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2025-12-08",
+      "claim": "Operation Gatekeeper defendants pleaded guilty to exporting or attempting to export at least $160 million of H100/H200 GPUs.",
+      "confidence": "high",
+      "hosts": [
+        "justice.gov"
+      ],
+      "id": "c16",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c16",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2025-06-11",
+      "claim": "CNAS estimated 2024 AI-chip smuggling to China at 10,000 to several hundred thousand chips, median around 140,000.",
+      "confidence": "medium",
+      "hosts": [
+        "cnas.org"
+      ],
+      "id": "c17",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c17",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://www.cnas.org/publications/reports/countering-ai-chip-smuggling-has-become-a-national-security-priority"
+      ],
+      "type": "forecast"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2025-07-18",
+      "claim": "BIS had 11 export control officers stationed abroad as of July 2025.",
+      "confidence": "medium",
+      "hosts": [
+        "exportcompliancedaily.com"
+      ],
+      "id": "c18",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c18",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://exportcompliancedaily.com/article/2025/07/18/house-bill-would-add-export-control-officers-at-bis-2507170023"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-11-23",
+      "claim": "Huang resigned as CEO effective immediately on Nov 12, 2026 and was reinstated by unanimous board vote on Nov 22, 2026.",
+      "confidence": "high",
+      "hosts": [
+        "sec.gov"
+      ],
+      "id": "c19",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c19",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+        "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-12-03",
+      "claim": "Huang's written Senate statement said it was his belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China.",
+      "confidence": "high",
+      "hosts": [
+        "cnbc.com"
+      ],
+      "id": "c2",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c2",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-11-12",
+      "claim": "Singapore found insufficient evidence to charge Alice Huang, issued a stern warning and barred her from re-entry; Megaspeed investigations continue.",
+      "confidence": "high",
+      "hosts": [
+        "mothership.sg",
+        "police.gov.sg"
+      ],
+      "id": "c20",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c20",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://mothership.sg/2026/11/mha-alice-huang-megaspeed",
+        "https://www.police.gov.sg/media-hub/news/2026/10/20261030_clarification_statement_on_wall_street_journals_article"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-11-18",
+      "claim": "BIS's Nov 2026 rule requires a license to supply advanced chips to foreign data centers serving over 12M aggregate TPP to D:5-headquartered firms.",
+      "confidence": "medium",
+      "hosts": [
+        "gtlaw.com"
+      ],
+      "id": "c21",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c21",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-04-29",
+      "claim": "Epoch estimates smuggled compute at about 660,000 H100-equivalents through 2025, roughly a third of China's AI compute.",
+      "confidence": "medium",
+      "hosts": [
+        "epoch.ai"
+      ],
+      "id": "c22",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c22",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://epoch.ai/publications/chip-smuggling"
+      ],
+      "type": "forecast"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-12-01",
+      "claim": "Huang's Dec 1 House statement said 'Megaspeed did not divert chips to China, to the best of my knowledge.'",
+      "confidence": "high",
+      "hosts": [
+        "cbsnews.com"
+      ],
+      "id": "c3",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2025-05-17",
+      "claim": "In May 2025 Huang told Bloomberg there was no evidence of any AI chip diversion.",
+      "confidence": "high",
+      "hosts": [
+        "freemalaysiatoday.com"
+      ],
+      "id": "c4",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.freemalaysiatoday.com/category/business/2025/05/17/nvidia-ceo-sees-no-evidence-of-ai-chip-diversion-into-china"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-11-16",
+      "claim": "Nvidia placed Megaspeed on its 'no sell' list in June 2025 after Commerce requested its Megaspeed sales records in May 2025.",
+      "confidence": "medium",
+      "hosts": [
+        "thehill.com",
+        "thenextweb.com"
+      ],
+      "id": "c5",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c5",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://thenextweb.com/news/nvidia-megaspeed-ban-gb300-imports-bloomberg",
+        "https://thehill.com/policy/technology/6224649-us-investigates-megaspeed-nvidia-chips/amp"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-12-01",
+      "claim": "A Megaspeed subsidiary in Malaysia received more than $800 million in Nvidia AI technology after the block, almost all listed as containing Blackwell chips.",
+      "confidence": "medium",
+      "hosts": [
+        "dnyuz.com"
+      ],
+      "id": "c6",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c6",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://dnyuz.com/?p=348793"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-11-10",
+      "claim": "Bloomberg reported Megaspeed imported at least 17,544 GB300 chips worth about $787m in November 2025, and Nvidia's count to US officials was 50,000 units short.",
+      "confidence": "medium",
+      "hosts": [
+        "thenextweb.com"
+      ],
+      "id": "c7",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c7",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://thenextweb.com/news/nvidia-megaspeed-ban-gb300-imports-bloomberg"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2026-11-25",
+      "claim": "BIS added seven Megaspeed-linked entities to the Entity List with a license requirement for all EAR items under a presumption of denial.",
+      "confidence": "high",
+      "hosts": [
+        "federalregister.gov"
+      ],
+      "id": "c8",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c8",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.federalregister.gov/documents/full_text/xml/2026/11/25/2026-23999.xml"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
+      "article_created_at": "2026-12-03T17:45:54Z",
+      "article_title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement",
+      "as_of": "2025-01-26",
+      "claim": "Singapore represented 18% of Nvidia FY2025 revenue by billing location while shipments to Singapore were less than 2% of total revenue.",
+      "confidence": "high",
+      "hosts": [
+        "sec.gov"
+      ],
+      "id": "c9",
+      "key": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/R25.htm"
+      ],
+      "type": "metric"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1687,
+  "reusable_count": 1702,
   "schema_version": 1
 }
