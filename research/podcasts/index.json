@@ -1,9 +1,288 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-02T06:05:00Z",
+  "updated_at": "2026-12-03T08:09:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "latent-space:lOqm7UGEbwo",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "How Do You Eval AI for Drug Discovery? — Sri Kosuri, Octant",
+      "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+      "video_id": "lOqm7UGEbwo",
+      "audio_url": null,
+      "published_at": "2026-12-03T02:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 5337,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-03T08:09:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:RF7Tv4AF4tU",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Building Pico Cam with Codex",
+      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
+      "video_id": "RF7Tv4AF4tU",
+      "audio_url": null,
+      "published_at": "2026-12-03T00:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 673,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-03T08:09:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "big-technology:rDcLu3xblAM",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "Jensen Huang Goes To Washington — With Josh Rogin",
+      "url": "https://www.youtube.com/watch?v=rDcLu3xblAM",
+      "video_id": "rDcLu3xblAM",
+      "audio_url": null,
+      "published_at": "2026-12-02T23:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 2061,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-03T08:09:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "practical-ai:SYGV1nAXKgc",
+      "show_id": "practical-ai",
+      "show": "Practical AI",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "Quantization, AI-Powered Smart Homes, Book Research with AI, Local vs. Frontier Models",
+      "url": "https://www.youtube.com/watch?v=SYGV1nAXKgc",
+      "video_id": "SYGV1nAXKgc",
+      "audio_url": null,
+      "published_at": "2026-12-02T22:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 3052,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-03T08:09:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:qPBaUNYN1JI",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Meet your dot in ChatGPT | James",
+      "url": "https://www.youtube.com/watch?v=qPBaUNYN1JI",
+      "video_id": "qPBaUNYN1JI",
+      "audio_url": null,
+      "published_at": "2026-12-02T20:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 91,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:Xt6HDJornW0",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Meet your dot in ChatGPT | Michael",
+      "url": "https://www.youtube.com/watch?v=Xt6HDJornW0",
+      "video_id": "Xt6HDJornW0",
+      "audio_url": null,
+      "published_at": "2026-12-02T20:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 99,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:NXDwvNO4_HI",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Codex for Creatives",
+      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+      "video_id": "NXDwvNO4_HI",
+      "audio_url": null,
+      "published_at": "2026-12-02T20:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 435,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:GtCCv2s5TD4",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "Bezos is Back with America's Best Open AI Model",
+      "url": "https://www.youtube.com/watch?v=GtCCv2s5TD4",
+      "video_id": "GtCCv2s5TD4",
+      "audio_url": null,
+      "published_at": "2026-12-02T20:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 1828,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "interconnects:pod-1pkwqvpoiwflp",
+      "show_id": "interconnects",
+      "show": "Interconnects (narrated essays)",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "research",
+        "audio-only"
+      ],
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/227568972/4ef4671e9f77595dff23ea38b5a66d88.mp3",
+      "video_id": null,
+      "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/227568972/4ef4671e9f77595dff23ea38b5a66d88.mp3",
+      "published_at": "2026-12-02T19:56:00Z",
+      "published_precision": "exact",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 3030,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We're doing quick reactions on debates on the most important issues unfolding in the AI world. This is the recent models, such as Amazon Ergo and Thinky’s Inking 2 Small. As we get into the flow of these, let us know what you love, what you don't, what we should do more of, etc. (FYI Nathan is pushing for better audio/video setups for both of us. Nathan's"
+    },
+    {
+      "id": "interconnects-interviews:_1rvyvl6k8k",
+      "show_id": "interconnects-interviews",
+      "show": "Interconnects (Nathan Lambert)",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "research"
+      ],
+      "title": "Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "url": "https://www.youtube.com/watch?v=_1rvyvl6k8k",
+      "video_id": "_1rvyvl6k8k",
+      "audio_url": null,
+      "published_at": "2026-12-02T19:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-03T08:09:00Z",
+      "duration_s": 3031,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "ai-daily-brief:ZwmxdMyfEkU",
       "show_id": "ai-daily-brief",
@@ -7731,352 +8010,6 @@
         }
       ],
       "description": "In this Telecom Special Address from NVIDIA GTC Berlin, Ronnie Vasishta, SVP of Telecom at NVIDIA, explores how AI-RAN, accelerated computing, and AI inference at the edge are shaping the path to 6G. Key Highlights: - Understand how AI factories, distributed inference, AI-RAN, and 6G fit into one strategic roadmap for telcos. - Learn about the latest breakthroughs and ecosystem advancements in AI Infrastructure, edge AI, and 6G. - Discover what this advancement means for your business, from a commercialization"
-    },
-    {
-      "id": "ai-daily-brief:9VHxHcU0uVY",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "AI Won’t Make Our Minds Useless According to 400 Years of History",
-      "url": "https://www.youtube.com/watch?v=9VHxHcU0uVY",
-      "video_id": "9VHxHcU0uVY",
-      "audio_url": null,
-      "published_at": "2026-11-02T23:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-03T10:00:00Z",
-      "duration_s": 1584,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-04T16:32:00Z",
-        "attempts": 4
-      },
-      "excerpts": [],
-      "description": "What if abundant intelligence makes human ambition expand rather than human relevance disappear? NLW explores Venkatesh Rao’s “Cognitive Mercantilism,” which uses the history of capitalism to challenge assumptions about AI and our intellectual future. From the agricultural revolution to today’s AI agents, the episode examines how cheaper intelligence could unlock new desires, new work, and possibilities we haven’t yet imagined. The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "microsoft-research:zPgns4ui61Y",
-      "show_id": "microsoft-research",
-      "show": "Microsoft Research",
-      "kind": "video",
-      "priority": "P2",
-      "tags": [
-        "official",
-        "research"
-      ],
-      "title": "Scaling Density Functional Theory with Gaussian Splatting",
-      "url": "https://www.youtube.com/watch?v=zPgns4ui61Y",
-      "video_id": "zPgns4ui61Y",
-      "audio_url": null,
-      "published_at": "2026-11-02T21:07:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-03T02:37:00Z",
-      "duration_s": 3281,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-04T22:08:00Z",
-        "attempts": 4
-      },
-      "excerpts": [],
-      "description": "Density functional theory (DFT) strikes a practical balance between accuracy and computational cost in many problems of computational chemistry and materials science. However, many DFT calculations are limited by fixed atom-centered basis sets, which dictate how accuracy and cost scale with system size. I will discuss Gaussian Splatting for Density Functional Theory (GS-DFT), which represents molecular orbitals as a cloud of Gaussians whose positions, shapes, and mixing coefficients are optimized jointly by gradient descent to minimize the energy without training"
-    },
-    {
-      "id": "microsoft-research:dS6cFdoyit8",
-      "show_id": "microsoft-research",
-      "show": "Microsoft Research",
-      "kind": "video",
-      "priority": "P2",
-      "tags": [
-        "official",
-        "research"
-      ],
-      "title": "Learning Generative Maps & the Rewards Guiding Them: Normalizing Flow Maps & Surrogate Reward Mixing",
-      "url": "https://www.youtube.com/watch?v=dS6cFdoyit8",
-      "video_id": "dS6cFdoyit8",
-      "audio_url": null,
-      "published_at": "2026-11-02T21:07:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-03T02:37:00Z",
-      "duration_s": 3529,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-04T16:32:00Z",
-        "attempts": 4
-      },
-      "excerpts": [],
-      "description": "Learning a generative model gives us a sampler for a data distribution. Adapting that sampler to a downstream task requires rewarding preferential outcomes typically in the form of scalar rewards or rankings that the model must internalize. In this talk, I will discuss learning generative maps as well as new methodology to exploit (multiple) rewards at inference used to guide them. I will first introduce Normalizing Flow Maps (NFM), a new generative modeling class which combine few-step generation with exact"
-    },
-    {
-      "id": "latent-space:bJBEFzlKPoQ",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "Building Legal Agents When You Can't See the Data — Jacob Lauritzen, CTO of Legora",
-      "url": "https://www.youtube.com/watch?v=bJBEFzlKPoQ",
-      "video_id": "bJBEFzlKPoQ",
-      "audio_url": null,
-      "published_at": "2026-11-02T20:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-03T10:00:00Z",
-      "duration_s": 4042,
-      "transcript": {
-        "available": true,
-        "source": "asr",
-        "words": 15109,
-        "checked_at": "2026-11-03T10:00:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "That's actually not what we're seeing, and we had one problem where it wouldn't cite properly and so we'd be like, \"Next model of these solves, it went from 70% to 99%. This is like, we did nothing and like, great.\" But if you're doing a $400 million dollar M&A transaction, you're going to want the goal.",
-          "at_s": 10,
-          "url": "https://www.youtube.com/watch?v=bJBEFzlKPoQ&t=10s"
-        },
-        {
-          "text": "I guess that the agent, I don't know, I want to say a year ago, probably. Yeah. So this is a rough timeline for people who are understanding YC 2023. Yes. And then you were, you were YC founder as well. YC 24. YC 24. Yeah, I was in YC 23. The goal was 24. Okay.",
-          "at_s": 258,
-          "url": "https://www.youtube.com/watch?v=bJBEFzlKPoQ&t=258s"
-        },
-        {
-          "text": "I imagine early on, like when you guys first started, I guess, transitioning to the agents or building the agents, like what were, like what models were you guys using? I guess it would have been like Opus 4.6 or something. That would have been, yeah, Sonnet 4.6, Opus 4.6 is probably right.",
-          "at_s": 498,
-          "url": "https://www.youtube.com/watch?v=bJBEFzlKPoQ&t=498s"
-        },
-        {
-          "text": "So some open weights models are great for certain tasks And then we'll use them there some will post train and and some will issues to frontier models Yeah, you call it model arbitrage You have different Favourites and research on this where you were firmly anthropic at a start of the year Grok is improving a lot Yeah, you",
-          "at_s": 1826,
-          "url": "https://www.youtube.com/watch?v=bJBEFzlKPoQ&t=1826s"
-        },
-        {
-          "text": "I won't tell you now I think now in the past few months open weights models have become extremely capable And so we will do it for certain tasks where we think there's a huge delta between What a frontier model can do at the cost and latency versus what we think a post-trained model can do Legal research is",
-          "at_s": 3193,
-          "url": "https://www.youtube.com/watch?v=bJBEFzlKPoQ&t=3193s"
-        },
-        {
-          "text": "But if you're doing a, you know, $400 million M&A transaction, you're going to want LaGoura. And kind of an unrelated question. But I'm curious. Are you guys going to law schools and kind of like getting them to like teach LaGoura in classes? Like how does that work? Yeah. It's definitely a program that we are.",
-          "at_s": 3858,
-          "url": "https://www.youtube.com/watch?v=bJBEFzlKPoQ&t=3858s"
-        }
-      ],
-      "description": "Legora can’t read a single trace of what its agent does for a lawyer. The data belongs to the law firm’s clients. How do you build and test an agent when you can’t see its work? Jacob Lauritzen is the CTO of Legora, one of the fastest-growing companies in legal tech history. The team started in a Stockholm basement with ChatGPT, Swedish law, and a search tool. Today, a lawyer can use Legora to draft and edit Word documents, review"
-    },
-    {
-      "id": "ai-explained:0Kw6_DTZPrY",
-      "show_id": "ai-explained",
-      "show": "AI Explained",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "commentary"
-      ],
-      "title": "‘We may release models we can’t control’: Amodei, Altman … and Gemini Carbon",
-      "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY",
-      "video_id": "0Kw6_DTZPrY",
-      "audio_url": null,
-      "published_at": "2026-11-02T16:59:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-02T20:29:00Z",
-      "duration_s": 1675,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 4932,
-        "checked_at": "2026-11-02T20:29:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "The vast majority of anthropic staff still believe there will be some human role in training a frontier AI model by the end of 2030. Yes, on average they think that 95% of the work will be done by an AI itself training a frontier model.",
-          "at_s": 153,
-          "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY&t=153s"
-        },
-        {
-          "text": "Next, Amade is famously belligerent toward China wanting to ban chips going there and his stated reason this week is that this is because we think it will allow democracies to negotiate with China from a position of strength on AI safety agreements. Seems fair enough, right? They want AI safety agreements desperately.",
-          "at_s": 351,
-          "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY&t=351s"
-        },
-        {
-          "text": "Amade will be glad then to hear that I'm moving on to what Sam Olman has said in the last few days, but not before one last quote from Anthropic's IPO documents. No, I'm not going to go into how much cash they've built up, their accelerating revenue per watt of compute or anything like that.",
-          "at_s": 697,
-          "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY&t=697s"
-        },
-        {
-          "text": "Like Jack Clark, he's not terribly keen on a trillion IQ model. I would much rather intuitively have a trillion AIs of like slightly superhuman intelligence join society than one AI of 1 trillion IQ join society. Okay, but if the last line of defense is getting the models to want what we want, is that looking hard or easy?",
-          "at_s": 910,
-          "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY&t=910s"
-        },
-        {
-          "text": "Take Tony Fang of OpenAI. He said, \"My work has not been that impacted by prior AI models, including Astra, but this one is on another level. He's gotten an accelerated version of what the public will experience. People will elicit 10 times more than what they can as researchers from these models.\"",
-          "at_s": 1058,
-          "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY&t=1058s"
-        },
-        {
-          "text": "Even the very same semi analysis released a benchmark GDPX all about agentic capabilities in professional domains. And as you might be able to see, Gemini 4 carbon came in second to Opus 5.5. Oh, and it was one-third the cost of Astra or Opus 5.52.",
-          "at_s": 1194,
-          "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY&t=1194s"
-        }
-      ],
-      "description": "You know what, by AI standards, it might not have been the craziest week, but that doesn’t mean several headline-worthy things happened - from Altman and Anthropic implying they would release models they can’t control, with behavior they cannot verify, to Gemini 4 Carbon bursting onto the scene, some Amodei rationalization, de-tokenization and more… Chapters: Introduction Introduction Anthropic Staff Survey Amodei's Five Rationalisations Altman: Only Alignment Will Work Gemini 4 Carbon and Why Models Keep Impressing"
-    },
-    {
-      "id": "interconnects-interviews:zsO5RktNB7k",
-      "show_id": "interconnects-interviews",
-      "show": "Interconnects (Nathan Lambert)",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "research"
-      ],
-      "title": "How Open Models Win Against OpenAI and Anthropic",
-      "url": "https://www.youtube.com/watch?v=zsO5RktNB7k",
-      "video_id": "zsO5RktNB7k",
-      "audio_url": null,
-      "published_at": "2026-11-02T15:59:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-02T20:29:00Z",
-      "duration_s": 1009,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-04T22:08:00Z",
-        "attempts": 5
-      },
-      "excerpts": [],
-      "description": "Open models have passed an inflection point, where they can be deployed and adapted for meaningful agentic tasks. This represents meaningful competition for OpenAI and Anthropic, whose models reached this milestone 3-6 months earlier, but the open model ecosystem has a very different puzzle to solve in customer relationships, re-investing revenue in future models, and keeping pace with the frontier of performance. This talk discusses the major debates facing open models, from distillation to whether they matter in RSI and"
-    },
-    {
-      "id": "a16z:lXkjXSul6yg",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Why a Robotics Company Needs More Than a Great AI Model",
-      "url": "https://www.youtube.com/watch?v=lXkjXSul6yg",
-      "video_id": "lXkjXSul6yg",
-      "audio_url": null,
-      "published_at": "2026-11-02T15:59:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-02T20:29:00Z",
-      "duration_s": 2697,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 8307,
-        "checked_at": "2026-11-02T20:29:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Yes, our robots are working all across the United States, from small family businesses to Fortune 50 and Fortune 100 companies. Claude told me last night that Tutor robots are estimated to have helped produce and ship over a quarter of a billion products to American consumers. So, apparently, most American consumers are Tutor customers a few levels down.",
-          "at_s": 116,
-          "url": "https://www.youtube.com/watch?v=lXkjXSul6yg&t=116s"
-        },
-        {
-          "text": "you eliminate 90% of your room for compromise in order to make progress. Interesting. And then, when I started the business, it became very clear to me, “Oh, okay. Robotics is actually not just a \" full stack\" of models, hardware, and software. This is a “full stack” that includes models, hardware , software, supply chains, customers, product, right?",
-          "at_s": 346,
-          "url": "https://www.youtube.com/watch?v=lXkjXSul6yg&t=346s"
-        },
-        {
-          "text": "It may be that economically valuable things are so multidimensional that 90% of the tasks can be solved, but the last 10% will still require human intervention for some time, simply because collecting this data would require too many instructors. Yes. And that could be interesting, right? You may be willing to accept this given the economy.",
-          "at_s": 854,
-          "url": "https://www.youtube.com/watch?v=lXkjXSul6yg&t=854s"
-        },
-        {
-          "text": "It has one arm and many suction cups, and it works on fundamental models ranging from 200 to 400 million parameters. This emerged from the world in which Tutor was founded in 2021, on the topic of what fundamental models can do for robots? They can foresee opportunities, delights that can then be fulfilled.",
-          "at_s": 1132,
-          "url": "https://www.youtube.com/watch?v=lXkjXSul6yg&t=1132s"
-        },
-        {
-          "text": "It's an interesting challenge because almost everyone we sell robots to has never bought robots before. And that follows from these statistics, right? If only 38,000 robots are deployed annually in the United States , if nine out of 10 American factories and warehouses do not have a single robot, then almost the entire market is untouched.",
-          "at_s": 1416,
-          "url": "https://www.youtube.com/watch?v=lXkjXSul6yg&t=1416s"
-        },
-        {
-          "text": "We have great pricing calculators where you can input data about how your warehouse or factory is operating today and get an estimate of, \"Hey , with an initial implementation of two robots, we could save $100,000 a year, a million dollars a year, or $100 million a year.\"",
-          "at_s": 2104,
-          "url": "https://www.youtube.com/watch?v=lXkjXSul6yg&t=2104s"
-        }
-      ],
-      "description": "What does it take to build robots that can actually work in factories and warehouses? Tutor Intelligence CEO Josh Gruenstein argues robotics is a systems problem spanning AI, hardware, manufacturing, and the work itself. Josh joins a16z General Partners Martin Casado and Raghu Raghuram to explain Tutor’s approach: deploy robots into real businesses, use human “tutors” when needed, and turn that work into training data that makes the robots more capable. They discuss Tutor’s 100-robot data factory, robots starting at"
-    },
-    {
-      "id": "20vc:1dwyL6Iz_PU",
-      "show_id": "20vc",
-      "show": "20VC",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Modal CEO: Who Wins the Inference Market | Has Open-Source LLM Inference Peaked?",
-      "url": "https://www.youtube.com/watch?v=1dwyL6Iz_PU",
-      "video_id": "1dwyL6Iz_PU",
-      "audio_url": null,
-      "published_at": "2026-11-02T14:59:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-02T20:29:00Z",
-      "duration_s": 3732,
-      "transcript": {
-        "available": true,
-        "source": "asr",
-        "words": 13460,
-        "checked_at": "2026-11-02T20:29:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "At every layer, there's going to be 20 percent, 30 percent growth margins. I think there's a lot of margin opportunity, and there's a lot of opportunity to make a lot of money. The space is so big, but you're also splitting it across a lot of layers in the stack. The 90 percent software margin and businesses are gone.",
-          "at_s": 875,
-          "url": "https://www.youtube.com/watch?v=1dwyL6Iz_PU&t=875s"
-        },
-        {
-          "text": "We have a very diversified set of customers. You can actually look at the demand and aggregate pretty well and predict based on monthly growth rates, which has been about 30%, 40% month and month for the last 12 months.",
-          "at_s": 1166,
-          "url": "https://www.youtube.com/watch?v=1dwyL6Iz_PU&t=1166s"
-        },
-        {
-          "text": "I think open source is always going to be, there's always going to be great models coming out. Let's also remember like the open source models, they're all moving into licensing models. So like, they're getting better at capturing the value of those models, and I think that means they're going to have more funding to train better models.",
-          "at_s": 1633,
-          "url": "https://www.youtube.com/watch?v=1dwyL6Iz_PU&t=1633s"
-        },
-        {
-          "text": "That's 100 billion dollar company. I think there is an opportunity to create a 100 billion dollar company with a lot of specialized models in the inference. You would have done it there at 8.5 billion. I would have done it at 8.5 billion. I think there's a pretty big outcome here. Could be an exit.",
-          "at_s": 1851,
-          "url": "https://www.youtube.com/watch?v=1dwyL6Iz_PU&t=1851s"
-        },
-        {
-          "text": "But I, I, with, with the growth rate right now, like the growth rates are not slowing down. Like, we're growing 30 for the next four billion. Four billion. I mean, I definitely think we should, I hope to be way beyond that. With the greatest of respects, 15 billion then feels like quite a cheap price.",
-          "at_s": 2399,
-          "url": "https://www.youtube.com/watch?v=1dwyL6Iz_PU&t=2399s"
-        },
-        {
-          "text": "It's $60 billion of revenue. It largely kind of dictates the $2 trillion price. And you look at Mark Benioff who says that they spend 5% of engineers salaries, 300 million on cool code today. Now, if that comes way down as efficiencies improve, you name it, that's a challenge.",
-          "at_s": 2779,
-          "url": "https://www.youtube.com/watch?v=1dwyL6Iz_PU&t=2779s"
-        }
-      ],
-      "description": "Erik Bernhardsson is the Co-Founder and CEO of Modal, the AI infrastructure platform for training models, running inference and powering AI agents. Modal has raised over $1.2 billion, including a recent $750 million Series D led by Accel at a $15.75BN valuation. The company has surpassed $1BN in ARR, growing more than 15x year-on-year. Previously, Erik built Spotify's original music recommendation system. Timestamps: Intro How Erik Fell in Love With Coding at Eight Years Old Why Erik Rejects the “Eating"
     }
   ]
 }
