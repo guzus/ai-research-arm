@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "claim_id": "c1",
+      "claim_text": "The 1.1 MB and 2.16 MB figures come from an archived v0.2 snapshot; an outside measurement found 2.2 MB (1.8 MB stripped) and 13.5 MB, and the owner revised the README the same night.",
+      "contradicting_url": "https://news.sulat.com/2026/12/03/forma-3d-modeller/",
+      "contradicting_quote": "72 MB against 471 MB, 6.5x",
+      "severity": "medium",
+      "no_contradiction_found": false
+    },
+    {
+      "claim_id": "c2",
+      "claim_text": "It matches a single-task Mistral run; the 12-model total is 3.49x on completion tokens and about 2.3x on total API tokens",
+      "contradicting_url": "https://news.sulat.com/2026/12/03/forma-3d-modeller/",
+      "contradicting_quote": "In this run, Forma took more tokens, not fewer",
+      "severity": "low",
+      "no_contradiction_found": false
+    },
+    {
+      "claim_id": "c3",
+      "claim_text": "The honest size ratio for \"what I download and run\" is therefore roughly 200x to 250x against the wheel (427.5 MB over 1.8 MB is about 240x), not 800x",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    }
+  ]
+}
