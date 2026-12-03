@@ -1,51 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "model",
-    "delivered_at": "2026-06-02 19:00 UTC",
-    "headline": "SATYA NADELLA ANNOUNCES MICROSOFT AUTOPILOTS AS 'ENTERPRISE-GRADE CLAWS' \u2014 DELIBERATE ANTHROPIC-CODED COUNTER-POSITIONING",
-    "source": "@satyanadella",
-    "source_file": "research/summaries/2026-06-02-twitter-19h-headlines.json",
-    "url": "https://x.com/satyanadella/status/2061896512934949105"
-  },
-  {
-    "backfilled": true,
-    "category": "infra",
-    "delivered_at": "2026-06-02 19:00 UTC",
-    "headline": "MARVELL CLOSES +29.74% AT $282.93 \u2014 BEST SINGLE SESSION IN OVER 3 YEARS AFTER JENSEN TRILLION-DOLLAR CALL EXTENDS RATHER THAN COMPRESSES",
-    "source": "@optionwhalesio",
-    "source_file": "research/summaries/2026-06-02-twitter-19h-headlines.json",
-    "url": "https://x.com/optionwhalesio/status/2061886641581551639"
-  },
-  {
-    "backfilled": true,
-    "category": "infra",
-    "delivered_at": "2026-06-02 19:00 UTC",
-    "headline": "MICROSOFT PROJECT SOLARA REVEALED \u2014 NEW AGENT-ERA HARDWARE PLATFORM RUNNING CUSTOM ANDROID VARIANT 'MDEP'",
-    "source": "@PCMag",
-    "source_file": "research/summaries/2026-06-02-twitter-19h-headlines.json",
-    "url": "https://x.com/PCMag/status/2061897502660677667"
-  },
-  {
-    "backfilled": true,
-    "category": "policy",
-    "delivered_at": "2026-06-02 22:00 UTC",
-    "headline": "TRUMP SIGNS AI EXECUTIVE ORDER: VOLUNTARY 30-DAY FRONTIER-MODEL REVIEW, NO LICENSING MANDATE, TREASURY-NSA-CISA CYBER CLEARINGHOUSE",
-    "source": "@Polymarket",
-    "source_file": "research/summaries/2026-06-02-twitter-22h-headlines.json",
-    "url": "https://x.com/Polymarket/status/2061839013317652613"
-  },
-  {
-    "backfilled": true,
-    "category": "policy",
-    "delivered_at": "2026-06-02 22:00 UTC",
-    "headline": "ANTHROPIC FIRST FRONTIER LAB TO BACK TRUMP AI ORDER: 'WE LOOK FORWARD TO SUPPORTING ITS IMPLEMENTATION' \u2014 OPENAI, GOOGLE, XAI SILENT",
-    "source": "@AnthropicAI",
-    "source_file": "research/summaries/2026-06-02-twitter-22h-headlines.json",
-    "url": "https://x.com/AnthropicAI/status/2061924580222968183"
-  },
-  {
-    "backfilled": true,
     "category": "business",
     "delivered_at": "2026-06-02 22:00 UTC",
     "headline": "MARVELL CLOSES +30%, EXTENDS AFTER HOURS ON JENSEN'S 'TRILLION-DOLLAR' LINE \u2014 $100B+ MARKET CAP ON A CEO COMMENT, NOT EARNINGS",
@@ -23112,5 +23067,40 @@
     "headline": "TESLA HELD EARLY TALKS WITH INTEL ON FOUNDRY PRODUCTION OF CUSTOM AI CHIPS \u2014 THE INFORMATION",
     "source": "@luis25483916",
     "url": "https://x.com/luis25483916/status/2128142636582338687"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-03 17:12:36 UTC",
+    "headline": "NVIDIA'S HUANG TELLS SENATE UNDER OATH AI CHIPS ARE BEING SMUGGLED INTO CHINA, BLAMES DOWNSTREAM 'LEAKAGES'",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2128508949431562519"
+  },
+  {
+    "category": "breaking",
+    "delivered_at": "2026-12-03 17:12:36 UTC",
+    "headline": "BINANCE: NO PUBLIC EVIDENCE BITCOIN CRYPTOGRAPHY BROKEN AFTER NSA POST-QUANTUM WARNING SPARKS SELLOFF",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2128505862784434637"
+  },
+  {
+    "category": "business",
+    "delivered_at": "2026-12-03 17:12:36 UTC",
+    "headline": "BASETEN RAISES $3B AT UP TO $30B VALUATION, NVIDIA PARTICIPATES",
+    "source": "@newsinvesting",
+    "url": "https://x.com/newsinvesting/status/2128535682553626861"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-03 17:12:36 UTC",
+    "headline": "MISTRAL LAUNCHES 'CRASHTRAL' 1.5B PHYSICS MODEL PREDICTING VEHICLE CRASHES IN SECONDS; OPEN WEIGHTS IN JANUARY",
+    "source": "@MistralAI",
+    "url": "https://x.com/MistralAI/status/2128490064321679480"
+  },
+  {
+    "category": "opensource",
+    "delivered_at": "2026-12-03 17:12:36 UTC",
+    "headline": "GOOGLE DEEPMIND RELEASES MEDGEMMA 2 OPEN HEALTH MODEL BUILT ON GEMMA 4",
+    "source": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2128536778009108496"
   }
 ]
