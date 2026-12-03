@@ -1,5 +1,5 @@
 {
-  "article_count": 129,
+  "article_count": 130,
   "articles": [
     {
       "claim_count": 18,
@@ -1229,6 +1229,16 @@
       "stem": "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage",
       "tags": [],
       "title": "Leakage, under oath: what Jensen Huang's Senate testimony, Megaspeed and Fleet Intelligence reveal about AI-chip enforcement"
+    },
+    {
+      "claim_count": 20,
+      "created_at": "2026-12-03T21:12:20Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "stem": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove"
     }
   ],
   "by_host": {
@@ -1648,7 +1658,8 @@
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c8",
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c4",
-      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c6"
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c6",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c19"
     ],
     "anthropiccopyrightsettlement.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c7"
@@ -1685,7 +1696,8 @@
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c2",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c36",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c5",
-      "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c1"
+      "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c1",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c1"
     ],
     "api.github.com": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c6",
@@ -1702,7 +1714,11 @@
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c13",
       "2026-11-02T113633--expand-research-from-twitter-link-https-x-com-deepseekharnes#c1",
       "2026-11-02T113633--expand-research-from-twitter-link-https-x-com-deepseekharnes#c12",
-      "2026-11-02T113633--expand-research-from-twitter-link-https-x-com-deepseekharnes#c14"
+      "2026-11-02T113633--expand-research-from-twitter-link-https-x-com-deepseekharnes#c14",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c14",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c2",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c5",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c6"
     ],
     "api.llama.fi": [
       "2026-08-20T161810--expand-research-from-twitter-link-https-x-com-crypto-mckenna#c10",
@@ -2357,6 +2373,9 @@
       "2026-08-20T103407--expand-research-from-twitter-link-https-x-com-fin465-status#c6",
       "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c12",
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c24"
+    ],
+    "blender.org": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c12"
     ],
     "blockonomi.com": [
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c16"
@@ -4461,7 +4480,10 @@
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c3",
       "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c5",
       "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c9",
-      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1"
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c13",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c17",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c18"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -5516,6 +5538,9 @@
     "mmscience.eu": [
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17"
     ],
+    "modelcontextprotocol.io": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c20"
+    ],
     "modlabupenn.org": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c17"
     ],
@@ -6288,6 +6313,9 @@
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c6",
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c16"
     ],
+    "pypi.org": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c11"
+    ],
     "pypistats.org": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c14"
     ],
@@ -6396,7 +6424,15 @@
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c6",
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c7",
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c8",
-      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c9"
+      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c9",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c10",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c15",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c16",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c3",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c4",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c7",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c8",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c9"
     ],
     "rdi.berkeley.edu": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c5"
@@ -8516,6 +8552,9 @@
     "https://api.fxtwitter.com/LumaoDoggie/status/2122919849982820473": [
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c1"
     ],
+    "https://api.fxtwitter.com/WrongNebula/status/2128203228391395390": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c1"
+    ],
     "https://api.fxtwitter.com/i/status/2114799287645393098": [
       "2026-10-29T052144--expand-research-from-twitter-link-https-x-com-link-status-21#c1"
     ],
@@ -8567,6 +8606,18 @@
     ],
     "https://api.github.com/repos/trycua/cua/releases?per_page=100": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c13"
+    ],
+    "https://api.github.com/repos/wrong-nebula/forma": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c2"
+    ],
+    "https://api.github.com/repos/wrong-nebula/forma/issues/12": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c5"
+    ],
+    "https://api.github.com/repos/wrong-nebula/forma/issues/12/comments": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c6"
+    ],
+    "https://api.github.com/repos/wrong-nebula/forma/issues?state=all&per_page=40&sort=created&direction=asc": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c14"
     ],
     "https://api.github.com/search/issues?q=repo:anthropics/oss-scanner+is:pr": [
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c13"
@@ -11706,6 +11757,9 @@
     "https://github.com/Bin4ry/UniPwn": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c17"
     ],
+    "https://github.com/CadQuery/cadquery": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c18"
+    ],
     "https://github.com/Ensembl/VEP_plugins/blob/release/116/AVI.pm": [
       "2026-09-08T174432--alphagenome-atlas-what-9-billion-predicted-single-nucleotide#c28",
       "2026-09-08T174432--alphagenome-atlas-what-9-billion-predicted-single-nucleotide#c3"
@@ -11762,6 +11816,9 @@
     "https://github.com/VectorSpaceLab/AREX-Skill/tree/main/skills/task-oriented": [
       "2026-09-06T093522--repo-to-skill-s-31-11-to-72-89-mle-bench-jump-does-a-5-353-s#c18"
     ],
+    "https://github.com/ahujasid/blender-mcp": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c13"
+    ],
     "https://github.com/ainatersol/Vesuvius-InkDetection": [
       "2026-09-06T093522--repo-to-skill-s-31-11-to-72-89-mle-bench-jump-does-a-5-353-s#c15"
     ],
@@ -11802,6 +11859,9 @@
     "https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md": [
       "2026-08-03T212425--qwen3-8-max-alibaba-s-2-4t-95b-flagship-at-2-6-the-first-max#c20",
       "2026-09-22T181309--xiaomi-s-mimo-v2-6-pro-scored-46-on-the-aa-intelligence-inde#c30"
+    ],
+    "https://github.com/elalish/manifold": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c17"
     ],
     "https://github.com/ethanfel/ComfyUI-MiniMaxH3-Contex-Loop": [
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c31"
@@ -11846,6 +11906,9 @@
     ],
     "https://github.com/google/oss-fuzz": [
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c18"
+    ],
+    "https://github.com/gumyr/build123d": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c18"
     ],
     "https://github.com/guzus/ai-research-arm/blob/main/research/market/gpu-spot.json": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c15"
@@ -12862,6 +12925,9 @@
     "https://mmscience.eu/journal/issues/march-2021/articles/experimental-analysis-of-temperature-resistance-of-3d-printed-pla-components/download": [
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17"
     ],
+    "https://modelcontextprotocol.io/specification/2025-06-18/server/tools": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c20"
+    ],
     "https://money.usnews.com/investing/articles/tokenized-stocks-what-they-are-and-what-investors-should-know-now": [
       "2026-09-01T072226--expand-research-from-twitter-link-https-x-com-runecrypto-sta#c18"
     ],
@@ -13732,6 +13798,9 @@
       "2026-05-27T035557--800-vdc-architecture#c45",
       "2026-05-27T035557--800-vdc-architecture#c46"
     ],
+    "https://pypi.org/project/bpy": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c11"
+    ],
     "https://pypistats.org/api/packages/cua-computer/recent": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c14"
     ],
@@ -13915,6 +13984,22 @@
     ],
     "https://raw.githubusercontent.com/tensorfish/squid5090/main/PLAN.md": [
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c5"
+    ],
+    "https://raw.githubusercontent.com/wrong-nebula/forma/main/README.md": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c10",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c3",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c7",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c8"
+    ],
+    "https://raw.githubusercontent.com/wrong-nebula/forma/main/ROADMAP.md": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c16"
+    ],
+    "https://raw.githubusercontent.com/wrong-nebula/forma/main/docs/EXTENDED_BENCHMARK_REPORT.md": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c9"
+    ],
+    "https://raw.githubusercontent.com/wrong-nebula/forma/main/docs/VERIFICATION_REPORT.md": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c15",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c4"
     ],
     "https://rdi.berkeley.edu/blog/exploitgym": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c5"
@@ -15294,7 +15379,8 @@
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c17"
     ],
     "https://www.anthropic.com/engineering/code-execution-with-mcp": [
-      "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c8"
+      "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c8",
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c19"
     ],
     "https://www.anthropic.com/engineering/multi-agent-research-system": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c8"
@@ -15653,6 +15739,9 @@
     ],
     "https://www.bleepingcomputer.com/news/security/teefail-attack-breaks-confidential-computing-on-intel-amd-nvidia-cpus": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c12"
+    ],
+    "https://www.blender.org/download": [
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c12"
     ],
     "https://www.bloomberg.com/news/articles/2023-07-24/citadel-securities-trading-revenue-slides-35-on-muted-market": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c12"
@@ -19758,7 +19847,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3594,
+  "claim_count": 3614,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -104863,9 +104952,471 @@
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/R25.htm"
       ],
       "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-02",
+      "claim": "The seed tweet by @WrongNebula (2026-12-02 19:02 UTC) announced a Rust rewrite of Blender of about 1.1 MB, claimed 800x smaller, 77x faster, 100x less RAM and up to 15.5x fewer tokens.",
+      "confidence": "high",
+      "hosts": [
+        "api.fxtwitter.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c1",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://api.fxtwitter.com/WrongNebula/status/2128203228391395390"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "Reasoning-effort sweep: cost bpy vs Forma $0.100/$0.012 (none), $0.402/$0.132 (low), $0.693/$0.202 (medium), $1.285/$0.326 (high).",
+      "confidence": "high",
+      "hosts": [
+        "raw.githubusercontent.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c10",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://raw.githubusercontent.com/wrong-nebula/forma/main/README.md"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-11-10",
+      "claim": "bpy 5.3.0 on PyPI (2026-11-10) requires CPython 3.13, is GPL-3.0, and its Linux x86-64 wheel is 427.5 MB.",
+      "confidence": "high",
+      "hosts": [
+        "pypi.org"
+      ],
+      "id": "c11",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://pypi.org/project/bpy"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-05-19",
+      "claim": "blender.org lists the Linux Blender 5.1.2 download at 378 MB (2026-05-19).",
+      "confidence": "medium",
+      "hosts": [
+        "blender.org"
+      ],
+      "id": "c12",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c12",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.blender.org/download"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "blender-mcp (about 37k stars) exposes live Blender via a socket add-on and 12 tools including execute_blender_code; its socket has no authentication.",
+      "confidence": "medium",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c13",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c13",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/ahujasid/blender-mcp"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-03",
+      "claim": "Issues #1, #5, #8, #10, #11 report non-manifold or non-watertight outputs, including strict mode passing bad geometry (#1, #10).",
+      "confidence": "medium",
+      "hosts": [
+        "api.github.com"
+      ],
+      "id": "c14",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c14",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://api.github.com/repos/wrong-nebula/forma/issues?state=all&per_page=40&sort=created&direction=asc"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "Verification report: unconstrained fuzzing 94.4% watertight over 11,000 ops, 100% in strict mode with rollback; no real slicer installed.",
+      "confidence": "high",
+      "hosts": [
+        "raw.githubusercontent.com"
+      ],
+      "id": "c15",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c15",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://raw.githubusercontent.com/wrong-nebula/forma/main/docs/VERIFICATION_REPORT.md"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "ROADMAP puts rigging, skinning, animation retargeting, baking and a PBR renderer out of core scope.",
+      "confidence": "medium",
+      "hosts": [
+        "raw.githubusercontent.com"
+      ],
+      "id": "c16",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c16",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://raw.githubusercontent.com/wrong-nebula/forma/main/ROADMAP.md"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "Manifold (Apache-2.0) guarantees manifold output and lists OpenSCAD, Blender and trimesh among users.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c17",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c17",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/elalish/manifold"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "CadQuery (about 6.2k stars) and build123d (about 4k stars) are Apache-2.0 Python code-CAD on OpenCASCADE exporting STEP.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c18",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c18",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/CadQuery/cadquery",
+        "https://github.com/gumyr/build123d"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "Anthropic reports that loading tool definitions upfront is costly and that presenting MCP servers as code APIs cut one workflow from 150,000 to 2,000 tokens.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c19",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c19",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/engineering/code-execution-with-mcp"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "The wrong-nebula/forma repository was created 2026-12-02T18:09:07Z, is GPL-3.0, written in Rust, and had 4,527 stars and 367 forks at fetch time.",
+      "confidence": "high",
+      "hosts": [
+        "api.github.com"
+      ],
+      "id": "c2",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://api.github.com/repos/wrong-nebula/forma"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2025-06-18",
+      "claim": "MCP tool definitions carry name, description and inputSchema, and the spec says there should be a human in the loop.",
+      "confidence": "high",
+      "hosts": [
+        "modelcontextprotocol.io"
+      ],
+      "id": "c20",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c20",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://modelcontextprotocol.io/specification/2025-06-18/server/tools"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "README headline table: Blender 5.3 bpy cold-start eval+GLB export 1,306.8 ms vs Forma 16.9 ms; install 953 MB vs about 1.7-1.8 MB native; peak RSS 223 MB vs about 6-14 MB; completion tokens 294,661 vs 84,551 (3.49x).",
+      "confidence": "high",
+      "hosts": [
+        "raw.githubusercontent.com"
+      ],
+      "id": "c3",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c3",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://raw.githubusercontent.com/wrong-nebula/forma/main/README.md"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "The archived v0.2 verification report lists a 1.1 MB binary and 2.16 MB peak RSS vs Blender's 953 MB and 223 MB, and concedes the comparison is not like-for-like.",
+      "confidence": "high",
+      "hosts": [
+        "raw.githubusercontent.com"
+      ],
+      "id": "c4",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://raw.githubusercontent.com/wrong-nebula/forma/main/docs/VERIFICATION_REPORT.md"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-02",
+      "claim": "Issue #12 (filed 2026-12-02 23:32 UTC, closed 23:48 UTC) measured a 2.2 MB (1.8 MB stripped) binary and 13.5 MB peak RAM, and found STEP output is faceted; it confirmed the ~14 ms speed claim and byte-identical output.",
+      "confidence": "high",
+      "hosts": [
+        "api.github.com"
+      ],
+      "id": "c5",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://api.github.com/repos/wrong-nebula/forma/issues/12"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-02",
+      "claim": "The owner replied that docs were corrected in v0.4.1: polyhedral mesh engine wording, 1.7-1.8 MB native, 0.8 MB WASM, 6.1 MB macOS / 13.5 MB Linux RSS.",
+      "confidence": "high",
+      "hosts": [
+        "api.github.com"
+      ],
+      "id": "c6",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://api.github.com/repos/wrong-nebula/forma/issues/12/comments"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "The README's 'up to 15.5x' token reduction matches Mistral's 15.47x, which rests on a single paired task (flange_plate) before an HTTP 400 ended the run.",
+      "confidence": "high",
+      "hosts": [
+        "raw.githubusercontent.com"
+      ],
+      "id": "c7",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://raw.githubusercontent.com/wrong-nebula/forma/main/README.md"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "Aggregate over 67 paired trials: Pass@1 55.2% (bpy) vs 67.2% (Forma); Pass@3 79.1% vs 95.5%; mean IoU 0.768 vs 0.944.",
+      "confidence": "medium",
+      "hosts": [
+        "raw.githubusercontent.com"
+      ],
+      "id": "c8",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c8",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://raw.githubusercontent.com/wrong-nebula/forma/main/README.md"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+      "article_created_at": "2026-12-03T21:12:20Z",
+      "article_title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+      "as_of": "2026-12-04",
+      "claim": "Extended report documents 6 tasks, up to 3 turns, trimesh+scipy verification, but not Blender flags, prompts for either arm, RAM/size measurement or a threats-to-validity section.",
+      "confidence": "medium",
+      "hosts": [
+        "raw.githubusercontent.com"
+      ],
+      "id": "c9",
+      "key": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c9",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://raw.githubusercontent.com/wrong-nebula/forma/main/docs/EXTENDED_BENCHMARK_REPORT.md"
+      ],
+      "type": "other"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1702,
+  "reusable_count": 1713,
   "schema_version": 1
 }

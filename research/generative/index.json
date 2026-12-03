@@ -3926,5 +3926,19 @@
     "source": "workflow_dispatch",
     "prompt": "Jensen Huang's sworn Senate admission of Nvidia chip leakage to China: what Megaspeed and Fleet Intelligence show about enforcement",
     "tags": []
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-wrongnebula-st",
+    "file": "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-03T21:12:20Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/WrongNebula/status/2128203228391395390\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
