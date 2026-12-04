@@ -1,9 +1,509 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-03T08:09:00Z",
+  "updated_at": "2026-12-04T06:53:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "latent-space:wyM8cSv85hk",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "Why AI Agents Are Turning Into Bots — Lauren Tan & Matt Palmer",
+      "url": "https://www.youtube.com/watch?v=wyM8cSv85hk",
+      "video_id": "wyM8cSv85hk",
+      "audio_url": null,
+      "published_at": "2026-12-04T04:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 3758,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-04T06:53:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:zi6kClQG76w",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Customizing GPT-Live",
+      "url": "https://www.youtube.com/watch?v=zi6kClQG76w",
+      "video_id": "zi6kClQG76w",
+      "audio_url": null,
+      "published_at": "2026-12-04T02:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 173,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:iuVLXY4x9ic",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Evolution of voice agents",
+      "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
+      "video_id": "iuVLXY4x9ic",
+      "audio_url": null,
+      "published_at": "2026-12-04T02:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 245,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:_ilyEipQSSA",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Client delegation",
+      "url": "https://www.youtube.com/watch?v=_ilyEipQSSA",
+      "video_id": "_ilyEipQSSA",
+      "audio_url": null,
+      "published_at": "2026-12-04T02:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 137,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:Sxn7LP2ijrg",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Evaluating GPT-Live",
+      "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
+      "video_id": "Sxn7LP2ijrg",
+      "audio_url": null,
+      "published_at": "2026-12-04T02:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 281,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:KaJxrRVUeDE",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Built-in delegation with Responses",
+      "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
+      "video_id": "KaJxrRVUeDE",
+      "audio_url": null,
+      "published_at": "2026-12-04T02:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 190,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:KNXW7mRK0WE",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Build your first voice application with GPT-Live",
+      "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+      "video_id": "KNXW7mRK0WE",
+      "audio_url": null,
+      "published_at": "2026-12-04T02:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 289,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-04T06:53:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:87DwPZhcdTQ",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Meet GPT-Live",
+      "url": "https://www.youtube.com/watch?v=87DwPZhcdTQ",
+      "video_id": "87DwPZhcdTQ",
+      "audio_url": null,
+      "published_at": "2026-12-04T02:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 191,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-04T06:53:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:1Wg2EFB9hvs",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Built-in delegation with Decisions",
+      "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
+      "video_id": "1Wg2EFB9hvs",
+      "audio_url": null,
+      "published_at": "2026-12-04T02:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 107,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-04T06:53:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:XpP1A9elAGU",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Build Something Real with ChatGPT Sites",
+      "url": "https://www.youtube.com/watch?v=XpP1A9elAGU",
+      "video_id": "XpP1A9elAGU",
+      "audio_url": null,
+      "published_at": "2026-12-04T01:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 101,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:n9X9Lbudu9M",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
+      "url": "https://www.youtube.com/watch?v=n9X9Lbudu9M",
+      "video_id": "n9X9Lbudu9M",
+      "audio_url": null,
+      "published_at": "2026-12-03T21:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 2035,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-deepmind:XIuZWuY_MB0",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Reading between the data: AI & economic growth",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "video_id": "XIuZWuY_MB0",
+      "audio_url": null,
+      "published_at": "2026-12-03T18:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 3053,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:2q3hhDDmgpQ",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
+      "url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ",
+      "video_id": "2q3hhDDmgpQ",
+      "audio_url": null,
+      "published_at": "2026-12-03T15:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 3044,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "20vc:fhVLtBTbe9A",
+      "show_id": "20vc",
+      "show": "20VC",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Leopold's $1 TRILLION AI Revenue Prediction & a16z Targets $20BN New Fund",
+      "url": "https://www.youtube.com/watch?v=fhVLtBTbe9A",
+      "video_id": "fhVLtBTbe9A",
+      "audio_url": null,
+      "published_at": "2026-12-03T15:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 4058,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "decoder:gXM2AlRmBH4",
+      "show_id": "decoder",
+      "show": "Decoder with Nilay Patel",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "Zocdoc’s CEO thinks trust is one thing AI can’t fake",
+      "url": "https://www.youtube.com/watch?v=gXM2AlRmBH4",
+      "video_id": "gXM2AlRmBH4",
+      "audio_url": null,
+      "published_at": "2026-12-03T14:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 3378,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:Ibq4998Mujs",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "How People Are Using AI to Build Personal Software",
+      "url": "https://www.youtube.com/watch?v=Ibq4998Mujs",
+      "video_id": "Ibq4998Mujs",
+      "audio_url": null,
+      "published_at": "2026-12-03T13:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 1316,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "no-priors:ml0IsJkoBsw",
+      "show_id": "no-priors",
+      "show": "No Priors",
+      "kind": "podcast",
+      "priority": "P0",
+      "tags": [
+        "interviews",
+        "startups"
+      ],
+      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+      "url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+      "video_id": "ml0IsJkoBsw",
+      "audio_url": null,
+      "published_at": "2026-12-03T11:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 2275,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "cognitive-revolution:NmYzIbX00tk",
+      "show_id": "cognitive-revolution",
+      "show": "The Cognitive Revolution",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "We're Gonna Die By Default: Zvi Mowshowitz on ASI Preparedness, from The AI Alignment Podcast",
+      "url": "https://www.youtube.com/watch?v=NmYzIbX00tk",
+      "video_id": "NmYzIbX00tk",
+      "audio_url": null,
+      "published_at": "2026-12-03T09:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-04T06:53:00Z",
+      "duration_s": 5919,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "latent-space:lOqm7UGEbwo",
       "show_id": "latent-space",
@@ -7719,297 +8219,6 @@
         }
       ],
       "description": "Then they get into Kill My SaaS. An agent can rebuild a tool and pass the entry checks. Choosing a winner still takes someone who knows what an organizer needs to get done. The conversation also covers OpenClaw adoption in China and what Thinking Machines' interaction models change about talking to AI. Chapters AIEi Shanghai Cold open Galen Gao and swyx Learn in Public How Latent Space started The idea for AI Engineer The conference as a dataset Kill My"
-    },
-    {
-      "id": "latent-space:LL0YmIyBKSU",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "⚡️ The 2026 Software Factory Infra Stack — Zach Lloyd, Warp.dev",
-      "url": "https://www.youtube.com/watch?v=LL0YmIyBKSU",
-      "video_id": "LL0YmIyBKSU",
-      "audio_url": null,
-      "published_at": "2026-11-03T20:27:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-04T06:57:00Z",
-      "duration_s": 2088,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 5663,
-        "checked_at": "2026-11-04T06:57:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "These are metrics related to costs. We use this all the time , and when talking to companies, the issue of cost is very important, because you want to set up your “factory” with the right models and skills to gradually reduce the cost of each PR. You want to be able to allocate these costs to individual employees.",
-          "at_s": 541,
-          "url": "https://www.youtube.com/watch?v=LL0YmIyBKSU&t=541s"
-        },
-        {
-          "text": "These models are a bit outdated now because the world is changing so quickly, but the point is because what we see is that GPT-5 6 soles showed 95% accuracy on this task set at an average cost of six dollars, and GLM-5 3.5—93% at a cost of two dollars.",
-          "at_s": 1049,
-          "url": "https://www.youtube.com/watch?v=LL0YmIyBKSU&t=1049s"
-        },
-        {
-          "text": "You really need a compute layer. You should treat that as a separate thing. There are obviously a lot of sandbox providers out there now for agents. So if you're going to use a third-party service, I would make it connected. We use Name Space as the main one. Um. Oh. They launched it on AI Europe.",
-          "at_s": 1340,
-          "url": "https://www.youtube.com/watch?v=LL0YmIyBKSU&t=1340s"
-        },
-        {
-          "text": "We did a lot of internal tuning and testing using these built-in features, and we were able to get the cost per PR down to $20 or $15, something like that. We can significantly improve the throughput of our PRs. It’s gone up 40% in the last month. We measure the cancellation rate, and it hasn’t gone up.",
-          "at_s": 1467,
-          "url": "https://www.youtube.com/watch?v=LL0YmIyBKSU&t=1467s"
-        },
-        {
-          "text": "But there are a lot of companies, maybe startups in the rapid growth stage, where there are 10 to 100 engineers, where everything is pretty automated if they use a \"happy stack\" with Slack , Linear, or Jira. Wait, did you call it a \"happy stack\" ?",
-          "at_s": 1706,
-          "url": "https://www.youtube.com/watch?v=LL0YmIyBKSU&t=1706s"
-        },
-        {
-          "text": "For example, for the $200 plan, you get 8,000 API units. Right? Yeah. That's crazy. That's not something to joke about. No, I don't know. And that's one of the... I mean, just from a business perspective, that's one of the reasons I don't want to do a pure coding agent business.",
-          "at_s": 1932,
-          "url": "https://www.youtube.com/watch?v=LL0YmIyBKSU&t=1932s"
-        }
-      ],
-      "description": "Software factories at Warp: founder and CEO Zach Lloyd walks swyx through the system his team uses to turn tasks into pull requests, measure agent quality, and improve the workflow itself. The demo follows a request from Slack to a PR, then explores shared agent traces, cost and throughput scoring, and benchmarks built from real engineering work. Zach reports that tuning models and subagent use brought Warp’s internal cost from about $80 per PR to roughly $15–20, alongside higher throughput."
-    },
-    {
-      "id": "twiml:rIUcQfyXuUo",
-      "show_id": "twiml",
-      "show": "The TWIML AI Podcast",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "research"
-      ],
-      "title": "What Happens When AI Starts Improving Itself?",
-      "url": "https://www.youtube.com/watch?v=rIUcQfyXuUo",
-      "video_id": "rIUcQfyXuUo",
-      "audio_url": null,
-      "published_at": "2026-11-03T18:08:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-03T23:38:00Z",
-      "duration_s": 2895,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 7244,
-        "checked_at": "2026-11-04T06:57:00Z",
-        "attempts": 2
-      },
-      "excerpts": [
-        {
-          "text": "We talked about Progen at one time. This company—for full transparency, we are one of the investors in their seed round—Profluent and Ali Madani are working to take this research, expand it, and scale it. And, you know, they just signed a contract worth over two billion dollars with Eli Lilly to bring this into clinical practice.",
-          "at_s": 265,
-          "url": "https://www.youtube.com/watch?v=rIUcQfyXuUo&t=265s"
-        },
-        {
-          "text": "So, I think CEOs can get away with making wrong predictions if they actually make significant progress and their companies make more profits on the way to perhaps different time frames than they predicted. And so I think, you know, people have said about GPT-2, one executive said that GPT -2 is too dangerous to release into the world, right?",
-          "at_s": 681,
-          "url": "https://www.youtube.com/watch?v=rIUcQfyXuUo&t=681s"
-        },
-        {
-          "text": "Of course, most of your listeners know about CUDA cores, but, you know, it's a kind of language that connects the \"raw\" GPU hardware from Nvidia to real-world models. And there we also found that if this environment, the AI ​​will find new and better CUDA cores.",
-          "at_s": 1234,
-          "url": "https://www.youtube.com/watch?v=rIUcQfyXuUo&t=1234s"
-        },
-        {
-          "text": "Imagine that you work in a company, you have a CRM system, a customer management dashboard, and there is a customer satisfaction indicator, CSAT. And you tell your super-intelligent AI, \"Just make this metric better.\" And the AI ​​says, \"Okay, let me think about how to achieve this in the fastest and cheapest way.\"",
-          "at_s": 1455,
-          "url": "https://www.youtube.com/watch?v=rIUcQfyXuUo&t=1455s"
-        },
-        {
-          "text": "If you asked all the NLP experts in 2010, \"Oh yeah, we're going to have this neural network, and it passes the Turing test so easily that the test will turn around and ask it questions that no human could answer, and it will answer them anyway, and you'll say, \"Oh yeah, write me this complex script,\" and in 5",
-          "at_s": 2302,
-          "url": "https://www.youtube.com/watch?v=rIUcQfyXuUo&t=2302s"
-        },
-        {
-          "text": "So I think that getting AI to do the tasks you expect it to do is going to become an increasingly difficult task, because these models are very expensive not only to train, but also to use for inference.",
-          "at_s": 2473,
-          "url": "https://www.youtube.com/watch?v=rIUcQfyXuUo&t=2473s"
-        }
-      ],
-      "description": "AI can help scientists write code, analyze data, and draft papers. But can it generate the ideas that lead to new discoveries? Richard Socher, former chief scientist at Salesforce, founder of You.com, and co-founder of Recursive, joins us to explore the move from AI assisting researchers to AI conducting research. Starting with AI improving AI, we examine what it takes to propose ideas, run experiments, and validate results, and how those capabilities could eventually accelerate discovery across biology, chemistry, and"
-    },
-    {
-      "id": "big-technology:2u1UpkMkFEQ",
-      "show_id": "big-technology",
-      "show": "Big Technology Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "news-show"
-      ],
-      "title": "Big Tech's Ugly Week, Getting Rich At Anthropic, AI Costs Plunge",
-      "url": "https://www.youtube.com/watch?v=2u1UpkMkFEQ",
-      "video_id": "2u1UpkMkFEQ",
-      "audio_url": null,
-      "published_at": "2026-11-03T17:08:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-03T23:38:00Z",
-      "duration_s": 3382,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 9199,
-        "checked_at": "2026-11-04T06:57:00Z",
-        "attempts": 2
-      },
-      "excerpts": [
-        {
-          "text": "Growing from a base of over 50 billion by 12% to 63 billion—we shouldn't devalue that just because they didn't reach 15%. But I think people are asking themselves now precisely because they predicted 15% and got 12 %. And why is that? They told us that some of these AI reviews would reduce revenue.",
-          "at_s": 654,
-          "url": "https://www.youtube.com/watch?v=2u1UpkMkFEQ&t=654s"
-        },
-        {
-          "text": "Amazon.com reported the highest revenue growth for Amazon Web Services in years. This was not enough to allay investors' concerns about artificial intelligence. In the three months to September, Amazon Web Services generated $46 billion in revenue, up 39% year-on- year. Um, think about the retail business. Retail business, by the way, total revenue grew by 12%, to 201.9 billion.",
-          "at_s": 1170,
-          "url": "https://www.youtube.com/watch?v=2u1UpkMkFEQ&t=1170s"
-        },
-        {
-          "text": "In the S-1, they showed that they now receive $2.08 for every dollar of computing spent. So, they completely turned things around . But critics will point out two things. The fact that third-quarter revenue was not included in the S-1, and it looks like it will slow significantly: from over 100% quarterly growth to around 40% .",
-          "at_s": 2001,
-          "url": "https://www.youtube.com/watch?v=2u1UpkMkFEQ&t=2001s"
-        },
-        {
-          "text": "They reduced computing costs as a percentage of revenue from 71.6% in the first quarter to 48.1%. A year and a half ago it was 225% of revenue . So all these numbers show us that the economy is actually almost magical. Computing is getting cheaper, revenue is growing, and the share of computing costs in revenue is falling.",
-          "at_s": 2129,
-          "url": "https://www.youtube.com/watch?v=2u1UpkMkFEQ&t=2129s"
-        },
-        {
-          "text": "This is from Sam Parr. Anthropic will make 1,000 employees millionaires, each with at least $ 100 million at a market cap of $2 trillion. There are currently 11,000 Americans in the US who have $100 million in investable assets. So, roughly one in 12 Americans with $100 million in liquid assets will work at Anthropic .",
-          "at_s": 2660,
-          "url": "https://www.youtube.com/watch?v=2u1UpkMkFEQ&t=2660s"
-        },
-        {
-          "text": "On July 30, 2026, Open AI announces that it is reducing the price of GPT 5.6 Luna by 80%. On August 10, 2026, Anthropic announces that their temporary price reduction on Sonic 5 is becoming permanent. On August 21, 2026, Open AI announces a 20% price reduction for the GPT 5.6 Soul.",
-          "at_s": 2840,
-          "url": "https://www.youtube.com/watch?v=2u1UpkMkFEQ&t=2840s"
-        }
-      ],
-      "description": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) Big Tech earnings go terribly 2) The market punishes the Magnificent 7 (except Microsoft) 3) Is Wall Street done with the AI trade? 4) Meta overtakes Google in ad revenue 5) Is being good at AI a curse for your flagship business? 6) Google and Reddit's weird relationship 7) The Amazon Bee Frontier 8) Dating with the Bee Frontier 9) Ranjan's Anthropic"
-    },
-    {
-      "id": "microsoft-research:KyX-aQ-pw4I",
-      "show_id": "microsoft-research",
-      "show": "Microsoft Research",
-      "kind": "video",
-      "priority": "P2",
-      "tags": [
-        "official",
-        "research"
-      ],
-      "title": "ATLAS: Navigating Culture as Infrastructure for Designing and Evaluating AI",
-      "url": "https://www.youtube.com/watch?v=KyX-aQ-pw4I",
-      "video_id": "KyX-aQ-pw4I",
-      "audio_url": null,
-      "published_at": "2026-11-03T16:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-03T18:00:00Z",
-      "duration_s": 2949,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-06T12:25:00Z",
-        "attempts": 8
-      },
-      "excerpts": [],
-      "description": "AI is increasingly shaping how people work, learn, communicate, and make decisions, yet systems that work well in one context may not translate effectively to another. In this talk, Liz will introduce ATLAS, a practical playbook informed by ethnographic and participatory research across agriculture, small business, health, and workplace settings. Drawing on examples of how communities interact with and evaluate AI, she will discuss how teams can identify cultural assumptions throughout the AI lifecycle and use community knowledge to inform"
-    },
-    {
-      "id": "ai-daily-brief:QSZKZHeGZr4",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "How to Deslopify Your AI",
-      "url": "https://www.youtube.com/watch?v=QSZKZHeGZr4",
-      "video_id": "QSZKZHeGZr4",
-      "audio_url": null,
-      "published_at": "2026-11-03T14:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-03T18:00:00Z",
-      "duration_s": 2536,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-06T02:47:00Z",
-        "attempts": 5
-      },
-      "excerpts": [],
-      "description": "The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "nvidia:yLMjEpMio2w",
-      "show_id": "nvidia",
-      "show": "NVIDIA",
-      "kind": "video",
-      "priority": "P1",
-      "tags": [
-        "official",
-        "compute"
-      ],
-      "title": "From AI Infrastructure to the 6G Future",
-      "url": "https://www.youtube.com/watch?v=yLMjEpMio2w",
-      "video_id": "yLMjEpMio2w",
-      "audio_url": null,
-      "published_at": "2026-11-03T12:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-03T18:00:00Z",
-      "duration_s": 2280,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 4212,
-        "checked_at": "2026-11-04T06:57:00Z",
-        "attempts": 2
-      },
-      "excerpts": [
-        {
-          "text": "AI factories centralized distributed. We're finding that AI factories are popping up everywhere now. You saw on DSX pod yesterday how that will even proliferate more models the availability of um some models not just open-source models but open-source post-trained models on telco data critical for network operations. I'll show you some examples of that.",
-          "at_s": 310,
-          "url": "https://www.youtube.com/watch?v=yLMjEpMio2w&t=310s"
-        },
-        {
-          "text": "These are things that are you would probably never well or not probably will never have heard from telos 2 3 years ago and now here in Europe we're seeing the same play out and I'm going to come on to some more of these examples but when T-Mobile when Tim said that he's seeing about a billion dollars of",
-          "at_s": 462,
-          "url": "https://www.youtube.com/watch?v=yLMjEpMio2w&t=462s"
-        },
-        {
-          "text": "DGX Spark is a capable box that is able to deliver six cells 100 megahertz 4T4R. So when people ask you can a can a GPU really sit at a base station? Is there enough power at a base station to service a GPU? Does it cost too much to put a GPU at a base station?",
-          "at_s": 1129,
-          "url": "https://www.youtube.com/watch?v=yLMjEpMio2w&t=1129s"
-        },
-        {
-          "text": "Alisa has been able to deliver AI ran in their network as well as AI applications running on the same infrastructure on the MGX2U short which contains the RTX Pro 4500 and on the MGX uh two 2U that contains the RTX Pro 6 6000.",
-          "at_s": 1263,
-          "url": "https://www.youtube.com/watch?v=yLMjEpMio2w&t=1263s"
-        },
-        {
-          "text": "Of course wireless is moving through has traditionally moved through the generations of 2 3 4 5G but 6G is being born in the era of AI. We need to take advantage of AI and everything that AI offers in the innovation.",
-          "at_s": 1535,
-          "url": "https://www.youtube.com/watch?v=yLMjEpMio2w&t=1535s"
-        },
-        {
-          "text": "Nokia Enran software is running on the NVIDIA accelerated computing platform, dynamically improving spectral efficiency, running AI inference at the edge, and turning Telos into AI service providers. Leading operators are collaborating with Nvidia and Nokia to bring AI ran into 5G networks. today. Powering physical AI at industrial scale. Bringing natural conversation to AI assistance.",
-          "at_s": 2150,
-          "url": "https://www.youtube.com/watch?v=yLMjEpMio2w&t=2150s"
-        }
-      ],
-      "description": "In this Telecom Special Address from NVIDIA GTC Berlin, Ronnie Vasishta, SVP of Telecom at NVIDIA, explores how AI-RAN, accelerated computing, and AI inference at the edge are shaping the path to 6G. Key Highlights: - Understand how AI factories, distributed inference, AI-RAN, and 6G fit into one strategic roadmap for telcos. - Learn about the latest breakthroughs and ecosystem advancements in AI Infrastructure, edge AI, and 6G. - Discover what this advancement means for your business, from a commercialization"
     }
   ]
 }
