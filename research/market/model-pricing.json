@@ -39,7 +39,7 @@
     0.9,
     0.95
   ],
-  "generated_at": "2026-12-05T02:56:30Z",
+  "generated_at": "2026-12-05T12:15:18Z",
   "history": [
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.14,"0.6":0.17,"0.7":0.17,"0.8":0.18,"0.9":0.18,"0.95":null},"pareto":10,"plotted":76,"ts":"2026-08-06T17:50:12Z"},
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.13,"0.6":0.13,"0.7":0.13,"0.8":0.13,"0.9":0.18,"0.95":null},"pareto":9,"plotted":85,"ts":"2026-08-08T09:57:44Z"},
@@ -419,7 +419,8 @@
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.125,"0.6":0.125,"0.7":0.125,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":112,"ts":"2026-12-03T11:44:24Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.122,"0.6":0.122,"0.7":0.122,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":114,"ts":"2026-12-04T08:45:02Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.122,"0.6":0.122,"0.7":0.122,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":115,"ts":"2026-12-04T18:07:51Z"},
-    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.122,"0.6":0.122,"0.7":0.122,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":115,"ts":"2026-12-05T02:56:30Z"}
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.122,"0.6":0.122,"0.7":0.122,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":115,"ts":"2026-12-05T02:56:30Z"},
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.125,"0.6":0.125,"0.7":0.125,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":115,"ts":"2026-12-05T12:15:18Z"}
   ],
   "history_fields": [
     "benchmark",
@@ -1928,7 +1929,7 @@
         {
           "key": "qwen3.635ba3b",
           "name": "Qwen3.6 35B A3B",
-          "output_usd_per_mtok": 0.835,
+          "output_usd_per_mtok": 0.775,
           "pareto": false,
           "score": 0.20350877192982456,
           "stderr": 0.02389037106974561,
@@ -2461,7 +2462,7 @@
         {
           "key": "qwen3.635ba3b",
           "name": "Qwen3.6 35B A3B",
-          "output_usd_per_mtok": 0.835,
+          "output_usd_per_mtok": 0.775,
           "pareto": false,
           "score": 0.22,
           "stderr": 0.041633319989322654,
@@ -3435,7 +3436,7 @@
         {
           "key": "qwen3.635ba3b",
           "name": "Qwen3.6 35B A3B",
-          "output_usd_per_mtok": 0.835,
+          "output_usd_per_mtok": 0.775,
           "pareto": false,
           "score": 0.8666666666666667,
           "stderr": 0.051247074319053836,
@@ -3651,7 +3652,7 @@
         {
           "key": "qwen3.59b",
           "name": "Qwen3.5-9B",
-          "output_usd_per_mtok": 0.122,
+          "output_usd_per_mtok": 0.125,
           "pareto": true,
           "score": 0.6166666666666667,
           "stderr": 0.06003996985174109,
@@ -4561,13 +4562,13 @@
         }
       ]
     },
-    "as_of": "2026-12-05T02:56:30Z",
+    "as_of": "2026-12-05T12:15:18Z",
     "counts": {
       "pareto": 9,
       "plotted": 115,
-      "priced": 343,
+      "priced": 342,
       "scored": 213,
-      "unscored": 228
+      "unscored": 227
     },
     "models": [
       {
@@ -5958,14 +5959,14 @@
         "vendor": "nvidia"
       },
       {
-        "blended_usd_per_mtok": 0.292,
+        "blended_usd_per_mtok": 0.271,
         "context_length": 262144,
         "epoch_model": "Qwen 3.6 35B-A3B",
-        "input_usd_per_mtok": 0.111,
+        "input_usd_per_mtok": 0.103,
         "key": "qwen3.635ba3b",
         "name": "Qwen3.6 35B A3B",
         "openrouter_id": "qwen/qwen3.6-35b-a3b",
-        "output_usd_per_mtok": 0.835,
+        "output_usd_per_mtok": 0.775,
         "pareto": false,
         "price_variant": null,
         "runs": 2,
@@ -6167,14 +6168,14 @@
         "vendor": "openai"
       },
       {
-        "blended_usd_per_mtok": 0.09275,
+        "blended_usd_per_mtok": 0.095,
         "context_length": 262144,
         "epoch_model": "Qwen3.5-9B",
-        "input_usd_per_mtok": 0.083,
+        "input_usd_per_mtok": 0.085,
         "key": "qwen3.59b",
         "name": "Qwen3.5-9B",
         "openrouter_id": "qwen/qwen3.5-9b",
-        "output_usd_per_mtok": 0.122,
+        "output_usd_per_mtok": 0.125,
         "pareto": true,
         "price_variant": null,
         "runs": 2,
@@ -7136,13 +7137,6 @@
         "vendor": "qwen"
       },
       {
-        "input_usd_per_mtok": 0.25,
-        "key": "mimov2.6flashmopd",
-        "name": "MiMo-V2.6-Flash-MOPD",
-        "output_usd_per_mtok": 0.5,
-        "vendor": "xiaomi"
-      },
-      {
         "input_usd_per_mtok": 0.15,
         "key": "inkling2small",
         "name": "Inkling 2 Small",
@@ -7563,18 +7557,18 @@
         "vendor": "mistralai"
       },
       {
+        "input_usd_per_mtok": 0.28068,
+        "key": "deepseekv4pro0423",
+        "name": "DeepSeek V4 Pro 0423",
+        "output_usd_per_mtok": 1.5497,
+        "vendor": "deepseek"
+      },
+      {
         "input_usd_per_mtok": 0.26,
         "key": "qwen3.5plus20260215",
         "name": "Qwen3.5 Plus 2026-02-15",
         "output_usd_per_mtok": 1.56,
         "vendor": "qwen"
-      },
-      {
-        "input_usd_per_mtok": 0.53418,
-        "key": "deepseekv4pro0423",
-        "name": "DeepSeek V4 Pro 0423",
-        "output_usd_per_mtok": 1.5639,
-        "vendor": "deepseek"
       },
       {
         "input_usd_per_mtok": 0.8,
