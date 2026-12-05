@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-04T17:22:00Z",
+  "updated_at": "2026-12-05T01:19:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -53,8 +53,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-05T01:19:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-05T01:19:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -305,8 +305,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-05T01:19:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -333,8 +333,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-05T01:19:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -8157,62 +8157,6 @@
         }
       ],
       "description": "Sign up for new podcasts every week. Email feedback to show@no-priors.com Chapters: Intro to Vlad Tenev, His Background, and Robinhood Today A Revolutionary Future for Mathematics Robinhood’s Vision for Tokenization Monetizing Knowledge via Prediction Markets Impacts of Agentic Trading and Democratizing Trading Safeguarding Financial Infrastructure for a New Load of HFTs Ownership of Private Companies in the AI Revolution Robinhood and Trump Accounts Keeping a Steady Hand and Head as a Leader Conclusion"
-    },
-    {
-      "id": "big-technology:Xnmh24WgePk",
-      "show_id": "big-technology",
-      "show": "Big Technology Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "news-show"
-      ],
-      "title": "Can AI Keep Going After The Democrats’ Big Win? — With Teddy Schleifer",
-      "url": "https://www.youtube.com/watch?v=Xnmh24WgePk",
-      "video_id": "Xnmh24WgePk",
-      "audio_url": null,
-      "published_at": "2026-11-05T00:13:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-05T02:43:00Z",
-      "duration_s": 1915,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-06T19:41:00Z",
-        "attempts": 6
-      },
-      "excerpts": [],
-      "description": "Teddy Schleifer is a New York Times reporter who covers billionaires and their influence on politics. Schleifer joins Big Technology Podcast to discuss what the Democrats’ midterm sweep means for the AI buildout. Tune in to hear why voters are turning against data centers and how much a Democratic Congress can do to slow their construction with Trump still in the White House. We also cover the prospect of tech CEOs facing subpoenas, what the election means for Elon Musk,"
-    },
-    {
-      "id": "practical-ai:7UTjPnNkf2A",
-      "show_id": "practical-ai",
-      "show": "Practical AI",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "Abundant Intelligence at the Midwest AI Summit Part 2",
-      "url": "https://www.youtube.com/watch?v=7UTjPnNkf2A",
-      "video_id": "7UTjPnNkf2A",
-      "audio_url": null,
-      "published_at": "2026-11-04T22:13:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-05T02:43:00Z",
-      "duration_s": 2869,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-06T19:41:00Z",
-        "attempts": 6
-      },
-      "excerpts": [],
-      "description": "How do organizations decide what AI should do, where to set boundaries, and when to keep humans in control? In this episode, Don Barger of the International Mission Board shares how establishing an AI charter helped define what the organization would and wouldn't use AI for. Mark Lay of Noblis explores four key decisions for managing AI across an organization, from delegation and accountability to technical debt. And Darren Taillie of Aerocore Technologies walks through how his team uses AI"
     }
   ]
 }
