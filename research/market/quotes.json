@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:30:08Z",
+  "generated_at": "2026-12-05T18:26:42Z",
   "quotes": {
     "NASDAQ:AAPL": {
       "asOf": "2026-12-04T21:00:01Z",
@@ -14,7 +14,7 @@
       "ticker": "AAPL"
     },
     "NASDAQ:AMD": {
-      "asOf": "2026-12-04T21:00:00Z",
+      "asOf": "2026-12-04T21:00:01Z",
       "change": -39.29,
       "changePercent": -8.0113,
       "currency": "USD",
