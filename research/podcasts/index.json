@@ -1,9 +1,148 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-05T01:19:00Z",
+  "updated_at": "2026-12-05T11:07:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "all-in:JxMjFeuXS3w",
+      "show_id": "all-in",
+      "show": "All-In Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
+      "video_id": "JxMjFeuXS3w",
+      "audio_url": null,
+      "published_at": "2026-12-05T00:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-05T11:07:00Z",
+      "duration_s": 5200,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-05T11:07:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:hYZuc-i-7Js",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "How Worried Should You Be About the AI Cryptography Warning?",
+      "url": "https://www.youtube.com/watch?v=hYZuc-i-7Js",
+      "video_id": "hYZuc-i-7Js",
+      "audio_url": null,
+      "published_at": "2026-12-05T00:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-05T11:07:00Z",
+      "duration_s": 1930,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-05T11:07:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "latent-space:fJ9ikum0zaA",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "Why Cheap Models Can Run Up Bigger Bills",
+      "url": "https://www.youtube.com/watch?v=fJ9ikum0zaA",
+      "video_id": "fJ9ikum0zaA",
+      "audio_url": null,
+      "published_at": "2026-12-04T18:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-05T11:07:00Z",
+      "duration_s": 7424,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-05T11:07:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:HyOg_PdrvGg",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Getting started with dots",
+      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+      "video_id": "HyOg_PdrvGg",
+      "audio_url": null,
+      "published_at": "2026-12-04T17:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-05T11:07:00Z",
+      "duration_s": 316,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-05T11:07:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "latent-space:KpqDOP3YoTo",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+      "video_id": "KpqDOP3YoTo",
+      "audio_url": null,
+      "published_at": "2026-12-04T17:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-05T11:07:00Z",
+      "duration_s": 4508,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "hard-fork:wT7hXcFK4r4",
       "show_id": "hard-fork",
