@@ -1,0 +1,7 @@
+{
+  "findings": [
+    {"claim_id": "c1", "claim_text": "Stock YOLO11n takes ~7.7-26 s/frame on ESP32-S3 (workshop: 26,000 ms at 640 px, 7,698 ms at 320 px)", "contradicting_url": "https://developer.espressif.com/workshops/edge-ai-with-esp32-s3/assignment-6/", "contradicting_quote": "Page prose says about 6 s for the 320 model while the table lists ~7,698 ms.", "severity": "low", "no_contradiction_found": false},
+    {"claim_id": "c2", "claim_text": "ESPDet-Pico runs at 126.2 ms at 224 px on ESP32-S3 (about 8 FPS; Espressif states >7 FPS with pre- and post-processing)", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true},
+    {"claim_id": "c3", "claim_text": "ESP-NN README reports INT8 YOLO11n at 192x192 dropping from 130,655 ms to 722 ms (568 ms dual core) on ESP32-S3", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true}
+  ]
+}

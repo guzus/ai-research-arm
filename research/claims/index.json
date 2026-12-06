@@ -1,5 +1,5 @@
 {
-  "article_count": 131,
+  "article_count": 132,
   "articles": [
     {
       "claim_count": 18,
@@ -1249,6 +1249,16 @@
         "twitter-seed"
       ],
       "title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware."
+    },
+    {
+      "claim_count": 14,
+      "created_at": "2026-12-06T19:36:14Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "stem": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline"
     }
   ],
   "by_host": {
@@ -1707,7 +1717,8 @@
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c36",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c5",
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c1",
-      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c1"
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c1",
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1"
     ],
     "api.github.com": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c6",
@@ -2214,7 +2225,8 @@
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c1",
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c3",
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c8",
-      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c7"
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c7",
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c11"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -3075,8 +3087,14 @@
     "comfyui-wiki.com": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c22"
     ],
+    "community.home-assistant.io": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c9"
+    ],
     "compliancepoint.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c29"
+    ],
+    "components.espressif.com": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c7"
     ],
     "comptes-rendus.academie-sciences.fr": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c13"
@@ -3458,6 +3476,10 @@
     "devblogs.microsoft.com": [
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14"
     ],
+    "developer.espressif.com": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c2",
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c8"
+    ],
     "developer.meta.com": [
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c32"
     ],
@@ -3514,6 +3536,12 @@
     ],
     "dig.watch": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c39"
+    ],
+    "digikey.be": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c13"
+    ],
+    "digikey.com": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c13"
     ],
     "digital-strategy.ec.europa.eu": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c30",
@@ -3611,6 +3639,9 @@
       "2026-08-04T171206--comfyui-company#c15",
       "2026-08-04T171206--comfyui-company#c46"
     ],
+    "docs.edgeimpulse.com": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c10"
+    ],
     "docs.ethena.fi": [
       "2026-09-25T145149--expand-research-from-twitter-link-https-x-com-ethena-status#c5",
       "2026-09-25T145149--expand-research-from-twitter-link-https-x-com-ethena-status#c6"
@@ -3675,6 +3706,9 @@
     ],
     "docs.typesafe.ai": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c1"
+    ],
+    "docs.ultralytics.com": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c6"
     ],
     "docs.usd.ai": [
       "2026-08-20T161810--expand-research-from-twitter-link-https-x-com-crypto-mckenna#c12"
@@ -3959,6 +3993,9 @@
     ],
     "esma.europa.eu": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c4"
+    ],
+    "espressif.com": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c4"
     ],
     "etf.com": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c24"
@@ -4507,7 +4544,9 @@
       "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c13",
       "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c2",
       "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c3",
-      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c5"
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c5",
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c3",
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c5"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -5276,6 +5315,9 @@
     ],
     "lawreforminstitute.org": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c29"
+    ],
+    "lcsc.com": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c14"
     ],
     "lean-lang.org": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c11",
@@ -6406,6 +6448,9 @@
     ],
     "raport.valisluureamet.ee": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c43"
+    ],
+    "raspberrypi.com": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c12"
     ],
     "rastanger.com": [
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c25"
@@ -8165,7 +8210,8 @@
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c1",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1",
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1",
-      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c4"
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c4",
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1"
     ],
     "xbow.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c34",
@@ -8592,6 +8638,9 @@
     "https://api.fxtwitter.com/LumaoDoggie/status/2122919849982820473": [
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c1"
     ],
+    "https://api.fxtwitter.com/VedaAI00/status/2129389233035198645": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1"
+    ],
     "https://api.fxtwitter.com/WrongNebula/status/2128203228391395390": [
       "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c1"
     ],
@@ -8984,6 +9033,9 @@
     ],
     "https://arxiv.org/abs/2103.10360": [
       "2026-06-22T052035--zhipu-ai-glm#c3"
+    ],
+    "https://arxiv.org/abs/2110.15352": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c11"
     ],
     "https://arxiv.org/abs/2111.09192": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c10"
@@ -10363,6 +10415,12 @@
     "https://comfyui-wiki.com/en/news/2026-08-11-minimax-h3-turbo-lightx2v-v1": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c22"
     ],
+    "https://community.home-assistant.io/t/share-esphome-custom-component-for-espressif-edge-ai-yolo11-on-esp32-s3/1010951": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c9"
+    ],
+    "https://components.espressif.com/components/espressif/esp-dl/examples/yolo26_detect": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c7"
+    ],
     "https://comptes-rendus.academie-sciences.fr/mathematique/item/10.5802/crmath.831": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c13"
     ],
@@ -10720,6 +10778,10 @@
     "https://devblogs.microsoft.com/directx/preview-agility-sdk-1-710-0": [
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c14"
     ],
+    "https://developer.espressif.com/workshops/edge-ai-with-esp32-s3/assignment-6": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c2",
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c8"
+    ],
     "https://developer.meta.com/ai/resources/blog/build-with-muse-code": [
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c32"
     ],
@@ -10890,6 +10952,9 @@
     "https://docs.comfy.org/tutorials/partner-nodes/pricing": [
       "2026-08-04T171206--comfyui-company#c15"
     ],
+    "https://docs.edgeimpulse.com/docs/edge-impulse-studio/learning-blocks/object-detection/fomo-object-detection-for-constrained-devices": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c10"
+    ],
     "https://docs.ethena.fi/backing-custody-and-security/overview": [
       "2026-09-25T145149--expand-research-from-twitter-link-https-x-com-ethena-status#c5"
     ],
@@ -10978,6 +11043,9 @@
     ],
     "https://docs.typesafe.ai/models.md": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c1"
+    ],
+    "https://docs.ultralytics.com/compare/yolo11-vs-yolo26": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c6"
     ],
     "https://docs.usd.ai/governance/chip": [
       "2026-08-20T161810--expand-research-from-twitter-link-https-x-com-crypto-mckenna#c12"
@@ -11928,6 +11996,12 @@
     ],
     "https://github.com/elalish/manifold": [
       "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c17"
+    ],
+    "https://github.com/espressif/esp-detection": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c3"
+    ],
+    "https://github.com/espressif/esp-nn": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c5"
     ],
     "https://github.com/ethanfel/ComfyUI-MiniMaxH3-Contex-Loop": [
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c31"
@@ -16709,6 +16783,12 @@
     "https://www.dexerto.com/minecraft/minecraft-speedrunner-finally-sets-world-record-one-year-after-devastating-last-second-fail-3393560": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c15"
     ],
+    "https://www.digikey.be/en/products/detail/espressif-systems/ESP32-S3-EYE/17887518": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c13"
+    ],
+    "https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c13"
+    ],
     "https://www.digitalapplied.com/blog/ai-spending-forecasts-2026-gartner-idc-stanford-compiled": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c26"
     ],
@@ -16857,6 +16937,9 @@
     ],
     "https://www.esma.europa.eu/sites/default/files/2025-07/ESMA50-481369926-29744_Maximal_Extractable_Value_Implications_for_crypto_markets.pdf": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c4"
+    ],
+    "https://www.espressif.com/en/products/socs/esp32-s3": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c4"
     ],
     "https://www.etf.com/sections/weekly-etf-flows/investors-buy-semiconductor-dip-40-billion-flows-week": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c24"
@@ -17682,6 +17765,9 @@
     "https://www.lawfaremedia.org/article/there-is-no-general-first-amendment-right-to-distribute-machine-learning-model-weights": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c48"
     ],
+    "https://www.lcsc.com/product-detail/C2913202.html": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c14"
+    ],
     "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000038032552": [
       "2026-08-11T084945--eu-ai-act-article-50-2-claude-s-text-watermark-the-six-signa#c26"
     ],
@@ -18191,6 +18277,9 @@
     ],
     "https://www.rand.org/pubs/research_reports/RRA2977-2.html": [
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c17"
+    ],
+    "https://www.raspberrypi.com/news/raspberry-pi-ai-camera-on-sale-now": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c12"
     ],
     "https://www.rastanger.com/news/quarterly-redemptions-exceed-fundraising-for-the-first-time-in-non-listed-bdc-market": [
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c25"
@@ -19586,6 +19675,9 @@
       "2026-10-27T132807--expand-research-from-twitter-link-https-x-com-ust-mean-statu#c1",
       "2026-10-27T132807--expand-research-from-twitter-link-https-x-com-ust-mean-statu#c2"
     ],
+    "https://x.com/VedaAI00/status/2129389233035198645": [
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1"
+    ],
     "https://x.com/__alpoge__/status/2079028340955197566": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c1",
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c20"
@@ -19941,7 +20033,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3627,
+  "claim_count": 3641,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -105824,9 +105916,337 @@
         "https://www.infosecurity-magazine.com/news/iot-risk-esim-flaw-kigens-euicc"
       ],
       "type": "regulatory"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "The tweet (posted 2026-12-06) says an ~$8 ESP32-S3 runs a fully offline local object-recognition video pipeline with no cloud API calls, with a 40.1-second video attached and 81 likes / 4,689 views at fetch time.",
+      "confidence": "medium",
+      "hosts": [
+        "api.fxtwitter.com",
+        "x.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://x.com/VedaAI00/status/2129389233035198645",
+        "https://api.fxtwitter.com/VedaAI00/status/2129389233035198645"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "FOMO predicts object centroids not boxes; cannot detect overlapping centroids or predict size; reported 30 fps in ~240K RAM on Cortex-M7 and ~10 fps in <100KB on Cortex-M4F at 80 MHz.",
+      "confidence": "medium",
+      "hosts": [
+        "docs.edgeimpulse.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c10",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://docs.edgeimpulse.com/docs/edge-impulse-studio/learning-blocks/object-detection/fomo-object-detection-for-constrained-devices"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2024-04-03",
+      "claim": "MCUNetV2 cuts peak memory 4-8x and exceeds 90% visual-wake-words accuracy in 32 kB SRAM.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c11",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2110.15352"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2024-09-30",
+      "claim": "Raspberry Pi AI Camera (Sony IMX500) launched 2024-09-30 at $70, 30 fps at 2028x1520.",
+      "confidence": "high",
+      "hosts": [
+        "raspberrypi.com"
+      ],
+      "id": "c12",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c12",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.raspberrypi.com/news/raspberry-pi-ai-camera-on-sale-now"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "ESP32-S3-WROOM-1-N16R8 module lists at about $6.76 on DigiKey; ESP32-S3-EYE about EUR 39.95 ex-VAT on DigiKey Belgium.",
+      "confidence": "low",
+      "hosts": [
+        "digikey.be",
+        "digikey.com"
+      ],
+      "id": "c13",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c13",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "market-data",
+        "market-data"
+      ],
+      "source_urls": [
+        "https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642",
+        "https://www.digikey.be/en/products/detail/espressif-systems/ESP32-S3-EYE/17887518"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "LCSC part ESP32-S3-WROOM-1-N16R8 module draws 95 mA receive and 355 mA transmit current (RF, 3.0-3.6 V).",
+      "confidence": "medium",
+      "hosts": [
+        "lcsc.com"
+      ],
+      "id": "c14",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c14",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "market-data"
+      ],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C2913202.html"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "Espressif's workshop measures stock YOLO11n on ESP32-S3 at about 26,000 ms (640x640, mAP50-95 0.370) and about 7,698 ms (320x320, mAP50-95 0.276); ESP32-S3 has no NPU; P4 takes 0.55-2.5 s.",
+      "confidence": "high",
+      "hosts": [
+        "developer.espressif.com"
+      ],
+      "id": "c2",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://developer.espressif.com/workshops/edge-ai-with-esp32-s3/assignment-6"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "ESPDet-Pico on ESP32-S3: 126.2 ms at 224x224 (mAP50-95 69.9 on cat subset), 449.5 ms at 416x416, 115.5 ms at 160x288; 0.36M params; AGPL-3.0; Espressif claims >7 FPS on S3 at 224.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c3",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c3",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/espressif/esp-detection"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "ESP32-S3: dual-core Xtensa LX7 up to 240 MHz, 512 KB internal SRAM, vector instructions accessed via ESP-DSP/ESP-NN; no camera interface mentioned on the product page.",
+      "confidence": "high",
+      "hosts": [
+        "espressif.com"
+      ],
+      "id": "c4",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.espressif.com/en/products/socs/esp32-s3"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "ESP-NN README: ESP32-S3 YOLO11n INT8 192x192x3 invoke() time 130,655 ms without ESP-NN vs 722 ms with (568 ms dual-core), SPIRAM tensor arena, 80 MHz OCT PSRAM; person detection 2300 ms vs 54 ms.",
+      "confidence": "medium",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c5",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c5",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/espressif/esp-nn"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "Stock YOLO11n has 2.6M parameters, 6.5B FLOPs, 39.5 mAP at 640 on COCO.",
+      "confidence": "high",
+      "hosts": [
+        "docs.ultralytics.com"
+      ],
+      "id": "c6",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://docs.ultralytics.com/compare/yolo11-vs-yolo26"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "ESP-DL's YOLO26 example ships S3 models at 512x512 and 640x640; the only latency shown is ~2,070 ms on ESP32-P4 at 512x512.",
+      "confidence": "high",
+      "hosts": [
+        "components.espressif.com"
+      ],
+      "id": "c7",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c7",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://components.espressif.com/components/espressif/esp-dl/examples/yolo26_detect"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "Workshop memory: each .espdl model ~2.7 MB, ~6 MB activations from PSRAM, ~8.7 MB total when loaded from SD; ESP32-S3-EYE has 8 MB PSRAM.",
+      "confidence": "high",
+      "hosts": [
+        "developer.espressif.com"
+      ],
+      "id": "c8",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c8",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://developer.espressif.com/workshops/edge-ai-with-esp32-s3/assignment-6"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+      "article_created_at": "2026-12-06T19:36:14Z",
+      "article_title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+      "as_of": "2026-12-07",
+      "claim": "A community ESPHome YOLO11 component (posted 2026-05-19) runs 80-class YOLO11 at 320 input on ESP32-S3, needs DVP camera in RGB565, min 8 MB flash + 2 MB PSRAM, ~7 MB firmware, and reports no measured FPS.",
+      "confidence": "medium",
+      "hosts": [
+        "community.home-assistant.io"
+      ],
+      "id": "c9",
+      "key": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c9",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://community.home-assistant.io/t/share-esphome-custom-component-for-espressif-edge-ai-yolo11-on-esp32-s3/1010951"
+      ],
+      "type": "event"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1720,
+  "reusable_count": 1726,
   "schema_version": 1
 }
