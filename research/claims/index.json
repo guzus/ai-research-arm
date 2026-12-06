@@ -1,5 +1,5 @@
 {
-  "article_count": 130,
+  "article_count": 131,
   "articles": [
     {
       "claim_count": 18,
@@ -1239,6 +1239,16 @@
         "twitter-seed"
       ],
       "title": "Forma, the '800x smaller Blender': what a 953 MB denominator, an archived 1.1 MB snapshot and a one-task Mistral run do and do not prove"
+    },
+    {
+      "claim_count": 13,
+      "created_at": "2026-12-06T19:26:47Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "stem": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware."
     }
   ],
   "by_host": {
@@ -3560,6 +3570,9 @@
     "discord.com": [
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c38"
     ],
+    "discourse.osmocom.org": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c12"
+    ],
     "discoveryloop.com": [
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c29"
     ],
@@ -3978,6 +3991,9 @@
       "2026-08-20T152813--unitree-star-market-ipo-debut#c7",
       "2026-11-02T113633--expand-research-from-twitter-link-https-x-com-deepseekharnes#c13"
     ],
+    "euicc-manual.osmocom.org": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c6"
+    ],
     "eur-lex.europa.eu": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c27"
     ],
@@ -4311,6 +4327,9 @@
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c52",
       "2026-08-20T103407--expand-research-from-twitter-link-https-x-com-fin465-status#c14"
     ],
+    "ftp.osmocom.org": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c7"
+    ],
     "futureoflife.org": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c14",
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c15"
@@ -4483,7 +4502,12 @@
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1",
       "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c13",
       "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c17",
-      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c18"
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c18",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c1",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c13",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c2",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c3",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c5"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -4581,6 +4605,10 @@
     "gsa.gov": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c12",
       "2026-07-13T201149--expand-research-from-twitter-link-https-x-com-guilleflorvs-s#c19"
+    ],
+    "gsma.com": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c10",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c11"
     ],
     "gtlaw.com": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c22",
@@ -4891,6 +4919,9 @@
     ],
     "infobytes.orrick.com": [
       "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c13"
+    ],
+    "infosecurity-magazine.com": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c9"
     ],
     "innora.ai": [
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c22"
@@ -6796,6 +6827,9 @@
       "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c19",
       "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c9"
     ],
+    "security-explorations.com": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c8"
+    ],
     "securityaffairs.com": [
       "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c8"
     ],
@@ -7144,6 +7178,9 @@
     "sygnia.co": [
       "2026-10-30T055440--expand-research-from-twitter-link-https-x-com-odysseas-eth-s#c8"
     ],
+    "sysmocom.de": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c12"
+    ],
     "taaonline.net": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c21"
     ],
@@ -7460,7 +7497,9 @@
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c34",
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c36",
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c6",
-      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c14"
+      "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c14",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c8",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c9"
     ],
     "thehill.com": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c16",
@@ -8125,7 +8164,8 @@
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c10",
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c1",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1",
-      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1"
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c4"
     ],
     "xbow.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c34",
@@ -10818,6 +10858,9 @@
     "https://discord.com/invite/KVvVqy429": [
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c38"
     ],
+    "https://discourse.osmocom.org/t/consumer-euicc-with-test-and-gsma-certificates-sampling-at-sysmocom-now/285": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c12"
+    ],
     "https://dl.acm.org/doi/full/10.1145/3596512": [
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c5"
     ],
@@ -11308,6 +11351,12 @@
     "https://eu.36kr.com/en/p/4026611310465672": [
       "2026-11-02T113633--expand-research-from-twitter-link-https-x-com-deepseekharnes#c13"
     ],
+    "https://euicc-manual.osmocom.org/docs/pki/ci": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c6"
+    ],
+    "https://euicc-manual.osmocom.org/docs/pki/eum": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c6"
+    ],
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202401689": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c27"
     ],
@@ -11699,6 +11748,9 @@
     "https://fred.stlouisfed.org/series/A1589C1A027NBEA": [
       "2026-10-18T211006--anthropic-public-benefit-fund-what-5-of-shares-valuation-lin#c19"
     ],
+    "https://ftp.osmocom.org/docs/pysim/master/html/osmo-smdpp.html": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c7"
+    ],
     "https://futureoflife.org/ai-safety-index-summer-2026": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c14",
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c15"
@@ -11849,6 +11901,20 @@
     ],
     "https://github.com/cocoindex-io/cocoindex": [
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c14"
+    ],
+    "https://github.com/cyyself/esp32-euicc": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c1",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c2"
+    ],
+    "https://github.com/cyyself/esp32-euicc/blob/master/docs/features.md": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c3"
+    ],
+    "https://github.com/cyyself/esp32-euicc/blob/master/docs/hardware.md": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c13",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c2"
+    ],
+    "https://github.com/cyyself/esp32-euicc/blob/master/docs/provisioning.md": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c5"
     ],
     "https://github.com/dangnh0611/kaggle_rsna_breast_cancer": [
       "2026-09-06T093522--repo-to-skill-s-31-11-to-72-89-mle-bench-jump-does-a-5-353-s#c15"
@@ -14224,6 +14290,9 @@
     "https://sd11.senate.ca.gov/node/1387": [
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c13"
     ],
+    "https://security-explorations.com/esim-security.html": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c8"
+    ],
     "https://securityaffairs.com/183001/security/linkedin-sues-proapis-for-15k-month-linkedin-data-scraping-scheme.html": [
       "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c8"
     ],
@@ -14570,6 +14639,9 @@
       "2026-08-25T100846--swe-bench-science-s-49-point-gap-what-96-64-on-visible-tests#c2",
       "2026-08-25T100846--swe-bench-science-s-49-point-gap-what-96-64-on-visible-tests#c7",
       "2026-08-25T100846--swe-bench-science-s-49-point-gap-what-96-64-on-visible-tests#c8"
+    ],
+    "https://sysmocom.de/products/sim/sysmocom-euicc": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c12"
     ],
     "https://tapeboard.com/blog/glossary-what-is-the-finra-threshold-list": [
       "2026-09-01T072226--expand-research-from-twitter-link-https-x-com-runecrypto-sta#c13"
@@ -14932,6 +15004,10 @@
     ],
     "https://thehackernews.com/2024/03/over-100-malicious-aiml-models-found-on.html": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c10"
+    ],
+    "https://thehackernews.com/2025/07/esim-vulnerability-in-kigens-euicc.html": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c8",
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c9"
     ],
     "https://thehackernews.com/2026/04/critical-cve-2026-25874-leaves-hugging.html": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c12"
@@ -17134,6 +17210,18 @@
     "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-strikes-onegov-deal-with-anthropic-08122025": [
       "2026-07-13T201149--expand-research-from-twitter-link-https-x-com-guilleflorvs-s#c19"
     ],
+    "https://www.gsma.com/esim/esim-mass-market-deployment-moves-from-forecast-to-fact": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c11"
+    ],
+    "https://www.gsma.com/esim/esim-specification": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c10"
+    ],
+    "https://www.gsma.com/solutions-and-impact/technologies/esim/gsma_resources/sgp-32-v1-3": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c10"
+    ],
+    "https://www.gsma.com/solutions-and-impact/technologies/esim/wp-content/uploads/2026/04/GSMA-Intelligence-eSIM-the-time-is-right-to-push-adoption.pdf": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c11"
+    ],
     "https://www.gtlaw.com/en/insights/2026/6/ai-company-anthropic-suspends-access-to-claude-fable-5-claude-mythos-5-following-us-export-control-directive": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c22"
     ],
@@ -17276,6 +17364,9 @@
     ],
     "https://www.indexbox.io/blog/semiconductor-stocks-fall-despite-nvidias-strong-earnings": [
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c8"
+    ],
+    "https://www.infosecurity-magazine.com/news/iot-risk-esim-flaw-kigens-euicc": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c9"
     ],
     "https://www.insurancebusinessmag.com/us/news/life-insurance/us-life-insurers-private-credit-push-is-creating-liquidity-and-concentration-risks-moodys-warns-578168.aspx": [
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c24"
@@ -19294,6 +19385,9 @@
     "https://x.com/0xangelfish/status/2125969819321372724": [
       "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c1"
     ],
+    "https://x.com/0xrootRE/status/2129565442901700674": [
+      "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c4"
+    ],
     "https://x.com/1a1n1d1y/status/2036987673035104513": [
       "2026-06-28T192953--deepseek-s-7-4b-round-at-50b-cap-table-asymmetry-the-state-f#c15"
     ],
@@ -19847,7 +19941,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3614,
+  "claim_count": 3627,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -105414,9 +105508,325 @@
         "https://raw.githubusercontent.com/wrong-nebula/forma/main/docs/EXTENDED_BENCHMARK_REPORT.md"
       ],
       "type": "other"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-07",
+      "claim": "esp32-euicc implements a GSMA SGP.22 v2.2.2 consumer eUICC on the ESP32-S3 in Rust, manageable by an LPA such as lpac.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/cyyself/esp32-euicc"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-07",
+      "claim": "SGP.32 v1.3 was published 22 May 2026; GSMA lists SGP.22 v2.7 (24 April 2026) beside v2.6.1 and v3.1.",
+      "confidence": "medium",
+      "hosts": [
+        "gsma.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c10",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.gsma.com/solutions-and-impact/technologies/esim/gsma_resources/sgp-32-v1-3",
+        "https://www.gsma.com/esim/esim-specification"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-04-30",
+      "claim": "GSMA Intelligence projects eSIM at about 1% of smartphone connections in 2022, 10% by end-2026 and 55% in 2030; an earlier baseline had 76% for 2030.",
+      "confidence": "low",
+      "hosts": [
+        "gsma.com"
+      ],
+      "id": "c11",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c11",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "market-data",
+        "market-data"
+      ],
+      "source_urls": [
+        "https://www.gsma.com/solutions-and-impact/technologies/esim/wp-content/uploads/2026/04/GSMA-Intelligence-eSIM-the-time-is-right-to-push-adoption.pdf",
+        "https://www.gsma.com/esim/esim-mass-market-deployment-moves-from-forecast-to-fact"
+      ],
+      "type": "forecast"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-07",
+      "claim": "sysmoEUICC1-C2T carries SGP.26 test certificates; sibling C2G carries production GSMA certificates.",
+      "confidence": "medium",
+      "hosts": [
+        "discourse.osmocom.org",
+        "sysmocom.de"
+      ],
+      "id": "c12",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c12",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://sysmocom.de/products/sim/sysmocom-euicc",
+        "https://discourse.osmocom.org/t/consumer-euicc-with-test-and-gsma-certificates-sampling-at-sysmocom-now/285"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-07",
+      "claim": "GPIOs are 3.3 V only; class A 5 V terminals damage the ESP32; iPhone 13 Pro wired directly is confirmed working.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c13",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c13",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/cyyself/esp32-euicc/blob/master/docs/hardware.md"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-07",
+      "claim": "The project ships the public GSMA SGP.26 test certificates and production operator SM-DP+ servers refuse the card; README says never use test keys in a product.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c2",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c2",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/cyyself/esp32-euicc",
+        "https://github.com/cyyself/esp32-euicc/blob/master/docs/hardware.md"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-07",
+      "claim": "All state including profiles and provisioned eUICC private key is stored unencrypted in NVS with no flash encryption or secure boot.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c3",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/cyyself/esp32-euicc/blob/master/docs/features.md"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-06",
+      "claim": "The seed tweet was posted 6 December 2026 and lists the project's capabilities.",
+      "confidence": "medium",
+      "hosts": [
+        "x.com"
+      ],
+      "id": "c4",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c4",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://x.com/0xrootRE/status/2129565442901700674"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-07",
+      "claim": "Each credential set holds CI, EUM and eUICC certificates plus the private key; the EID derives from the eUICC certificate subject serial number; the card verifies the chain.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c5",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/cyyself/esp32-euicc/blob/master/docs/provisioning.md"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-07",
+      "claim": "Osmocom manual lists live GSMA CIs, GSMA test CIs per SGP.26, Chinese and vendor CIs, and 21 EUM identification numbers flagged verified.",
+      "confidence": "medium",
+      "hosts": [
+        "euicc-manual.osmocom.org"
+      ],
+      "id": "c6",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c6",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://euicc-manual.osmocom.org/docs/pki/ci",
+        "https://euicc-manual.osmocom.org/docs/pki/eum"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2026-12-07",
+      "claim": "osmo-smdpp uses SGP.26 test certificates by default, needs a matching test eUICC, and is documented as absolutely insecure for production.",
+      "confidence": "high",
+      "hosts": [
+        "ftp.osmocom.org"
+      ],
+      "id": "c7",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://ftp.osmocom.org/docs/pysim/master/html/osmo-smdpp.html"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2025-07-09",
+      "claim": "Security Explorations broke a Kigen eUICC via a Java Card VM type confusion, extracted the identity private ECC key, and downloaded profiles in plaintext; Kigen paid a $30,000 bounty and issued KGNSB-07-2025 on 9 July 2025.",
+      "confidence": "high",
+      "hosts": [
+        "security-explorations.com",
+        "thehackernews.com"
+      ],
+      "id": "c8",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c8",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://security-explorations.com/esim-security.html",
+        "https://thehackernews.com/2025/07/esim-vulnerability-in-kigens-euicc.html"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu",
+      "article_created_at": "2026-12-06T19:26:47Z",
+      "article_title": "An ESP32-S3 can play an eSIM card. The hard part of an eSIM was never the chip's firmware.",
+      "as_of": "2025-07-09",
+      "claim": "GSMA TS.48 v7.0 published 18 June 2025 restricts test-profile use and blocks Java Card applet installation in test profiles.",
+      "confidence": "medium",
+      "hosts": [
+        "infosecurity-magazine.com",
+        "thehackernews.com"
+      ],
+      "id": "c9",
+      "key": "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c9",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://thehackernews.com/2025/07/esim-vulnerability-in-kigens-euicc.html",
+        "https://www.infosecurity-magazine.com/news/iot-risk-esim-flaw-kigens-euicc"
+      ],
+      "type": "regulatory"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1713,
+  "reusable_count": 1720,
   "schema_version": 1
 }
