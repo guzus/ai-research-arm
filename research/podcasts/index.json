@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-05T20:52:00Z",
+  "updated_at": "2026-12-06T03:27:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -443,8 +443,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-06T03:27:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -471,8 +471,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-06T03:27:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -499,8 +499,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-06T03:27:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -667,8 +667,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-06T03:27:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -8090,119 +8090,6 @@
       },
       "excerpts": [],
       "description": "Venture capital is moving faster than ever, but is today's AI boom just another 2021? Patrick sits down with Ramtin Naimi, founder and Managing Partner of Abstract Ventures, to explore the extraordinary pace of Silicon Valley, why investors are paying 3–5x to get into coveted deals, and how the potential for trillion-dollar companies is reshaping startup valuations. They discuss the liquidity crunch facing venture funds, the massive capital demands of AI infrastructure, and why today's explosive growth may be more"
-    },
-    {
-      "id": "decoder:U1mDAN7Bads",
-      "show_id": "decoder",
-      "show": "Decoder with Nilay Patel",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "The hidden supply chain costs of the AI boom | Decoder",
-      "url": "https://www.youtube.com/watch?v=U1mDAN7Bads",
-      "video_id": "U1mDAN7Bads",
-      "audio_url": null,
-      "published_at": "2026-11-06T01:52:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-08T13:52:00Z",
-      "duration_s": 2751,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-08T23:58:00Z",
-        "attempts": 2
-      },
-      "excerpts": [],
-      "description": "My guest today is Willy Shih, an economist, a professor of management practice at Harvard Business School, and the author of the upcoming book, Where Does My Stuff Come From? The Powerful Economics Behind Global Supply Chains. Willy’s new book is all about the economics underlying global trade, which our politicians and regulators seem to insistently ignore. So we got into Trump’s tariffs, why the markets have reacted to supply chain disruptions the way they have, and why China remains"
-    },
-    {
-      "id": "cognitive-revolution:WueUrPQFVaI",
-      "show_id": "cognitive-revolution",
-      "show": "The Cognitive Revolution",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "KYC Becomes KYA: Sentinel Bio's Joshua Monrad on DNA Screening, Uplift Studies & Agent Monitoring",
-      "url": "https://www.youtube.com/watch?v=WueUrPQFVaI",
-      "video_id": "WueUrPQFVaI",
-      "audio_url": null,
-      "published_at": "2026-11-05T21:55:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-06T12:25:00Z",
-      "duration_s": 6235,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-07T23:54:00Z",
-        "attempts": 4
-      },
-      "excerpts": [],
-      "description": "Sentinel Bio co-founder and managing director Joshua Monrad joins Nathan Labenz to examine the evolving biosecurity risks posed by frontier artificial intelligence and autonomous agents. Drawing on recent in-lab uplift trials and multimodal troubleshooting benchmarks, Monrad explains how emerging models are rapidly dismantling tacit-knowledge barriers in wet labs. He analyzes potential governance interventions ranging from pathogen training-data filtering to DNA synthesis screening as robotics development looms as the final physical bottleneck. With biological tools advancing toward dual-use democratization, this discussion"
-    },
-    {
-      "id": "dwarkesh:1NQwfImTseU",
-      "show_id": "dwarkesh",
-      "show": "Dwarkesh Podcast",
-      "kind": "podcast",
-      "priority": "P0",
-      "tags": [
-        "interviews",
-        "frontier-labs"
-      ],
-      "title": "The benchmark where AIs have to lie to win",
-      "url": "https://www.youtube.com/watch?v=1NQwfImTseU",
-      "video_id": "1NQwfImTseU",
-      "audio_url": null,
-      "published_at": "2026-11-05T21:00:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-05T21:12:00Z",
-      "duration_s": 1094,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 3486,
-        "checked_at": "2026-11-06T02:47:00Z",
-        "attempts": 2
-      },
-      "excerpts": [
-        {
-          "text": "The first flagship advanced model released in 2026 was the Claude Opus 4.6 in February. Seven months later, in September, GPT-6 Astro was released, and it is currently the best model in the game Blood on the Clock Tower. The difference between them is about 430 Elo points. This means that Astro wins about 92% of games against Opus 4.6.",
-          "at_s": 175,
-          "url": "https://www.youtube.com/watch?v=1NQwfImTseU&t=175s"
-        },
-        {
-          "text": "From the leaderboards, you will notice that the newer Open AI models are much better at this game than the Anthropic models. This was not always the case. Back in March, Open AI's GPT 5.4 lagged behind Anthropic's Opus 4.6. Over the past 6 months, between GPT 5.4 and GPT 6 Astra, Open AI models have gained 580 Elo points.",
-          "at_s": 429,
-          "url": "https://www.youtube.com/watch?v=1NQwfImTseU&t=429s"
-        },
-        {
-          "text": "However, when the GPT were on the good team, they refused to consider this evidence conclusive. The slip does not support Blair's claim that he is a monk. In that particular case, this oversight rules out Blair as an Imp, but not in all situations.",
-          "at_s": 552,
-          "url": "https://www.youtube.com/watch?v=1NQwfImTseU&t=552s"
-        },
-        {
-          "text": "Other questions have already used up far more API tokens than I planned to use for this project. But I did one small experiment where a team consisting of half Opus 5.5 and half GPT 5.6 Soul played about 130 games against various top models.",
-          "at_s": 672,
-          "url": "https://www.youtube.com/watch?v=1NQwfImTseU&t=672s"
-        },
-        {
-          "text": "And the result of all this AI editing is, in my opinion, a clean and intelligent environment that consistently produces engaging and realistic games. Of course, within the limitations of the models themselves regarding playing such games. And what I find interesting is that what I'm doing here isn't too different from, say, creating a reinforcement learning (RL ) environment.",
-          "at_s": 833,
-          "url": "https://www.youtube.com/watch?v=1NQwfImTseU&t=833s"
-        },
-        {
-          "text": "For example, what if they simply stored the last 10 games they played in their context menu? And if that doesn't fit, how about a summary of these games and the main conclusions? Then one could ask the question: what is the Elo rating of Opus 5.5 with 10 games in context compared to regular Opus 5.5?",
-          "at_s": 966,
-          "url": "https://www.youtube.com/watch?v=1NQwfImTseU&t=966s"
-        }
-      ],
-      "description": "I spent 20,000 dollars in API credits having different AI models play each other at Blood on the Clocktower (a Mafia or Werewolf type social deception game). The results were fascinating. Models have gotten much better over the course of this year at creative on-the-spot scheming and bluffing, and also at reasoning as a team to break apart these underground conspiracies. I go through some of the most standout games these AIs played in this video. The new models are"
     }
   ]
 }
