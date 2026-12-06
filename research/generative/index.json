@@ -3954,5 +3954,19 @@
     "tags": [
       "twitter-seed"
     ]
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-vedaai00-statu",
+    "file": "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-06T19:36:14Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/VedaAI00/status/2129389233035198645\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
