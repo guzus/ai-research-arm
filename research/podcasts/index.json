@@ -1,9 +1,65 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-06T13:53:00Z",
+  "updated_at": "2026-12-06T22:02:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "latent-space:w-qJVSKI0zk",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "video_id": "w-qJVSKI0zk",
+      "audio_url": null,
+      "published_at": "2026-12-06T17:32:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-06T22:02:00Z",
+      "duration_s": 5278,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-06T22:02:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:oXqDllZfe5g",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+      "video_id": "oXqDllZfe5g",
+      "audio_url": null,
+      "published_at": "2026-12-06T16:32:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-06T22:02:00Z",
+      "duration_s": 2790,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-06T22:02:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "cognitive-revolution:ANkSdKFFHaA",
       "show_id": "cognitive-revolution",
@@ -25,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-06T13:53:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-06T22:02:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -53,8 +109,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-05T20:52:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-06T22:02:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -7830,238 +7886,6 @@
         }
       ],
       "description": "Will Anthropic make it from filing an S-1 to trading on Nasdaq? Jamin Ball, partner at Altimeter and author of Clouded Judgement, joins swyx to walk through the roadshow, the Thanksgiving window and what investors would need to believe about Claude. Jamin makes a case for going public that starts with the lenders financing GPU clusters. Then he opens the accounts: in the first half of 2026, Anthropic reported an $80.7 billion net loss and generated $3.9 billion in operating"
-    },
-    {
-      "id": "ai-daily-brief:INC89yHLexM",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "Companies Are Spending 5x More on AI Now",
-      "url": "https://www.youtube.com/watch?v=INC89yHLexM",
-      "video_id": "INC89yHLexM",
-      "audio_url": null,
-      "published_at": "2026-11-06T21:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T00:17:00Z",
-      "duration_s": 1832,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-09T19:04:00Z",
-        "attempts": 9
-      },
-      "excerpts": [],
-      "description": "Menlo’s latest enterprise AI report shows spending per company up nearly five times in a year, driven by agents. NLW breaks down ten key stats on frontier model demand, Anthropic’s rising market share, coding agent revenue, and whether AI is eating SaaS. In the headlines: AI stocks suffer the worst drawdown since 2020, Anthropic IPO doubts grow, and Meter reports AI-led research is accelerating. The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "cognitive-revolution-live:M2a_Z8fAQ0M",
-      "show_id": "cognitive-revolution-live",
-      "show": "The Cognitive Revolution (live)",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "livestream"
-      ],
-      "title": "Can Agents Train Models? BallotBench, Data Agents & the Eval Problem",
-      "url": "https://www.youtube.com/watch?v=M2a_Z8fAQ0M",
-      "video_id": "M2a_Z8fAQ0M",
-      "audio_url": null,
-      "published_at": "2026-11-06T20:02:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T06:32:00Z",
-      "duration_s": 10550,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-09T07:07:00Z",
-        "attempts": 7
-      },
-      "excerpts": [],
-      "description": ""
-    },
-    {
-      "id": "latent-space:KgqWyVVH4Oc",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "Why AI Still Misses Rows in PDFs — with Adit Abraham of Reducto | Let Them Cook",
-      "url": "https://www.youtube.com/watch?v=KgqWyVVH4Oc",
-      "video_id": "KgqWyVVH4Oc",
-      "audio_url": null,
-      "published_at": "2026-11-06T16:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T00:17:00Z",
-      "duration_s": 3038,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 8714,
-        "checked_at": "2026-11-07T00:17:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "We're going to announce it on Monday, Hmm. Uh, this is our new custom model. We call it R1, which will be able to do this from start to finish. So those components, you know, layout capture and all that, and last mile corrections that you want to do as close to 100% as possible. Of course.",
-          "at_s": 302,
-          "url": "https://www.youtube.com/watch?v=KgqWyVVH4Oc&t=302s"
-        },
-        {
-          "text": "So for a while we would have these multipliers if you were turning on agent features and things like that. Yes. It all disappears. Uh, R1 is just sending us documents. This will be less than the cost per page of our base models. Mhm. For better accuracy than our most accurate models. Oho. OK.",
-          "at_s": 624,
-          "url": "https://www.youtube.com/watch?v=KgqWyVVH4Oc&t=624s"
-        },
-        {
-          "text": "And I think in general with Replo, how have you taken this whole agent and LLM boom? Is it that you've made a lot of cultural changes to perhaps embrace and get your engineers to use coding agents, or even have a lot of tools internally?",
-          "at_s": 1010,
-          "url": "https://www.youtube.com/watch?v=KgqWyVVH4Oc&t=1010s"
-        },
-        {
-          "text": "On the sales team, we started the year with one AE and one location. Wow. And now we have 30 people in the sales organization. Wow. So overall, I hired a lot. Yes. Um, I expect this won't slow down anytime soon. We still feel limited capacity as a team. Of course. Yes. Well, I think it's a nice place.",
-          "at_s": 2270,
-          "url": "https://www.youtube.com/watch?v=KgqWyVVH4Oc&t=2270s"
-        },
-        {
-          "text": "Hmm, for example, one of the things we talked about earlier is that people spend billions of dollars a year on document localization. Hmm. Uh, so if you have a business in the US and want to do business with a company in the Middle East, you'll probably want to translate your content into Arabic , right?",
-          "at_s": 2412,
-          "url": "https://www.youtube.com/watch?v=KgqWyVVH4Oc&t=2412s"
-        },
-        {
-          "text": "So, we have also significantly improved our structured extraction models. It's not just accuracy. We improve things like citation performance and schema adherence. And we do it at a much more cost-effective cost. We announced this today . Historically, a structured snippet page would cost you all of over 4.5 cents.",
-          "at_s": 2792,
-          "url": "https://www.youtube.com/watch?v=KgqWyVVH4Oc&t=2792s"
-        }
-      ],
-      "description": "Why do PDFs still break AI? Reducto co-founder and CEO Adit Abraham joins Allen Park on Latent Space Cooking to talk AI document parsing and make a steak sandwich with burrata, torched peaches, and chimichurri. From the YC pivot out of long-term memory to Reducto R1 and Deep Extract, Adit explains why even frontier models can miss rows in long documents, how his team catches failures in production, and what it takes to go from reading a PDF to reliably"
-    },
-    {
-      "id": "a16z:y4BdOtm40SA",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Inside Salesforce’s Acquisition Strategy for the AI Era",
-      "url": "https://www.youtube.com/watch?v=y4BdOtm40SA",
-      "video_id": "y4BdOtm40SA",
-      "audio_url": null,
-      "published_at": "2026-11-06T15:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T00:17:00Z",
-      "duration_s": 2919,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 7250,
-        "checked_at": "2026-11-07T00:17:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "And so we decided, \"Okay, why don't we just test Finn internally and see what it does for Salesforce?\" And, uh, we found that we actually launched it in 14 days. And on our website help.salesforce.com, hmm, it's handling over 40% of the traffic right now. Oho. And it, um, provides 65% of solutions without contacting a person.",
-          "at_s": 525,
-          "url": "https://www.youtube.com/watch?v=y4BdOtm40SA&t=525s"
-        },
-        {
-          "text": "And so, we created an incredible Service Cloud business. His assets now stand at nearly $11 billion. And, uh, the foundation of the business was the acquisition we made in 2008 of a company called Instranet, which was Alex Deion's company. Uh, another person who later became our Chief Product Officer. He is amazing. He is exceptional.",
-          "at_s": 1258,
-          "url": "https://www.youtube.com/watch?v=y4BdOtm40SA&t=1258s"
-        },
-        {
-          "text": "We created a billion-dollar AI fund in early 2023, but in addition to Anthropic, we also invested in Mistral and Cohere, uh, a couple of companies that were more at the infrastructure level. Uh, we invested in voice with 11 Labs, we invested in video with Runway.",
-          "at_s": 1841,
-          "url": "https://www.youtube.com/watch?v=y4BdOtm40SA&t=1841s"
-        },
-        {
-          "text": "And once you get above, like, $10 billion , the universe of buyers is so small. And yet, as you see so many of these huge companies, worth several billion dollars, and there's just going to be a reckoning.",
-          "at_s": 2319,
-          "url": "https://www.youtube.com/watch?v=y4BdOtm40SA&t=2319s"
-        },
-        {
-          "text": "I think part of my optimism comes from the fact that the performance of the top 1% of companies 10 years ago is very different from what the performance of the top 1% of companies is today. Even in the area of ​​mergers and acquisitions, you mentioned Wiz earlier, Cursor.",
-          "at_s": 2452,
-          "url": "https://www.youtube.com/watch?v=y4BdOtm40SA&t=2452s"
-        },
-        {
-          "text": "By the way, we had other security incidents that could be fixed, and you can identify which issues are P0, P1, P2 issues, and set that as a condition of closure, or maybe it's even a condition of signing that we won't sign until those are fixed, we won't close until these others are fixed.",
-          "at_s": 2733,
-          "url": "https://www.youtube.com/watch?v=y4BdOtm40SA&t=2733s"
-        }
-      ],
-      "description": "What makes a startup worth acquiring when software has never been easier to build? Salesforce’s John Somorjai says the answer goes well beyond technology: the best acquisitions can accelerate a product roadmap, bring in exceptional talent, and put a startup in front of 15,000 Salesforce sales reps almost overnight. John joins a16z General Partner Alex Immerman to unpack the thinking behind nearly $100 billion in acquisitions during his tenure, from Slack and MuleSoft to a new generation of AI-native companies."
-    },
-    {
-      "id": "latent-space:3nAV2s4GYbs",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "From Cell Atlases to AI-Designed Experiments — Fabian Theis, Helmholtz Munich",
-      "url": "https://www.youtube.com/watch?v=3nAV2s4GYbs",
-      "video_id": "3nAV2s4GYbs",
-      "audio_url": null,
-      "published_at": "2026-11-06T14:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T00:17:00Z",
-      "duration_s": 3051,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 10279,
-        "checked_at": "2026-11-07T00:17:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Zymergen and Noetik may be good counterexamples, but Biohub just announced a $1.8 billion collaboration with the US Department of Energy, NIH, Meta, and Google to collect and publish open-source, multi-scale biological data that can be used to develop a new generation of virtual cells.",
-          "at_s": 148,
-          "url": "https://www.youtube.com/watch?v=3nAV2s4GYbs&t=148s"
-        },
-        {
-          "text": "In the paper we had a certain starting point because we compared to the previous Gene, which was assembled with about 30 million cells, but now in Hugging Face we have a model with 350 million cells, it seems like up to 100 million parameters, so we're really going to scale. And we already see good scaling behavior .",
-          "at_s": 1416,
-          "url": "https://www.youtube.com/watch?v=3nAV2s4GYbs&t=1416s"
-        },
-        {
-          "text": "I am setting up a so-called computational medicine center in Helmholtz, Munich, where I think there are now about 45 group leaders and professors, and maybe 500 to 600 people. So we are, I think, the largest academic place for research in AI in healthcare in Europe, where we have people who are really working at all levels.",
-          "at_s": 1908,
-          "url": "https://www.youtube.com/watch?v=3nAV2s4GYbs&t=1908s"
-        },
-        {
-          "text": "One thing you say about startups I find really fascinating. I heard that there were some problems with the startup ecosystem in Germany. It is difficult to create a startup there compared to other places in Europe. What is the competitive landscape for startups in Germany right now, and how exactly can Germany become more competitive overall?",
-          "at_s": 2044,
-          "url": "https://www.youtube.com/watch?v=3nAV2s4GYbs&t=2044s"
-        },
-        {
-          "text": "But once you have these models of the perturbation world, you can actually go back and run experiments, right? So I think computing startups can also be very good at generating data. And I think that's something that will also translate into not just good articles, which is mostly our thing, but also, I think, this next generation of startups.",
-          "at_s": 2278,
-          "url": "https://www.youtube.com/watch?v=3nAV2s4GYbs&t=2278s"
-        },
-        {
-          "text": "\"There's been some movement among Agent Tech AI, like we had a few guests, or we had a blog post about how wet lab scientists are starting to essentially become computational with Agent Tech AI.",
-          "at_s": 2766,
-          "url": "https://www.youtube.com/watch?v=3nAV2s4GYbs&t=2766s"
-        }
-      ],
-      "description": "Biohub, Google, Meta, DOE, and NIH have announced a $1.8B initiative to make biology predictable, with new technologies to measure living systems across molecular scales, space, and time. But why now? Despite training foundation models on hundreds of millions of cells, researchers still struggle to predict what happens when we perturb them. Sometimes even simple linear models or mean predictions are surprisingly difficult to beat. Is the problem the models, the benchmarks, or the biological questions we're asking? We sat"
     }
   ]
 }
