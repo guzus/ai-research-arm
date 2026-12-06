@@ -1,9 +1,36 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-06T03:27:00Z",
+  "updated_at": "2026-12-06T13:53:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "cognitive-revolution:ANkSdKFFHaA",
+      "show_id": "cognitive-revolution",
+      "show": "The Cognitive Revolution",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "Jev, the System 1 Model: TypeSafe AI's Diogo Almeida on Maximizing Intelligence/$, from Latent.Space",
+      "url": "https://www.youtube.com/watch?v=ANkSdKFFHaA",
+      "video_id": "ANkSdKFFHaA",
+      "audio_url": null,
+      "published_at": "2026-12-06T12:23:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-06T13:53:00Z",
+      "duration_s": 9339,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-06T13:53:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "big-technology:sMCmyjWOCOA",
       "show_id": "big-technology",
@@ -694,8 +721,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-06T13:53:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -722,8 +749,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-06T13:53:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -750,8 +777,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-06T13:53:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -8035,61 +8062,6 @@
         }
       ],
       "description": "Biohub, Google, Meta, DOE, and NIH have announced a $1.8B initiative to make biology predictable, with new technologies to measure living systems across molecular scales, space, and time. But why now? Despite training foundation models on hundreds of millions of cells, researchers still struggle to predict what happens when we perturb them. Sometimes even simple linear models or mean predictions are surprisingly difficult to beat. Is the problem the models, the benchmarks, or the biological questions we're asking? We sat"
-    },
-    {
-      "id": "ai-daily-brief:ssEWGHjKHTM",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "How a Data Center Slowdown Benefits Big Tech",
-      "url": "https://www.youtube.com/watch?v=ssEWGHjKHTM",
-      "video_id": "ssEWGHjKHTM",
-      "audio_url": null,
-      "published_at": "2026-11-06T13:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T00:17:00Z",
-      "duration_s": 1537,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-08T19:03:00Z",
-        "attempts": 5
-      },
-      "excerpts": [],
-      "description": "A data center slowdown after the blue wave could help Big Tech, and market reactions point to a more mixed AI trade than the doom headlines suggest. NLW breaks down why hyperscalers may welcome political cover to trim CapEx, what new state leaders will likely demand, and where AI pause proposals stand. In the headlines: ChatGPT reaches a fifth of Google’s search volume, Meta and OpenAI make coding acquisitions, and Apple trims internal AI budgets. The AI Daily Brief helps"
-    },
-    {
-      "id": "invest-like-the-best:r95bEutZUN4",
-      "show_id": "invest-like-the-best",
-      "show": "Invest Like the Best",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "The Hidden Capital Crunch Behind Silicon Valley’s AI Boom",
-      "url": "https://www.youtube.com/watch?v=r95bEutZUN4",
-      "video_id": "r95bEutZUN4",
-      "audio_url": null,
-      "published_at": "2026-11-06T12:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T00:17:00Z",
-      "duration_s": 2978,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-08T23:58:00Z",
-        "attempts": 5
-      },
-      "excerpts": [],
-      "description": "Venture capital is moving faster than ever, but is today's AI boom just another 2021? Patrick sits down with Ramtin Naimi, founder and Managing Partner of Abstract Ventures, to explore the extraordinary pace of Silicon Valley, why investors are paying 3–5x to get into coveted deals, and how the potential for trillion-dollar companies is reshaping startup valuations. They discuss the liquidity crunch facing venture funds, the massive capital demands of AI infrastructure, and why today's explosive growth may be more"
     }
   ]
 }
