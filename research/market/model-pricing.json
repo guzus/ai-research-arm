@@ -39,7 +39,7 @@
     0.9,
     0.95
   ],
-  "generated_at": "2026-12-05T22:23:04Z",
+  "generated_at": "2026-12-06T12:12:24Z",
   "history": [
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.14,"0.6":0.17,"0.7":0.17,"0.8":0.18,"0.9":0.18,"0.95":null},"pareto":10,"plotted":76,"ts":"2026-08-06T17:50:12Z"},
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.13,"0.6":0.13,"0.7":0.13,"0.8":0.13,"0.9":0.18,"0.95":null},"pareto":9,"plotted":85,"ts":"2026-08-08T09:57:44Z"},
@@ -421,7 +421,8 @@
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.122,"0.6":0.122,"0.7":0.122,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":115,"ts":"2026-12-04T18:07:51Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.122,"0.6":0.122,"0.7":0.122,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":115,"ts":"2026-12-05T02:56:30Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.125,"0.6":0.125,"0.7":0.125,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":115,"ts":"2026-12-05T12:15:18Z"},
-    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.125,"0.6":0.125,"0.7":0.125,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":112,"ts":"2026-12-05T22:23:04Z"}
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.125,"0.6":0.125,"0.7":0.125,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":112,"ts":"2026-12-05T22:23:04Z"},
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.125,"0.6":0.125,"0.7":0.125,"0.8":0.13,"0.9":0.18,"0.95":4.125},"pareto":10,"plotted":112,"ts":"2026-12-06T12:12:24Z"}
   ],
   "history_fields": [
     "benchmark",
@@ -947,8 +948,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.32,
           "stderr": 0.04688261722621506,
           "vendor": "deepseek"
@@ -1696,8 +1697,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.5754385964912281,
           "stderr": 0.029329899789943818,
           "vendor": "deepseek"
@@ -1930,7 +1931,7 @@
         {
           "key": "qwen3.635ba3b",
           "name": "Qwen3.6 35B A3B",
-          "output_usd_per_mtok": 0.867,
+          "output_usd_per_mtok": 0.85,
           "pareto": false,
           "score": 0.20350877192982456,
           "stderr": 0.02389037106974561,
@@ -2310,8 +2311,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.34,
           "stderr": 0.04760952285695233,
           "vendor": "deepseek"
@@ -2454,7 +2455,7 @@
         {
           "key": "qwen3.635ba3b",
           "name": "Qwen3.6 35B A3B",
-          "output_usd_per_mtok": 0.867,
+          "output_usd_per_mtok": 0.85,
           "pareto": false,
           "score": 0.22,
           "stderr": 0.041633319989322654,
@@ -3203,8 +3204,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.9444444444444444,
           "stderr": 0.020854366486931897,
           "vendor": "deepseek"
@@ -3410,7 +3411,7 @@
         {
           "key": "qwen3.635ba3b",
           "name": "Qwen3.6 35B A3B",
-          "output_usd_per_mtok": 0.867,
+          "output_usd_per_mtok": 0.85,
           "pareto": false,
           "score": 0.8666666666666667,
           "stderr": 0.051247074319053836,
@@ -3653,7 +3654,7 @@
         {
           "key": "deepseekv3",
           "name": "DeepSeek V3",
-          "output_usd_per_mtok": 1.0287,
+          "output_usd_per_mtok": 0.89,
           "pareto": false,
           "score": 0.37777777777777777,
           "stderr": 0.062372203800719374,
@@ -4321,8 +4322,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.33633633633633636,
           "stderr": 0.01495531772489948,
           "vendor": "deepseek"
@@ -4509,9 +4510,9 @@
         }
       ]
     },
-    "as_of": "2026-12-05T22:23:04Z",
+    "as_of": "2026-12-06T12:12:24Z",
     "counts": {
-      "pareto": 9,
+      "pareto": 10,
       "plotted": 112,
       "priced": 335,
       "scored": 213,
@@ -5241,15 +5242,15 @@
         "vendor": "openai"
       },
       {
-        "blended_usd_per_mtok": 0.10185,
+        "blended_usd_per_mtok": 0.09,
         "context_length": 1048576,
         "epoch_model": "DeepSeek V4 Flash 0731",
-        "input_usd_per_mtok": 0.0458,
+        "input_usd_per_mtok": 0.06,
         "key": "deepseekv4flash0731",
         "name": "DeepSeek V4 Flash 0731",
         "openrouter_id": "deepseek/deepseek-v4-flash-0731",
-        "output_usd_per_mtok": 0.27,
-        "pareto": false,
+        "output_usd_per_mtok": 0.18,
+        "pareto": true,
         "price_variant": null,
         "runs": 1,
         "score": 0.9103535353535354,
@@ -5906,14 +5907,14 @@
         "vendor": "nvidia"
       },
       {
-        "blended_usd_per_mtok": 0.30375,
+        "blended_usd_per_mtok": 0.29725,
         "context_length": 262144,
         "epoch_model": "Qwen 3.6 35B-A3B",
-        "input_usd_per_mtok": 0.116,
+        "input_usd_per_mtok": 0.113,
         "key": "qwen3.635ba3b",
         "name": "Qwen3.6 35B A3B",
         "openrouter_id": "qwen/qwen3.6-35b-a3b",
-        "output_usd_per_mtok": 0.867,
+        "output_usd_per_mtok": 0.85,
         "pareto": false,
         "price_variant": null,
         "runs": 2,
@@ -6286,14 +6287,14 @@
         "vendor": "openai"
       },
       {
-        "blended_usd_per_mtok": 0.450225,
+        "blended_usd_per_mtok": 0.4625,
         "context_length": 163840,
         "epoch_model": "DeepSeek-V3 (Mar 2025)",
-        "input_usd_per_mtok": 0.2574,
+        "input_usd_per_mtok": 0.32,
         "key": "deepseekv3",
         "name": "DeepSeek V3",
         "openrouter_id": "deepseek/deepseek-chat",
-        "output_usd_per_mtok": 1.0287,
+        "output_usd_per_mtok": 0.89,
         "pareto": false,
         "price_variant": null,
         "runs": 2,
@@ -6908,13 +6909,6 @@
         "vendor": "tencent"
       },
       {
-        "input_usd_per_mtok": 0.075,
-        "key": "minimaxm3.1flash",
-        "name": "MiniMax M3.1 Flash",
-        "output_usd_per_mtok": 0.3,
-        "vendor": "minimax"
-      },
-      {
         "input_usd_per_mtok": 0.1,
         "key": "voxtralsmall24b2507",
         "name": "Voxtral Small 24B 2507",
@@ -6927,13 +6921,6 @@
         "name": "Qwen3 30B A3B Instruct 2507",
         "output_usd_per_mtok": 0.3,
         "vendor": "qwen"
-      },
-      {
-        "input_usd_per_mtok": 0.0825,
-        "key": "hy3",
-        "name": "Hy3",
-        "output_usd_per_mtok": 0.33,
-        "vendor": "tencent"
       },
       {
         "input_usd_per_mtok": 0.05,
@@ -7104,6 +7091,13 @@
         "vendor": "thedrummer"
       },
       {
+        "input_usd_per_mtok": 0.132,
+        "key": "hy3",
+        "name": "Hy3",
+        "output_usd_per_mtok": 0.528,
+        "vendor": "tencent"
+      },
+      {
         "input_usd_per_mtok": 0.351,
         "key": "mistralsmall3.124b",
         "name": "Mistral Small 3.1 24B",
@@ -7116,6 +7110,13 @@
         "name": "Ripple 65B Preview",
         "output_usd_per_mtok": 0.6,
         "vendor": "ricursiveai"
+      },
+      {
+        "input_usd_per_mtok": 0.15,
+        "key": "minimaxm3.1flash",
+        "name": "MiniMax M3.1 Flash",
+        "output_usd_per_mtok": 0.6,
+        "vendor": "minimax"
       },
       {
         "input_usd_per_mtok": 0.15,
@@ -7559,13 +7560,6 @@
         "vendor": "z-ai"
       },
       {
-        "input_usd_per_mtok": 0.7506,
-        "key": "hy4preview",
-        "name": "Hy4 preview",
-        "output_usd_per_mtok": 2.2509,
-        "vendor": "tencent"
-      },
-      {
         "input_usd_per_mtok": 0.6,
         "key": "gptaudiomini",
         "name": "GPT Audio Mini",
@@ -7604,6 +7598,13 @@
         "input_usd_per_mtok": 0.834,
         "key": "hy4",
         "name": "Hy4",
+        "output_usd_per_mtok": 2.501,
+        "vendor": "tencent"
+      },
+      {
+        "input_usd_per_mtok": 0.834,
+        "key": "hy4preview",
+        "name": "Hy4 preview",
         "output_usd_per_mtok": 2.501,
         "vendor": "tencent"
       },
