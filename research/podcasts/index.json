@@ -1,9 +1,36 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-07T03:46:00Z",
+  "updated_at": "2026-12-07T16:07:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "ai-explained:S402tNrNeg4",
+      "show_id": "ai-explained",
+      "show": "AI Explained",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "commentary"
+      ],
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "video_id": "S402tNrNeg4",
+      "audio_url": null,
+      "published_at": "2026-12-07T15:39:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-07T16:07:00Z",
+      "duration_s": 1384,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-07T16:07:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "latent-space:w-qJVSKI0zk",
       "show_id": "latent-space",
@@ -26,8 +53,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-07T03:46:00Z",
-        "attempts": 2
+        "checked_at": "2026-12-07T16:07:00Z",
+        "attempts": 3
       },
       "excerpts": [],
       "description": ""
@@ -54,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-07T03:46:00Z",
-        "attempts": 2
+        "checked_at": "2026-12-07T16:07:00Z",
+        "attempts": 3
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +108,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-07T03:46:00Z",
-        "attempts": 3
+        "checked_at": "2026-12-07T16:07:00Z",
+        "attempts": 4
       },
       "excerpts": [],
       "description": ""
@@ -7741,92 +7768,6 @@
         }
       ],
       "description": "*This episode was recorded Friday morning Bestie intros! Midterms postmortem: What led to a generational GOP collapse? How can Trump salvage his presidency? Market reaction: Data center fears, $4T in market cap shed, AI ban potential Science Corner: OpenAI solves Exponential Time Hypothesis Chamath on Tetragrammaton with Rick Rubin: Referenced in the show:"
-    },
-    {
-      "id": "20vc:iG0UO-KAByY",
-      "show_id": "20vc",
-      "show": "20VC",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Inside WashU's Endowment Fund | SpaceX Made Up 20% of Out AUM | Scott Wilson",
-      "url": "https://www.youtube.com/watch?v=iG0UO-KAByY",
-      "video_id": "iG0UO-KAByY",
-      "audio_url": null,
-      "published_at": "2026-11-07T15:24:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T23:54:00Z",
-      "duration_s": 3438,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 10271,
-        "checked_at": "2026-11-07T23:54:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Then the endowment was worth 8 billion. Dollars? Yes, it was 8 when I started. A little less than a billion dollars . Okay. And how much is it today? Total fund under management currently Probably a little over 20 billion dollars. It will be less. You will personally receive a 20% share. I hope. No, unfortunately, it doesn't work.",
-          "at_s": 259,
-          "url": "https://www.youtube.com/watch?v=iG0UO-KAByY&t=259s"
-        },
-        {
-          "text": "Also, if you think about it, you are our Having 1% or 2% of the portfolio, and 50 If it has % position, it will only give us 100 Only basis points, so we There will be no problem. You have a huge concentration of capital, Is there any position that does not yield results? Oh yes, that's right. Yes.",
-          "at_s": 735,
-          "url": "https://www.youtube.com/watch?v=iG0UO-KAByY&t=735s"
-        },
-        {
-          "text": "So we are very likely We will consider investments, but we Those who do will be less than 1%, maybe even 0.1%. I can say. This is as you grow. Feeling challenged? Because now You are close to $20 billion, Something that will make a difference is needed. That means $20 to $50 billion in growth.",
-          "at_s": 871,
-          "url": "https://www.youtube.com/watch?v=iG0UO-KAByY&t=871s"
-        },
-        {
-          "text": "Meaning: I have a billion dollar fund. And every investment I make If you get a 10% stake in the company, you will 100 million from a billion dollar fund If we give a dollar check, our 'look-through'- I say this for all who will listen—that is, You get 1% in each underlying company. As if there is a share.",
-          "at_s": 2282,
-          "url": "https://www.youtube.com/watch?v=iG0UO-KAByY&t=2282s"
-        },
-        {
-          "text": "They also cover their investment costs. Only businesses that can recover, At some point they will return to normal. But in the short term, you will be able to Those who sell a chip or memory for 3 dollars , now selling for 30 dollars, that All additional profit goes directly to net profit. Reaches. In multiples you have it.",
-          "at_s": 2456,
-          "url": "https://www.youtube.com/watch?v=iG0UO-KAByY&t=2456s"
-        },
-        {
-          "text": "You invest in a Chinese fund. When placed, the dollar denomination and The RMB (RB) will have a dollar denomination. Now the average is 9 RMB per $1. What is your opinion about that division? If You can trade chips and Investing in some exciting sectors If you can't, invest in China. Won't the total profit decrease?",
-          "at_s": 3133,
-          "url": "https://www.youtube.com/watch?v=iG0UO-KAByY&t=3133s"
-        }
-      ],
-      "description": "Scott Wilson is the CIO of WashU, one of the best-performing endowment funds in the world. Under his leadership, Scott has grown the endowment from $8BN to $19BN today. At one point, SpaceX was over 20% of the entire value of the endowment. Timestamps: Intro Why Scott Redeemed Over Half the Portfolio in His First Week How WashU Grew From ~$8BN to Nearly $20BN Why Scott Would Put 70–80% in Privates Without Payout Constraints Why WashU Puts More Than Half"
-    },
-    {
-      "id": "decoder:75kjtoOpFlo",
-      "show_id": "decoder",
-      "show": "Decoder with Nilay Patel",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "How AI is breaking cybersecurity | Decoder",
-      "url": "https://www.youtube.com/watch?v=75kjtoOpFlo",
-      "video_id": "75kjtoOpFlo",
-      "audio_url": null,
-      "published_at": "2026-11-07T14:24:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T23:54:00Z",
-      "duration_s": 3638,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-10T12:56:00Z",
-        "attempts": 8
-      },
-      "excerpts": [],
-      "description": "I’ve always enjoyed talking to security expert Alex Stamos because he’s so direct — and he doesn't mince words about how the multibillion dollar cybersecurity industry as we’ve known it is all but doomed thanks to the unrelenting, AI-boosted waves of hacks, breaches, and attacks. That much disruption means a lot of places where bad guys can get in while everyone else is left scrambling. Alex isn’t a doomer in the long run, but he does think we've got a"
     }
   ]
 }
