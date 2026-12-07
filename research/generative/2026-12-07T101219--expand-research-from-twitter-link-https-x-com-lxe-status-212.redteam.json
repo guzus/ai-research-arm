@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "claim_id": "c1",
+      "claim_text": "On October 14, 2026 SiliconANGLE reported a $750M Series D at $15.75B led by Accel, annualized revenue above $1B, nearly a third of it from Sandboxes, and an internal test of 1 million concurrent containers.",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    },
+    {
+      "claim_id": "c2",
+      "claim_text": "Dealroom reported on November 23, 2026 that E2B had crossed 3 billion cumulative launches, from 1 billion in June and 2 billion in October, with a $120M annualized run rate disclosed in October, up 15 times from $8M a year earlier, and 94 of the Fortune 100 signed up.",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    },
+    {
+      "claim_id": "c3",
+      "claim_text": "A curated list with a stricter admission rule holds roughly 34.",
+      "contradicting_url": "https://aisandboxhunt.com/",
+      "contradicting_quote": "Agent sandboxes rated and compared: 104 AI sandboxes",
+      "severity": "low",
+      "no_contradiction_found": false
+    }
+  ]
+}
