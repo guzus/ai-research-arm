@@ -1,0 +1,11 @@
+Speaker 1: Monday, December seventh, twenty twenty-six.
+Speaker 2: [high_energy] OpenAI and Anthropic have both disclosed cryptographic weaknesses that were found by AI, and the good news is that the NIST post-quantum standards are not affected.
+Speaker 1: Two rival labs putting out a joint security statement is unusual, and it is why AI-driven cybersecurity risk is today's trending topic.
+Speaker 2: Worth noting that Anthropic has also published its pretraining curve, joining OpenAI and MAI in showing how their models scale.
+Speaker 1: So three labs now have that data in the open, which makes direct comparisons much easier.
+Speaker 2: On the product side, OpenAI is pushing hard on voice, with Meet GPT-Live and a run of new voice-agent videos.
+Speaker 1: Some quick numbers. Cognition is reportedly valued at [emphasis] seventy-eight billion dollars [/emphasis], according to The Sequence.
+Speaker 2: That is a big number for a coding-agent company, and it shows how much investors still expect from agents.
+Speaker 1: Ahead of NeurIPS, alphaXiv has also released its list of the [emphasis] top one hundred [/emphasis] papers of twenty twenty-six.
+Speaker 2: A heads-up that today's edition is thin, since we had no fresh data from social feeds, community sites or arXiv.
+Speaker 1: That is your ARA broadcast, and the full digest is on GitHub.
