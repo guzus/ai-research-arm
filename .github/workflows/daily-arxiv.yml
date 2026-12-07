@@ -243,6 +243,7 @@ jobs:
         env:
           HOOKER_URL: ${{ secrets.HOOKER_URL }}
           HOOKER_TOKEN: ${{ secrets.HOOKER_TOKEN }}
+          HOOKER_TOPIC: ${{ vars.HOOKER_ARA_TOPIC || 'ara' }}
           SUMMARY: ${{ steps.summary.outputs.content }}
           REPO: ${{ github.repository }}
           DATE: ${{ steps.date.outputs.date }}
@@ -272,7 +273,7 @@ jobs:
               parse_mode: "HTML",
               reply_markup: { inline_keyboard: [[{ text: $btn, url: $url }]] }
             }' > /tmp/hooker-arxiv.json
-          curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/ara-research" \
+          curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/${HOOKER_TOPIC}" \
             -H "Authorization: Bearer ${HOOKER_TOKEN}" \
             -H "Content-Type: application/json" \
             -H "Idempotency-Key: arxiv-${GH_RUN_ID}-${GH_RUN_ATTEMPT}" \
