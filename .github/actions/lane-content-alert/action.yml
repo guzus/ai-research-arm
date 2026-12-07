@@ -21,7 +21,7 @@ inputs:
   topic:
     description: Hooker topic that relays to Telegram.
     required: false
-    default: ara-research
+    default: ara
   telegram_bot_token:
     description: Telegram bot token for the direct fallback channel. Skipped if empty.
     required: false

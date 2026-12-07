@@ -1,13 +1,24 @@
-# Hooker Telemetry
+# Hooker Telemetry & Alert Routing
 
 ARA workflow telemetry is published to Hooker topic `ara-telemetry`.
 
-Route:
+Telemetry route:
 
 - Hooker URL: `https://hooker.guzus.xyz`
 - Topic: `ara-telemetry`
 - Telegram chat: `-1003805075491`
 - Telegram thread: `75713`
+
+ARA research publications, daily broadcast audio digests, and health/freshness
+alerts are published to the configurable Hooker topic `vars.HOOKER_ARA_TOPIC`
+(default `ara`), routed to the dedicated `ara` Telegram forum thread instead of
+falling back to the operator's DM:
+
+- Hooker URL: `https://hooker.guzus.xyz`
+- Topic: `ara` (`vars.HOOKER_ARA_TOPIC`; legacy `ara-research` and `ai-research`
+  routes also point here)
+- Telegram chat: `-1003805075491`
+- Telegram thread: `368275` (`ara`)
 
 All GitHub Actions workflows include a final non-blocking telemetry step using
 the local composite action at `.github/actions/hooker-telemetry`. Telegram route

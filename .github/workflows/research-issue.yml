@@ -477,6 +477,7 @@ jobs:
         env:
           HOOKER_URL: ${{ secrets.HOOKER_URL }}
           HOOKER_TOKEN: ${{ secrets.HOOKER_TOKEN }}
+          HOOKER_TOPIC: ${{ vars.HOOKER_ARA_TOPIC || 'ara' }}
           ISSUE_NUM: ${{ github.event.issue.number }}
           SAFE_TITLE: ${{ steps.tg-prep.outputs.safe_title }}
           REPO: ${{ github.repository }}
@@ -504,7 +505,7 @@ jobs:
               parse_mode: "HTML",
               reply_markup: { inline_keyboard: [[{ text: $btn, url: $url }]] }
             }' > /tmp/hooker-research-issue.json
-          curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/ara-research" \
+          curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/${HOOKER_TOPIC}" \
             -H "Authorization: Bearer ${HOOKER_TOKEN}" \
             -H "Content-Type: application/json" \
             -H "Idempotency-Key: research-issue-${GH_RUN_ID}-${GH_RUN_ATTEMPT}" \

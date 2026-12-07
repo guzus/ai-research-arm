@@ -3,6 +3,7 @@ description: Detect and alert on automation/safe-push PRs left open off main.
 inputs:
   hooker_url: {required: false, default: ""}
   hooker_token: {required: false, default: ""}
+  topic: {required: false, default: "ara"}
   telegram_bot_token: {required: false, default: ""}
   telegram_chat_id: {required: false, default: ""}
 runs:
@@ -21,6 +22,7 @@ runs:
       env:
         HOOKER_URL: ${{ inputs.hooker_url }}
         HOOKER_TOKEN: ${{ inputs.hooker_token }}
+        TOPIC: ${{ inputs.topic }}
         KEY: ${{ steps.check.outputs.idempotency_key }}
         COUNT: ${{ steps.check.outputs.count }}
         SUMMARY: ${{ steps.check.outputs.summary }}
@@ -28,7 +30,7 @@ runs:
         [ -n "$HOOKER_URL" ] && [ -n "$HOOKER_TOKEN" ] || exit 0
         jq -n --arg title "🚨 ARA: $COUNT stranded publication PR(s)" --arg text "$SUMMARY" \
           '{title:$title,text:$text,priority:5,tags:["ara","alert","publication"]}' > "${RUNNER_TEMP:-/tmp}/stranded-publications.json"
-        curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/ara-research" \
+        curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/${TOPIC}" \
           -H "Authorization: Bearer $HOOKER_TOKEN" -H 'Content-Type: application/json' \
           -H "Idempotency-Key: $KEY" --data-binary "@${RUNNER_TEMP:-/tmp}/stranded-publications.json"
     - name: Alert via Telegram

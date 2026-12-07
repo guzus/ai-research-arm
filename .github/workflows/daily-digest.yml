@@ -593,16 +593,31 @@ jobs:
         if: steps.digest-fallback.outcome == 'success' && steps.digest-fallback.outputs.used == 'true' && (github.event_name != 'workflow_dispatch' || inputs.notify)
         continue-on-error: true
         env:
+          HOOKER_URL: ${{ secrets.HOOKER_URL }}
+          HOOKER_TOKEN: ${{ secrets.HOOKER_TOKEN }}
+          HOOKER_TOPIC: ${{ vars.HOOKER_ARA_TOPIC || 'ara' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DATE: ${{ steps.date.outputs.date }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
+          TEXT="⚠️ Daily digest ${DATE} retained a DETERMINISTIC fallback for operational diagnosis because the agent produced no usable digest. Public brief, front page, feeds, and audio are suppressed for this date. Investigate the agent path: ${RUN_URL}"
+          if [ -n "${HOOKER_URL:-}" ] && [ -n "${HOOKER_TOKEN:-}" ]; then
+            BODY=$(jq -n --arg title "⚠️ Daily digest fallback (${DATE})" --arg text "$TEXT" \
+              '{title: $title, text: $text, priority: 4, tags: ["ara", "alert", "daily-digest"]}')
+            curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/${HOOKER_TOPIC}" \
+              -H "Authorization: Bearer ${HOOKER_TOKEN}" \
+              -H "Content-Type: application/json" \
+              -H "Idempotency-Key: daily-digest-fallback-${RUN_ID}-${RUN_ATTEMPT}" \
+              --data-binary "$BODY" \
+              || echo "Hooker fallback-used alert send failed"
+          fi
           if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
             echo "Telegram credentials missing — skipping fallback-used alert"
             exit 0
           fi
-          TEXT="⚠️ Daily digest ${DATE} retained a DETERMINISTIC fallback for operational diagnosis because the agent produced no usable digest. Public brief, front page, feeds, and audio are suppressed for this date. Investigate the agent path: ${RUN_URL}"
           curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
             --data-urlencode "text=${TEXT}" \
@@ -1068,6 +1083,7 @@ jobs:
         env:
           HOOKER_URL: ${{ secrets.HOOKER_URL }}
           HOOKER_TOKEN: ${{ secrets.HOOKER_TOKEN }}
+          HOOKER_TOPIC: ${{ vars.HOOKER_ARA_TOPIC || 'ara' }}
           DATE: ${{ steps.date.outputs.date }}
           REPO: ${{ github.repository }}
         run: |
@@ -1100,9 +1116,9 @@ jobs:
           CAPTION=$(printf '🎙️ ARA broadcast — %s\n\n%s\n\n📄 Full digest: %s' \
             "$DATE" "$SUMMARY_BODY" "$DIGEST_URL")
 
-          echo "Sending audio to Hooker (topic=ai-research)..."
+          echo "Sending audio to Hooker (topic=${HOOKER_TOPIC})..."
           HTTP=$(curl -sS -w "%{http_code}" -o /tmp/hooker-resp.json \
-            -X POST "${HOOKER_URL}/publish/ai-research/document" \
+            -X POST "${HOOKER_URL%/}/publish/${HOOKER_TOPIC}/document" \
             -H "Authorization: Bearer ${HOOKER_TOKEN}" \
             -F "document=@${AUDIO_FILE}" \
             -F "caption=${CAPTION}" \
@@ -1151,16 +1167,31 @@ jobs:
         if: failure() && (github.event_name != 'workflow_dispatch' || inputs.notify) && steps.digest-fallback.outputs.used != 'true'
         continue-on-error: true
         env:
+          HOOKER_URL: ${{ secrets.HOOKER_URL }}
+          HOOKER_TOKEN: ${{ secrets.HOOKER_TOKEN }}
+          HOOKER_TOPIC: ${{ vars.HOOKER_ARA_TOPIC || 'ara' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DATE: ${{ steps.date.outputs.date }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
+          TEXT="❌ Daily digest run FAILED for ${DATE}. wiki-ingest and front-page will skip this cycle. Check the run logs: ${RUN_URL}"
+          if [ -n "${HOOKER_URL:-}" ] && [ -n "${HOOKER_TOKEN:-}" ]; then
+            BODY=$(jq -n --arg title "❌ Daily digest failed (${DATE})" --arg text "$TEXT" \
+              '{title: $title, text: $text, priority: 5, tags: ["ara", "alert", "daily-digest"]}')
+            curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/${HOOKER_TOPIC}" \
+              -H "Authorization: Bearer ${HOOKER_TOKEN}" \
+              -H "Content-Type: application/json" \
+              -H "Idempotency-Key: daily-digest-failure-${RUN_ID}-${RUN_ATTEMPT}" \
+              --data-binary "$BODY" \
+              || echo "Hooker failure alert send failed"
+          fi
           if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
             echo "Telegram credentials missing — skipping failure alert"
             exit 0
           fi
-          TEXT="❌ Daily digest run FAILED for ${DATE}. wiki-ingest and front-page will skip this cycle. Check the run logs: ${RUN_URL}"
           curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
             --data-urlencode "text=${TEXT}" \

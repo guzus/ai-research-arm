@@ -8,6 +8,10 @@ inputs:
   hooker_token:
     required: false
     default: ""
+  topic:
+    description: Hooker topic that relays to Telegram.
+    required: false
+    default: ara
   telegram_bot_token:
     required: false
     default: ""
@@ -41,13 +45,14 @@ runs:
       env:
         HOOKER_URL: ${{ inputs.hooker_url }}
         HOOKER_TOKEN: ${{ inputs.hooker_token }}
+        TOPIC: ${{ inputs.topic }}
         FAILED_PROBES: ${{ steps.check.outputs.failed_probes }}
         IDEMPOTENCY_KEY: ${{ steps.check.outputs.idempotency_key }}
       run: |
         set -euo pipefail
         if [ -z "${HOOKER_URL:-}" ] || [ -z "${HOOKER_TOKEN:-}" ]; then exit 0; fi
         body="$(jq -n --arg failed "$FAILED_PROBES" '{title:"🔴 ARA production surface mismatch",text:("Failed probes: " + $failed + "\n\nThe live route/header/user-agent contract changed or is unavailable."),priority:5,tags:["ara","alert","production-surface"]}')"
-        curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/ara-research" \
+        curl -sS --fail-with-body -X POST "${HOOKER_URL%/}/publish/${TOPIC}" \
           -H "Authorization: Bearer ${HOOKER_TOKEN}" \
           -H "Content-Type: application/json" \
           -H "Idempotency-Key: ${IDEMPOTENCY_KEY}" \
