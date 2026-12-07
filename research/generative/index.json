@@ -3968,5 +3968,19 @@
     "tags": [
       "twitter-seed"
     ]
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-lxe-status-212",
+    "file": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-07T10:12:19Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/lxe/status/2121810800767893809\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]

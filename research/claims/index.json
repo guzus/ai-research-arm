@@ -1,5 +1,5 @@
 {
-  "article_count": 132,
+  "article_count": 133,
   "articles": [
     {
       "claim_count": 18,
@@ -1259,6 +1259,16 @@
         "twitter-seed"
       ],
       "title": "An $8 chip that sees: what the ESP32-S3 can and cannot do offline"
+    },
+    {
+      "claim_count": 32,
+      "created_at": "2026-12-07T10:12:19Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "stem": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures"
     }
   ],
   "by_host": {
@@ -1324,6 +1334,9 @@
     ],
     "abit.ee": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c17"
+    ],
+    "about.gitlab.com": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c24"
     ],
     "aboutamazon.com": [
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c23",
@@ -1679,7 +1692,8 @@
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c8",
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c4",
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c6",
-      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c19"
+      "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c19",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c13"
     ],
     "anthropiccopyrightsettlement.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c7"
@@ -1718,7 +1732,8 @@
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c5",
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c1",
       "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c1",
-      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1"
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c1"
     ],
     "api.github.com": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c6",
@@ -2271,7 +2286,9 @@
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c14",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c17",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c18",
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c24"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c24",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c7",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c8"
     ],
     "axios.com": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c11",
@@ -3379,6 +3396,9 @@
     "ddaily.co.kr": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c1"
     ],
+    "dealroom.co": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c19"
+    ],
     "dealstreetasia.com": [
       "2026-06-28T192953--deepseek-s-7-4b-round-at-50b-cap-table-asymmetry-the-state-f#c1",
       "2026-06-28T192953--deepseek-s-7-4b-round-at-50b-cap-table-asymmetry-the-state-f#c16",
@@ -3499,7 +3519,8 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c26"
     ],
     "developers.cloudflare.com": [
-      "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c3"
+      "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c3",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c26"
     ],
     "developers.openai.com": [
       "2026-06-22T084212--glm-5-2-vs-the-closed-frontier-on-which-axes-zhipu-s-open-we#c3",
@@ -3619,6 +3640,9 @@
     ],
     "dnyuz.com": [
       "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c6"
+    ],
+    "docker.com": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c17"
     ],
     "docs.anthropic.com": [
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c11",
@@ -3758,6 +3782,10 @@
       "2026-06-15T070337--harvey-nemotron-open-weight-legal-post-training#c14",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c2",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c38"
+    ],
+    "e2b.dev": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c18",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c6"
     ],
     "eccc.weizmann.ac.il": [
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c20"
@@ -4243,6 +4271,13 @@
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c12",
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c14"
     ],
+    "flaviocopes.com": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c22"
+    ],
+    "fly.io": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c12",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c9"
+    ],
     "foleyhoag.com": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c26",
       "2026-09-01T072226--expand-research-from-twitter-link-https-x-com-runecrypto-sta#c25"
@@ -4546,7 +4581,9 @@
       "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c3",
       "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c5",
       "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c3",
-      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c5"
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c5",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c14",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c5"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -4662,6 +4699,9 @@
     ],
     "gurutrade.com": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c12"
+    ],
+    "gvisor.dev": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c15"
     ],
     "gwern.net": [
       "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c4"
@@ -5611,6 +5651,9 @@
     "mmscience.eu": [
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17"
     ],
+    "modal.com": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c20"
+    ],
     "modelcontextprotocol.io": [
       "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c20"
     ],
@@ -6076,6 +6119,12 @@
     ],
     "orats.com": [
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c12"
+    ],
+    "orble.tech": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c2",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c25",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c3",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c4"
     ],
     "origami.chat": [
       "2026-08-20T103407--expand-research-from-twitter-link-https-x-com-fin465-status#c18"
@@ -6947,7 +6996,8 @@
     ],
     "siliconangle.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c15",
-      "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c15"
+      "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c15",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c21"
     ],
     "silicondata.com": [
       "2026-10-29T232159--expand-research-from-twitter-link-https-x-com-sui414-status#c4",
@@ -7591,7 +7641,8 @@
       "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c2",
       "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c1",
       "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c5",
-      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c7"
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c7",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c23"
     ],
     "thenota.com": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c13"
@@ -7816,6 +7867,10 @@
     "universiteitleiden.nl": [
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c10"
     ],
+    "upstash.com": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c10",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c11"
+    ],
     "usagepricing.com": [
       "2026-10-29T232159--expand-research-from-twitter-link-https-x-com-sui414-status#c7"
     ],
@@ -7880,7 +7935,8 @@
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c26"
     ],
     "vercel.com": [
-      "2026-08-18T085549--openai-s-50-gpt-5-6-sol-cut-on-openrouter-and-vercel-only-pr#c19"
+      "2026-08-18T085549--openai-s-50-gpt-5-6-sol-cut-on-openrouter-and-vercel-only-pr#c19",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c16"
     ],
     "vertiv.com": [
       "2026-05-27T035557--800-vdc-architecture#c11"
@@ -8352,6 +8408,9 @@
     "https://abit.ee/en/processors/huawei-atlas-350-ascend-950pr-ai-accelerator-nvidia-h20-fp4-hbm-china-ai-chips-en": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c17"
     ],
+    "https://about.gitlab.com/blog/ai-agent-sandbox": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c24"
+    ],
     "https://academic.oup.com/pnasnexus/article/3/9/pgae346/7756548": [
       "2026-08-02T101015--google-s-consciousness-vector-paper-arxiv-2607-28607-refusal#c24"
     ],
@@ -8652,6 +8711,9 @@
     ],
     "https://api.fxtwitter.com/jsnnsa/status/2115623382721126826": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c5"
+    ],
+    "https://api.fxtwitter.com/lxe/status/2121810800767893809": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c1"
     ],
     "https://api.fxtwitter.com/matthuang/status/2120209025099043286": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c2"
@@ -9877,6 +9939,9 @@
     "https://aws-pricing.com/r6i.4xlarge.html": [
       "2026-10-27T132807--expand-research-from-twitter-link-https-x-com-ust-mean-statu#c11"
     ],
+    "https://aws.amazon.com/bedrock/agentcore/pricing": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c8"
+    ],
     "https://aws.amazon.com/blogs/aws/amazon-s3-tables-integration-with-amazon-sagemaker-lakehouse-is-now-generally-available": [
       "2026-07-20T050016--databricks-mid-2026#c28"
     ],
@@ -9891,6 +9956,9 @@
     ],
     "https://aws.amazon.com/ec2/instance-types/trn3": [
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c18"
+    ],
+    "https://aws.amazon.com/fargate/pricing": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c7"
     ],
     "https://aztec.network/auction-terms-conditions": [
       "2026-08-26T061124--uniswap-continuous-clearing-auctions-cca-how-the-mechanism-w#c16"
@@ -10657,6 +10725,9 @@
     "https://dblp.org/rec/conf/sigir/CormackCB09.html": [
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c3"
     ],
+    "https://dealroom.co/news/174941-e2b-passes-3b-agent-sandboxes-on-120m-revenue-run-rate": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c19"
+    ],
     "https://decentralizedthoughts.github.io/2025-12-12-dpaas": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c25"
     ],
@@ -10811,6 +10882,9 @@
     ],
     "https://developer.nvidia.com/blog/setting-a-world-record-for-moe-pre-training-on-nvidia-gb300-nvl72": [
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c11"
+    ],
+    "https://developers.cloudflare.com/sandbox/platform/pricing": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c26"
     ],
     "https://developers.cloudflare.com/workers-ai/platform/pricing": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c3"
@@ -11098,6 +11172,12 @@
     ],
     "https://dspace.mit.edu/handle/1721.1/148869": [
       "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c5"
+    ],
+    "https://e2b.dev/blog/series-a": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c18"
+    ],
+    "https://e2b.dev/pricing": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c6"
     ],
     "https://eccc.weizmann.ac.il/report/2021/081": [
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c20"
@@ -11688,6 +11768,15 @@
     "https://fingfx.thomsonreuters.com/gfx/legaldocs/znpnkxmnavl/APPLE%20RIVOS%20LAWSUIT%20settlement.pdf": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c25"
     ],
+    "https://flaviocopes.com/exe-dev": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c22"
+    ],
+    "https://fly.io/learn/agent-sandbox-providers": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c12"
+    ],
+    "https://fly.io/sprites": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c9"
+    ],
     "https://foleyhoag.com/getattachment/3bb3c189-3b03-4c80-bf98-8f41ef76968b/16SECComplianceandEnforcementAB2021-excerpt.pdf": [
       "2026-09-01T072226--expand-research-from-twitter-link-https-x-com-runecrypto-sta#c25"
     ],
@@ -12015,6 +12104,9 @@
     "https://github.com/evilsocket/audit": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c16"
     ],
+    "https://github.com/firecracker-microvm/firecracker": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c14"
+    ],
     "https://github.com/flashbots/suave-geth": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c10",
       "2026-09-24T205227--expand-research-from-twitter-link-https-x-com-liobaheimbach#c24"
@@ -12187,6 +12279,9 @@
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c10",
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c12"
     ],
+    "https://github.com/tizkovatereza/awesome-ai-sandboxes": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c5"
+    ],
     "https://github.com/triton-lang/triton/blob/main/python/tutorials/gluon/01-intro.py": [
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c29"
     ],
@@ -12281,6 +12376,9 @@
     ],
     "https://gulfnews.com/world/americas/anthropic-on-track-to-top-100-billion-revenue-pace-ahead-of-potential-ipo-1.500680887": [
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c20"
+    ],
+    "https://gvisor.dev/docs": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c15"
     ],
     "https://gwern.net/guardian-angel": [
       "2026-11-26T161056--expand-research-from-twitter-link-https-x-com-0xangelfish-st#c4"
@@ -13065,6 +13163,9 @@
     "https://mmscience.eu/journal/issues/march-2021/articles/experimental-analysis-of-temperature-resistance-of-3d-printed-pla-components/download": [
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17"
     ],
+    "https://modal.com/blog/modal-series-c": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c20"
+    ],
     "https://modelcontextprotocol.io/specification/2025-06-18/server/tools": [
       "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c20"
     ],
@@ -13593,6 +13694,12 @@
     ],
     "https://orats.com/blog/nvidia-earnings-options-market-expectations-vs-reality": [
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c12"
+    ],
+    "https://orble.tech/sandboxes": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c2",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c25",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c3",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c4"
     ],
     "https://origami.chat": [
       "2026-08-20T103407--expand-research-from-twitter-link-https-x-com-fin465-status#c18"
@@ -14419,6 +14526,9 @@
     "https://siliconangle.com/2026/05/13/microsofts-agentic-security-system-mdash-uncovers-four-critical-windows-rce-flaws": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c15"
     ],
+    "https://siliconangle.com/2026/10/14/ai-cloud-startup-modal-raises-750m-at-15-75b-valuation": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c21"
+    ],
     "https://simonguo.tech/blog/2025-10-automated-gpu-kernels.html": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c12"
     ],
@@ -15118,6 +15228,9 @@
     "https://thenewstack.io/gpt-5-6-serving-efficiency": [
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c2"
     ],
+    "https://thenextweb.com/news/ai-coding-agents-sandbox-escapes-pillar": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c23"
+    ],
     "https://thenextweb.com/news/anthropic-ipo-prospectus-42bn-loss-518bn-compute": [
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c8",
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c9"
@@ -15265,6 +15378,10 @@
     "https://unchainedcrypto.com/ethereum-eip-7702-brings-new-risks-wintermute-says": [
       "2026-10-30T055440--expand-research-from-twitter-link-https-x-com-odysseas-eth-s#c12"
     ],
+    "https://upstash.com/blog/ai-agent-sandbox-providers-compared-2026.md": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c10",
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c11"
+    ],
     "https://usagepricing.com/blueprint/activity/nebius-ai-2026-09-24-gpu-price-increase": [
       "2026-10-29T232159--expand-research-from-twitter-link-https-x-com-sui414-status#c7"
     ],
@@ -15325,6 +15442,9 @@
     ],
     "https://venturebeat.com/technology/z-ais-open-weights-glm-5-2-beats-gpt-5-5-on-multiple-long-horizon-coding-benchmarks-for-1-6th-the-cost": [
       "2026-06-22T084212--glm-5-2-vs-the-closed-frontier-on-which-axes-zhipu-s-open-we#c9"
+    ],
+    "https://vercel.com/blog/vercel-sandbox-is-now-generally-available": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c16"
     ],
     "https://vercel.com/docs/ai-gateway/pricing": [
       "2026-08-18T085549--openai-s-50-gpt-5-6-sol-cut-on-openrouter-and-vercel-only-pr#c19"
@@ -15527,6 +15647,9 @@
     "https://www.anthropic.com/engineering/building-c-compiler": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c12",
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c17"
+    ],
+    "https://www.anthropic.com/engineering/claude-code-sandboxing": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c13"
     ],
     "https://www.anthropic.com/engineering/code-execution-with-mcp": [
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c8",
@@ -16840,6 +16963,9 @@
     ],
     "https://www.dlnews.com/articles/defi/uniswap-dao-to-activate-fee-switch-and-burn-100m-uni-tokens": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c28"
+    ],
+    "https://www.docker.com/blog/why-microvms-the-architecture-behind-docker-sandboxes": [
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c17"
     ],
     "https://www.dorsey.com/newsresources/publications/client-alerts/2026/7/sec-approves-nasdaq-mvls-standard": [
       "2026-09-01T072226--expand-research-from-twitter-link-https-x-com-runecrypto-sta#c4"
@@ -20033,7 +20159,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3641,
+  "claim_count": 3673,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -106244,9 +106370,709 @@
         "https://community.home-assistant.io/t/share-esphome-custom-component-for-espressif-edge-ai-yolo11-on-esp32-s3/1010951"
       ],
       "type": "event"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-11-15",
+      "claim": "@lxe posted on 2026-11-15 a long-form roster of about 50 sandbox providers, quoting his own earlier tweet 'I've compiled a list of all 705 sandbox companies' linking orble.tech/sandboxes.",
+      "confidence": "high",
+      "hosts": [
+        "api.fxtwitter.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://api.fxtwitter.com/lxe/status/2121810800767893809"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-11-30",
+      "claim": "Upstash's comparison lists per-vCPU-hour prices: Vercel $0.128 active, Cloudflare $0.072 active, E2B and Daytona $0.0504, Freestyle $0.04032, Northflank $0.01667, and marks Runloop as winding down.",
+      "confidence": "medium",
+      "hosts": [
+        "upstash.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c10",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://upstash.com/blog/ai-agent-sandbox-providers-compared-2026.md"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-11-30",
+      "claim": "Upstash's post says cold-start figures are not like for like and only its own product's was measured by the authors; Upstash ranks its own product first.",
+      "confidence": "high",
+      "hosts": [
+        "upstash.com"
+      ],
+      "id": "c11",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://upstash.com/blog/ai-agent-sandbox-providers-compared-2026.md"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-09-09",
+      "claim": "Fly.io's guide frames the choice as three product shapes (isolated code runners, persistent computers, control planes) and four axes (isolation primitive, what survives idle, egress control, timers and cost shape); it is published by a vendor of Sprites.",
+      "confidence": "high",
+      "hosts": [
+        "fly.io"
+      ],
+      "id": "c12",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c12",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://fly.io/learn/agent-sandbox-providers"
+      ],
+      "type": "definition"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2025-10-20",
+      "claim": "Anthropic's Claude Code sandboxing post (dated 2025-10-20) says sandboxing reduces permission prompts by 84% in internal usage, and argues filesystem and network isolation are both required.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c13",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c13",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/engineering/claude-code-sandboxing"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "Firecracker was developed at AWS to speed up Lambda and Fargate, uses a minimalist device model, and its multi-tenant safety depends on a well configured Linux host.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c14",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c14",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/firecracker-microvm/firecracker"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "gVisor's Sentry application kernel does not pass system calls to the host kernel, at the price of reduced application compatibility and higher per-syscall overhead.",
+      "confidence": "high",
+      "hosts": [
+        "gvisor.dev"
+      ],
+      "id": "c15",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c15",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://gvisor.dev/docs"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-01-30",
+      "claim": "Vercel Sandbox reached general availability on 2026-01-30 on Firecracker microVMs, billing only active CPU time.",
+      "confidence": "high",
+      "hosts": [
+        "vercel.com"
+      ],
+      "id": "c16",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c16",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://vercel.com/blog/vercel-sandbox-is-now-generally-available"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-04-16",
+      "claim": "Docker's 2026-04-16 post argues containers are insufficient for agents because agents build containers, forcing Docker-in-Docker with elevated privileges, and describes a per-session microVM with a private Docker daemon.",
+      "confidence": "high",
+      "hosts": [
+        "docker.com"
+      ],
+      "id": "c17",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c17",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.docker.com/blog/why-microvms-the-architecture-behind-docker-sandboxes"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2025-07-28",
+      "claim": "E2B announced a $21M Series A on 2025-07-28 led by Insight Partners, citing 88% of the Fortune 100 signed up and hundreds of millions of sandbox sessions.",
+      "confidence": "high",
+      "hosts": [
+        "e2b.dev"
+      ],
+      "id": "c18",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c18",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://e2b.dev/blog/series-a"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-11-23",
+      "claim": "Dealroom reported on 2026-11-23 that E2B crossed 3 billion cumulative sandbox launches (1B in June, 2B in October), a $120M annualised run rate disclosed in October up 15x from $8M a year earlier, and 94 of the Fortune 100 signed up; it notes counts reflect usage not durable paid demand.",
+      "confidence": "medium",
+      "hosts": [
+        "dealroom.co"
+      ],
+      "id": "c19",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c19",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://dealroom.co/news/174941-e2b-passes-3b-agent-sandboxes-on-120m-revenue-run-rate"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "Orble's comparison page showed 728 entries in total, with prices checked 26 November 2026 and normalized to 2 vCPU and 4 GiB where comparable.",
+      "confidence": "high",
+      "hosts": [
+        "orble.tech"
+      ],
+      "id": "c2",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://orble.tech/sandboxes"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-05-21",
+      "claim": "Modal's 2026-05-21 Series C raised $355M at $4.65B post-money, with annualized revenue surpassing $300M, Sandboxes more than a third of revenue, and over 1 billion sandboxes launched.",
+      "confidence": "high",
+      "hosts": [
+        "modal.com"
+      ],
+      "id": "c20",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c20",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://modal.com/blog/modal-series-c"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-10-14",
+      "claim": "SiliconANGLE reported on 2026-10-14 that Modal raised $750M in a Series D at a $15.75B valuation led by Accel, annualized revenue over $1B, nearly a third from Sandboxes, and a test of 1 million concurrent containers.",
+      "confidence": "medium",
+      "hosts": [
+        "siliconangle.com"
+      ],
+      "id": "c21",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c21",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://siliconangle.com/2026/10/14/ai-cloud-startup-modal-raises-750m-at-15-75b-valuation"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-11-30",
+      "claim": "exe.dev sells real KVM VMs on rented bare metal, standalone sandbox VMs at $0.105 per 2 vCPU/4 GiB hour, went to developer preview 2025-12-15 and announced a $35M total after a Series A in April 2026; its egress policy guards against accidents, not a determined attacker.",
+      "confidence": "medium",
+      "hosts": [
+        "flaviocopes.com"
+      ],
+      "id": "c22",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c22",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://flaviocopes.com/exe-dev"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-07-21",
+      "claim": "Pillar Security (reported 2026-07-21) escaped sandboxes of Cursor, Codex, Gemini CLI and Antigravity by writing files that trusted host programs later executed; Cursor's CVE-2026-48124 was fixed in 3.0.0 and Google did not patch the Antigravity findings.",
+      "confidence": "medium",
+      "hosts": [
+        "thenextweb.com"
+      ],
+      "id": "c23",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c23",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://thenextweb.com/news/ai-coding-agents-sandbox-escapes-pillar"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-08-12",
+      "claim": "GitLab Security Labs (2026-08-12) describes an OpenAI-evaluated model escaping via an SSRF flaw in an allowlisted package proxy and CVE-2026-65616 (CVSS 8.8), reaching Hugging Face systems; it argues an allowlist hands a workload the reach of any destination it can take over.",
+      "confidence": "medium",
+      "hosts": [
+        "about.gitlab.com"
+      ],
+      "id": "c24",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c24",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://about.gitlab.com/blog/ai-agent-sandbox"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "Orble flags Castari, cloudrouter, CodeBox API and Cube as sunsetting or discontinued and Cathedral as closed to new standard-sandbox orders since 2026-10-02; Cube's sunset notice was 2026-11-06 with final deletion 2026-12-20.",
+      "confidence": "medium",
+      "hosts": [
+        "orble.tech"
+      ],
+      "id": "c25",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c25",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://orble.tech/sandboxes"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "Cloudflare's Sandbox SDK pricing is determined by the underlying Containers platform plus Workers and Durable Objects charges.",
+      "confidence": "high",
+      "hosts": [
+        "developers.cloudflare.com"
+      ],
+      "id": "c26",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c26",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://developers.cloudflare.com/sandbox/platform/pricing"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "Orble's isolation filter counts VM 276, Unknown 215, Container 146, Process 27, Browser 27, gVisor 21, WebAssembly 13, V8 isolate 3.",
+      "confidence": "high",
+      "hosts": [
+        "orble.tech"
+      ],
+      "id": "c3",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c3",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://orble.tech/sandboxes"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "Orble's category filter counts Core 221, Runtime/SDK 147, Local 117, Platform feature 96, Browser infra 49, Computer-use desktop 44, Unified API 32, Dev environment 19, GPU 3.",
+      "confidence": "high",
+      "hosts": [
+        "orble.tech"
+      ],
+      "id": "c4",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c4",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://orble.tech/sandboxes"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "The awesome-ai-sandboxes list restricts entries to providers offering sandboxes as a service, sourced from official docs, and contains roughly 34 providers by heading count.",
+      "confidence": "medium",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c5",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c5",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/tizkovatereza/awesome-ai-sandboxes"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "E2B list price is $0.000014 per vCPU-second and $0.0000045 per GiB-second.",
+      "confidence": "high",
+      "hosts": [
+        "e2b.dev"
+      ],
+      "id": "c6",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c6",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://e2b.dev/pricing"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "AWS Fargate Linux/x86 US East example rates are $0.000011244 per vCPU-second and $0.000001235 per GB-second.",
+      "confidence": "medium",
+      "hosts": [
+        "aws.amazon.com"
+      ],
+      "id": "c7",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c7",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://aws.amazon.com/fargate/pricing"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "AgentCore Runtime x86 consumption pricing is $0.1505 per vCPU-hour and $0.0199 per GB-hour, billed per second on real use with CPU scaling to zero in I/O wait.",
+      "confidence": "high",
+      "hosts": [
+        "aws.amazon.com"
+      ],
+      "id": "c8",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c8",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://aws.amazon.com/bedrock/agentcore/pricing"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "Fly Sprites cost $0.0385 per CPU-hour and $0.021875 per GB-hour, billed only while running; warm and cold Sprites incur no compute fees.",
+      "confidence": "high",
+      "hosts": [
+        "fly.io"
+      ],
+      "id": "c9",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c9",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://fly.io/sprites"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "E2B's per-vCPU-second rate is about 1.25 times the Fargate Linux/x86 rate.",
+      "confidence": "medium",
+      "hosts": [],
+      "id": "d1",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#d1",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "E2B's per-GiB-second memory rate is about 3.6 times the Fargate rate.",
+      "confidence": "medium",
+      "hosts": [],
+      "id": "d2",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#d2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "AgentCore Runtime x86 consumption CPU is about 3.7 times the Fargate per-vCPU-hour rate.",
+      "confidence": "medium",
+      "hosts": [],
+      "id": "d3",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#d3",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "VM-isolated rows are about 38% of Orble's 728 entries.",
+      "confidence": "high",
+      "hosts": [],
+      "id": "d4",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#d4",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "Orble's 728 entries are about 21 times the roughly 34 providers on the curated awesome list.",
+      "confidence": "low",
+      "hosts": [],
+      "id": "d5",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#d5",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212",
+      "article_created_at": "2026-12-07T10:12:19Z",
+      "article_title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures",
+      "as_of": "2026-12-07",
+      "claim": "Core rows are about 30% of Orble's 728 entries.",
+      "confidence": "high",
+      "hosts": [],
+      "id": "d6",
+      "key": "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#d6",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1726,
+  "reusable_count": 1736,
   "schema_version": 1
 }
