@@ -24,6 +24,6 @@
   "dependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "dompurify": "^3.5.0",
-    "marked": "^18.3.0"
+    "marked": "^18.4.0"
   }
 }
