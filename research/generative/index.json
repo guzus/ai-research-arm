@@ -3982,5 +3982,19 @@
     "tags": [
       "twitter-seed"
     ]
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-poteto-status",
+    "file": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-08T06:00:44Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/poteto/status/2130046873268334977\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
