@@ -50,6 +50,40 @@ class ClassifyTest(unittest.TestCase):
                 v = self.classify_text(transcript(result(is_error=True, **kw)))
                 self.assertEqual("failed", v["outcome"])
 
+    def test_final_message_is_reported_for_a_successful_run(self):
+        # ai-news run 47928660723: is_error false, 5 turns, $0.25, no file.
+        # The agent's prose is the only diagnostic, so it must survive.
+        v = self.classify_text(transcript(result(
+            num_turns=5, total_cost_usd=0.25,
+            result="I could not run the search wrappers:\nBash was denied. key sk-abcdefgh12345678")))
+        self.assertEqual("success", v["outcome"])
+        self.assertIn("Bash was denied", v["final_message"])
+        self.assertNotIn("\n", v["final_message"])
+        self.assertNotIn("abcdefgh12345678", v["final_message"])
+        long = self.classify_text(transcript(result(result="x" * 5000)))
+        self.assertLessEqual(len(long["final_message"]), cce.MAX_REASON_CHARS + 3)
+
+    def test_permission_denials_report_tool_names_never_inputs(self):
+        v = self.classify_text(transcript(result(permission_denials=[
+            {"tool_name": "Bash", "tool_input": {"command": "curl https://secret.example/?t=TOKEN"}},
+            {"tool_name": "Bash", "tool_input": {"command": "uv run x"}},
+            {"tool_name": "WebFetch", "tool_input": {"url": "https://a.example"}},
+            {"tool_name": "bad name\n::error::x", "tool_input": {}},
+            "not-a-dict",
+        ])))
+        self.assertEqual("Bash x2, unknown x2, WebFetch x1", v["permission_denials"])
+        self.assertNotIn("secret", json.dumps(v))
+        self.assertEqual("", self.classify_text(transcript(result()))["permission_denials"])
+
+    def test_github_output_carries_the_new_fields_on_one_line_each(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "out"
+            cce.write_github_output(out, self.classify_text(transcript(result(
+                result="line one\nline two", permission_denials=[{"tool_name": "Bash"}]))))
+            lines = out.read_text().splitlines()
+        self.assertIn("final_message=line one line two", lines)
+        self.assertIn("permission_denials=Bash x1", lines)
+
     def test_missing_result_object_is_unknown(self):
         v = self.classify_text(transcript({"type": "system"}, {"type": "assistant"}))
         self.assertEqual("unknown", v["outcome"])
@@ -99,7 +133,8 @@ class ClassifyTest(unittest.TestCase):
             lines = out.read_text().splitlines()
             keys = [line.split("=", 1)[0] for line in lines]
             self.assertEqual(["outcome", "reason", "num_turns", "total_cost_usd",
-                              "error_status"], keys)
+                              "error_status", "final_message",
+                              "permission_denials"], keys)
             self.assertEqual("outcome=dead-start", lines[0])
             self.assertNotIn("\n", lines[1])
 

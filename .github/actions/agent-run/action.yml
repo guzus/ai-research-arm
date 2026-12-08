@@ -719,7 +719,25 @@ runs:
           exit 1
         fi
 
-        git add -- "${pathspecs[@]}"
+        # Stage only pathspecs that match something. `git add -- <exact file>`
+        # exits 128 ("pathspec ... did not match any files") when the agent
+        # never wrote that file, which hid the real story — an agent that
+        # ended without output — behind a git error. The missing output is
+        # reported, with the agent's own reason, by the two steps below.
+        present=()
+        for pathspec in "${pathspecs[@]}"; do
+          if [ -n "$(git ls-files --cached --others --exclude-standard -- "$pathspec" | head -c 1)" ]; then
+            present+=("$pathspec")
+          else
+            echo "${LABEL}: nothing exists under '${pathspec}'."
+          fi
+        done
+        if [ "${#present[@]}" -eq 0 ]; then
+          echo "${LABEL} left nothing to stage under allowed output path(s)."
+          exit 0
+        fi
+
+        git add -- "${present[@]}"
         if git diff --cached --quiet -- "${pathspecs[@]}"; then
           echo "${LABEL} left no uncommitted changes under allowed output path(s)."
           exit 0
@@ -731,6 +749,73 @@ runs:
       id: post
       shell: bash
       run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+    # An agent can end "success" having written nothing: it explains in prose
+    # that a tool was refused, a source was unreachable, or access was denied,
+    # and the run then fails on the output contract. Surface the agent's own
+    # final message (redacted, bounded, one line) and the NAMES of any denied
+    # tools as the error, so the red run states its cause. Annotation only:
+    # "Require committed output" below stays the step that fails the run and
+    # keeps its outputs contract.
+    - name: Explain missing agent output
+      if: inputs.expected-paths != ''
+      shell: bash
+      env:
+        EXPECTED_PATHS: ${{ inputs.expected-paths }}
+        LABEL: ${{ inputs.label }}
+        PRE_SHA: ${{ steps.pre.outputs.sha }}
+        EFFECTIVE_BACKEND: ${{ steps.reselect.outputs.backend || steps.select.outputs.backend }}
+        EFFECTIVE_ADAPTER: ${{ steps.reselect.outputs.adapter || steps.select.outputs.adapter }}
+        EXEC_FILE: ${{ steps.reselect.outputs.adapter != 'opencode' && steps.reselect.outputs.adapter != 'cursor' && (steps.run-zai-fallback.outputs.execution_file || steps.run-zai-fallback-bots.outputs.execution_file || steps.run-claude.outputs.execution_file || steps.run-claude-bots.outputs.execution_file || steps.run-fireworks.outputs.execution_file || steps.run-fireworks-bots.outputs.execution_file || steps.run-chubby.outputs.execution_file || steps.run-zai.outputs.execution_file || steps.run-zai-bots.outputs.execution_file) || '' }}
+      run: |
+        set -euo pipefail
+        missing=()
+        while IFS= read -r pathspec; do
+          pathspec="${pathspec#"${pathspec%%[![:space:]]*}"}"
+          pathspec="${pathspec%"${pathspec##*[![:space:]]}"}"
+          [ -z "$pathspec" ] && continue
+          if [ -z "$(git diff --name-only "${PRE_SHA}..HEAD" -- "$pathspec" | head -c 1)" ]; then
+            missing+=("$pathspec")
+          fi
+        done <<< "$EXPECTED_PATHS"
+        if [ "${#missing[@]}" -eq 0 ]; then
+          exit 0
+        fi
+
+        # Workflow commands are line-based; keep the untrusted text on one
+        # line and neutralise the escapes GitHub decodes inside a message.
+        sanitize() {
+          local value="$1"
+          value="${value//%/%25}"
+          value="${value//$'\r'/ }"
+          value="${value//$'\n'/ }"
+          value="${value//::/: :}"
+          printf '%s' "$value"
+        }
+        detail="backend ${EFFECTIVE_BACKEND:-unknown}"
+        if [ "$EFFECTIVE_ADAPTER" = "opencode" ] || [ "$EFFECTIVE_ADAPTER" = "cursor" ]; then
+          detail="${detail}; the isolated ${EFFECTIVE_ADAPTER} adapter reports its typed result in its own notice above"
+        elif [ -n "$EXEC_FILE" ]; then
+          verdict_file="$(mktemp "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/agent-run-verdict.XXXXXX")"
+          python3 scripts/classify_claude_execution.py "$EXEC_FILE" --github-output "$verdict_file" >/dev/null
+          outcome="$(sed -n 's/^outcome=//p' "$verdict_file" | head -n1)"
+          reason="$(sed -n 's/^reason=//p' "$verdict_file" | head -n1)"
+          final_message="$(sed -n 's/^final_message=//p' "$verdict_file" | head -n1)"
+          denials="$(sed -n 's/^permission_denials=//p' "$verdict_file" | head -n1)"
+          rm -f "$verdict_file"
+          detail="${detail}; agent ended ${outcome:-unknown} (${reason:-no detail})"
+          if [ -n "$denials" ]; then
+            detail="${detail}; denied tool calls: ${denials}"
+          fi
+          if [ -n "$final_message" ]; then
+            detail="${detail}; agent's final message: ${final_message}"
+          else
+            detail="${detail}; the agent left no final message"
+          fi
+        else
+          detail="${detail}; no execution transcript was reported"
+        fi
+        echo "::error title=${LABEL} wrote no output::$(sanitize "missing ${missing[*]} — ${detail}")"
 
     - name: Resolve allowed diff paths
       id: allowed

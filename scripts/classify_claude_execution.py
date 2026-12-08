@@ -32,6 +32,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -41,6 +42,42 @@ from summarize_claude_execution import parse_objects, redact, summarize  # noqa:
 
 DEAD_START_MAX_TURNS = 1
 MAX_REASON_CHARS = 400
+MAX_DENIED_TOOLS = 8
+TOOL_NAME_RE = re.compile(r"^[A-Za-z0-9_.-]{1,64}$")
+
+
+def _final_message(result_obj: dict[str, Any]) -> str:
+    """The agent's own last words, redacted and bounded, for ANY outcome.
+
+    A run can end `is_error: false` and still have written nothing (the agent
+    explains in prose that a tool was refused or a source was unreachable).
+    That explanation is the only useful diagnostic, so it is surfaced here.
+    """
+    text = result_obj.get("result")
+    if not isinstance(text, str):
+        return ""
+    message = redact(text)
+    if len(message) > MAX_REASON_CHARS:
+        message = message[: MAX_REASON_CHARS - 1] + "..."
+    return message
+
+
+def _permission_denials(result_obj: dict[str, Any]) -> str:
+    """`Bash x3, WebFetch x1` — tool NAMES only, never a denied call's input."""
+    denials = result_obj.get("permission_denials")
+    if not isinstance(denials, list):
+        return ""
+    counts: dict[str, int] = {}
+    for denial in denials:
+        name = denial.get("tool_name") if isinstance(denial, dict) else None
+        if not isinstance(name, str) or not TOOL_NAME_RE.match(name):
+            name = "unknown"
+        counts[name] = counts.get(name, 0) + 1
+    ranked = sorted(counts.items(), key=lambda item: (-item[1], item[0]))
+    parts = [f"{name} x{count}" for name, count in ranked[:MAX_DENIED_TOOLS]]
+    if len(ranked) > MAX_DENIED_TOOLS:
+        parts.append(f"+{len(ranked) - MAX_DENIED_TOOLS} more")
+    return ", ".join(parts)
 
 
 def _as_int(value: Any, default: int) -> int:
@@ -75,7 +112,8 @@ def classify(objects: list[dict[str, Any]]) -> dict[str, Any]:
             result_obj = obj  # keep the LAST result object
     if result_obj is None:
         return {"outcome": "unknown", "reason": "no result object in transcript",
-                "num_turns": None, "total_cost_usd": None, "error_status": None}
+                "num_turns": None, "total_cost_usd": None, "error_status": None,
+                "final_message": "", "permission_denials": ""}
 
     is_error = result_obj.get("is_error") is True
     num_turns = _as_int(result_obj.get("num_turns"), default=0)
@@ -101,18 +139,22 @@ def classify(objects: list[dict[str, Any]]) -> dict[str, Any]:
                   + (f", API status {status}" if status else "") + ")"
                   + (f": {message}" if message else ""))
     return {"outcome": outcome, "reason": reason, "num_turns": num_turns,
-            "total_cost_usd": cost, "error_status": status}
+            "total_cost_usd": cost, "error_status": status,
+            "final_message": _final_message(result_obj),
+            "permission_denials": _permission_denials(result_obj)}
 
 
 def classify_file(path: Path) -> dict[str, Any]:
     if not path.is_file():
         return {"outcome": "unknown", "reason": f"execution transcript not found: {path}",
-                "num_turns": None, "total_cost_usd": None, "error_status": None}
+                "num_turns": None, "total_cost_usd": None, "error_status": None,
+                "final_message": "", "permission_denials": ""}
     try:
         text = path.read_text(errors="replace")
     except OSError as exc:
         return {"outcome": "unknown", "reason": f"cannot read transcript: {exc}",
-                "num_turns": None, "total_cost_usd": None, "error_status": None}
+                "num_turns": None, "total_cost_usd": None, "error_status": None,
+                "final_message": "", "permission_denials": ""}
     return classify(parse_objects(text))
 
 
@@ -125,6 +167,8 @@ def write_github_output(path: Path, verdict: dict[str, Any]) -> None:
         handle.write(f"num_turns={one_line(verdict['num_turns'])}\n")
         handle.write(f"total_cost_usd={one_line(verdict['total_cost_usd'])}\n")
         handle.write(f"error_status={one_line(verdict['error_status'])}\n")
+        handle.write(f"final_message={one_line(verdict.get('final_message'))}\n")
+        handle.write(f"permission_denials={one_line(verdict.get('permission_denials'))}\n")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -137,7 +181,8 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.execution_file is None:
         verdict = {"outcome": "unknown", "reason": "no execution transcript path given",
-                   "num_turns": None, "total_cost_usd": None, "error_status": None}
+                   "num_turns": None, "total_cost_usd": None, "error_status": None,
+                   "final_message": "", "permission_denials": ""}
     else:
         verdict = classify_file(args.execution_file)
 
