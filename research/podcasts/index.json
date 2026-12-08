@@ -1,9 +1,232 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-07T16:07:00Z",
+  "updated_at": "2026-12-08T05:24:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "nvidia:3GC2Km67WVk",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
+      "url": "https://www.youtube.com/watch?v=3GC2Km67WVk",
+      "video_id": "3GC2Km67WVk",
+      "audio_url": null,
+      "published_at": "2026-12-08T01:54:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T05:24:00Z",
+      "duration_s": 2555,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-08T05:24:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:QBOMbphmJQI",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
+      "url": "https://www.youtube.com/watch?v=QBOMbphmJQI",
+      "video_id": "QBOMbphmJQI",
+      "audio_url": null,
+      "published_at": "2026-12-07T23:54:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T05:24:00Z",
+      "duration_s": 2040,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-08T05:24:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:Jc46W--7qZ8",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "Securing AI Agents With Open Models and Real-Time Controls",
+      "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8",
+      "video_id": "Jc46W--7qZ8",
+      "audio_url": null,
+      "published_at": "2026-12-07T22:54:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T05:24:00Z",
+      "duration_s": 1673,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-08T05:24:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "latent-space:Ra9R_egIXLQ",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "Why Multiply Labs Wants Humanoids Without Legs — Fred Parietti",
+      "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+      "video_id": "Ra9R_egIXLQ",
+      "audio_url": null,
+      "published_at": "2026-12-07T22:54:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T05:24:00Z",
+      "duration_s": 5434,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-08T05:24:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "interconnects:pod-10bzc595r9l40",
+      "show_id": "interconnects",
+      "show": "Interconnects (narrated essays)",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "research",
+        "audio-only"
+      ],
+      "title": "RSI's human factors",
+      "url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/228296838/c7e01e6328c9c02dedf0ad27b86e0cb7.mp3",
+      "video_id": null,
+      "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/228296838/c7e01e6328c9c02dedf0ad27b86e0cb7.mp3",
+      "published_at": "2026-12-07T22:01:00Z",
+      "published_precision": "exact",
+      "first_seen_at": "2026-12-08T05:24:00Z",
+      "duration_s": 447,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": "I appreciate you all, and I’m back to writing more after a busy fall.The AI industry has a blindspot for how crucial humans are to building the leading models. There’s a much bigger blindspot for how hard it is"
+    },
+    {
+      "id": "mlst:phJuX__-a5Q",
+      "show_id": "mlst",
+      "show": "Machine Learning Street Talk",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "research"
+      ],
+      "title": "Why the People Who Verify Proofs Assume Everything Can Break (Jeremy Avigad)",
+      "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
+      "video_id": "phJuX__-a5Q",
+      "audio_url": null,
+      "published_at": "2026-12-07T20:54:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T05:24:00Z",
+      "duration_s": 2852,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:-BjpbKmqaNE",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "15 Ideas for Doing More With AI Right Now",
+      "url": "https://www.youtube.com/watch?v=-BjpbKmqaNE",
+      "video_id": "-BjpbKmqaNE",
+      "audio_url": null,
+      "published_at": "2026-12-07T18:54:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T05:24:00Z",
+      "duration_s": 1481,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:WZJYnB_Xme8",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "How NTT DATA Builds Sovereign AI With NVIDIA",
+      "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8",
+      "video_id": "WZJYnB_Xme8",
+      "audio_url": null,
+      "published_at": "2026-12-07T16:54:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T05:24:00Z",
+      "duration_s": 143,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "ai-explained:S402tNrNeg4",
       "show_id": "ai-explained",
@@ -7592,182 +7815,6 @@
         }
       ],
       "description": "[One Million AI Engineer Special] We’re celebrating one million subscribers on the AI Engineer YouTube channel with Mihail Eric, who teaches Stanford’s Modern Software Developer course and leads AI at Monaco. What do you assign when students can finish last year’s homework with one prompt? For the second run of Stanford’s CS146S, Mihail Eric brought open-source maintainers into the course. Students have to understand an unfamiliar repo, propose a change, and explain it to the person who will review their"
-    },
-    {
-      "id": "latent-space:rSWiNE92xqM",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "Rebuilding GitHub for the Agent Era — Jay Parikh, EVP of CoreAI, Microsoft",
-      "url": "https://www.youtube.com/watch?v=rSWiNE92xqM",
-      "video_id": "rSWiNE92xqM",
-      "audio_url": null,
-      "published_at": "2026-11-08T01:22:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-08T13:52:00Z",
-      "duration_s": 1395,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 4332,
-        "checked_at": "2026-11-08T13:52:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Even with all that shift, um the human adoption of GitHub has been growing as well. They're now up to 225 million developers. I remember when 80 million developers was was a big deal for them. And adding basically one developer every second of every of the year. And that's enormous and mindboggling.",
-          "at_s": 71,
-          "url": "https://www.youtube.com/watch?v=rSWiNE92xqM&t=71s"
-        },
-        {
-          "text": "And there's 17.9 billion code pushes. There's 34.3 billion commits. There is um 1.3 billion PRs. And then the open source community continues to build and share even more than it did last year. It's up two and a half times. So we saw 2 1.5 billion contributions on the platform in open-source community or projects.",
-          "at_s": 260,
-          "url": "https://www.youtube.com/watch?v=rSWiNE92xqM&t=260s"
-        },
-        {
-          "text": "One thing that uh is very important I feel like one of the endorsements you guys got was Pete Steinberger openclaw probably one of your top 0.001% 001 percentile users um like really pushing GitHub to its limits. I think one of his interesting pushes is the end of the pull request maybe.",
-          "at_s": 382,
-          "url": "https://www.youtube.com/watch?v=rSWiNE92xqM&t=382s"
-        },
-        {
-          "text": "And but like it does make me think like you know how GitHub has the the whole like language breakdown like oh this this repo is like 76% Rust 50% doesn't matter anymore, right? So like what is a repo? What is what is code even? What are we storing? Right?",
-          "at_s": 502,
-          "url": "https://www.youtube.com/watch?v=rSWiNE92xqM&t=502s"
-        },
-        {
-          "text": "I'm going to get rid of, you know, 1980 of them and then 20 of them I'll use, but the other 1980 I've got to maintain now, right? So, it is one of those where you have to choose where you're going to like put your dollars, your people, your time.",
-          "at_s": 1104,
-          "url": "https://www.youtube.com/watch?v=rSWiNE92xqM&t=1104s"
-        },
-        {
-          "text": "I think revenue is a bit too like I'm not responsible for revenue as a coder, right? But at least I ship features. I think being able to talk about how that turns into some ROI, maybe not revenue, cost savings, we know cost, cost savings or hey, this increased engagement or retention or it improved seesat.",
-          "at_s": 1325,
-          "url": "https://www.youtube.com/watch?v=rSWiNE92xqM&t=1325s"
-        }
-      ],
-      "description": "GitHub’s next scaling challenge is the agent workload. The platform has 225 million developers and handled 34.3 billion commits over the past year. Jay Parikh, EVP of CoreAI at Microsoft, joins us straight after his GitHub Universe keynote to talk about rebuilding the software-development stack for that scale. We get into Copilot Fusion’s approach to model orchestration and the quality–cost frontier; the harness underneath it; agents that carry a session across phone, desktop and VS Code; and the infrastructure work"
-    },
-    {
-      "id": "cognitive-revolution:ZZwrUPxU1GY",
-      "show_id": "cognitive-revolution",
-      "show": "The Cognitive Revolution",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "AI:AM: Is THIS the AI We Want? Alarming Acceleration, AI Election Bets, GPU Trading & AI-Native VC",
-      "url": "https://www.youtube.com/watch?v=ZZwrUPxU1GY",
-      "video_id": "ZZwrUPxU1GY",
-      "audio_url": null,
-      "published_at": "2026-11-07T20:24:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T23:54:00Z",
-      "duration_s": 5177,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 14700,
-        "checked_at": "2026-11-10T02:53:00Z",
-        "attempts": 7
-      },
-      "excerpts": [
-        {
-          "text": "But we also find these models are very well calibrated. For example, um if a model assigns an 80% chance of a candidate winning across all of the elections where assigns a similar 80% chance, it is right around 80% of the time, which is essentially what you do to measure the calibration of these models.",
-          "at_s": 1311,
-          "url": "https://www.youtube.com/watch?v=ZZwrUPxU1GY&t=1311s"
-        },
-        {
-          "text": "Our Thursday guest was Mike San Miguel of Luxer Technology, which came up in Bitcoin mining and now trades new and refurbished GPU servers. When he says 550 to 650, he means $550,000 to $650,000 for one 8GPU server. So what what is what is trading frequently? Um right now it's mostly B300s. Uh 300s are trading frequently. Yeah.",
-          "at_s": 1938,
-          "url": "https://www.youtube.com/watch?v=ZZwrUPxU1GY&t=1938s"
-        },
-        {
-          "text": "Like, uh, I think they might be going down to 49% uh, I know typically 50% or more. um you you can't sell uh to companies at around 50% by by a Chinese entity. Do do they do this but you know a lot of Chinese entities will go through a Cayman Islands or BBI or whatever.",
-          "at_s": 2405,
-          "url": "https://www.youtube.com/watch?v=ZZwrUPxU1GY&t=2405s"
-        },
-        {
-          "text": "Then Pash turned to China and the pressure on American companies over their Chinese customers. Like for example, Oracle selling capacity to Tencent, $7 billion of capacity that was cancelled, right? So the National Security Infrastructure is pressuring these companies to cancel that, right? It's an American company doing business. It's outside China. They're not sending chips into China.",
-          "at_s": 2643,
-          "url": "https://www.youtube.com/watch?v=ZZwrUPxU1GY&t=2643s"
-        },
-        {
-          "text": "And so uh we run you know thousands of jobs here at theory ventures that are powered by AI agents. If you ask me what's the distribution of immediacy for those jobs? Well, I'll tell you okay maybe 5 to 10% is right now and maybe 40 to 60% is I'd like to see it before my next meeting.",
-          "at_s": 2937,
-          "url": "https://www.youtube.com/watch?v=ZZwrUPxU1GY&t=2937s"
-        },
-        {
-          "text": "Like you're going to get 50 million Patrick Collison. You're going to get 50 million Elon Musks. You're going to get like humans who give them capital to deploy. You're going to get agents coordinating investments into businesses built by agents for agents.",
-          "at_s": 4322,
-          "url": "https://www.youtube.com/watch?v=ZZwrUPxU1GY&t=4322s"
-        }
-      ],
-      "description": "Nathan Labenz and Prakash Narayanan examine mounting evidence of rapid AI acceleration alongside guests Brian Zhou of Thoughtful, Mike San Miguel of Luxor Technology, and Bryan Bischof of Theory Ventures. The discussions unpack how frontier agents fared when trading real money on midterm election forecasts, the intense physical constraints and compliance rules shaping secondary GPU transactions, and how venture firms use thousands of agent runs to identify alpha. Anchored by METR's assessment and Anthropic's amended regulatory filings, the hosts explore"
-    },
-    {
-      "id": "all-in:2v8b062QzTI",
-      "show_id": "all-in",
-      "show": "All-In Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Midterm Blood Bath, $4T AI Sell Off, Data Center Freeze, What’s Next for Trump",
-      "url": "https://www.youtube.com/watch?v=2v8b062QzTI",
-      "video_id": "2v8b062QzTI",
-      "audio_url": null,
-      "published_at": "2026-11-07T18:24:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-07T23:54:00Z",
-      "duration_s": 5584,
-      "transcript": {
-        "available": true,
-        "source": "asr",
-        "words": 16776,
-        "checked_at": "2026-11-07T23:54:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Obviously, the Democrats sweeped both chambers of Congress. They won at least 29 governor races. Dems will wind up with 54 or 55 or 56 seats, depending on how Alaska and Mississippi wind up. They have a lot of votes still coming in. In the House, Dems will have at least 250 seats, maybe even 260.",
-          "at_s": 223,
-          "url": "https://www.youtube.com/watch?v=2v8b062QzTI&t=223s"
-        },
-        {
-          "text": "You've got an employment tick down to almost record low, 4.1%. You've got still pretty healthy GDP growth. In the first half of the year, it was around 2.1 to 2.5%. Then third quarter, the tracking by GDP now is 3.7%.",
-          "at_s": 458,
-          "url": "https://www.youtube.com/watch?v=2v8b062QzTI&t=458s"
-        },
-        {
-          "text": "The most optimistic country for AI is China. 93% of Chinese citizens think AI will mostly help people in the country. And 93% of people think AI will make their daily lives better in China. And we can believe or not believe how gallop does their surveys in China. The US is fourth last. We are worse than Afghanistan.",
-          "at_s": 950,
-          "url": "https://www.youtube.com/watch?v=2v8b062QzTI&t=950s"
-        },
-        {
-          "text": "And we got a 10% cut in the price of Brent crude. It will go from, you know, it's been as high as 117. It'll go from 110 to 70. If this war ends, gas prices will drop, diesel will drop, the price of food will drop.",
-          "at_s": 2168,
-          "url": "https://www.youtube.com/watch?v=2v8b062QzTI&t=2168s"
-        },
-        {
-          "text": "It was 95% before the midterms. And the Wall Street Journal reported today that the haircut could be baked in now instead of 1.5 to 2 trillion and then going to 3 or 4 trillion as Gavin Baker said on this podcast, we could be looking at a 1 trillion, 1.6 trillion. Today, markets have rebounded a bit.",
-          "at_s": 3249,
-          "url": "https://www.youtube.com/watch?v=2v8b062QzTI&t=3249s"
-        },
-        {
-          "text": "Then the job of doing the next large model will not occur free bird on U.S. soil. It might occur in Saudi Arabia, UAE, Qatar, Malaysia, Singapore. We're going to be a net importer of tokens. And this will be the biggest cell phone ever, because all those $300, $400,000 jobs building these data centers are going to go away.",
-          "at_s": 3709,
-          "url": "https://www.youtube.com/watch?v=2v8b062QzTI&t=3709s"
-        }
-      ],
-      "description": "*This episode was recorded Friday morning Bestie intros! Midterms postmortem: What led to a generational GOP collapse? How can Trump salvage his presidency? Market reaction: Data center fears, $4T in market cap shed, AI ban potential Science Corner: OpenAI solves Exponential Time Hypothesis Chamath on Tetragrammaton with Rick Rubin: Referenced in the show:"
     }
   ]
 }
