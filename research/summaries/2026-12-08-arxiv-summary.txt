@@ -1,0 +1,12 @@
+arXiv Papers - 2026-12-08
+
+TOP 5 PAPERS:
+• MiniMax-M4 - open 2.74T MoE, 1M ctx, SSD KV offload
+• CausalViT - causal vision encoder for million-token video
+• Action Decision Models - lookahead action preferences for computer-use agents
+• Dolos - obfuscated image prompt injection hard to reverse
+• AI Efficient Market Hypothesis - no-arbitrage explains model monoculture
+
+CATEGORIES: LLM/NLP 7, Vision/Multimodal 9, Agents 8, Safety 7, Other 7
+
+Full report on GitHub.
