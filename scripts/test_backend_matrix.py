@@ -202,9 +202,11 @@ class RoutingInvariants(unittest.TestCase):
         for lane in ("rss", "community", "bluesky", "arxiv", "wiki-ingest",
                      "generative-research-ko", "aradio"):
             selected = resolve_route(config, lane)
-            self.assertEqual("cursor", selected.adapter, lane)
-            self.assertEqual("cursor/cursor-grok-4.6-high-fast", selected.model_ref, lane)
-            self.assertEqual("cursor-api-key", selected.credential, lane)
+            # 2026-12-08: CURSOR_API_KEY was rejected as invalid; the strict
+            # routes moved to the isolated Claude adapter (standby until then).
+            self.assertEqual("claude-container", selected.adapter, lane)
+            self.assertEqual("claude/claude-sonnet-5-5", selected.model_ref, lane)
+            self.assertEqual("claude-code-oauth-token", selected.credential, lane)
         # Standby profiles stay compatible, independent of today's routing.
         for backend in ("claude-sonnet-5p5-isolated", "cursor-grok-4p6-fast",
                         "opencode-glm-5p3-flash", "opencode-deepseek-v4-flash"):

@@ -274,27 +274,27 @@
   "routes": {
     "research-editorial": {
       "contract": "research-editorial",
-      "backend": "cursor-grok-4p6-fast",
+      "backend": "claude-sonnet-5p5-isolated",
       "fallback": "none",
-      "notes": "Primary isolated editorial route for RSS, Bluesky, and community. Restored to Cursor on 2026-11-05 after canary 41962718497 passed; Claude executions dead-start with HTTP 429. OpenCode canary 41962723359 failed in its DeepSeek harness before the GLM probe, so GLM recovery remains unverified. All strict routes temporarily share Cursor; restore the primary route to opencode-glm-5p3-flash only after its registered editorial canary passes. Isolation and fail-closed output contracts remain unchanged."
+      "notes": "Moved to isolated Claude Sonnet 5.5 on 2026-12-08: CURSOR_API_KEY is rejected (run 47993003146: 'Cursor CLI returned an unrecoverable error (API key is invalid)', cli_error=auth; every Cursor-routed lane had failed since at least 2026-12-07), while CLAUDE_CODE_OAUTH_TOKEN served agent-run lanes the same day (Twitter 47985187621, digest 48026112369). Primary isolated editorial route for RSS, Bluesky, and community. All strict routes temporarily share the Claude token; return to cursor-grok-4p6-fast once the key is renewed and cursor-cli-canary.yml passes, or to opencode-glm-5p3-flash once its registered editorial canary passes. Isolation and fail-closed output contracts remain unchanged."
     },
     "research-editorial-secondary": {
       "contract": "research-editorial",
-      "backend": "cursor-grok-4p6-fast",
+      "backend": "claude-sonnet-5p5-isolated",
       "fallback": "none",
-      "notes": "Isolated editorial route for arXiv and wiki. Restored to Cursor on 2026-11-05 after canary 41962718497 passed; isolated Claude executions were dead-starting with HTTP 429. Keeps the isolated_workspace + editorial_contract capability gate and fails closed with no cross-adapter fallback."
+      "notes": "Moved to isolated Claude Sonnet 5.5 on 2026-12-08: CURSOR_API_KEY is rejected (run 47993003146: 'Cursor CLI returned an unrecoverable error (API key is invalid)', cli_error=auth; every Cursor-routed lane had failed since at least 2026-12-07), while CLAUDE_CODE_OAUTH_TOKEN served agent-run lanes the same day (Twitter 47985187621, digest 48026112369). Isolated editorial route for arXiv and wiki. Keeps the isolated_workspace + editorial_contract capability gate and fails closed with no cross-adapter fallback."
     },
     "generative-translation": {
       "contract": "research-editorial",
-      "backend": "cursor-grok-4p6-fast",
+      "backend": "claude-sonnet-5p5-isolated",
       "fallback": "none",
-      "notes": "Dedicated isolated Korean translation route, restored to Cursor on 2026-11-05 after canary 41962718497 passed and Claude hit its weekly limit. Cursor may draft under .tmp; the trusted import accepts only the fixed segment JSONL; trusted host validators and the canonical writer own publication. Fails closed."
+      "notes": "Moved to isolated Claude Sonnet 5.5 on 2026-12-08: CURSOR_API_KEY is rejected (run 47993003146: 'Cursor CLI returned an unrecoverable error (API key is invalid)', cli_error=auth; every Cursor-routed lane had failed since at least 2026-12-07), while CLAUDE_CODE_OAUTH_TOKEN served agent-run lanes the same day (Twitter 47985187621, digest 48026112369). Dedicated isolated Korean translation route under .github/claude/translation.json. The agent may draft under .tmp; the trusted import accepts only the fixed segment JSONL; trusted host validators and the canonical writer own publication. Fails closed."
     },
     "aradio": {
       "contract": "research-editorial",
-      "backend": "cursor-grok-4p6-fast",
+      "backend": "claude-sonnet-5p5-isolated",
       "fallback": "none",
-      "notes": "Dedicated isolated Aradio editor route, restored to Cursor on 2026-11-05 after canary 41962718497 passed and Claude hit its weekly limit. The editor returns only .tmp/aradio/edit.json under .github/cursor/aradio.json; trusted host code validates, voices, and commits. Fails closed with no cross-adapter fallback."
+      "notes": "Moved to isolated Claude Sonnet 5.5 on 2026-12-08: CURSOR_API_KEY is rejected (run 47993003146: 'Cursor CLI returned an unrecoverable error (API key is invalid)', cli_error=auth; every Cursor-routed lane had failed since at least 2026-12-07), while CLAUDE_CODE_OAUTH_TOKEN served agent-run lanes the same day (Twitter 47985187621, digest 48026112369). Dedicated isolated Aradio editor route. The editor returns only .tmp/aradio/edit.json under .github/claude/aradio.json; trusted host code validates, voices, and commits. Fails closed with no cross-adapter fallback."
     }
   },
   "fallback": {

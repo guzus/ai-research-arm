@@ -413,6 +413,22 @@ new paid model batches from the weekly loop's deterministic-check budget.
 
 ## Backends
 
+**2026-12-08 routing override — read this before the Cursor text below.**
+`CURSOR_API_KEY` is rejected as invalid (run `47993003146`: `Cursor CLI
+returned an unrecoverable error (API key is invalid)`, `cli_error=auth`), so
+every strict isolated route (`research-editorial`,
+`research-editorial-secondary`, `generative-translation`, `aradio`) now
+selects `claude-sonnet-5p5-isolated`. `data/agent-backends.json` and
+[`docs/backend-matrix.md`](docs/backend-matrix.md) are authoritative; the
+"since 2026-11-05 all strict routes use Cursor" passages in this file describe
+the previous state. All strict routes therefore share the Claude token's
+failure domain until the Cursor key is renewed and `cursor-cli-canary.yml`
+passes. The lane-local Cursor fallbacks (digest, Twitter, no-MCP AI news) are
+dead for the same reason. Separately, `agent-run` now reports an agent that
+ended without writing its expected files as `<label> wrote no output`, with the
+agent's own final message and the names of any denied tools, instead of dying
+on `git add`'s `pathspec ... did not match any files`.
+
 **Office Chubby is an opt-in Messages gateway.** The strict manual
 `chubby-canary.yml` verifies the existing Claude Code harness through a scoped
 `cbm_` key; scheduled routing stays unchanged until that canary and Office

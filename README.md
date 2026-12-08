@@ -179,7 +179,7 @@ flowchart LR
     lanes0 -->|"claude-opus-5-5"| ANT
     strict0 -->|"deepseek-v4.1-flash-1017"| CHUB
     strict1 -->|"claude-opus-5-5"| ANT
-    strict2 -->|"cursor-grok-4.6-high-fast"| CUR
+    strict2 -->|"claude-sonnet-5-5"| ANT
     strict3 -->|"deepseek-v4-flash"| FW
     strict4 -->|"glm-5.3"| ZAI
     gendef -->|"claude-opus-5-5"| ANT
