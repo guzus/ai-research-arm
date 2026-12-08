@@ -221,8 +221,8 @@ jobs:
           elif [ -d ".agent-input/ai-news" ]; then
             rm -rf -- ".agent-input/ai-news"
           fi
-          if compgen -G ".env*" >/dev/null; then
-            echo "::error::Refusing to run AI news agent in a checkout containing .env* files."
+          if [ -n "$(git ls-files --others -- '.env' '.env.*' '**/.env' '**/.env.*')" ]; then
+            echo "::error::Refusing to run AI news agent in a checkout containing untracked .env* files."
             exit 1
           fi
           mkdir -p -- .tmp
