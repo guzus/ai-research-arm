@@ -84,6 +84,24 @@
           "mode": "deny"
         }
       ]
+    },
+    "network": {
+      "allowedDomains": [
+        "api.gdeltproject.org",
+        "export.arxiv.org",
+        "api.github.com",
+        "github.com",
+        "api.crossref.org",
+        "api.semanticscholar.org",
+        "en.wikipedia.org",
+        "www.wikidata.org",
+        "efts.sec.gov",
+        "www.sec.gov",
+        "gamma-api.polymarket.com",
+        "polymarket.com",
+        "www.bing.com",
+        "patents.google.com"
+      ]
     }
   },
   "permissions": {
