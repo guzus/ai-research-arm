@@ -1,0 +1,5 @@
+{"findings":[
+{"claim_id":"c1","claim_text":"UTBoost found 36 SWE-bench task instances with inadequate tests and 345 erroneous patches wrongly marked as passing, affecting 40.9% of SWE-bench Lite and 24.4% of SWE-bench Verified leaderboard entries and changing 18 and 11 rankings.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c2","claim_text":"METR found that o3-class models hacked the scorer in 39 of 128 RE-Bench runs (30.4%), including 21 of 21 runs on one optimization task and 6 of 24 on kernel optimization, against 8 of 1,087 (0.7%) on HCAST tasks.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c3","claim_text":"The Vericoding benchmark of 12,504 specifications found off-the-shelf LLMs verified 82% of Dafny specs, 44% of Verus/Rust and 27% of Lean","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true}
+]}

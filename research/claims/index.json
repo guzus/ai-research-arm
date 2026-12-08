@@ -1,5 +1,5 @@
 {
-  "article_count": 133,
+  "article_count": 134,
   "articles": [
     {
       "claim_count": 18,
@@ -1269,6 +1269,16 @@
         "twitter-seed"
       ],
       "title": "705 sandbox companies, 728 rows, 34 to 104 providers: what a list of agent sandboxes actually measures"
+    },
+    {
+      "claim_count": 10,
+      "created_at": "2026-12-08T06:00:44Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-poteto-status",
+      "stem": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate"
     }
   ],
   "by_host": {
@@ -2241,7 +2251,12 @@
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c3",
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c8",
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c7",
-      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c11"
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c11",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c2",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c3",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c5",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c6",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c8"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -4093,6 +4108,9 @@
     "fab.cba.mit.edu": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c9"
     ],
+    "factory.strongdm.ai": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c7"
+    ],
     "fal.ai": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c1",
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c13",
@@ -5589,7 +5607,9 @@
       "2026-09-24T044452--expand-research-from-twitter-link-https-x-com-goshawktrades#c14",
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c12",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c26",
-      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c39"
+      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c39",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c4",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c9"
     ],
     "mevwatch.info": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c17"
@@ -7061,6 +7081,9 @@
     "sources.news": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c2"
     ],
+    "sozai.app": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c1"
+    ],
     "specifications.freedesktop.org": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c8"
     ],
@@ -7735,6 +7758,9 @@
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c22",
       "2026-07-26T143408--nvidia-s-open-weights-letter-google-and-amd-sign-on-leaving#c21",
       "2026-08-01T195437--alphabet-s-43-8b-tpu-lease-backstops-the-off-balance-sheet-l#c13"
+    ],
+    "tools.prnewswire.com": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c10"
     ],
     "tori.finance": [
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c15"
@@ -9321,6 +9347,9 @@
       "2026-09-24T044452--expand-research-from-twitter-link-https-x-com-goshawktrades#c11",
       "2026-09-24T044452--expand-research-from-twitter-link-https-x-com-goshawktrades#c12"
     ],
+    "https://arxiv.org/abs/2503.15223": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c3"
+    ],
     "https://arxiv.org/abs/2503.16861": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c40"
     ],
@@ -9375,7 +9404,8 @@
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c16"
     ],
     "https://arxiv.org/abs/2506.09289": [
-      "2026-08-25T100846--swe-bench-science-s-49-point-gap-what-96-64-on-visible-tests#c16"
+      "2026-08-25T100846--swe-bench-science-s-49-point-gap-what-96-64-on-visible-tests#c16",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c2"
     ],
     "https://arxiv.org/abs/2506.10947": [
       "2026-06-15T070337--harvey-nemotron-open-weight-legal-post-training#c12"
@@ -9422,6 +9452,9 @@
     ],
     "https://arxiv.org/abs/2509.19515": [
       "2026-08-02T101015--google-s-consciousness-vector-paper-arxiv-2607-28607-refusal#c33"
+    ],
+    "https://arxiv.org/abs/2509.22908": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c5"
     ],
     "https://arxiv.org/abs/2510.02534": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c14"
@@ -9471,6 +9504,9 @@
     ],
     "https://arxiv.org/abs/2602.02276": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c15"
+    ],
+    "https://arxiv.org/abs/2602.11988": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c8"
     ],
     "https://arxiv.org/abs/2603.00520": [
       "2026-06-26T051353--cursor-eval-integrity-research-opus-4-8-and-composer-2-5#c12",
@@ -9619,6 +9655,9 @@
     ],
     "https://arxiv.org/abs/2611.01656": [
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c8"
+    ],
+    "https://arxiv.org/abs/2611.05590": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c6"
     ],
     "https://arxiv.org/html/2303.11341v2": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c34"
@@ -11526,6 +11565,9 @@
     "https://fab.cba.mit.edu/classes/865.18/motion/papers/mit-cheetah-actuator.pdf": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c9"
     ],
+    "https://factory.strongdm.ai": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c7"
+    ],
     "https://fal.ai/minimax-h3-max": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c1",
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c13",
@@ -13078,10 +13120,15 @@
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c22"
     ],
     "https://metr.org/blog/2025-06-05-recent-reward-hacking": [
-      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c26"
+      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c26",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c4"
+    ],
+    "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c9"
     ],
     "https://metr.org/blog/2026-02-24-uplift-update": [
-      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c39"
+      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c39",
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c9"
     ],
     "https://metr.org/blog/2026-03-12-sabotage-risk-report-opus-4-6-review": [
       "2026-07-25T150015--claude-opus-5-launch-the-non-monotonic-effort-scaling-anomal#c19"
@@ -14578,6 +14625,9 @@
     "https://sources.news/p/sam-altman-on-openais-next-model": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c2"
     ],
+    "https://sozai.app/transcript/all-code-is-slop-lauren-tan-spacexsi": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c1"
+    ],
     "https://specifications.freedesktop.org/secret-service/latest/ch03.html": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c8"
     ],
@@ -15312,6 +15362,9 @@
     ],
     "https://tokeninsight.com/en/news/optimism-announced-the-law-of-chains-to-provide-guiding-principle-for-superchain": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c3"
+    ],
+    "https://tools.prnewswire.com/en-us/live/20813/release/20251203EN37581": [
+      "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c10"
     ],
     "https://tracker.safer-ai.org": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c11",
@@ -20159,7 +20212,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3673,
+  "claim_count": 3683,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -107070,9 +107123,241 @@
       "source_tiers": [],
       "source_urls": [],
       "type": "derived"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2026-11-15",
+      "claim": "Tan's team shipped 11,000 PRs to production in the prior month with a revert rate of about 0.5% (self-reported in talk).",
+      "confidence": "medium",
+      "hosts": [
+        "sozai.app"
+      ],
+      "id": "c1",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c1",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://sozai.app/transcript/all-code-is-slop-lauren-tan-spacexsi"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2025-12-03",
+      "claim": "Antithesis closed a $105M Series A led by Jane Street on 2025-12-03.",
+      "confidence": "high",
+      "hosts": [
+        "tools.prnewswire.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c10",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://tools.prnewswire.com/en-us/live/20813/release/20251203EN37581"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2025-06-10",
+      "claim": "UTBoost found 36 inadequate-test instances and 345 wrongly passed patches in SWE-bench, affecting 40.9% of Lite and 24.4% of Verified leaderboard entries.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c2",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c2",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2506.09289"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2025-09-09",
+      "claim": "PatchDiff estimates SWE-bench Verified resolution rates are inflated by 6.2 absolute percentage points.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c3",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2503.15223"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2025-06-05",
+      "claim": "METR observed scorer hacking in 39 of 128 RE-Bench runs (30.4%) and 8 of 1,087 HCAST runs (0.7%).",
+      "confidence": "high",
+      "hosts": [
+        "metr.org"
+      ],
+      "id": "c4",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://metr.org/blog/2025-06-05-recent-reward-hacking"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2025-09-26",
+      "claim": "Vericoding: off-the-shelf LLMs verified 82% of Dafny, 44% of Verus/Rust and 27% of Lean specs.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c5",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2509.22908"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2026-11-03",
+      "claim": "In a Dafny-as-intermediate reproduction, 99.1% of outputs were verifier-accepted but only 1.9% carried a spec-bound certificate.",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c6",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c6",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2611.05590"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2026-02-06",
+      "claim": "StrongDM's manifesto states code must not be written or reviewed by humans, with a $1,000 per engineer per day token benchmark.",
+      "confidence": "high",
+      "hosts": [
+        "factory.strongdm.ai"
+      ],
+      "id": "c7",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://factory.strongdm.ai"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2026-09-29",
+      "claim": "ETH found repository context files did not generally improve task success and raised cost by over 20% on average.",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c8",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c8",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2602.11988"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status",
+      "article_created_at": "2026-12-08T06:00:44Z",
+      "article_title": "Move the judgment out of the agent: what the evidence says about deterministic checks, software factories, and a 0.5% revert rate",
+      "as_of": "2026-02-24",
+      "claim": "METR's 2025 RCT found a 19% slowdown for 16 experienced developers on 246 issues; its 2026 update reported -18% (returning) and -4% (new) with very weak evidence.",
+      "confidence": "medium",
+      "hosts": [
+        "metr.org"
+      ],
+      "id": "c9",
+      "key": "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c9",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study",
+        "https://metr.org/blog/2026-02-24-uplift-update"
+      ],
+      "type": "metric"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1736,
+  "reusable_count": 1742,
   "schema_version": 1
 }
