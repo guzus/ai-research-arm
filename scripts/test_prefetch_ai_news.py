@@ -183,6 +183,12 @@ class ExtractTest(unittest.TestCase):
                                '{"datePublished": "2026-12-07"}</script><p>x</p>')
         self.assertEqual("2026-12-07", out["published"])
 
+    def test_pathological_unclosed_tags_extract_in_linear_time(self):
+        body = ("<script>" * 10000) + ("<meta " * 10000) + "<p>ok</p>"
+        out = prefetch.extract(body)
+        self.assertEqual("", out["title"])
+        self.assertIsInstance(out["text"], str)
+
 
 class FetchPageTest(unittest.TestCase):
     def test_ok_page_is_bounded_and_resolves_once(self):
@@ -353,7 +359,7 @@ class MainTest(unittest.TestCase):
         queries = [{"source": "gdelt", "query": "q", "status": "ok", "error": "",
                     "results": [{"url": "https://a.example/1", "title": "T"}]}]
         with tempfile.TemporaryDirectory() as tmp:
-            out = Path(tmp) / ".agent-input" / "ai-news"
+            out = Path(tmp).resolve() / ".agent-input" / "ai-news"
             out.mkdir(parents=True)
             (out / "stale.txt").write_text("old run\n")
             self.assertEqual(0, self._run(queries, out))
@@ -368,24 +374,29 @@ class MainTest(unittest.TestCase):
             self.assertLessEqual(max(map(len, lines)), 160)
             self.assertEqual([], [p.name for p in out.parent.iterdir() if p.name != "ai-news"])
 
-    def test_write_output_refuses_symlink_parent(self):
+    def test_write_output_refuses_symlink_parent_and_deep_ancestor(self):
         with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
+            root = Path(tmp).resolve()
             victim = root / "victim"
             victim.mkdir()
             (victim / "ai-news").mkdir()
             (victim / "ai-news" / "keep.txt").write_text("do not delete\n")
+            (victim / "nested" / "ai-news").mkdir(parents=True)
+            (victim / "nested" / "ai-news" / "keep.txt").write_text("do not delete\n")
             link = root / ".agent-input"
             link.symlink_to(victim, target_is_directory=True)
             with self.assertRaises(ValueError):
                 prefetch.write_output(link / "ai-news", {"schema": 1}, [])
+            with self.assertRaises(ValueError):
+                prefetch.write_output(link / "nested" / "ai-news", {"schema": 1}, [])
             self.assertTrue((victim / "ai-news" / "keep.txt").exists())
+            self.assertTrue((victim / "nested" / "ai-news" / "keep.txt").exists())
 
     def test_no_results_exits_3_and_writes_nothing(self):
         queries = [{"source": "gdelt", "query": "q", "status": "error",
                     "error": "HTTP 429", "results": []}]
         with tempfile.TemporaryDirectory() as tmp:
-            out = Path(tmp) / "ai-news"
+            out = Path(tmp).resolve() / "ai-news"
             self.assertEqual(3, self._run(queries, out))
             self.assertFalse(out.exists())
 
@@ -393,7 +404,7 @@ class MainTest(unittest.TestCase):
         queries = [{"source": "github", "query": "AI agent", "status": "ok",
                     "error": "", "results": [{"repo": "x/y", "url": "https://github.com/x/y"}]}]
         with tempfile.TemporaryDirectory() as tmp:
-            out = Path(tmp) / "ai-news"
+            out = Path(tmp).resolve() / "ai-news"
             self.assertEqual(3, self._run(queries, out))
             self.assertFalse(out.exists())
 
@@ -402,7 +413,7 @@ class MainTest(unittest.TestCase):
                        "results": [{"title": "Paper", "published": "2026-12-08",
                                     "url": "https://arxiv.org/abs/1"}]}]
         with tempfile.TemporaryDirectory() as tmp:
-            out = Path(tmp) / "ai-news"
+            out = Path(tmp).resolve() / "ai-news"
             self.assertEqual(0, self._run(arxiv_only, out))
             self.assertTrue((out / "discovery.json").exists())
 

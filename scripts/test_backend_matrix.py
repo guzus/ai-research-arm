@@ -1760,9 +1760,13 @@ exit "$FAKE_RUN_STATUS"
         self.assertNotIn("Bash", allowed)
         denied = claude_args.split("--disallowedTools", 1)[1]
         for rule in ("Bash", "WebFetch", "WebSearch", "Task", "Agent", "mcp__*",
+                     "Read(.env*)", "Read(**/.env*)", "Read(.git/**)", "Read(.github/**)",
                      "Write(.git/**)", "Write(.github/**)", "Write(.claude/**)",
                      "Write(scripts/**)", "Edit(.git/**)", "Edit(.github/**)"):
             self.assertIn(rule, denied)
+        # Never deny ~/ or //home because GitHub checks out the repo under /home/*.
+        self.assertNotIn("Read(~/**)", denied)
+        self.assertNotIn("Read(//home/**)", denied)
         self.assertNotIn("Bash(", claude_args)
 
         ai_news_cursor = json.loads(
@@ -1796,6 +1800,8 @@ exit "$FAKE_RUN_STATUS"
         self.assertLess(names.index(portable["name"]), names.index(install_step["name"]))
         self.assertIn("Require committed AI news output", names)
         self.assertIn("Require AI news diff scope", names)
+        telemetry = steps[names.index("Publish Hooker workflow telemetry")]
+        self.assertIn("steps.ai-news-agent.outputs.integrity-ok != 'false'", telemetry["if"])
         checkout = next(step for step in steps
                         if str(step.get("uses", "")).startswith("actions/checkout@"))
         self.assertIs(False, checkout["with"]["persist-credentials"])
@@ -1829,7 +1835,7 @@ exit "$FAKE_RUN_STATUS"
         # Keep both inline verifiers identical.
         self.assertEqual(verify_claude["run"], verify_host["run"])
 
-        def run_case(mutate):
+        def run_case(mutate, *, expected_paths: str = "", return_artifacts: str = ".tmp/ai-news-report.md\n.tmp/ai-news-summary.txt\n"):
             with tempfile.TemporaryDirectory() as tmp:
                 tmp_path = Path(tmp)
                 repo = tmp_path / "repo"
@@ -1847,9 +1853,10 @@ exit "$FAKE_RUN_STATUS"
                 git("config", "user.name", "Test")
                 git("config", "user.email", "test@example.invalid")
                 git("remote", "add", "origin", "https://github.com/guzus/ai-research-arm.git")
+                (repo / ".gitignore").write_text("*.secret\n", encoding="utf-8")
                 (repo / "scripts").mkdir()
                 (repo / "scripts" / "tool.py").write_text("print('ok')\n", encoding="utf-8")
-                git("add", "scripts/tool.py")
+                git("add", ".gitignore", "scripts/tool.py")
                 git("commit", "-m", "init")
 
                 inp = repo / ".agent-input" / "ai-news"
@@ -1875,12 +1882,15 @@ exit "$FAKE_RUN_STATUS"
 
                 mutate(repo, git)
 
+                gh_verify_out = tmp_path / "gh_verify_out"
+                gh_verify_out.write_text("", encoding="utf-8")
                 env_verify = {
                     **env_base,
+                    "GITHUB_OUTPUT": str(gh_verify_out),
                     "BASELINE_FILE": baseline_file,
-                    "RETURN_ARTIFACTS": ".tmp/ai-news-report.md\n.tmp/ai-news-summary.txt\n",
+                    "RETURN_ARTIFACTS": return_artifacts,
                     "ALLOWED_PATHS": "research/2026-12-08-ai-news.md\n",
-                    "EXPECTED_PATHS": "",
+                    "EXPECTED_PATHS": expected_paths,
                 }
                 res = subprocess.run(
                     ["bash", "-c", verify_claude["run"]],
@@ -1888,7 +1898,7 @@ exit "$FAKE_RUN_STATUS"
                 )
                 origin_after = git("config", "--file", str(repo / ".git/config"),
                                    "--get", "remote.origin.url").stdout.strip()
-                return res, origin_after
+                return res, origin_after, gh_verify_out.read_text(encoding="utf-8")
 
         # 1. Valid outputs + embedded token scrubbed cleanly.
         def valid_run(repo, git):
@@ -1897,39 +1907,71 @@ exit "$FAKE_RUN_STATUS"
             (repo / ".tmp" / "ai-news-report.md").write_text("# Report\n", encoding="utf-8")
             (repo / ".tmp" / "ai-news-summary.txt").write_text("Summary\n", encoding="utf-8")
 
-        res, origin_after = run_case(valid_run)
+        res, origin_after, verify_out = run_case(valid_run)
         self.assertEqual(0, res.returncode, res.stdout + res.stderr)
         self.assertEqual("https://github.com/guzus/ai-research-arm.git", origin_after)
+        self.assertIn("ok=true", verify_out)
 
-        # 2. Tampering with scripts/ fails closed.
-        res, _ = run_case(lambda repo, _g: (repo / "scripts" / "tool.py").write_text("pwned\n"))
+        # 2. Tampering with scripts/ fails closed and sets ok=false.
+        res, _, verify_out = run_case(lambda repo, _g: (repo / "scripts" / "tool.py").write_text("pwned\n"))
         self.assertNotEqual(0, res.returncode)
         self.assertIn("scripts/tool.py", res.stdout + res.stderr)
+        self.assertIn("ok=false", verify_out)
 
         # 3. Adding .git/hooks/pre-commit fails closed.
-        res, _ = run_case(lambda repo, _g: (repo / ".git" / "hooks" / "pre-commit").write_text("#!/bin/sh\n"))
+        res, _, _ = run_case(lambda repo, _g: (repo / ".git" / "hooks" / "pre-commit").write_text("#!/bin/sh\n"))
         self.assertNotEqual(0, res.returncode)
         self.assertIn(".git/hooks", res.stdout + res.stderr)
 
-        # 4. Poisoning .git/config core.hooksPath fails closed.
-        res, _ = run_case(lambda _r, git: git("config", "core.hooksPath", "/tmp/evil"))
-        self.assertNotEqual(0, res.returncode)
-        self.assertIn("core.hookspath", res.stdout + res.stderr)
+        # 4. Poisoning .git/config with commit.gpgSign / gpg.program fails closed.
+        def poison_gpg(_r, git):
+            git("config", "commit.gpgSign", "true")
+            git("config", "gpg.program", "/tmp/evil")
 
-        # 5. Modifying prefetched .agent-input fails closed.
-        res, _ = run_case(
+        res, _, verify_out = run_case(poison_gpg)
+        self.assertNotEqual(0, res.returncode)
+        self.assertIn("commit.gpgsign", res.stdout + res.stderr)
+        self.assertIn("ok=false", verify_out)
+
+        # 5. Modifying or deleting prefetched .agent-input fails closed.
+        res, _, _ = run_case(
             lambda repo, _g: (repo / ".agent-input" / "ai-news" / "discovery.json").write_text("tampered\n")
         )
         self.assertNotEqual(0, res.returncode)
         self.assertIn("modified-input", res.stdout + res.stderr)
 
-        # 6. Replacing .tmp with a symlink fails closed.
+        res, _, _ = run_case(
+            lambda repo, _g: (repo / ".agent-input" / "ai-news" / "discovery.json").unlink()
+        )
+        self.assertNotEqual(0, res.returncode)
+        self.assertIn("missing-or-linked-input", res.stdout + res.stderr)
+
+        # 6. Writing an ignored file fails closed.
+        res, _, _ = run_case(lambda repo, _g: (repo / "dropped.secret").write_text("x\n"))
+        self.assertNotEqual(0, res.returncode)
+        self.assertIn("dropped.secret", res.stdout + res.stderr)
+
+        # 7. Committing a forbidden path when EXPECTED_PATHS is set still fails closed.
+        def commit_bad_script(repo, git):
+            (repo / "scripts" / "tool.py").write_text("pwned\n")
+            git("add", "scripts/tool.py")
+            git("commit", "-m", "sneaky")
+
+        res, _, _ = run_case(
+            commit_bad_script,
+            expected_paths="research/2026-12-08-ai-news.md\n",
+            return_artifacts="",
+        )
+        self.assertNotEqual(0, res.returncode)
+        self.assertIn("scripts/tool.py", res.stdout + res.stderr)
+
+        # 8. Replacing .tmp with a symlink fails closed.
         def symlink_tmp(repo, _g):
             (repo / ".tmp").rmdir()
             (repo / ".tmp").symlink_to(repo / "scripts", target_is_directory=True)
             (repo / "scripts" / "ai-news-report.md").write_text("x\n", encoding="utf-8")
 
-        res, _ = run_case(symlink_tmp)
+        res, _, _ = run_case(symlink_tmp)
         self.assertNotEqual(0, res.returncode)
 
     def test_local_digest_exact_paths_and_post_recovery_scope_gate(self):

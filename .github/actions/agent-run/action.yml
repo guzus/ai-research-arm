@@ -129,6 +129,9 @@ outputs:
   violating-files:
     description: Newline-delimited committed changed files outside allowed paths.
     value: ${{ steps.scope.outputs.violating-files }}
+  integrity-ok:
+    description: "false when strict-working-tree verification detected tampering and failed; empty or true otherwise"
+    value: ${{ (steps.strict-verify-claude.outputs.ok == 'false' || steps.strict-verify-host.outputs.ok == 'false') && 'false' || 'true' }}
 
 runs:
   using: composite
@@ -212,31 +215,63 @@ runs:
             return out
 
         head = subprocess.check_output(safe_git + ["rev-parse", "HEAD"], env=safe_env, text=True).strip()
+        git_config = git_dir / "config"
+        if not git_config.is_file() or git_config.is_symlink() or git_config.resolve() != git_config:
+            raise SystemExit("::error::Strict working-tree baseline requires a canonical .git/config.")
+        cfg_raw = subprocess.check_output(
+            safe_git + ["config", "--file", str(git_config), "--list", "--null"], env=safe_env
+        )
+        git_config_map: dict[str, list[str]] = {}
+        for entry in cfg_raw.split(b"\0"):
+            if not entry:
+                continue
+            key_b, _, val_b = entry.partition(b"\n")
+            key = key_b.decode("utf-8", "replace").lower()
+            git_config_map.setdefault(key, []).append(val_b.decode("utf-8", "replace"))
+
         status_raw = subprocess.check_output(
-            safe_git + ["status", "--porcelain=v1", "-uall", "-z"], env=safe_env
+            safe_git + ["status", "--porcelain=v1", "-uall", "--ignored=matching", "-z"], env=safe_env
         )
         pre_untracked: dict[str, str] = {}
+        pre_ignored: dict[str, str] = {}
         for item in status_raw.split(b"\0"):
             if not item:
                 continue
             code = item[:2].decode("ascii", "replace")
             rel = item[3:].decode("utf-8", "surrogateescape")
-            if code != "??" or not rel.startswith(".agent-input/"):
+            if code == "??":
+                if not rel.startswith(".agent-input/"):
+                    raise SystemExit(
+                        f"::error::Strict working-tree baseline found unexpected dirty path before agent run: {code} {rel}"
+                    )
+                target = ws / rel
+                if target.is_symlink() or not target.is_file() or target.resolve() != target:
+                    raise SystemExit(f"::error::Strict working-tree baseline rejected linked or non-regular input: {rel}")
+                pre_untracked[rel] = sha256_file(target)
+            elif code == "!!":
+                target = ws / rel
+                if target.is_symlink():
+                    pre_ignored[rel] = f"symlink:{os.readlink(target)}"
+                elif target.is_file():
+                    pre_ignored[rel] = f"file:{sha256_file(target)}"
+                elif target.is_dir():
+                    pre_ignored[rel] = "dir"
+                else:
+                    pre_ignored[rel] = "special"
+            else:
                 raise SystemExit(
                     f"::error::Strict working-tree baseline found unexpected dirty path before agent run: {code} {rel}"
                 )
-            target = ws / rel
-            if target.is_symlink() or not target.is_file() or target.resolve() != target:
-                raise SystemExit(f"::error::Strict working-tree baseline rejected linked or non-regular input: {rel}")
-            pre_untracked[rel] = sha256_file(target)
 
         data = {
             "head": head,
+            "git_config": git_config_map,
             "git_control": {
                 sub: snapshot_tree(git_dir / sub)
                 for sub in ("hooks", "info", "objects/info")
             },
             "pre_untracked": pre_untracked,
+            "pre_ignored": pre_ignored,
         }
         baseline_path.write_text(json.dumps(data, sort_keys=True) + "\n", encoding="utf-8")
         PY
@@ -401,6 +436,7 @@ runs:
     # script, hook, or .git/config cannot execute. Also scrubs any embedded
     # token claude-code-action wrote into remote.origin.url.
     - name: Verify strict working-tree integrity (post-Claude)
+      id: strict-verify-claude
       if: ${{ !cancelled() && inputs.strict-working-tree == 'true' && steps.select.outputs.provider == 'claude' }}
       shell: bash
       env:
@@ -414,12 +450,13 @@ runs:
         set -euo pipefail
         py=/usr/bin/python3
         [ -x "$py" ] || py=python3
-        "$py" -I - "$BASELINE_FILE" <<'PY'
+        if ! "$py" -I - "$BASELINE_FILE" <<'PY'
         import hashlib
         import json
         import os
         import subprocess
         import sys
+        import urllib.parse
         from pathlib import Path
 
         baseline = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
@@ -444,39 +481,55 @@ runs:
             "-c", "core.attributesFile=/dev/null",
         ]
 
-        # Inspect local .git/config for any executable/transport override keys.
-        forbidden_exact = {
-            "core.hookspath", "core.fsmonitor", "core.sshcommand", "core.editor",
-            "core.pager", "core.askpass", "core.worktree", "core.gitproxy",
-            "core.attributesfile", "core.excludesfile",
-        }
-        forbidden_prefixes = (
-            "filter.", "diff.", "merge.", "credential.", "url.", "http.",
-            "alias.", "include.", "includeif.", "uploadpack.", "receivepack.",
-        )
+        # Compare local .git/config against the pre-run baseline using a strict
+        # allowlist rather than a denylist (blocks commit.gpgSign, gpg.program,
+        # core.hooksPath, http.*, url.*, etc.). Only claude-code-action's own
+        # remote.origin.url and user.name/user.email may differ.
         cfg_raw = subprocess.check_output(
             safe_git + ["config", "--file", str(git_config), "--list", "--null"], env=safe_env
         )
-        origin_url = ""
+        current_cfg: dict[str, list[str]] = {}
         for entry in cfg_raw.split(b"\0"):
             if not entry:
                 continue
             key_b, _, val_b = entry.partition(b"\n")
             key = key_b.decode("utf-8", "replace").lower()
-            if key in forbidden_exact or key.startswith(forbidden_prefixes):
-                raise SystemExit(f"::error::Strict integrity check: forbidden git config key '{key}'.")
-            if key == "remote.origin.url":
-                origin_url = val_b.decode("utf-8", "replace")
+            current_cfg.setdefault(key, []).append(val_b.decode("utf-8", "replace"))
 
-        # Strip any credential embedded in remote.origin.url by claude-code-action.
+        base_cfg: dict[str, list[str]] = baseline["git_config"]
+        allowed_mutable_keys = {"remote.origin.url", "user.name", "user.email"}
+        for key in sorted(set(current_cfg) | set(base_cfg)):
+            if current_cfg.get(key) == base_cfg.get(key):
+                continue
+            if key not in allowed_mutable_keys:
+                raise SystemExit(
+                    f"::error::Strict integrity check: unauthorized .git/config change on key '{key}'."
+                )
+
+        # Verify remote.origin.url still targets the expected repo and scrub any
+        # credential embedded by claude-code-action.
         repo = os.environ.get("GITHUB_REPOSITORY", "")
         server = os.environ.get("GITHUB_SERVER_URL", "https://github.com").rstrip("/")
-        if "@" in origin_url and repo:
+        origin_vals = current_cfg.get("remote.origin.url", [])
+        if len(origin_vals) != 1:
+            raise SystemExit("::error::Strict integrity check: expected exactly one remote.origin.url.")
+        origin_url = origin_vals[0]
+        if repo:
             clean_url = f"{server}/{repo}.git"
-            subprocess.check_call(
-                safe_git + ["config", "--file", str(git_config), "remote.origin.url", clean_url],
-                env=safe_env,
-            )
+            expected_parts = urllib.parse.urlsplit(clean_url)
+            actual_parts = urllib.parse.urlsplit(origin_url)
+            if (
+                actual_parts.scheme != expected_parts.scheme
+                or actual_parts.hostname != expected_parts.hostname
+                or actual_parts.port != expected_parts.port
+                or actual_parts.path.rstrip("/") not in (expected_parts.path, expected_parts.path.removesuffix(".git"))
+            ):
+                raise SystemExit("::error::Strict integrity check: remote.origin.url was redirected.")
+            if "@" in origin_url:
+                subprocess.check_call(
+                    safe_git + ["config", "--file", str(git_config), "remote.origin.url", clean_url],
+                    env=safe_env,
+                )
 
         def sha256_file(path: Path) -> str:
             h = hashlib.sha256()
@@ -514,20 +567,71 @@ runs:
             if actual_tree != expected_tree:
                 raise SystemExit(f"::error::Strict integrity check: .git/{sub} changed during agent run.")
 
-        head = subprocess.check_output(safe_git + ["rev-parse", "HEAD"], env=safe_env, text=True).strip()
-        if not os.environ.get("EXPECTED_PATHS", "").strip() and head != baseline["head"]:
-            raise SystemExit("::error::Strict integrity check: HEAD moved during no-git agent run.")
-
         raw_artifacts = [ln.strip() for ln in os.environ.get("RETURN_ARTIFACTS", "").splitlines() if ln.strip()]
         raw_allowed = [ln.strip() for ln in os.environ.get("ALLOWED_PATHS", "").splitlines() if ln.strip()]
+        raw_expected = [ln.strip() for ln in os.environ.get("EXPECTED_PATHS", "").splitlines() if ln.strip()]
         allowed_outputs = set(raw_artifacts if raw_artifacts else raw_allowed)
         artifacts_only = bool(raw_artifacts)
-        pre_untracked = baseline["pre_untracked"]
+        pre_untracked: dict[str, str] = baseline["pre_untracked"]
+        pre_ignored: dict[str, str] = baseline["pre_ignored"]
+
+        # Always validate HEAD: no-git/artifact lanes forbid any commit; lanes
+        # with expected-paths must descend linearly from baseline HEAD and touch
+        # only allowed_outputs before any later checkout code runs.
+        head = subprocess.check_output(safe_git + ["rev-parse", "HEAD"], env=safe_env, text=True).strip()
+        if head != baseline["head"]:
+            if artifacts_only or not raw_expected:
+                raise SystemExit("::error::Strict integrity check: HEAD moved during no-git agent run.")
+            anc = subprocess.run(
+                safe_git + ["merge-base", "--is-ancestor", baseline["head"], head],
+                env=safe_env, check=False,
+            )
+            if anc.returncode != 0:
+                raise SystemExit("::error::Strict integrity check: HEAD does not descend from baseline.")
+            diff_raw = subprocess.check_output(
+                safe_git + ["diff", "--name-only", "-z", f"{baseline['head']}..{head}"],
+                env=safe_env,
+            )
+            bad_committed = [
+                p.decode("utf-8", "surrogateescape")
+                for p in diff_raw.split(b"\0")
+                if p and p.decode("utf-8", "surrogateescape") not in allowed_outputs
+            ]
+            if bad_committed:
+                raise SystemExit(
+                    "::error::Strict integrity check: committed path(s) outside allowed outputs: "
+                    + ", ".join(bad_committed[:20])
+                )
+
+        violations: list[str] = []
+
+        # Verify every pre-run input file still exists and is byte-identical.
+        for rel, expected_sha in pre_untracked.items():
+            target = ws / rel
+            if target.is_symlink() or not target.is_file() or target.resolve() != target:
+                violations.append(f"missing-or-linked-input {rel}")
+            elif sha256_file(target) != expected_sha:
+                violations.append(f"modified-input {rel}")
+
+        def describe_entry(path: Path) -> str:
+            if path.is_symlink():
+                return f"symlink:{os.readlink(path)}"
+            if path.is_file():
+                return f"file:{sha256_file(path)}"
+            if path.is_dir():
+                return "dir"
+            return "special"
+
+        for rel, expected_desc in pre_ignored.items():
+            target = ws / rel
+            if not target.exists() and not target.is_symlink():
+                violations.append(f"deleted-ignored {rel}")
+            elif describe_entry(target) != expected_desc:
+                violations.append(f"modified-ignored {rel}")
 
         status_raw = subprocess.check_output(
-            safe_git + ["status", "--porcelain=v1", "-uall", "-z"], env=safe_env
+            safe_git + ["status", "--porcelain=v1", "-uall", "--ignored=matching", "-z"], env=safe_env
         )
-        violations: list[str] = []
         items = status_raw.split(b"\0")
         i = 0
         while i < len(items):
@@ -542,11 +646,10 @@ runs:
                 violations.append(f"{code} {rel}")
                 continue
             if code == "??" and rel in pre_untracked:
-                target = ws / rel
-                if target.is_symlink() or not target.is_file() or sha256_file(target) != pre_untracked[rel]:
-                    violations.append(f"modified-input {rel}")
                 continue
-            if rel in allowed_outputs and (code == "??" or (not artifacts_only and code == " M")):
+            if code == "!!" and rel in pre_ignored:
+                continue
+            if rel in allowed_outputs and (code in ("??", "!!") or (not artifacts_only and code == " M")):
                 target = ws / rel
                 if target.is_symlink() or not target.is_file() or target.resolve() != target:
                     violations.append(f"bad-output {rel}")
@@ -560,6 +663,11 @@ runs:
                 + ", ".join(safe_list)
             )
         PY
+        then
+          echo "ok=false" >> "$GITHUB_OUTPUT"
+          exit 1
+        fi
+        echo "ok=true" >> "$GITHUB_OUTPUT"
 
     # POST-AGENT THROTTLE FALLBACK. The pre-agent OAuth probe cannot see a
     # real throttle (a healthy token answers the raw ping 429 unconditionally),
@@ -946,6 +1054,7 @@ runs:
       run: rm -f .tmp-sandbox-probe.txt
 
     - name: Verify strict working-tree integrity (post-host-agent)
+      id: strict-verify-host
       if: ${{ !cancelled() && inputs.strict-working-tree == 'true' && (steps.select.outputs.provider == 'fireworks' || steps.select.outputs.provider == 'zai' || steps.select.outputs.provider == 'chubby' || steps.reselect.outputs.provider == 'zai') }}
       shell: bash
       env:
@@ -959,12 +1068,13 @@ runs:
         set -euo pipefail
         py=/usr/bin/python3
         [ -x "$py" ] || py=python3
-        "$py" -I - "$BASELINE_FILE" <<'PY'
+        if ! "$py" -I - "$BASELINE_FILE" <<'PY'
         import hashlib
         import json
         import os
         import subprocess
         import sys
+        import urllib.parse
         from pathlib import Path
 
         baseline = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
@@ -989,39 +1099,55 @@ runs:
             "-c", "core.attributesFile=/dev/null",
         ]
 
-        # Inspect local .git/config for any executable/transport override keys.
-        forbidden_exact = {
-            "core.hookspath", "core.fsmonitor", "core.sshcommand", "core.editor",
-            "core.pager", "core.askpass", "core.worktree", "core.gitproxy",
-            "core.attributesfile", "core.excludesfile",
-        }
-        forbidden_prefixes = (
-            "filter.", "diff.", "merge.", "credential.", "url.", "http.",
-            "alias.", "include.", "includeif.", "uploadpack.", "receivepack.",
-        )
+        # Compare local .git/config against the pre-run baseline using a strict
+        # allowlist rather than a denylist (blocks commit.gpgSign, gpg.program,
+        # core.hooksPath, http.*, url.*, etc.). Only claude-code-action's own
+        # remote.origin.url and user.name/user.email may differ.
         cfg_raw = subprocess.check_output(
             safe_git + ["config", "--file", str(git_config), "--list", "--null"], env=safe_env
         )
-        origin_url = ""
+        current_cfg: dict[str, list[str]] = {}
         for entry in cfg_raw.split(b"\0"):
             if not entry:
                 continue
             key_b, _, val_b = entry.partition(b"\n")
             key = key_b.decode("utf-8", "replace").lower()
-            if key in forbidden_exact or key.startswith(forbidden_prefixes):
-                raise SystemExit(f"::error::Strict integrity check: forbidden git config key '{key}'.")
-            if key == "remote.origin.url":
-                origin_url = val_b.decode("utf-8", "replace")
+            current_cfg.setdefault(key, []).append(val_b.decode("utf-8", "replace"))
 
-        # Strip any credential embedded in remote.origin.url by claude-code-action.
+        base_cfg: dict[str, list[str]] = baseline["git_config"]
+        allowed_mutable_keys = {"remote.origin.url", "user.name", "user.email"}
+        for key in sorted(set(current_cfg) | set(base_cfg)):
+            if current_cfg.get(key) == base_cfg.get(key):
+                continue
+            if key not in allowed_mutable_keys:
+                raise SystemExit(
+                    f"::error::Strict integrity check: unauthorized .git/config change on key '{key}'."
+                )
+
+        # Verify remote.origin.url still targets the expected repo and scrub any
+        # credential embedded by claude-code-action.
         repo = os.environ.get("GITHUB_REPOSITORY", "")
         server = os.environ.get("GITHUB_SERVER_URL", "https://github.com").rstrip("/")
-        if "@" in origin_url and repo:
+        origin_vals = current_cfg.get("remote.origin.url", [])
+        if len(origin_vals) != 1:
+            raise SystemExit("::error::Strict integrity check: expected exactly one remote.origin.url.")
+        origin_url = origin_vals[0]
+        if repo:
             clean_url = f"{server}/{repo}.git"
-            subprocess.check_call(
-                safe_git + ["config", "--file", str(git_config), "remote.origin.url", clean_url],
-                env=safe_env,
-            )
+            expected_parts = urllib.parse.urlsplit(clean_url)
+            actual_parts = urllib.parse.urlsplit(origin_url)
+            if (
+                actual_parts.scheme != expected_parts.scheme
+                or actual_parts.hostname != expected_parts.hostname
+                or actual_parts.port != expected_parts.port
+                or actual_parts.path.rstrip("/") not in (expected_parts.path, expected_parts.path.removesuffix(".git"))
+            ):
+                raise SystemExit("::error::Strict integrity check: remote.origin.url was redirected.")
+            if "@" in origin_url:
+                subprocess.check_call(
+                    safe_git + ["config", "--file", str(git_config), "remote.origin.url", clean_url],
+                    env=safe_env,
+                )
 
         def sha256_file(path: Path) -> str:
             h = hashlib.sha256()
@@ -1059,20 +1185,71 @@ runs:
             if actual_tree != expected_tree:
                 raise SystemExit(f"::error::Strict integrity check: .git/{sub} changed during agent run.")
 
-        head = subprocess.check_output(safe_git + ["rev-parse", "HEAD"], env=safe_env, text=True).strip()
-        if not os.environ.get("EXPECTED_PATHS", "").strip() and head != baseline["head"]:
-            raise SystemExit("::error::Strict integrity check: HEAD moved during no-git agent run.")
-
         raw_artifacts = [ln.strip() for ln in os.environ.get("RETURN_ARTIFACTS", "").splitlines() if ln.strip()]
         raw_allowed = [ln.strip() for ln in os.environ.get("ALLOWED_PATHS", "").splitlines() if ln.strip()]
+        raw_expected = [ln.strip() for ln in os.environ.get("EXPECTED_PATHS", "").splitlines() if ln.strip()]
         allowed_outputs = set(raw_artifacts if raw_artifacts else raw_allowed)
         artifacts_only = bool(raw_artifacts)
-        pre_untracked = baseline["pre_untracked"]
+        pre_untracked: dict[str, str] = baseline["pre_untracked"]
+        pre_ignored: dict[str, str] = baseline["pre_ignored"]
+
+        # Always validate HEAD: no-git/artifact lanes forbid any commit; lanes
+        # with expected-paths must descend linearly from baseline HEAD and touch
+        # only allowed_outputs before any later checkout code runs.
+        head = subprocess.check_output(safe_git + ["rev-parse", "HEAD"], env=safe_env, text=True).strip()
+        if head != baseline["head"]:
+            if artifacts_only or not raw_expected:
+                raise SystemExit("::error::Strict integrity check: HEAD moved during no-git agent run.")
+            anc = subprocess.run(
+                safe_git + ["merge-base", "--is-ancestor", baseline["head"], head],
+                env=safe_env, check=False,
+            )
+            if anc.returncode != 0:
+                raise SystemExit("::error::Strict integrity check: HEAD does not descend from baseline.")
+            diff_raw = subprocess.check_output(
+                safe_git + ["diff", "--name-only", "-z", f"{baseline['head']}..{head}"],
+                env=safe_env,
+            )
+            bad_committed = [
+                p.decode("utf-8", "surrogateescape")
+                for p in diff_raw.split(b"\0")
+                if p and p.decode("utf-8", "surrogateescape") not in allowed_outputs
+            ]
+            if bad_committed:
+                raise SystemExit(
+                    "::error::Strict integrity check: committed path(s) outside allowed outputs: "
+                    + ", ".join(bad_committed[:20])
+                )
+
+        violations: list[str] = []
+
+        # Verify every pre-run input file still exists and is byte-identical.
+        for rel, expected_sha in pre_untracked.items():
+            target = ws / rel
+            if target.is_symlink() or not target.is_file() or target.resolve() != target:
+                violations.append(f"missing-or-linked-input {rel}")
+            elif sha256_file(target) != expected_sha:
+                violations.append(f"modified-input {rel}")
+
+        def describe_entry(path: Path) -> str:
+            if path.is_symlink():
+                return f"symlink:{os.readlink(path)}"
+            if path.is_file():
+                return f"file:{sha256_file(path)}"
+            if path.is_dir():
+                return "dir"
+            return "special"
+
+        for rel, expected_desc in pre_ignored.items():
+            target = ws / rel
+            if not target.exists() and not target.is_symlink():
+                violations.append(f"deleted-ignored {rel}")
+            elif describe_entry(target) != expected_desc:
+                violations.append(f"modified-ignored {rel}")
 
         status_raw = subprocess.check_output(
-            safe_git + ["status", "--porcelain=v1", "-uall", "-z"], env=safe_env
+            safe_git + ["status", "--porcelain=v1", "-uall", "--ignored=matching", "-z"], env=safe_env
         )
-        violations: list[str] = []
         items = status_raw.split(b"\0")
         i = 0
         while i < len(items):
@@ -1087,11 +1264,10 @@ runs:
                 violations.append(f"{code} {rel}")
                 continue
             if code == "??" and rel in pre_untracked:
-                target = ws / rel
-                if target.is_symlink() or not target.is_file() or sha256_file(target) != pre_untracked[rel]:
-                    violations.append(f"modified-input {rel}")
                 continue
-            if rel in allowed_outputs and (code == "??" or (not artifacts_only and code == " M")):
+            if code == "!!" and rel in pre_ignored:
+                continue
+            if rel in allowed_outputs and (code in ("??", "!!") or (not artifacts_only and code == " M")):
                 target = ws / rel
                 if target.is_symlink() or not target.is_file() or target.resolve() != target:
                     violations.append(f"bad-output {rel}")
@@ -1105,6 +1281,11 @@ runs:
                 + ", ".join(safe_list)
             )
         PY
+        then
+          echo "ok=false" >> "$GITHUB_OUTPUT"
+          exit 1
+        fi
+        echo "ok=true" >> "$GITHUB_OUTPUT"
 
     - name: Remove strict working-tree baseline
       if: always() && steps.strict-baseline.outputs.file != ''

@@ -221,6 +221,10 @@ jobs:
           elif [ -d ".agent-input/ai-news" ]; then
             rm -rf -- ".agent-input/ai-news"
           fi
+          if compgen -G ".env*" >/dev/null; then
+            echo "::error::Refusing to run AI news agent in a checkout containing .env* files."
+            exit 1
+          fi
           mkdir -p -- .tmp
           rm -f -- .tmp/ai-news-report.md .tmp/ai-news-summary.txt
           env -i PATH="$PATH" LANG=C.UTF-8 python3 scripts/prefetch_ai_news.py \
@@ -257,7 +261,7 @@ jobs:
           # strict-working-tree verifies no other file or .git control file
           # changed before the trusted step below installs and commits.
           claude-args: |
-            --model opus --tools "Read,Write" --allowedTools "Read(.agent-input/ai-news/**),Read(research/${{ steps.date.outputs.yesterday }}-ai-news.md),Read(research/${{ steps.date.outputs.date }}-ai-news.md),Write(.tmp/ai-news-report.md),Write(.tmp/ai-news-summary.txt),Edit(.tmp/ai-news-report.md),Edit(.tmp/ai-news-summary.txt)" --disallowedTools "Bash,Task,Agent,WebFetch,WebSearch,NotebookEdit,Skill,ToolSearch,SendMessage,ListAgents,Workflow,CronCreate,CronDelete,CronList,ScheduleWakeup,EnterWorktree,ExitWorktree,ReportFindings,TaskStop,Glob,Grep,mcp__*,Read(.git/**),Write(.git/**),Write(.github/**),Write(.claude/**),Write(scripts/**),Write(.agent-input/**),Write(research/**),Write(data/**),Write(dashboard/**),Write(docs/**),Write(.env*),Edit(.git/**),Edit(.github/**),Edit(.claude/**),Edit(scripts/**),Edit(.agent-input/**),Edit(research/**),Edit(data/**),Edit(dashboard/**),Edit(docs/**),Edit(.env*)"
+            --model opus --tools "Read,Write" --allowedTools "Read(.agent-input/ai-news/**),Read(research/${{ steps.date.outputs.yesterday }}-ai-news.md),Read(research/${{ steps.date.outputs.date }}-ai-news.md),Write(.tmp/ai-news-report.md),Write(.tmp/ai-news-summary.txt),Edit(.tmp/ai-news-report.md),Edit(.tmp/ai-news-summary.txt)" --disallowedTools "Bash,Task,Agent,WebFetch,WebSearch,NotebookEdit,Skill,ToolSearch,SendMessage,ListAgents,Workflow,CronCreate,CronDelete,CronList,ScheduleWakeup,EnterWorktree,ExitWorktree,ReportFindings,TaskStop,Glob,Grep,mcp__*,Read(.env*),Read(**/.env*),Read(.git/**),Read(.github/**),Read(.claude/**),Read(scripts/**),Read(data/**),Read(dashboard/**),Read(docs/**),Read(prompts/**),Read(//etc/**),Read(//dev/**),Read(//tmp/**),Write(.git/**),Write(.github/**),Write(.claude/**),Write(scripts/**),Write(.agent-input/**),Write(research/**),Write(data/**),Write(dashboard/**),Write(docs/**),Write(.env*),Edit(.git/**),Edit(.github/**),Edit(.claude/**),Edit(scripts/**),Edit(.agent-input/**),Edit(research/**),Edit(data/**),Edit(dashboard/**),Edit(docs/**),Edit(.env*)"
           label: AI news research (prefetched discovery)
           prompt: |
             You are an AI news research agent. Find BREAKING NEWS and RECENT ANNOUNCEMENTS only.
@@ -543,7 +547,7 @@ jobs:
           fi
 
       - name: Publish Hooker workflow telemetry
-        if: always()
+        if: always() && steps.ai-news-agent.outputs.integrity-ok != 'false'
         uses: ./.github/actions/hooker-telemetry
         with:
           status: ${{ job.status }}

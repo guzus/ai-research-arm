@@ -29,7 +29,7 @@ Stdlib only, like research_search.py, so it runs under `env -i python3`.
 from __future__ import annotations
 
 import argparse
-import html
+import html.parser
 import http.client
 import ipaddress
 import json
@@ -43,7 +43,7 @@ import textwrap
 import time
 import urllib.error
 import urllib.parse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, wait as wait_futures
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -300,11 +300,12 @@ def _read_bounded(
     """Read up to `limit` bytes while enforcing a hard wall-clock deadline."""
     chunks: list[bytes] = []
     total = 0
+    reader = getattr(response, "read1", response.read)
     while total < limit:
         rem = _remaining(deadline, clock)
         if sock is not None and hasattr(sock, "settimeout"):
             sock.settimeout(rem)
-        piece = response.read(min(READ_CHUNK_BYTES, limit - total))
+        piece = reader(min(READ_CHUNK_BYTES, limit - total))
         if not piece:
             break
         chunks.append(piece)
@@ -374,25 +375,83 @@ def _fetch_http(
     raise OSError("too many redirects")
 
 
-_META_DATE = re.compile(
-    r"<meta[^>]+(?:property|name|itemprop)=[\"'](?:article:published_time|datePublished|"
-    r"pubdate|date|og:published_time)[\"'][^>]*content=[\"']([^\"']{4,40})[\"']",
-    re.IGNORECASE)
+_SKIP_TAGS = frozenset({"script", "style", "noscript", "svg", "template"})
+_META_DATE_KEYS = frozenset({
+    "article:published_time", "datepublished", "pubdate", "date", "og:published_time",
+})
 _JSON_DATE = re.compile(r"\"datePublished\"\s*:\s*\"([^\"]{4,40})\"")
+
+
+class _PageExtractor(html.parser.HTMLParser):
+    """Linear-time streaming HTML extractor (no backtracking regexes on markup)."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self._skip_depth = 0
+        self._in_title = False
+        self._title_done = False
+        self._in_json_ld = False
+        self._title_parts: list[str] = []
+        self._text_parts: list[str] = []
+        self._text_len = 0
+        self.published = ""
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        tag_l = tag.lower()
+        if tag_l in _SKIP_TAGS:
+            self._skip_depth += 1
+            if tag_l == "script":
+                attr_map = {k.lower(): (v or "") for k, v in attrs if k}
+                if "ld+json" in attr_map.get("type", "").lower():
+                    self._in_json_ld = True
+            return
+        if tag_l == "title" and not self._title_done:
+            self._in_title = True
+        elif tag_l == "meta" and not self.published:
+            attr_map = {k.lower(): (v or "") for k, v in attrs if k}
+            key = (attr_map.get("property") or attr_map.get("name")
+                   or attr_map.get("itemprop") or "").strip().lower()
+            content = attr_map.get("content", "").strip()
+            if key in _META_DATE_KEYS and 4 <= len(content) <= 40:
+                self.published = content
+
+    def handle_endtag(self, tag: str) -> None:
+        tag_l = tag.lower()
+        if tag_l in _SKIP_TAGS:
+            if self._skip_depth > 0:
+                self._skip_depth -= 1
+            if tag_l == "script":
+                self._in_json_ld = False
+        elif tag_l == "title" and self._in_title:
+            self._in_title = False
+            self._title_done = True
+
+    def handle_data(self, data: str) -> None:
+        if self._in_title:
+            if sum(len(p) for p in self._title_parts) < 600:
+                self._title_parts.append(data)
+            return
+        if self._in_json_ld:
+            if not self.published:
+                match = _JSON_DATE.search(data[:65_536])
+                if match:
+                    self.published = match.group(1).strip()
+            return
+        if self._skip_depth == 0 and self._text_len < PAGE_CHARS * 2:
+            self._text_parts.append(data)
+            self._text_len += len(data)
 
 
 def extract(body: str) -> dict:
     """Title, publisher-declared date and readable text of an HTML page."""
-    title = re.search(r"<title[^>]*>(.*?)</title>", body, re.IGNORECASE | re.DOTALL)
-    date = _META_DATE.search(body) or _JSON_DATE.search(body)
-    text = re.sub(r"<(script|style|noscript|svg|template)\b.*?</\1\s*>", " ", body,
-                  flags=re.IGNORECASE | re.DOTALL)
-    text = re.sub(r"<!--.*?-->", " ", text, flags=re.DOTALL)
-    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
-    text = re.sub(r"\s+", " ", text).strip()
+    parser = _PageExtractor()
+    parser.feed(body)
+    parser.close()
+    title = re.sub(r"\s+", " ", "".join(parser._title_parts)).strip()[:300]
+    text = re.sub(r"\s+", " ", " ".join(parser._text_parts)).strip()
     return {
-        "title": re.sub(r"\s+", " ", html.unescape(title.group(1))).strip()[:300] if title else "",
-        "published": date.group(1).strip() if date else "",
+        "title": title,
+        "published": parser.published,
         "text": text,
     }
 
@@ -452,18 +511,12 @@ def page_candidates(queries: list[dict]) -> list[str]:
 
 # ── output ────────────────────────────────────────────────────────
 def _reject_symlink_ancestors(out: Path) -> None:
-    """Refuse to write through a symlinked parent or output directory."""
-    if not out.is_absolute():
-        prefix = Path()
-        for part in out.parts:
-            prefix = prefix / part
-            if prefix.is_symlink():
-                raise ValueError(f"refusing symlink path component: {prefix}")
-    else:
-        if out.is_symlink():
-            raise ValueError(f"refusing symlink output path: {out}")
-        if out.parent.is_symlink():
-            raise ValueError(f"refusing symlink parent path: {out.parent}")
+    """Refuse to write through any symlinked ancestor or output directory."""
+    for candidate in (*reversed(out.parents), out):
+        if str(candidate) in ("", ".", "/"):
+            continue
+        if candidate.is_symlink():
+            raise ValueError(f"refusing symlink path component: {candidate}")
 
 
 def write_output(out: Path, document: dict, pages: list[dict]) -> None:
@@ -520,8 +573,32 @@ def main(argv: list[str] | None = None) -> int:
         return 3
 
     urls = page_candidates(queries)
-    with ThreadPoolExecutor(max_workers=FETCH_WORKERS) as pool:
-        pages = list(pool.map(fetch_page, urls))
+    pages = []
+    if urls:
+        pool = ThreadPoolExecutor(max_workers=FETCH_WORKERS)
+        futures = [(u, pool.submit(fetch_page, u)) for u in urls]
+        fetch_budget = max(PAGE_DEADLINE * 4, 30.0)
+        wait_futures([f for _, f in futures], timeout=fetch_budget)
+        for u, fut in futures:
+            if fut.done():
+                try:
+                    pages.append(fut.result(timeout=0))
+                except Exception as exc:  # noqa: BLE001
+                    pages.append({
+                        "url": u, "status": "error",
+                        "error": f"{type(exc).__name__}: {exc}"[:200],
+                        "final_url": "", "title": "", "published": "",
+                        "text": "", "truncated": False,
+                    })
+            else:
+                fut.cancel()
+                pages.append({
+                    "url": u, "status": "error",
+                    "error": "TimeoutError: page fetch timed out",
+                    "final_url": "", "title": "", "published": "",
+                    "text": "", "truncated": False,
+                })
+        pool.shutdown(wait=False, cancel_futures=True)
     fetched = sum(page["status"] == "ok" for page in pages)
     arxiv_count = sum(len(record["results"]) for record in queries
                       if record["source"] == "arxiv")
