@@ -1,0 +1,12 @@
+Speaker 1: Tuesday, December eighth, twenty twenty-six.
+Speaker 2: [high_energy] OpenAI is leading the day with a new video called Meet GPT-Live, alongside a set of voice-agent demos.
+Speaker 1: That GPT-Live video has already pulled in about [emphasis] seven hundred forty-one thousand views [/emphasis].
+Speaker 2: Clearly a lot of people want to see where real-time voice agents are going next.
+Speaker 1: Over at NVIDIA, the company followed up GTC Washington with sessions on supply chains and agent security.
+Speaker 2: And the GTC D C stream itself drew roughly [emphasis] twenty-two million [/emphasis] views, which is a huge number for a developer event.
+Speaker 1: Simon Willison also put together a catalogue of what he calls LLM UI smells, the design patterns that signal a clunky AI interface.
+Speaker 2: Worth reading if you build chat products, because some of those smells are everywhere right now.
+Speaker 1: The trending debate is deterministic checks versus agent judgment in coding agents.
+Speaker 2: Our own research found that [dramatic_pause] [emphasis] forty point nine percent [/emphasis] of SWE-bench Lite entries are hit by weak tests.
+Speaker 1: Coverage is thin today, with no new data from Twitter, RSS, Hacker News, Reddit or arXiv.
+Speaker 2: That is your ARA broadcast, full digest on GitHub.
