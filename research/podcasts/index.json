@@ -1,9 +1,120 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-08T05:24:00Z",
+  "updated_at": "2026-12-08T19:00:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "google-deepmind:Np09kWcQXzU",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Nano Banana 3: Built for creative work",
+      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+      "video_id": "Np09kWcQXzU",
+      "audio_url": null,
+      "published_at": "2026-12-08T16:30:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T19:00:00Z",
+      "duration_s": 90,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-08T19:00:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "latent-space:RgKcyG61-3Y",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+      "video_id": "RgKcyG61-3Y",
+      "audio_url": null,
+      "published_at": "2026-12-08T15:30:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T19:00:00Z",
+      "duration_s": 1453,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-08T19:00:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:ly7cXmnB1-Y",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+      "url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+      "video_id": "ly7cXmnB1-Y",
+      "audio_url": null,
+      "published_at": "2026-12-08T15:30:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T19:00:00Z",
+      "duration_s": 1417,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-08T19:00:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:awlQKLd4s80",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "Why the NSA Wants AI Labs to Pause Cryptography Research",
+      "url": "https://www.youtube.com/watch?v=awlQKLd4s80",
+      "video_id": "awlQKLd4s80",
+      "audio_url": null,
+      "published_at": "2026-12-08T14:30:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-08T19:00:00Z",
+      "duration_s": 1685,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-08T19:00:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "nvidia:3GC2Km67WVk",
       "show_id": "nvidia",
