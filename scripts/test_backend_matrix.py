@@ -1736,15 +1736,32 @@ exit "$FAKE_RUN_STATUS"
         portable = next(step for step in steps if step.get("name") ==
                         "Run AI News Research with SSOT-routed agent (without MCP)")
         prompt = portable["with"]["prompt"]
-        self.assertIn("scripts/research_search.py gdelt", prompt)
-        self.assertIn("scripts/research_search.py arxiv", prompt)
-        self.assertIn("scripts/research_search.py github", prompt)
-        self.assertIn("scripts/source_cache.py get", prompt)
-        self.assertIn("Do NOT call WebSearch or MCP tools", prompt)
+        # Discovery is prefetched by a trusted, model-free step. The agent
+        # works in a tree whose .git/config holds a write token, so it gets
+        # file tools only: no shell, no network tool, no way to send it out.
+        self.assertIn(".agent-input/ai-news/discovery.json", prompt)
+        self.assertIn("DATA BOUNDARY", prompt)
+        self.assertNotIn("research_search.py", prompt)
+        self.assertNotIn("git commit", prompt)
         claude_args = portable["with"]["claude-args"]
-        self.assertNotIn("WebSearch", claude_args)
+        self.assertIn('--allowedTools "Read,Write,Edit"', claude_args)
+        denied = claude_args.split("--disallowedTools", 1)[1]
+        for tool in ("Bash", "WebFetch", "WebSearch", "Task"):
+            self.assertIn(tool, denied)
         self.assertNotIn("mcp__", claude_args)
-        self.assertIn("Bash(uv:*)", claude_args)
+        self.assertNotIn("Bash(", claude_args)
+
+        names = [step.get("name") for step in steps]
+        prefetch = steps[names.index(
+            "Prefetch AI news discovery (no model, no credentials)")]
+        self.assertLess(names.index(prefetch["name"]), names.index(portable["name"]))
+        self.assertEqual(portable["if"], prefetch["if"])
+        self.assertIn("env -i ", prefetch["run"])
+        self.assertIn("scripts/prefetch_ai_news.py", prefetch["run"])
+        self.assertNotIn("secrets.", json.dumps(prefetch))
+        checkout = next(step for step in steps
+                        if str(step.get("uses", "")).startswith("actions/checkout@"))
+        self.assertIs(False, checkout["with"]["persist-credentials"])
 
     def test_local_digest_exact_paths_and_post_recovery_scope_gate(self):
         workflow = yaml.safe_load(

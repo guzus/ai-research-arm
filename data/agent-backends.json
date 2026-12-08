@@ -517,7 +517,7 @@
         "cursor-grok-4p6-fast"
       ],
       "fallback_mode": "editorial",
-      "notes": "Twice-daily broad news sweep without external MCP search keys. Native Claude remains Sonnet 5.5 via the workflow override; the prompt uses a portable curl/WebFetch discovery contract so the lane-local Cursor editorial fallback can preserve the same exact output paths."
+      "notes": "Twice-daily broad news sweep without external MCP search keys. Native Claude remains Sonnet 5.5 via the workflow override; discovery is prefetched by a model-free workflow step (scripts/prefetch_ai_news.py) into .agent-input/ai-news/, and the agent gets file tools only (no Bash, no network), so the token in .git/config cannot be read or sent out; the lane-local Cursor editorial fallback receives the same .agent-input copy and output paths."
     },
     "ai-news-research-mcp": {
       "workflow": "ai-news-research.yml",

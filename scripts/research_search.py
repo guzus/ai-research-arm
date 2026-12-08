@@ -125,11 +125,13 @@ def _strip_html(s: str) -> str:
 ATOM_NS = {"atom": "http://www.w3.org/2005/Atom"}
 
 
-def search_arxiv(query: str, limit: int, **_kw) -> Iterable[str]:
+def search_arxiv(query: str, limit: int, sort_by: str = "relevance", **_kw) -> Iterable[str]:
+    # sort_by="submittedDate" is what a news sweep wants (newest first);
+    # the default stays relevance for topic research.
     params = urllib.parse.urlencode({
         "search_query": query,
         "max_results": str(limit),
-        "sortBy": "relevance",
+        "sortBy": sort_by,
         "sortOrder": "descending",
     })
     url = f"http://export.arxiv.org/api/query?{params}"
@@ -778,15 +780,21 @@ def search_predictionmarket(query: str, limit: int, **_kw) -> Iterable[str]:
 GDELT_DOC = "https://api.gdeltproject.org/api/v2/doc/doc"
 
 
-def _gdelt_call(query: str, *, n: int, sort: str = "hybridrel") -> tuple[list[dict] | None, str]:
-    """Return (articles, raw_error_text). Articles None means error."""
-    params = urllib.parse.urlencode({
+def _gdelt_call(query: str, *, n: int, sort: str = "hybridrel",
+                timespan: str | None = None) -> tuple[list[dict] | None, str]:
+    """Return (articles, raw_error_text). Articles None means error.
+
+    `timespan` (e.g. "2d") restricts results to that trailing window."""
+    fields = {
         "query": query,
         "mode": "ArtList",
         "format": "json",
         "maxrecords": str(n),
         "sort": sort,
-    })
+    }
+    if timespan:
+        fields["timespan"] = timespan
+    params = urllib.parse.urlencode(fields)
     url = f"{GDELT_DOC}?{params}"
     try:
         body = _fetch(url)
