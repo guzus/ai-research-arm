@@ -1,0 +1,16 @@
+Daily AI Digest - 2026-12-08
+
+TOP STORIES:
+• OpenAI posts "Meet GPT-Live" and voice-agent videos
+• NVIDIA follows GTC Washington with supply-chain and agent-security sessions
+• Simon Willison catalogues "LLM UI smells"
+
+KEY NUMBERS:
+• GPT-Live video: 741K views; GTC DC stream: 22M
+• SWE-bench Lite entries hit by weak tests: 40.9% (ARA research)
+
+TRENDING: Deterministic checks vs. agent judgment in coding agents
+
+Note: thin coverage today; Twitter, RSS, HN/Reddit and arXiv had no new data.
+
+Full digest on GitHub.
