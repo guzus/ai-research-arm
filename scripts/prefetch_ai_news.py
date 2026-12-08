@@ -30,6 +30,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import http.client
 import ipaddress
 import json
 import os
@@ -42,7 +43,6 @@ import textwrap
 import time
 import urllib.error
 import urllib.parse
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
@@ -74,8 +74,11 @@ MAX_PAGES_PER_HOST = 2
 PAGE_BYTES = 1_500_000
 PAGE_CHARS = 6000
 PAGE_TIMEOUT = 15
+PAGE_DEADLINE = 20.0
+READ_CHUNK_BYTES = 16_384
 MAX_REDIRECTS = 3
 FETCH_WORKERS = 6
+REDIRECT_STATUSES = {301, 302, 303, 307, 308}
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
@@ -160,61 +163,215 @@ def discover(yesterday: str, sleep=time.sleep) -> list[dict]:
 
 
 # ── page fetch ────────────────────────────────────────────────────
-def public_url(url: str, resolve=socket.getaddrinfo) -> bool:
-    """True only for http(s) on the default port to a publicly routed host.
+def _is_public_ip(raw_ip: str) -> bool:
+    """True only for globally routable, non-private, non-special IPs."""
+    try:
+        address = ipaddress.ip_address(raw_ip.split("%")[0])
+    except ValueError:
+        return False
+    if isinstance(address, ipaddress.IPv6Address) and address.ipv4_mapped is not None:
+        address = address.ipv4_mapped
+    return (
+        address.is_global
+        and not address.is_private
+        and not address.is_loopback
+        and not address.is_link_local
+        and not address.is_multicast
+        and not address.is_reserved
+        and not address.is_unspecified
+    )
+
+
+def resolve_public_url(
+    url: str, resolve=socket.getaddrinfo
+) -> tuple[urllib.parse.SplitResult, int, list[tuple[int, int, int, tuple]]] | None:
+    """Validate an http(s) URL and return its publicly routed socket endpoints.
 
     Result URLs are attacker-influenced; the runner sits on private networks,
     so a link to localhost, a tailnet address or a metadata endpoint is
-    refused, on every redirect hop too.
+    refused, on every redirect hop too. Returning the validated endpoints lets
+    the caller connect directly to an approved IP without a second DNS lookup
+    (preventing DNS-rebinding TOCTOU).
     """
+    if not url or any(ord(ch) < 0x21 or ord(ch) == 0x7F for ch in url):
+        return None
     try:
         parts = urllib.parse.urlsplit(url)
         port = parts.port
     except ValueError:
-        return False
+        return None
     if parts.scheme not in ("http", "https") or not parts.hostname:
-        return False
+        return None
     if parts.username or parts.password:
-        return False
-    if port not in (None, 80 if parts.scheme == "http" else 443):
-        return False
+        return None
+    default_port = 80 if parts.scheme == "http" else 443
+    if port not in (None, default_port):
+        return None
     try:
-        infos = resolve(parts.hostname, None, type=socket.SOCK_STREAM)
+        infos = resolve(parts.hostname, default_port, type=socket.SOCK_STREAM)
     except (OSError, UnicodeError):
-        return False
+        return None
     if not infos:
-        return False
+        return None
+    endpoints: list[tuple[int, int, int, tuple]] = []
     for info in infos:
+        family, socktype, proto, _canon, sockaddr = info
+        if not sockaddr or not _is_public_ip(str(sockaddr[0])):
+            return None
+        # Ensure the port in sockaddr matches the validated default port.
+        if family == socket.AF_INET:
+            pinned = (sockaddr[0], default_port)
+        elif family == socket.AF_INET6:
+            flowinfo = sockaddr[2] if len(sockaddr) > 2 else 0
+            scopeid = sockaddr[3] if len(sockaddr) > 3 else 0
+            pinned = (sockaddr[0], default_port, flowinfo, scopeid)
+        else:
+            return None
+        endpoints.append((family, socktype, proto, pinned))
+    return parts, default_port, endpoints
+
+
+def public_url(url: str, resolve=socket.getaddrinfo) -> bool:
+    """True only for http(s) on the default port to a publicly routed host."""
+    return resolve_public_url(url, resolve=resolve) is not None
+
+
+def _remaining(deadline: float, clock=time.monotonic) -> float:
+    rem = deadline - clock()
+    if rem <= 0:
+        raise TimeoutError("page deadline exceeded")
+    return min(float(PAGE_TIMEOUT), rem)
+
+
+def _connect_pinned(
+    host: str,
+    port: int,
+    scheme: str,
+    endpoints: list[tuple[int, int, int, tuple]],
+    deadline: float,
+    *,
+    clock=time.monotonic,
+    ssl_context=research_search.SSL_CTX,
+) -> http.client.HTTPConnection:
+    """Connect directly to a validated public IP with TLS SNI/hostname check."""
+    last_error: Exception | None = None
+    for family, socktype, proto, sockaddr in endpoints:
+        sock = None
         try:
-            address = ipaddress.ip_address(info[4][0].split("%")[0])
-        except ValueError:
-            return False
-        if not address.is_global:
-            return False
-    return True
+            rem = _remaining(deadline, clock)
+            sock = socket.socket(family, socktype, proto)
+            sock.settimeout(rem)
+            sock.connect(sockaddr)
+            peer = sock.getpeername()
+            if not peer or not _is_public_ip(str(peer[0])):
+                raise OSError("connected peer is not a public IP")
+            if scheme == "https":
+                sock.settimeout(_remaining(deadline, clock))
+                sock = ssl_context.wrap_socket(sock, server_hostname=host)
+                conn: http.client.HTTPConnection = http.client.HTTPSConnection(
+                    host, port, timeout=_remaining(deadline, clock), context=ssl_context,
+                )
+            else:
+                conn = http.client.HTTPConnection(
+                    host, port, timeout=_remaining(deadline, clock),
+                )
+            conn.sock = sock
+            return conn
+        except Exception as exc:  # noqa: BLE001 - try next validated address
+            last_error = exc
+            if sock is not None:
+                try:
+                    sock.close()
+                except OSError:
+                    pass
+    if last_error is not None:
+        raise last_error
+    raise OSError("no public endpoints available")
 
 
-class _GuardedRedirects(urllib.request.HTTPRedirectHandler):
-    max_redirections = MAX_REDIRECTS
+def _read_bounded(
+    response,
+    sock,
+    deadline: float,
+    *,
+    clock=time.monotonic,
+    limit: int = PAGE_BYTES + 1,
+) -> bytes:
+    """Read up to `limit` bytes while enforcing a hard wall-clock deadline."""
+    chunks: list[bytes] = []
+    total = 0
+    while total < limit:
+        rem = _remaining(deadline, clock)
+        if sock is not None and hasattr(sock, "settimeout"):
+            sock.settimeout(rem)
+        piece = response.read(min(READ_CHUNK_BYTES, limit - total))
+        if not piece:
+            break
+        chunks.append(piece)
+        total += len(piece)
+    return b"".join(chunks)
 
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        if not public_url(newurl):
-            raise urllib.error.HTTPError(newurl, code, "redirect to a non-public URL",
-                                         headers, fp)
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
 
-
-def _open(url: str):
-    opener = urllib.request.build_opener(
-        urllib.request.ProxyHandler({}),
-        urllib.request.HTTPSHandler(context=research_search.SSL_CTX),
-        _GuardedRedirects(),
-    )
-    request = urllib.request.Request(url, headers={
-        "User-Agent": research_search.BROWSER_UA,
-        "Accept": "text/html,application/xhtml+xml",
-    })
-    return opener.open(request, timeout=PAGE_TIMEOUT)
+def _fetch_http(
+    url: str,
+    *,
+    resolve=socket.getaddrinfo,
+    connect=_connect_pinned,
+    clock=time.monotonic,
+    deadline_seconds: float = PAGE_DEADLINE,
+) -> tuple[str, str, bytes]:
+    """Fetch an HTML page with pinned-IP redirects and a wall-clock deadline."""
+    deadline = clock() + deadline_seconds
+    current_url = url
+    for hops in range(MAX_REDIRECTS + 1):
+        resolved = resolve_public_url(current_url, resolve=resolve)
+        if resolved is None:
+            if hops:
+                raise ValueError("redirect to a non-public http(s) URL")
+            raise ValueError("not a public http(s) URL")
+        parts, port, endpoints = resolved
+        target = parts.path or "/"
+        if parts.query:
+            target = f"{target}?{parts.query}"
+        conn = connect(parts.hostname, port, parts.scheme, endpoints, deadline, clock=clock)
+        try:
+            sock = getattr(conn, "sock", None)
+            if sock is not None and hasattr(sock, "settimeout"):
+                sock.settimeout(_remaining(deadline, clock))
+            conn.request(
+                "GET",
+                target,
+                headers={
+                    "User-Agent": research_search.BROWSER_UA,
+                    "Accept": "text/html,application/xhtml+xml",
+                    "Accept-Encoding": "identity",
+                    "Connection": "close",
+                },
+            )
+            response = conn.getresponse()
+            status = getattr(response, "status", 200)
+            headers = response.headers
+            if status in REDIRECT_STATUSES:
+                location = headers.get("Location") or headers.get("location") or ""
+                if not location:
+                    raise OSError(f"HTTP {status} redirect without Location")
+                if hops >= MAX_REDIRECTS:
+                    raise OSError("too many redirects")
+                current_url = urllib.parse.urljoin(current_url, location.strip())
+                continue
+            if status != 200:
+                raise OSError(f"HTTP {status}")
+            content_type = headers.get("Content-Type", "")
+            if "html" not in content_type.lower():
+                raise ValueError("not an HTML page")
+            raw = _read_bounded(response, sock, deadline, clock=clock, limit=PAGE_BYTES + 1)
+            return current_url, content_type, raw
+        finally:
+            try:
+                conn.close()
+            except Exception:  # noqa: BLE001
+                pass
+    raise OSError("too many redirects")
 
 
 _META_DATE = re.compile(
@@ -240,20 +397,28 @@ def extract(body: str) -> dict:
     }
 
 
-def fetch_page(url: str, opener=_open, check=public_url) -> dict:
+def fetch_page(
+    url: str,
+    *,
+    resolve=socket.getaddrinfo,
+    connect=_connect_pinned,
+    clock=time.monotonic,
+    deadline_seconds: float = PAGE_DEADLINE,
+) -> dict:
     page = {"url": url, "status": "error", "error": "", "final_url": "",
             "title": "", "published": "", "text": "", "truncated": False}
-    if not check(url):
-        page["error"] = "not a public http(s) URL"
-        return page
     try:
-        with opener(url) as response:
-            content_type = response.headers.get("Content-Type", "")
-            if "html" not in content_type.lower():
-                page["error"] = "not an HTML page"
-                return page
-            raw = response.read(PAGE_BYTES + 1)
-            page["final_url"] = response.geturl()
+        final_url, _content_type, raw = _fetch_http(
+            url,
+            resolve=resolve,
+            connect=connect,
+            clock=clock,
+            deadline_seconds=deadline_seconds,
+        )
+        page["final_url"] = final_url
+    except ValueError as exc:
+        page["error"] = str(exc)[:200]
+        return page
     except Exception as exc:  # noqa: BLE001 - a dead page is data, not a failure
         page["error"] = f"{type(exc).__name__}: {exc}"[:200]
         return page
@@ -286,9 +451,26 @@ def page_candidates(queries: list[dict]) -> list[str]:
 
 
 # ── output ────────────────────────────────────────────────────────
+def _reject_symlink_ancestors(out: Path) -> None:
+    """Refuse to write through a symlinked parent or output directory."""
+    if not out.is_absolute():
+        prefix = Path()
+        for part in out.parts:
+            prefix = prefix / part
+            if prefix.is_symlink():
+                raise ValueError(f"refusing symlink path component: {prefix}")
+    else:
+        if out.is_symlink():
+            raise ValueError(f"refusing symlink output path: {out}")
+        if out.parent.is_symlink():
+            raise ValueError(f"refusing symlink parent path: {out.parent}")
+
+
 def write_output(out: Path, document: dict, pages: list[dict]) -> None:
     """Build the directory beside its target, then swap it into place."""
+    _reject_symlink_ancestors(out)
     out.parent.mkdir(parents=True, exist_ok=True)
+    _reject_symlink_ancestors(out)
     staging = Path(tempfile.mkdtemp(prefix=f".{out.name}.", dir=out.parent))
     try:
         (staging / "pages").mkdir()
@@ -341,7 +523,13 @@ def main(argv: list[str] | None = None) -> int:
     with ThreadPoolExecutor(max_workers=FETCH_WORKERS) as pool:
         pages = list(pool.map(fetch_page, urls))
     fetched = sum(page["status"] == "ok" for page in pages)
+    arxiv_count = sum(len(record["results"]) for record in queries
+                      if record["source"] == "arxiv")
     print(f"pages: {fetched} fetched of {len(urls)} candidates")
+    if fetched == 0 and arxiv_count == 0:
+        print("ERROR: no verifiable news pages were fetched and arXiv returned "
+              "no papers; writing no discovery file.", file=sys.stderr)
+        return 3
 
     write_output(Path(args.out), {
         "schema": SCHEMA,

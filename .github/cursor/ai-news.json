@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "editor": {
+    "vimMode": false
+  },
+  "permissions": {
+    "allow": [
+      "Read(.agent-input/ai-news/**/*)",
+      "Read(research/*-ai-news.md)",
+      "Write(.tmp/ai-news-report.md)",
+      "Write(.tmp/ai-news-summary.txt)"
+    ],
+    "deny": [
+      "Shell(*)",
+      "Write(.env*)",
+      "Write(.git/**/*)",
+      "Write(.github/**/*)",
+      "Write(.claude/**/*)",
+      "Write(.agent-input/**/*)",
+      "Write(research/**/*)",
+      "Write(data/**/*)",
+      "Write(scripts/**/*)",
+      "Write(dashboard/**/*)",
+      "Write(docs/**/*)",
+      "Write(prompts/**/*)",
+      "WebFetch(*)",
+      "Mcp(*)"
+    ]
+  }
+}

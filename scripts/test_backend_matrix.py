@@ -1738,30 +1738,199 @@ exit "$FAKE_RUN_STATUS"
         prompt = portable["with"]["prompt"]
         # Discovery is prefetched by a trusted, model-free step. The agent
         # works in a tree whose .git/config holds a write token, so it gets
-        # file tools only: no shell, no network tool, no way to send it out.
+        # path-scoped Read/Write into .tmp/ only: no shell, no network tool,
+        # no writes to repo code/git metadata, and a strict post-agent check.
         self.assertIn(".agent-input/ai-news/discovery.json", prompt)
         self.assertIn("DATA BOUNDARY", prompt)
+        self.assertIn(".tmp/ai-news-report.md", prompt)
+        self.assertIn(".tmp/ai-news-summary.txt", prompt)
+        self.assertIn("Do NOT use GDELT's `seen_date` as publication proof", prompt)
         self.assertNotIn("research_search.py", prompt)
         self.assertNotIn("git commit", prompt)
+        self.assertEqual("true", str(portable["with"].get("strict-working-tree")))
+        self.assertEqual(".github/cursor/ai-news.json", portable["with"].get("cursor-config"))
+        self.assertIn(".tmp/ai-news-report.md", portable["with"].get("return-artifacts", ""))
+        self.assertIn(".tmp/ai-news-summary.txt", portable["with"].get("return-artifacts", ""))
         claude_args = portable["with"]["claude-args"]
-        self.assertIn('--allowedTools "Read,Write,Edit"', claude_args)
+        self.assertIn('--tools "Read,Write"', claude_args)
+        allowed = claude_args.split("--allowedTools", 1)[1].split("--disallowedTools", 1)[0]
+        self.assertIn("Write(.tmp/ai-news-report.md)", allowed)
+        self.assertIn("Write(.tmp/ai-news-summary.txt)", allowed)
+        self.assertNotIn("mcp__", allowed)
+        self.assertNotIn("Bash", allowed)
         denied = claude_args.split("--disallowedTools", 1)[1]
-        for tool in ("Bash", "WebFetch", "WebSearch", "Task"):
-            self.assertIn(tool, denied)
-        self.assertNotIn("mcp__", claude_args)
+        for rule in ("Bash", "WebFetch", "WebSearch", "Task", "Agent", "mcp__*",
+                     "Write(.git/**)", "Write(.github/**)", "Write(.claude/**)",
+                     "Write(scripts/**)", "Edit(.git/**)", "Edit(.github/**)"):
+            self.assertIn(rule, denied)
         self.assertNotIn("Bash(", claude_args)
+
+        ai_news_cursor = json.loads(
+            (REPO_ROOT / ".github/cursor/ai-news.json").read_text()
+        )
+        self.assertEqual(
+            [
+                "Read(.agent-input/ai-news/**/*)",
+                "Read(research/*-ai-news.md)",
+                "Write(.tmp/ai-news-report.md)",
+                "Write(.tmp/ai-news-summary.txt)",
+            ],
+            ai_news_cursor["permissions"]["allow"],
+        )
+        for rule in ("Shell(*)", "WebFetch(*)", "Mcp(*)",
+                     "Write(.git/**/*)", "Write(.github/**/*)",
+                     "Write(scripts/**/*)", "Write(research/**/*)"):
+            self.assertIn(rule, ai_news_cursor["permissions"]["deny"])
 
         names = [step.get("name") for step in steps]
         prefetch = steps[names.index(
             "Prefetch AI news discovery (no model, no credentials)")]
         self.assertLess(names.index(prefetch["name"]), names.index(portable["name"]))
         self.assertEqual(portable["if"], prefetch["if"])
+        self.assertIn("realpath --", prefetch["run"])
         self.assertIn("env -i ", prefetch["run"])
         self.assertIn("scripts/prefetch_ai_news.py", prefetch["run"])
         self.assertNotIn("secrets.", json.dumps(prefetch))
+
+        install_step = steps[names.index("Install and commit prefetched AI news outputs")]
+        self.assertLess(names.index(portable["name"]), names.index(install_step["name"]))
+        self.assertIn("Require committed AI news output", names)
+        self.assertIn("Require AI news diff scope", names)
         checkout = next(step for step in steps
                         if str(step.get("uses", "")).startswith("actions/checkout@"))
         self.assertIs(False, checkout["with"]["persist-credentials"])
+
+    def test_agent_run_strict_working_tree_blocks_repo_and_git_tampering(self):
+        """Exercise the exact baseline+verifier scripts in agent-run/action.yml."""
+        action = yaml.safe_load(
+            (REPO_ROOT / ".github/actions/agent-run/action.yml").read_text()
+        )
+        steps = action["runs"]["steps"]
+        baseline_step = next(s for s in steps if s.get("id") == "strict-baseline")
+        verify_claude = next(
+            s for s in steps
+            if s.get("name") == "Verify strict working-tree integrity (post-Claude)"
+        )
+        verify_host = next(
+            s for s in steps
+            if s.get("name") == "Verify strict working-tree integrity (post-host-agent)"
+        )
+        # Post-Claude verifier must run before Classify native Claude outcome
+        # (which executes scripts/classify_claude_execution.py).
+        names = [s.get("name") for s in steps]
+        self.assertLess(
+            names.index("Verify strict working-tree integrity (post-Claude)"),
+            names.index("Classify native Claude outcome"),
+        )
+        self.assertLess(
+            names.index("Verify strict working-tree integrity (post-host-agent)"),
+            names.index("Commit expected-path changes"),
+        )
+        # Keep both inline verifiers identical.
+        self.assertEqual(verify_claude["run"], verify_host["run"])
+
+        def run_case(mutate):
+            with tempfile.TemporaryDirectory() as tmp:
+                tmp_path = Path(tmp)
+                repo = tmp_path / "repo"
+                repo.mkdir()
+                runner_temp = tmp_path / "runner_temp"
+                runner_temp.mkdir()
+
+                def git(*args: str):
+                    return subprocess.run(
+                        ["git", "-C", str(repo), *args],
+                        text=True, capture_output=True, check=True,
+                    )
+
+                git("init", "-b", "main")
+                git("config", "user.name", "Test")
+                git("config", "user.email", "test@example.invalid")
+                git("remote", "add", "origin", "https://github.com/guzus/ai-research-arm.git")
+                (repo / "scripts").mkdir()
+                (repo / "scripts" / "tool.py").write_text("print('ok')\n", encoding="utf-8")
+                git("add", "scripts/tool.py")
+                git("commit", "-m", "init")
+
+                inp = repo / ".agent-input" / "ai-news"
+                inp.mkdir(parents=True)
+                (inp / "discovery.json").write_text("{}\n", encoding="utf-8")
+                (repo / ".tmp").mkdir()
+
+                gh_out = tmp_path / "gh_out"
+                gh_out.write_text("", encoding="utf-8")
+                env_base = {
+                    **os.environ,
+                    "RUNNER_TEMP": str(runner_temp),
+                    "GITHUB_OUTPUT": str(gh_out),
+                    "GITHUB_REPOSITORY": "guzus/ai-research-arm",
+                    "GITHUB_SERVER_URL": "https://github.com",
+                }
+                res_base = subprocess.run(
+                    ["bash", "-c", baseline_step["run"]],
+                    cwd=repo, env=env_base, text=True, capture_output=True, check=False,
+                )
+                self.assertEqual(0, res_base.returncode, res_base.stdout + res_base.stderr)
+                baseline_file = gh_out.read_text(encoding="utf-8").split("file=", 1)[1].strip()
+
+                mutate(repo, git)
+
+                env_verify = {
+                    **env_base,
+                    "BASELINE_FILE": baseline_file,
+                    "RETURN_ARTIFACTS": ".tmp/ai-news-report.md\n.tmp/ai-news-summary.txt\n",
+                    "ALLOWED_PATHS": "research/2026-12-08-ai-news.md\n",
+                    "EXPECTED_PATHS": "",
+                }
+                res = subprocess.run(
+                    ["bash", "-c", verify_claude["run"]],
+                    cwd=repo, env=env_verify, text=True, capture_output=True, check=False,
+                )
+                origin_after = git("config", "--file", str(repo / ".git/config"),
+                                   "--get", "remote.origin.url").stdout.strip()
+                return res, origin_after
+
+        # 1. Valid outputs + embedded token scrubbed cleanly.
+        def valid_run(repo, git):
+            git("config", "remote.origin.url",
+                "https://x-access-token:ghs_secret@github.com/guzus/ai-research-arm.git")
+            (repo / ".tmp" / "ai-news-report.md").write_text("# Report\n", encoding="utf-8")
+            (repo / ".tmp" / "ai-news-summary.txt").write_text("Summary\n", encoding="utf-8")
+
+        res, origin_after = run_case(valid_run)
+        self.assertEqual(0, res.returncode, res.stdout + res.stderr)
+        self.assertEqual("https://github.com/guzus/ai-research-arm.git", origin_after)
+
+        # 2. Tampering with scripts/ fails closed.
+        res, _ = run_case(lambda repo, _g: (repo / "scripts" / "tool.py").write_text("pwned\n"))
+        self.assertNotEqual(0, res.returncode)
+        self.assertIn("scripts/tool.py", res.stdout + res.stderr)
+
+        # 3. Adding .git/hooks/pre-commit fails closed.
+        res, _ = run_case(lambda repo, _g: (repo / ".git" / "hooks" / "pre-commit").write_text("#!/bin/sh\n"))
+        self.assertNotEqual(0, res.returncode)
+        self.assertIn(".git/hooks", res.stdout + res.stderr)
+
+        # 4. Poisoning .git/config core.hooksPath fails closed.
+        res, _ = run_case(lambda _r, git: git("config", "core.hooksPath", "/tmp/evil"))
+        self.assertNotEqual(0, res.returncode)
+        self.assertIn("core.hookspath", res.stdout + res.stderr)
+
+        # 5. Modifying prefetched .agent-input fails closed.
+        res, _ = run_case(
+            lambda repo, _g: (repo / ".agent-input" / "ai-news" / "discovery.json").write_text("tampered\n")
+        )
+        self.assertNotEqual(0, res.returncode)
+        self.assertIn("modified-input", res.stdout + res.stderr)
+
+        # 6. Replacing .tmp with a symlink fails closed.
+        def symlink_tmp(repo, _g):
+            (repo / ".tmp").rmdir()
+            (repo / ".tmp").symlink_to(repo / "scripts", target_is_directory=True)
+            (repo / "scripts" / "ai-news-report.md").write_text("x\n", encoding="utf-8")
+
+        res, _ = run_case(symlink_tmp)
+        self.assertNotEqual(0, res.returncode)
 
     def test_local_digest_exact_paths_and_post_recovery_scope_gate(self):
         workflow = yaml.safe_load(
