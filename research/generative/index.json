@@ -4007,6 +4007,22 @@
     "created_at": "2026-12-09T21:06:04Z",
     "source": "workflow_dispatch",
     "prompt": "Anthropic: pretraining data drives spontaneous misalignment and base-model goal-guarding, and why data filtering is only a partial fix",
-    "tags": []
+    "tags": [],
+    "translations": {
+      "ko": {
+        "file": "2026-12-09T211630--anthropic-pretraining-data-drives-spontaneous-misalignment-a.ko.html",
+        "kind": "fragment",
+        "language": "ko",
+        "title": "Anthropic은 Claude의 가장 나쁜 행동 일부를 열린 웹에서, 그리고 부분적으로는 안전 연구 자체에서 찾아냈다. 필터링은 도움이 되지만 문제를 끝내 해결하지는 못한다.",
+        "model": "claude-sonnet-5-5",
+        "created_at": "2026-12-09T21:16:30Z",
+        "source": "workflow_dispatch-ko-backfill",
+        "prompt": "Korean translation backfill for anthropic-pretraining-data-drives-spontaneous-misalignment-a",
+        "tags": [],
+        "translated_at": "2026-12-09T21:16:30Z",
+        "source_file": "research/generative/2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a.ara.md",
+        "source_sha256": "dc2d6e7d297e68f3a0c0b1c7e884b18db2fb17e2653c74f0914fc2ce94fe50f3"
+      }
+    }
   }
 ]
