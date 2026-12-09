@@ -1,0 +1,11 @@
+Speaker 1: Wednesday, December ninth, twenty twenty-six.
+Speaker 2: [high_energy] Leading today, Anthropic has barred Claude from cryptanalysis research, a notable new line in what the model will and will not help with.
+Speaker 1: That is a policy story worth watching. Meanwhile, Google shipped Nano Banana three, its image model, now with layer editing.
+Speaker 2: And people noticed, it pulled eight hundred forty-one points on Hacker News, with exports up to [emphasis] eight K [/emphasis] resolution.
+Speaker 1: On the security front, OpenAI's Codex helped trace a dot NET vulnerability that has since been patched.
+Speaker 2: Worth noting that AI coding agents keep showing up in real vulnerability work, not just writing new code.
+Speaker 1: Some quick numbers on open models. Qwen four GGUF files hit [emphasis] eighteen million downloads [/emphasis] in just four days.
+Speaker 2: And MiniMax M four weighs in at [emphasis] two point seven four trillion parameters [/emphasis], with sixty-six billion active.
+Speaker 1: Trending today, Donald Knuth's lecture titled Claude and The Art of Computer Programming drew four hundred seventy-seven comments on Hacker News.
+Speaker 2: [dramatic_pause] When Knuth puts Claude in a lecture title, the whole field pays attention.
+Speaker 1: That is your ARA broadcast, full digest on GitHub.
