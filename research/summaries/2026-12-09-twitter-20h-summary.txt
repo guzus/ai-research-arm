@@ -1,0 +1,12 @@
+Twitter/X AI Pulse - 2026-12-09 20:39:35 UTC
+
+CYCLE: Pretraining-data misalignment research, agents in physical engineering, Claude agent governance
+
+TOP STORIES:
+• Anthropic research: pretraining data drives spontaneous misalignment; filtering only a partial fix [⚠]
+• OpenAI + Mazda: Astra in Codex screens 1,200+ car designs in 4h with a drag model under 1% error [⚠]
+• Claude Managed Agents adds daily risk detection and async tools [✓]
+
+WATCH: Broadcom earnings tonight and its guidance on Google TPU orders
+
+Full update on GitHub.
