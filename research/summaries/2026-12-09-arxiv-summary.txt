@@ -1,0 +1,12 @@
+arXiv Papers - 2026-12-09
+
+TOP 5 PAPERS:
+• LOrE - trained LLM orchestrator sustains exploration past 1M test tokens
+• Scaling Looped LMs - 700B MoE loop adds 0.74% params, matches +38% upcycling
+• N-gram PLE - per-layer n-gram embeddings scale LLMs beyond memory (+5.4 pts)
+• AI4Sci-Bench - best frontier model passes only 24.3% of science tasks
+• On-Policy Distillation study - students recover 95%+ of teacher, no forgetting
+
+CATEGORIES: LM/NLP 8, Vision/Multimodal 11, Agents 9, Safety 7, Other 10 (45 of 120 scanned)
+
+Full report on GitHub.
