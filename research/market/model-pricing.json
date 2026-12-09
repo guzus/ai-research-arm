@@ -6,7 +6,7 @@
     "EBR-bench (before practice)": 25,
     "FrontierMath-2025-02-28-Private": 69,
     "FrontierMath-2025-02-28-Public": 64,
-    "FrontierMath-Erdos": 20,
+    "FrontierMath-Erdos": 21,
     "FrontierMath-Tier-4-2025-07-01-Private": 55,
     "FrontierMath-Tier-4-2025-07-01-Public": 36,
     "FrontierMath-Tier-4-v2-Private": 83,
@@ -39,7 +39,7 @@
     0.9,
     0.95
   ],
-  "generated_at": "2026-12-08T21:27:39Z",
+  "generated_at": "2026-12-09T17:00:16Z",
   "history": [
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.14,"0.6":0.17,"0.7":0.17,"0.8":0.18,"0.9":0.18,"0.95":null},"pareto":10,"plotted":76,"ts":"2026-08-06T17:50:12Z"},
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.13,"0.6":0.13,"0.7":0.13,"0.8":0.13,"0.9":0.18,"0.95":null},"pareto":9,"plotted":85,"ts":"2026-08-08T09:57:44Z"},
@@ -426,7 +426,8 @@
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.0815,"0.6":0.0815,"0.7":0.0815,"0.8":0.0815,"0.9":0.0815,"0.95":4.125},"pareto":9,"plotted":112,"ts":"2026-12-06T22:24:11Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.0815,"0.6":0.0815,"0.7":0.0815,"0.8":0.0815,"0.9":0.0815,"0.95":4.125},"pareto":9,"plotted":112,"ts":"2026-12-07T13:49:51Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.0784,"0.6":0.0784,"0.7":0.0784,"0.8":0.0784,"0.9":0.0784,"0.95":4.125},"pareto":8,"plotted":112,"ts":"2026-12-08T04:28:49Z"},
-    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.125,"0.6":0.125,"0.7":0.125,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":112,"ts":"2026-12-08T21:27:39Z"}
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.125,"0.6":0.125,"0.7":0.125,"0.8":0.13,"0.9":0.2,"0.95":4.125},"pareto":9,"plotted":112,"ts":"2026-12-08T21:27:39Z"},
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.125,"0.6":0.125,"0.7":0.125,"0.8":0.13,"0.9":0.18,"0.95":4.125},"pareto":10,"plotted":112,"ts":"2026-12-09T17:00:16Z"}
   ],
   "history_fields": [
     "benchmark",
@@ -646,8 +647,8 @@
         {
           "key": "deepseekv4.1flash",
           "name": "DeepSeek V4.1 Flash",
-          "output_usd_per_mtok": 0.48,
-          "pareto": true,
+          "output_usd_per_mtok": 0.5,
+          "pareto": false,
           "score": 0.48,
           "stderr": 0.05021167315686782,
           "vendor": "deepseek"
@@ -709,7 +710,7 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.2,
+          "output_usd_per_mtok": 0.33,
           "pareto": true,
           "score": 0.46,
           "stderr": 0.05009082659620331,
@@ -800,7 +801,7 @@
           "key": "inkling2mini",
           "name": "Inkling 2 Mini",
           "output_usd_per_mtok": 0.24,
-          "pareto": false,
+          "pareto": true,
           "score": 0.42,
           "stderr": 0.04960449637488583,
           "vendor": "thinkingmachines"
@@ -961,8 +962,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.32,
           "stderr": 0.04688261722621506,
           "vendor": "deepseek"
@@ -1042,7 +1043,7 @@
         {
           "key": "glm5.3flash",
           "name": "GLM 5.3 Flash",
-          "output_usd_per_mtok": 0.34,
+          "output_usd_per_mtok": 0.184,
           "pareto": false,
           "score": 0.21,
           "stderr": 0.040936018074033236,
@@ -1087,7 +1088,7 @@
         {
           "key": "glm5.1",
           "name": "GLM 5.1",
-          "output_usd_per_mtok": 2.4024,
+          "output_usd_per_mtok": 2.9524,
           "pareto": false,
           "score": 0.2,
           "stderr": 0.04020151261036849,
@@ -1548,7 +1549,7 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.2,
+          "output_usd_per_mtok": 0.33,
           "pareto": true,
           "score": 0.712280701754386,
           "stderr": 0.02686277751301251,
@@ -1611,7 +1612,7 @@
         {
           "key": "deepseekv4.1flash",
           "name": "DeepSeek V4.1 Flash",
-          "output_usd_per_mtok": 0.48,
+          "output_usd_per_mtok": 0.5,
           "pareto": false,
           "score": 0.6736842105263158,
           "stderr": 0.027821981570324446,
@@ -1710,8 +1711,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.5754385964912281,
           "stderr": 0.029329899789943818,
           "vendor": "deepseek"
@@ -1737,7 +1738,7 @@
         {
           "key": "glm5.3flash",
           "name": "GLM 5.3 Flash",
-          "output_usd_per_mtok": 0.34,
+          "output_usd_per_mtok": 0.184,
           "pareto": false,
           "score": 0.5578947368421052,
           "stderr": 0.029469977528223976,
@@ -1845,7 +1846,7 @@
         {
           "key": "glm5.1",
           "name": "GLM 5.1",
-          "output_usd_per_mtok": 2.4024,
+          "output_usd_per_mtok": 2.9524,
           "pareto": false,
           "score": 0.3684210526315789,
           "stderr": 0.028623772537150215,
@@ -2198,7 +2199,7 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.2,
+          "output_usd_per_mtok": 0.33,
           "pareto": true,
           "score": 0.49,
           "stderr": 0.05024183937956914,
@@ -2216,7 +2217,7 @@
         {
           "key": "deepseekv4.1flash",
           "name": "DeepSeek V4.1 Flash",
-          "output_usd_per_mtok": 0.48,
+          "output_usd_per_mtok": 0.5,
           "pareto": false,
           "score": 0.43,
           "stderr": 0.0497569851956243,
@@ -2324,8 +2325,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.34,
           "stderr": 0.04760952285695233,
           "vendor": "deepseek"
@@ -2511,15 +2512,6 @@
           "vendor": "qwen"
         },
         {
-          "key": "nemotron3ultra",
-          "name": "Nemotron 3 Ultra",
-          "output_usd_per_mtok": 2.0,
-          "pareto": false,
-          "score": 0.2,
-          "stderr": 0.04020151261036849,
-          "vendor": "nvidia"
-        },
-        {
           "key": "mistrallarge4",
           "name": "Mistral Large 4",
           "output_usd_per_mtok": 2.1,
@@ -2527,6 +2519,15 @@
           "score": 0.2,
           "stderr": 0.04020151261036849,
           "vendor": "mistralai"
+        },
+        {
+          "key": "nemotron3ultra",
+          "name": "Nemotron 3 Ultra",
+          "output_usd_per_mtok": 2.4,
+          "pareto": false,
+          "score": 0.2,
+          "stderr": 0.04020151261036849,
+          "vendor": "nvidia"
         },
         {
           "key": "gemini3.5flashlite",
@@ -2693,7 +2694,7 @@
         {
           "key": "glm5.3flash",
           "name": "GLM 5.3 Flash",
-          "output_usd_per_mtok": 0.34,
+          "output_usd_per_mtok": 0.184,
           "pareto": false,
           "score": 0.08,
           "stderr": 0.027265992434429072,
@@ -2956,7 +2957,7 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.2,
+          "output_usd_per_mtok": 0.33,
           "pareto": true,
           "score": 0.9944444444444445,
           "stderr": 0.003883473863441843,
@@ -3055,7 +3056,7 @@
         {
           "key": "deepseekv4.1flash",
           "name": "DeepSeek V4.1 Flash",
-          "output_usd_per_mtok": 0.48,
+          "output_usd_per_mtok": 0.5,
           "pareto": false,
           "score": 0.9833333333333333,
           "stderr": 0.006405884289881728,
@@ -3217,8 +3218,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.9444444444444444,
           "stderr": 0.020854366486931897,
           "vendor": "deepseek"
@@ -3244,7 +3245,7 @@
         {
           "key": "glm5.3flash",
           "name": "GLM 5.3 Flash",
-          "output_usd_per_mtok": 0.34,
+          "output_usd_per_mtok": 0.184,
           "pareto": false,
           "score": 0.9388888888888889,
           "stderr": 0.021622267380853318,
@@ -3271,7 +3272,7 @@
         {
           "key": "glm5.1",
           "name": "GLM 5.1",
-          "output_usd_per_mtok": 2.4024,
+          "output_usd_per_mtok": 2.9524,
           "pareto": false,
           "score": 0.9333333333333333,
           "stderr": 0.03760507165451774,
@@ -3431,15 +3432,6 @@
           "vendor": "qwen"
         },
         {
-          "key": "nemotron3ultra",
-          "name": "Nemotron 3 Ultra",
-          "output_usd_per_mtok": 2.0,
-          "pareto": false,
-          "score": 0.8666666666666667,
-          "stderr": 0.051247074319053836,
-          "vendor": "nvidia"
-        },
-        {
           "key": "gpt5mini",
           "name": "GPT-5 Mini",
           "output_usd_per_mtok": 2.0,
@@ -3447,6 +3439,15 @@
           "score": 0.8666666666666667,
           "stderr": 0.04286165199944133,
           "vendor": "openai"
+        },
+        {
+          "key": "nemotron3ultra",
+          "name": "Nemotron 3 Ultra",
+          "output_usd_per_mtok": 2.4,
+          "pareto": false,
+          "score": 0.8666666666666667,
+          "stderr": 0.051247074319053836,
+          "vendor": "nvidia"
         },
         {
           "key": "glm5.2",
@@ -3514,7 +3515,7 @@
         {
           "key": "gemma426ba4b",
           "name": "Gemma 4 26B A4B",
-          "output_usd_per_mtok": 0.2295,
+          "output_usd_per_mtok": 0.27,
           "pareto": false,
           "score": 0.8222222222222222,
           "stderr": 0.05763774795025092,
@@ -3739,7 +3740,7 @@
         {
           "key": "gemma34b",
           "name": "Gemma 3 4B",
-          "output_usd_per_mtok": 0.05,
+          "output_usd_per_mtok": 0.1,
           "pareto": true,
           "score": 0.075,
           "stderr": 0.02763853991962833,
@@ -3758,7 +3759,7 @@
           "key": "mistralsmall3",
           "name": "Mistral Small 3",
           "output_usd_per_mtok": 0.08,
-          "pareto": false,
+          "pareto": true,
           "score": 0.06666666666666667,
           "stderr": 0.02682716849943299,
           "vendor": "mistralai"
@@ -4191,7 +4192,7 @@
         {
           "key": "deepseekv4.1flash",
           "name": "DeepSeek V4.1 Flash",
-          "output_usd_per_mtok": 0.48,
+          "output_usd_per_mtok": 0.5,
           "pareto": true,
           "score": 0.429,
           "stderr": 0.015658997547870177,
@@ -4200,7 +4201,7 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.2,
+          "output_usd_per_mtok": 0.33,
           "pareto": true,
           "score": 0.425,
           "stderr": 0.01564032031704017,
@@ -4317,7 +4318,7 @@
         {
           "key": "glm5.1",
           "name": "GLM 5.1",
-          "output_usd_per_mtok": 2.4024,
+          "output_usd_per_mtok": 2.9524,
           "pareto": false,
           "score": 0.34,
           "stderr": 0.014987482264363972,
@@ -4335,8 +4336,8 @@
         {
           "key": "deepseekv4flash0731",
           "name": "DeepSeek V4 Flash 0731",
-          "output_usd_per_mtok": 0.27,
-          "pareto": false,
+          "output_usd_per_mtok": 0.18,
+          "pareto": true,
           "score": 0.33633633633633636,
           "stderr": 0.01495531772489948,
           "vendor": "deepseek"
@@ -4523,13 +4524,13 @@
         }
       ]
     },
-    "as_of": "2026-12-08T21:27:39Z",
+    "as_of": "2026-12-09T17:00:16Z",
     "counts": {
-      "pareto": 9,
+      "pareto": 10,
       "plotted": 112,
-      "priced": 337,
+      "priced": 336,
       "scored": 214,
-      "unscored": 225
+      "unscored": 224
     },
     "models": [
       {
@@ -5065,14 +5066,14 @@
         "vendor": "openai"
       },
       {
-        "blended_usd_per_mtok": 0.065,
+        "blended_usd_per_mtok": 0.083925,
         "context_length": 1048576,
         "epoch_model": "DeepSeek V4.1 Flash 1017",
-        "input_usd_per_mtok": 0.02,
+        "input_usd_per_mtok": 0.0019,
         "key": "deepseekv4.1flash1017",
         "name": "DeepSeek V4.1 Flash 1017",
         "openrouter_id": "deepseek/deepseek-v4.1-flash-1017",
-        "output_usd_per_mtok": 0.2,
+        "output_usd_per_mtok": 0.33,
         "pareto": true,
         "price_variant": null,
         "runs": 1,
@@ -5179,10 +5180,10 @@
         "vendor": "z-ai"
       },
       {
-        "blended_usd_per_mtok": 1.194425,
+        "blended_usd_per_mtok": 1.19705,
         "context_length": 1048576,
         "epoch_model": "DeepSeek V4 Pro 0813",
-        "input_usd_per_mtok": 0.1259,
+        "input_usd_per_mtok": 0.1294,
         "key": "deepseekv4pro0813",
         "name": "DeepSeek V4 Pro 0813",
         "openrouter_id": "deepseek/deepseek-v4-pro-0813",
@@ -5255,15 +5256,15 @@
         "vendor": "openai"
       },
       {
-        "blended_usd_per_mtok": 0.10185,
+        "blended_usd_per_mtok": 0.09,
         "context_length": 1048576,
         "epoch_model": "DeepSeek V4 Flash 0731",
-        "input_usd_per_mtok": 0.0458,
+        "input_usd_per_mtok": 0.06,
         "key": "deepseekv4flash0731",
         "name": "DeepSeek V4 Flash 0731",
         "openrouter_id": "deepseek/deepseek-v4-flash-0731",
-        "output_usd_per_mtok": 0.27,
-        "pareto": false,
+        "output_usd_per_mtok": 0.18,
+        "pareto": true,
         "price_variant": null,
         "runs": 1,
         "score": 0.9103535353535354,
@@ -5445,14 +5446,14 @@
         "vendor": "openai"
       },
       {
-        "blended_usd_per_mtok": 0.16375,
+        "blended_usd_per_mtok": 0.0775,
         "context_length": 1048576,
         "epoch_model": "GLM-5.3-Flash",
-        "input_usd_per_mtok": 0.105,
+        "input_usd_per_mtok": 0.042,
         "key": "glm5.3flash",
         "name": "GLM 5.3 Flash",
         "openrouter_id": "z-ai/glm-5.3-flash",
-        "output_usd_per_mtok": 0.34,
+        "output_usd_per_mtok": 0.184,
         "pareto": false,
         "price_variant": null,
         "runs": 1,
@@ -5502,14 +5503,14 @@
         "vendor": "anthropic"
       },
       {
-        "blended_usd_per_mtok": 1.1739,
+        "blended_usd_per_mtok": 1.44265,
         "context_length": 204800,
         "epoch_model": "GLM-5.1",
-        "input_usd_per_mtok": 0.7644,
+        "input_usd_per_mtok": 0.9394,
         "key": "glm5.1",
         "name": "GLM 5.1",
         "openrouter_id": "z-ai/glm-5.1",
-        "output_usd_per_mtok": 2.4024,
+        "output_usd_per_mtok": 2.9524,
         "pareto": false,
         "price_variant": null,
         "runs": 1,
@@ -5521,14 +5522,14 @@
         "vendor": "z-ai"
       },
       {
-        "blended_usd_per_mtok": 0.1575,
+        "blended_usd_per_mtok": 0.126425,
         "context_length": 1048576,
         "epoch_model": "DeepSeek V4.1 Flash",
-        "input_usd_per_mtok": 0.05,
+        "input_usd_per_mtok": 0.0019,
         "key": "deepseekv4.1flash",
         "name": "DeepSeek V4.1 Flash",
         "openrouter_id": "deepseek/deepseek-v4.1-flash",
-        "output_usd_per_mtok": 0.48,
+        "output_usd_per_mtok": 0.5,
         "pareto": false,
         "price_variant": null,
         "runs": 1,
@@ -5901,14 +5902,14 @@
         "vendor": "qwen"
       },
       {
-        "blended_usd_per_mtok": 0.6875,
+        "blended_usd_per_mtok": 1.05,
         "context_length": 262144,
         "epoch_model": "Nemotron 3 Ultra",
-        "input_usd_per_mtok": 0.25,
+        "input_usd_per_mtok": 0.6,
         "key": "nemotron3ultra",
         "name": "Nemotron 3 Ultra",
         "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b",
-        "output_usd_per_mtok": 2.0,
+        "output_usd_per_mtok": 2.4,
         "pareto": false,
         "price_variant": null,
         "runs": 1,
@@ -6224,14 +6225,14 @@
         "vendor": "openai"
       },
       {
-        "blended_usd_per_mtok": 0.11475,
+        "blended_usd_per_mtok": 0.135,
         "context_length": 262144,
         "epoch_model": "Gemma 4 26B A4B",
-        "input_usd_per_mtok": 0.0765,
+        "input_usd_per_mtok": 0.09,
         "key": "gemma426ba4b",
         "name": "Gemma 4 26B A4B",
         "openrouter_id": "google/gemma-4-26b-a4b-it",
-        "output_usd_per_mtok": 0.2295,
+        "output_usd_per_mtok": 0.27,
         "pareto": false,
         "price_variant": null,
         "runs": 1,
@@ -6642,14 +6643,14 @@
         "vendor": "mistralai"
       },
       {
-        "blended_usd_per_mtok": 0.0425,
+        "blended_usd_per_mtok": 0.0625,
         "context_length": 131072,
         "epoch_model": "Gemma 3 4B",
-        "input_usd_per_mtok": 0.04,
+        "input_usd_per_mtok": 0.05,
         "key": "gemma34b",
         "name": "Gemma 3 4B",
         "openrouter_id": "google/gemma-3-4b-it",
-        "output_usd_per_mtok": 0.05,
+        "output_usd_per_mtok": 0.1,
         "pareto": false,
         "price_variant": null,
         "runs": 1,
@@ -6733,6 +6734,13 @@
         "vendor": "amazon"
       },
       {
+        "input_usd_per_mtok": 0.024,
+        "key": "qwen435ba3b",
+        "name": "Qwen4 35B A3B",
+        "output_usd_per_mtok": 0.144,
+        "vendor": "qwen"
+      },
+      {
         "input_usd_per_mtok": 0.03,
         "key": "schematronv2turbo",
         "name": "Schematron V2 Turbo",
@@ -6801,13 +6809,6 @@
         "name": "LFM3-1.7B",
         "output_usd_per_mtok": 0.2,
         "vendor": "liquid"
-      },
-      {
-        "input_usd_per_mtok": 0.02,
-        "key": "deepseekflashlatest",
-        "name": "DeepSeek Flash Latest",
-        "output_usd_per_mtok": 0.2,
-        "vendor": "~deepseek"
       },
       {
         "input_usd_per_mtok": 0.1,
@@ -6888,13 +6889,6 @@
       },
       {
         "input_usd_per_mtok": 0.07,
-        "key": "qwen3coder30ba3binstruct",
-        "name": "Qwen3 Coder 30B A3B Instruct",
-        "output_usd_per_mtok": 0.28,
-        "vendor": "qwen"
-      },
-      {
-        "input_usd_per_mtok": 0.07,
         "key": "hy4flash",
         "name": "Hy4 flash",
         "output_usd_per_mtok": 0.281,
@@ -6936,6 +6930,13 @@
         "vendor": "qwen"
       },
       {
+        "input_usd_per_mtok": 0.0019,
+        "key": "deepseekflashlatest",
+        "name": "DeepSeek Flash Latest",
+        "output_usd_per_mtok": 0.33,
+        "vendor": "~deepseek"
+      },
+      {
         "input_usd_per_mtok": 0.0825,
         "key": "hy3",
         "name": "Hy3",
@@ -6948,13 +6949,6 @@
         "name": "Llama 3.2 3B Instruct",
         "output_usd_per_mtok": 0.33,
         "vendor": "meta-llama"
-      },
-      {
-        "input_usd_per_mtok": 0.06,
-        "key": "qwen435ba3b",
-        "name": "Qwen4 35B A3B",
-        "output_usd_per_mtok": 0.36,
-        "vendor": "qwen"
       },
       {
         "input_usd_per_mtok": 0.12,
@@ -7111,6 +7105,13 @@
         "vendor": "thedrummer"
       },
       {
+        "input_usd_per_mtok": 0.09,
+        "key": "qwen3235ba22binstruct2507",
+        "name": "Qwen3 235B A22B Instruct 2507",
+        "output_usd_per_mtok": 0.55,
+        "vendor": "qwen"
+      },
+      {
         "input_usd_per_mtok": 0.351,
         "key": "mistralsmall3.124b",
         "name": "Mistral Small 3.1 24B",
@@ -7142,6 +7143,13 @@
         "input_usd_per_mtok": 0.15,
         "key": "qwen3vl30ba3binstruct",
         "name": "Qwen3 VL 30B A3B Instruct",
+        "output_usd_per_mtok": 0.6,
+        "vendor": "qwen"
+      },
+      {
+        "input_usd_per_mtok": 0.15,
+        "key": "qwen3coder30ba3binstruct",
+        "name": "Qwen3 Coder 30B A3B Instruct",
         "output_usd_per_mtok": 0.6,
         "vendor": "qwen"
       },
@@ -7205,13 +7213,6 @@
         "input_usd_per_mtok": 0.12,
         "key": "qwen3codernext",
         "name": "Qwen3 Coder Next",
-        "output_usd_per_mtok": 0.8,
-        "vendor": "qwen"
-      },
-      {
-        "input_usd_per_mtok": 0.14,
-        "key": "qwen3235ba22binstruct2507",
-        "name": "Qwen3 235B A22B Instruct 2507",
         "output_usd_per_mtok": 0.8,
         "vendor": "qwen"
       },
@@ -7482,10 +7483,10 @@
         "vendor": "qwen"
       },
       {
-        "input_usd_per_mtok": 0.66262,
+        "input_usd_per_mtok": 0.78768,
         "key": "deepseekv4pro0423",
         "name": "DeepSeek V4 Pro 0423",
-        "output_usd_per_mtok": 1.5722,
+        "output_usd_per_mtok": 1.564,
         "vendor": "deepseek"
       },
       {
@@ -7629,13 +7630,6 @@
         "vendor": "tencent"
       },
       {
-        "input_usd_per_mtok": 0.834,
-        "key": "hy4preview",
-        "name": "Hy4 preview",
-        "output_usd_per_mtok": 2.501,
-        "vendor": "tencent"
-      },
-      {
         "input_usd_per_mtok": 0.26,
         "key": "qwen3.527b",
         "name": "Qwen3.5-27B",
@@ -7762,7 +7756,7 @@
         "vendor": "meta"
       },
       {
-        "input_usd_per_mtok": 0.1259,
+        "input_usd_per_mtok": 0.1294,
         "key": "deepseekprolatest",
         "name": "DeepSeek Pro Latest",
         "output_usd_per_mtok": 4.4,
