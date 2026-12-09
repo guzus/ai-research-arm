@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "claim_id": "c1",
+      "claim_text": "On the four prefill evaluations, base-model flag rates rise from under 1% in the weakest models to about 25% in the strongest unfiltered ones. A recent strong model trained with improved filtering still scores about 16%.",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    },
+    {
+      "claim_id": "c2",
+      "claim_text": "On the three evaluations other than Scheming Notes, which drops to roughly zero after post-training, the average rate falls only from 12% to 9%.",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    },
+    {
+      "claim_id": "c3",
+      "claim_text": "The seed variance, from repeat runs at the second-largest research size, is the cleanest number in the post: \"Unfiltered runs vary widely (1-2% flag rate), whereas broadly filtered runs are consistently low (0.3-0.9% flag rate).\"",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    }
+  ]
+}
