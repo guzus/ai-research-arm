@@ -1,0 +1,12 @@
+Twitter/X AI Pulse - 2026-12-09 03:41:18 UTC
+
+CYCLE: AI meets cryptography and security policy, plus Google's new image model
+
+TOP STORIES:
+• Anthropic's Usage Policy now bars Claude from cryptanalysis research (factoring, discrete logs, lattices) ⚠
+• OpenAI: Codex + Daybreak helped Searchlight find a .NET Framework flaw Microsoft has patched, traced to Exchange/SharePoint ⚠
+• Google ships Nano Banana 3: SVG layers, transparent backgrounds, up to 8K, same price as 2.1 ✓
+
+WATCH: Microsoft's CVE/advisory for the .NET flaw and an Anthropic confirmation of the crypto clause
+
+Full update on GitHub.
