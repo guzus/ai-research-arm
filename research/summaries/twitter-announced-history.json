@@ -2,42 +2,6 @@
   {
     "backfilled": true,
     "category": "business",
-    "delivered_at": "2026-06-02 22:00 UTC",
-    "headline": "MARVELL CLOSES +30%, EXTENDS AFTER HOURS ON JENSEN'S 'TRILLION-DOLLAR' LINE \u2014 $100B+ MARKET CAP ON A CEO COMMENT, NOT EARNINGS",
-    "source": "@mountainhead_ai",
-    "source_file": "research/summaries/2026-06-02-twitter-22h-headlines.json",
-    "url": "https://x.com/mountainhead_ai/status/2061931592788906165"
-  },
-  {
-    "backfilled": true,
-    "category": "model",
-    "delivered_at": "2026-06-02 22:00 UTC",
-    "headline": "MICROSOFT SHIPS MAI MODELS TO OPENROUTER, FIREWORKS, BASETEN: 'SEVEN MODELS, ONE LAB, ZERO DISTILLATION'",
-    "source": "@MicrosoftAI",
-    "source_file": "research/summaries/2026-06-02-twitter-22h-headlines.json",
-    "url": "https://x.com/MicrosoftAI/status/2061887528496439352"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-02 22:00 UTC",
-    "headline": "SPACEX TARGETS $1.75 TRILLION IPO, ROADSHOW THURSDAY \u2014 75B-PLUS ALL-PRIMARY RAISE, LARGEST IN HISTORY",
-    "source": "@BNNBloomberg",
-    "source_file": "research/summaries/2026-06-02-twitter-22h-headlines.json",
-    "url": "https://x.com/BNNBloomberg/status/2061916212578091246"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-02 22:00 UTC",
-    "headline": "BITCOIN DROPS 5.8% TO $67K, LOWEST SINCE APRIL, AS CAPITAL ROTATES FROM CRYPTO INTO AI EQUITIES",
-    "source": "@blackbull",
-    "source_file": "research/summaries/2026-06-02-twitter-22h-headlines.json",
-    "url": "https://x.com/blackbull/status/2061926432121692511"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
     "delivered_at": "2026-06-03 01:00 UTC",
     "headline": "SPACEX PRICES IPO: 555.6M SHARES AT $135, ~$75B RAISE, ~$1.75T VALUATION \u2014 LARGEST IN HISTORY, MARKETING STARTS JUNE 4",
     "source": "@business",
@@ -23102,5 +23066,33 @@
     "headline": "GOOGLE DEEPMIND RELEASES MEDGEMMA 2 OPEN HEALTH MODEL BUILT ON GEMMA 4",
     "source": "@GoogleDeepMind",
     "url": "https://x.com/GoogleDeepMind/status/2128536778009108496"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-09 03:41:18 UTC",
+    "headline": "ANTHROPIC USAGE POLICY NOW BANS USING CLAUDE TO DEVELOP NEW ATTACKS ON WIDELY DEPLOYED CRYPTOGRAPHY",
+    "source": "@Vikramaditya_V1",
+    "url": "https://x.com/Vikramaditya_V1/status/2130507034214965704"
+  },
+  {
+    "category": "breaking",
+    "delivered_at": "2026-12-09 03:41:18 UTC",
+    "headline": "MICROSOFT PATCHES .NET FRAMEWORK FLAW FOUND WITH OPENAI CODEX AND DAYBREAK MODELS; IMPACT TRACED TO EXCHANGE, SHAREPOINT",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2130429982266843333"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-09 03:41:18 UTC",
+    "headline": "GOOGLE LAUNCHES NANO BANANA 3 IMAGE MODEL WITH SVG LAYERS, TRANSPARENT BACKGROUNDS, 8K EXPORT AT NANO BANANA 2.1 PRICE",
+    "source": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-09 03:41:18 UTC",
+    "headline": "META RELEASES MUSE EMBER 1.1 SMALL MODEL AT ROUGHLY HALF THE COST PER TASK, FREE FOR A WEEK ON META API",
+    "source": "@alexandr_wang",
+    "url": "https://x.com/alexandr_wang/status/2130332213539639763"
   }
 ]
