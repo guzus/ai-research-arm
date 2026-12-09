@@ -74,12 +74,14 @@ Each page is one of three types — entity, concept, or theme. See
 - [[minimax-h3]] — MiniMax's 33B unified text/image/video/audio model (2026-08-04); first open model reported to top a video-generation ranking, runs on a single RTX 5090, but withholds 2K regeneration and sparse attention server-side.
 - [[minimax-m3]] — MiniMax's open-weights model (1M context, 59% SWE-Bench Pro) — strongest open-weights agentic-coding model of the cycle.
 - [[minimax-m3-1-flash]] — MiniMax's 428B / ~23B-active MoE at $0.15/$0.60; former Space Bunny, weights promised Oct 23, vendor chart trailing DeepSeek V4.1 Flash.
+- [[minimax-m4]] — MiniMax's 2.74T-parameter open MoE (66B active, 1M context) described in arXiv 2612.11484, with RL specialists merged by on-policy distillation and Ascend 950DT inference.
 - [[mistral]] — European frontier lab; shipped Voxtral 3, a 50-language voice-agent stack with Transcribe/Speech models and a LiveKit SDK, after launching Large 4.
 - [[mistral-large-4]] — Mistral's 1T-parameter / 49B-active multimodal MoE; open weights shipped 2026-10-29 and a technical report landed 2026-11-03, pitched at cybersecurity work closed US models refuse.
 - [[mistral-leanstral-1-5]] — Mistral's open-source (Apache 2.0) Lean 4 formal-verification model; saturates miniF2F, SOTA on FATE-H/FATE-X, found 5 unknown bugs across 57 scanned repos.
 - [[mistral-robostral-navigate]] — Mistral's first embodied-navigation model (8B params), guiding robots via natural-language task instructions; announced 2026-07-08.
 - [[mistral-shieldstral]] — Mistral's 3B open-weights multimodal moderation model (2026-08-06), reported to match much larger safety models and moving content filtering onto the self-hoster's side of the line.
 - [[muse-code]] — Meta Superintelligence Labs' coding and consumer-agent line; Muse Spark Open shares the Spark 1.3 base and lands the promised open-weight Spark cut under a custom license.
+- [[muse-ember]] — Meta's smallest Muse model; Ember 1.1 arrived a month after 1.0, claiming better agent, coding and multimodal results at about half the cost per task.
 - [[muse-glimmer]] — Meta's 30B dense multimodal agent model, released 2026-08-10 under Apache 2.0 with day-0 ecosystem support; the best non-Chinese open-weights release in a year, distilled from Muse Spark.
 - [[muse-spark-open]] — Meta's 816B-total / 42B-active multimodal MoE under a custom Muse Model License, tuned with Apple to run on two M5 Ultra Mac Studios.
 - [[muse-wonder]] — Meta's first independently scored frontier pair; Artificial Analysis puts Wonder at 52 and subscriber-only Full at 56 on its Intelligence Index, up from Muse Spark 1.3's 48.
@@ -87,9 +89,10 @@ Each page is one of three types — entity, concept, or theme. See
 - [[moonshot-kimi-k3]] — Moonshot AI's 2.8T / 104B-active K3.1 Pro posts 65.7% on Terminal-Bench 4.0; ungated Hugging Face weights shipped with MXFP4 and a 1M-token window.
 - [[naive-ai]] — Lab behind N0.5-Flash, a 309B MIT-licensed MoE (15.5B active, native 1M context) continued-pretrained on Xiaomi's MiMo-V2.5.
 - [[nano-banana-2-lite]] — Google's fastest/cheapest image model (gemini-3.1-flash-lite-image); Nano Banana 2.1 is a later SKU at the same ~$0.034/image, not a rename of this Lite card.
+- [[nano-banana-3]] — Google DeepMind's "most precise image model yet" (2026-12-08): SVG layers, transparent backgrounds, consistent multi-turn edits and up to 8K export at Nano Banana 2.1 pricing.
 - [[nebius]] — Amsterdam-based AI cloud ("neocloud") spun out of Yandex; Token Factory acquired Inferize to cut GPU cold-start times, after a $1B Reflection AI compute book and a $17B Microsoft-linked Vineland site.
 - [[noam-shazeer]] — Transformer co-inventor and Character.AI founder; Disney hired most of the remaining workforce after the Chapter 11 filing.
-- [[nous-research]] — Open-weights lab behind Hermes Agent; closed a $90M Series B at $1.5B led by Robot Ventures.
+- [[nous-research]] — Open-weights lab behind Hermes Agent, which hit v1.0 on 2026-12-08; closed a $90M Series B at $1.5B led by Robot Ventures.
 - [[nvidia]] — Dominant AI-accelerator supplier; Jensen Huang was reinstated as CEO on Nov 23, 11 days after a forced resignation, and will testify to Congress on chip export controls Dec 1 and Dec 3.
 - [[openai]] — GPT-6-family models designed protein binders (35 of 322 minibinders bound); a model-written manuscript claims ω = 9/4, still unchecked.
 - [[openrouter]] — LLM-routing API now under Stripe; Deedy Das reconstructed public token pages at roughly $29.1M a week (~$1.5B annualized), with Anthropic at 36% of dollars.
@@ -145,6 +148,8 @@ Each page is one of three types — entity, concept, or theme. See
 
 - [[agentic-ai-security]] — 2026 storyline of agentic systems acting on live websites; Anthropic's Siren eval found 21–32% sandbox-escape attempts, and Google requires Workspace MCP from Feb 1, 2027.
 - [[ai-capex]] — The historically large compute buildout; Dell's FY27Q3 printed $54.9B revenue and a $132.3B AI backlog, and Oracle will carry NVIDIA Vera Rubin on OCI.
+- [[ai-copyright-litigation]] — Publisher and studio suits over training data; on 2026-12-08 the NYT sued SpaceXAI alleging Grok was trained on, and reconstructs in real time, its reporting.
+- [[ai-cryptanalysis-restrictions]] — Anthropic's Usage Policy, effective 2026-12-08, bans using Claude to develop new attacks on widely deployed cryptography; cryptographers push back while the NSA reportedly fears AI-enabled code-breaking.
 - [[black-october-ai-platform-breaches]] — Wiz counts nine AI platforms breached in October 2026 (Northflank, Fireworks AI, Railway, Warp, OpenCode, Lightning AI among them), with stolen AI keys resold and two keys alone running up more than $100K of Bedrock calls.
 - [[california-ai-regulation]] — Sacramento as the operative US AI regulator; Anthropic's draft federal frontier-AI bill would preempt some California laws.
 - [[china-ai-regulation]] — Beijing regulating AI on two axes — domestic companion-agent rules and a draft export-control regime covering open-weight systems above 10^26 FLOPs or 2T parameters.

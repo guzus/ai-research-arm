@@ -2,12 +2,13 @@
 slug: nous-research
 title: Nous Research
 type: entity
-aliases: ["Nous Research", "NousResearch", "Hermes Agent", "@NousResearch"]
+aliases: ["Nous Research", "NousResearch", "Hermes Agent", "@NousResearch", "Hermes Agent v1.0"]
 tags: [open-weights, agents, funding, enterprise]
-description: Open-weights lab behind Hermes Agent; closed a $90M Series B at $1.5B led by Robot Ventures.
+description: Open-weights lab behind Hermes Agent, which hit v1.0 on 2026-12-08; closed a $90M Series B at $1.5B led by Robot Ventures.
 created_at: 2026-10-08
-timestamp: 2026-10-08T00:00:00Z
+timestamp: 2026-12-09T00:00:00Z
 sources:
+  - {title: "ARA daily digest 2026-12-09", path: research/digest/2026-12-09-digest.md}
   - {title: "ARA daily digest 2026-10-08", path: research/digest/2026-10-08-digest.md}
 ---
 
@@ -20,6 +21,10 @@ and Y Combinator in the round. Total funding
 is now **$158M**. Hermes is the product being
 pushed into enterprises (TechCrunch, WSJ,
 @NousResearch; ARA daily digest 2026-10-08).
+
+**Hermes Agent v1.0 (2026-12-08).** After nearly a year of development it ships
+redesigned desktop and web apps, cache maintenance to cut costs, and a unified
+gateway (@Teknium; ARA digest 2026-12-09).
 
 ## Why it matters
 
