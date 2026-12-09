@@ -1,9 +1,93 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-08T19:00:00Z",
+  "updated_at": "2026-12-09T05:00:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "google-developers:wr_RP850CIY",
+      "show_id": "google-developers",
+      "show": "Google for Developers",
+      "kind": "video",
+      "priority": "P2",
+      "tags": [
+        "official",
+        "developer"
+      ],
+      "title": "What Googlers built with Gemini 4 Neon",
+      "url": "https://www.youtube.com/watch?v=wr_RP850CIY",
+      "video_id": "wr_RP850CIY",
+      "audio_url": null,
+      "published_at": "2026-12-09T00:30:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-09T05:00:00Z",
+      "duration_s": 411,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-09T05:00:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "twiml:IoYDAxU1by8",
+      "show_id": "twiml",
+      "show": "The TWIML AI Podcast",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "research"
+      ],
+      "title": "The Hidden Attention Tax in AI Video Generation",
+      "url": "https://www.youtube.com/watch?v=IoYDAxU1by8",
+      "video_id": "IoYDAxU1by8",
+      "audio_url": null,
+      "published_at": "2026-12-08T23:30:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-09T05:00:00Z",
+      "duration_s": 3784,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-09T05:00:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "big-technology:oEMdmaBNYjE",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "Will AI Destroy The Ad-Supported Internet? — With Joe Marchese",
+      "url": "https://www.youtube.com/watch?v=oEMdmaBNYjE",
+      "video_id": "oEMdmaBNYjE",
+      "audio_url": null,
+      "published_at": "2026-12-08T20:30:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-09T05:00:00Z",
+      "duration_s": 3253,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-09T05:00:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "google-deepmind:Np09kWcQXzU",
       "show_id": "google-deepmind",
@@ -277,8 +361,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-09T05:00:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -7867,65 +7951,6 @@
         }
       ],
       "description": "I was in college when Napster hit, and the RIAA instantly became the big villain because it was suing kids for downloading music. That was when I decided to go be a copyright lawyer, which set the rest of my career in motion — and Mitch Glazier was in the background as a young lawyer at the RIAA, on the other side of those cases. So part of me was very deeply, very genuinely surprised to discover just how much"
-    },
-    {
-      "id": "latent-space:dpY7YzZo4kE",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "[One Million AI Engineer Special] What Junior Engineers Need to Learn Now — Mihail Eric, Stanford",
-      "url": "https://www.youtube.com/watch?v=dpY7YzZo4kE",
-      "video_id": "dpY7YzZo4kE",
-      "audio_url": null,
-      "published_at": "2026-11-08T21:28:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-08T23:58:00Z",
-      "duration_s": 7245,
-      "transcript": {
-        "available": true,
-        "source": "asr",
-        "words": 26647,
-        "checked_at": "2026-11-08T23:58:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Yes, you'll be shocked Cloud Code has the longest system prompt of all the coding agents, something like 20,000 tokens. Yeah, yeah. Although, yeah, that is true. That is true, yeah, yeah. Although they've also reduced the site. They've reduced the site. They've cut it by 80 percent. Yeah. Yeah, I know. But then they grew again.",
-          "at_s": 1792,
-          "url": "https://www.youtube.com/watch?v=dpY7YzZo4kE&t=1792s"
-        },
-        {
-          "text": "Sam Blond came up with it $6,000 a day, uh, I don't necessarily think it directly causes me to Google what Monaco is, but all of, uh, Monaco's ads are just Monaco dollar sign. Right. Right. Yeah. We stand for like dollar sign in the next number. It starts the conversation. Right.",
-          "at_s": 2865,
-          "url": "https://www.youtube.com/watch?v=dpY7YzZo4kE&t=2865s"
-        },
-        {
-          "text": "And then, I think we've seen as I guess in the past week with the whole like Harvey sort of where they, like the 50 plus 50 percent, minus 50 percent margin kind of question.",
-          "at_s": 3236,
-          "url": "https://www.youtube.com/watch?v=dpY7YzZo4kE&t=3236s"
-        },
-        {
-          "text": "There's one argument from Malta of Versel, who's like, okay, guys, let's take every single, like, highly dependent on software that's written in C, C++, ported to Rust. And it's like, will be faster, more secure. And like, it won't probably take like six million dollars, but you get it done.",
-          "at_s": 5074,
-          "url": "https://www.youtube.com/watch?v=dpY7YzZo4kE&t=5074s"
-        },
-        {
-          "text": "- Sure. - You know, security, I think people were like, \"Did you lose money? \"Did you leak customer information?\" - Yeah, yeah, yeah, yeah. - Yeah, I would probably put that about that for sure. - Only DNS 'cause of up time, yeah, general up time. - Yeah. - SLA's into that. - Back on agents.",
-          "at_s": 5403,
-          "url": "https://www.youtube.com/watch?v=dpY7YzZo4kE&t=5403s"
-        },
-        {
-          "text": "And so if you're at the IDE stage, it's time to move into the Power User stage. If you're a single agent, you probably will tend to move to multi agent and blah, blah. And you probably should try to build your own orchestrator, right? And that's all that. Arguably, this is not, this is that kind of holiday now.",
-          "at_s": 6846,
-          "url": "https://www.youtube.com/watch?v=dpY7YzZo4kE&t=6846s"
-        }
-      ],
-      "description": "[One Million AI Engineer Special] We’re celebrating one million subscribers on the AI Engineer YouTube channel with Mihail Eric, who teaches Stanford’s Modern Software Developer course and leads AI at Monaco. What do you assign when students can finish last year’s homework with one prompt? For the second run of Stanford’s CS146S, Mihail Eric brought open-source maintainers into the course. Students have to understand an unfamiliar repo, propose a change, and explain it to the person who will review their"
     }
   ]
 }
