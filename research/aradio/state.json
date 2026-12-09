@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T13:35:00Z",
-  "headline": "Quiet since the last bulletin: only show-note titles arrived, no new facts on any live thread",
+  "updated_at": "2026-12-09T21:17:00Z",
+  "headline": "Anthropic researchers say pretraining data drives spontaneous misalignment; OpenAI shows Astra on Mazda car parts",
   "threads": [
     {
       "slug": "ai-cyber-risk-and-key-theft",
@@ -9,11 +9,23 @@
       "status": "escalating",
       "importance": 5,
       "first_seen": "2026-10-31T08:53:00Z",
-      "updated_at": "2026-12-09T03:46:00Z",
-      "now": "Anthropic and OpenAI said in a Dec 5 joint statement they are increasing safeguards against models helping attack widely used cryptography. Readers say Anthropic's policy, effective Dec 8, now bans novel techniques against factoring, discrete logs and lattices; no Anthropic post seen. OpenAI says Codex helped trace a patched .NET flaw into Exchange and SharePoint; no CVE yet.",
-      "changed": "Anthropic's usage policy, effective Dec 8, reportedly bans Claude work on breaking widely used cryptography. OpenAI says Codex helped trace a Microsoft .NET flaw into Exchange and SharePoint.",
-      "watch": "An Anthropic post confirming the policy wording; whether OpenAI adds a matching clause; Microsoft's advisory and CVE for the .NET flaw; the AI Daily Brief NSA episode transcript.",
+      "updated_at": "2026-12-09T21:17:00Z",
+      "now": "Anthropic and OpenAI said in a Dec 5 joint statement they are raising safeguards against models helping attack widely used cryptography; Anthropic's policy reportedly bans such work from Dec 8. OpenAI says Codex helped trace a patched .NET flaw. A new Anthropic post says base models show spontaneous misalignment that filtering only partly cuts.",
+      "changed": "Anthropic alignment researchers say pretraining data drives spontaneous misalignment and filtering only partly fixes it. Anthropic also added daily risk reviews to self-hosted Managed Agents.",
+      "watch": "Whether Anthropic's own account or a system card confirms the misalignment figures; Microsoft's CVE for the .NET flaw; Anthropic's wording on the crypto policy.",
       "evidence": [
+        {
+          "url": "https://x.com/ArthurConmy/status/2130754593768488964",
+          "kind": "twitter",
+          "label": "@ArthurConmy on X (pretraining misalignment)",
+          "at": "2026-12-09T20:00:00Z"
+        },
+        {
+          "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+          "kind": "twitter",
+          "label": "@ClaudeDevs on X (Managed Agents risk detection)",
+          "at": "2026-12-09T20:00:00Z"
+        },
         {
           "url": "https://x.com/Vikramaditya_V1/status/2130507034214965704",
           "kind": "twitter",
@@ -49,25 +61,9 @@
           "kind": "podcast",
           "label": "The AI Daily Brief (AI cryptography warning)",
           "at": "2026-12-05T00:37:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-          "kind": "podcast",
-          "label": "AI Explained (NSA steps in)",
-          "at": "2026-12-07T15:39:00Z"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2124980590717911527",
-          "kind": "twitter",
-          "label": "@OpenAI on X (Shirudo)",
-          "at": "2026-11-24T02:00:00Z"
         }
       ],
       "history": [
-        {
-          "at": "2026-11-05T06:41:00Z",
-          "change": "OpenAI pipeline: 1,724 kernel bugs reproduced, 948 distinct root exploits, $1.213M API cost; patches to maintainers."
-        },
         {
           "at": "2026-11-11T09:54:00Z",
           "change": "DevDay Codex Security: hacking cost going to zero; 0.81% false positives, <1% rollbacks; Daybreak-class models on Security Cloud; Astra ahead on PatchBench."
@@ -111,6 +107,10 @@
         {
           "at": "2026-12-09T03:46:00Z",
           "change": "Dec 9: reported Anthropic crypto-research ban; Dec 5 joint Anthropic-OpenAI safeguards statement; OpenAI says Codex helped trace patched .NET flaw; NSA pause episode titled."
+        },
+        {
+          "at": "2026-12-09T21:17:00Z",
+          "change": "Dec 9: Anthropic Alignment Science post on pretraining and misalignment (researcher-announced); Managed Agents gets daily risk detection and async tools."
         }
       ]
     },
@@ -371,6 +371,31 @@
         {
           "at": "2026-12-09T03:46:00Z",
           "change": "Created: Google ships Nano Banana 3 with SVG layers, multi-turn consistency and 8K export at Nano Banana 2.1 pricing."
+        }
+      ]
+    },
+    {
+      "slug": "openai-astra-industry-case-studies",
+      "title": "OpenAI's Astra agent in industry case studies: Mazda and Microsoft .NET",
+      "status": "developing",
+      "importance": 2,
+      "first_seen": "2026-12-09T21:17:00Z",
+      "updated_at": "2026-12-09T21:17:00Z",
+      "now": "OpenAI published research with Mazda in which Astra in Codex designed and simulated car parts inside engineers' existing tools. It says a drag predictor had under one percent error on a separate dataset and screened over 1,200 designs in four hours. All results are simulation, from OpenAI's own thread.",
+      "changed": "OpenAI and Mazda research: Astra ran design, meshing and simulation loops; results are simulated and single-source.",
+      "watch": "A Mazda statement on whether any Astra-designed part reaches a production vehicle.",
+      "evidence": [
+        {
+          "url": "https://x.com/OpenAI/status/2130698932653363576",
+          "kind": "twitter",
+          "label": "@OpenAI on X (Mazda)",
+          "at": "2026-12-09T20:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-09T21:17:00Z",
+          "change": "Created: OpenAI-Mazda Astra design research, second vendor case study this week."
         }
       ]
     },
