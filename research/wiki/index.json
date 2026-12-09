@@ -97,6 +97,7 @@
         "zhipu-glm-5-3"
       ],
       "inbound": [
+        "ai-cryptanalysis-restrictions",
         "amazon",
         "anthropic",
         "apple",
@@ -315,6 +316,69 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"
         }
       ]
+    },
+    {
+      "slug": "ai-copyright-litigation",
+      "title": "AI Copyright Litigation",
+      "type": "theme",
+      "tags": [
+        "copyright",
+        "litigation",
+        "training-data",
+        "publishers"
+      ],
+      "summary": "Publisher and studio suits over training data; on 2026-12-08 the NYT sued SpaceXAI alleging Grok was trained on, and reconstructs in real time, its reporting.",
+      "description": "Publisher and studio suits over training data; on 2026-12-08 the NYT sued SpaceXAI alleging Grok was trained on, and reconstructs in real time, its reporting.",
+      "created_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "timestamp": "2026-12-09T00:00:00Z",
+      "file": "themes/ai-copyright-litigation.md",
+      "aliases": [
+        "NYT v. SpaceXAI",
+        "publisher suits over model training data",
+        "AI training-data lawsuits"
+      ],
+      "outbound": [
+        "anthropic",
+        "eu-ai-regulation",
+        "midjourney",
+        "reddit",
+        "spacex",
+        "xai"
+      ],
+      "inbound": []
+    },
+    {
+      "slug": "ai-cryptanalysis-restrictions",
+      "title": "AI Cryptanalysis Restrictions",
+      "type": "theme",
+      "tags": [
+        "policy",
+        "cryptography",
+        "usage-policy",
+        "ai-safety"
+      ],
+      "summary": "Anthropic's Usage Policy, effective 2026-12-08, bans using Claude to develop new attacks on widely deployed cryptography; cryptographers push back while the NSA reportedly fears AI-enabled code-breaking.",
+      "description": "Anthropic's Usage Policy, effective 2026-12-08, bans using Claude to develop new attacks on widely deployed cryptography; cryptographers push back while the NSA reportedly fears AI-enabled code-breaking.",
+      "created_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "timestamp": "2026-12-09T00:00:00Z",
+      "file": "themes/ai-cryptanalysis-restrictions.md",
+      "aliases": [
+        "Anthropic cryptanalysis ban",
+        "AI-crypto security policy",
+        "Claude cryptography ban"
+      ],
+      "outbound": [
+        "agentic-ai-security",
+        "anthropic",
+        "claude-fable-5",
+        "federal-ai-policy",
+        "gpt-5-6",
+        "hugging-face",
+        "openai"
+      ],
+      "inbound": []
     },
     {
       "slug": "ai-text-watermarking",
@@ -737,6 +801,8 @@
         "agent-lifespan-engineering",
         "agentic-ai-security",
         "ai-capex",
+        "ai-copyright-litigation",
+        "ai-cryptanalysis-restrictions",
         "ai-text-watermarking",
         "alibaba",
         "amazon",
@@ -1338,6 +1404,7 @@
       "inbound": [
         "agentic-ai-security",
         "ai-capex",
+        "ai-cryptanalysis-restrictions",
         "alibaba",
         "amazon",
         "anthropic",
@@ -2487,6 +2554,7 @@
         "xai"
       ],
       "inbound": [
+        "ai-copyright-litigation",
         "ai-text-watermarking",
         "aleph-alpha",
         "anthropic",
@@ -2643,6 +2711,7 @@
       "inbound": [
         "agentic-ai-security",
         "ai-capex",
+        "ai-cryptanalysis-restrictions",
         "alibaba",
         "amazon",
         "anthropic",
@@ -2669,6 +2738,7 @@
         "meituan-longcat-2",
         "meta",
         "microsoft",
+        "minimax-m4",
         "mistral-shieldstral",
         "moonshot-kimi-k3",
         "noam-shazeer",
@@ -3434,6 +3504,7 @@
         "matrix-multiplication-exponent",
         "moonshot-kimi-k3",
         "nano-banana-2-lite",
+        "nano-banana-3",
         "noam-shazeer",
         "nous-research",
         "nvidia",
@@ -3496,6 +3567,7 @@
       ],
       "inbound": [
         "agentic-ai-security",
+        "ai-cryptanalysis-restrictions",
         "alibaba",
         "anthropic",
         "astra",
@@ -3725,6 +3797,7 @@
       "inbound": [
         "agentic-ai-security",
         "ai-capex",
+        "ai-cryptanalysis-restrictions",
         "anthropic",
         "astra",
         "california-ai-regulation",
@@ -4167,6 +4240,7 @@
         "jev",
         "microsoft",
         "muse-code",
+        "muse-ember",
         "muse-glimmer",
         "muse-spark-open",
         "muse-wonder",
@@ -4364,7 +4438,9 @@
       ],
       "outbound": [],
       "inbound": [
+        "ai-copyright-litigation",
         "eu-ai-regulation",
+        "nano-banana-3",
         "xai"
       ]
     },
@@ -4441,6 +4517,7 @@
         "microsoft",
         "minimax-h3",
         "minimax-m3-1-flash",
+        "minimax-m4",
         "moonshot-kimi-k2-7-code",
         "open-weights",
         "openrouter",
@@ -4485,8 +4562,39 @@
         "deepseek-v4-1-flash",
         "dessa",
         "minimax-m3",
+        "minimax-m4",
         "open-weights"
       ]
+    },
+    {
+      "slug": "minimax-m4",
+      "title": "MiniMax-M4",
+      "type": "entity",
+      "tags": [
+        "minimax",
+        "open-weights",
+        "moe",
+        "long-context"
+      ],
+      "summary": "MiniMax's 2.74T-parameter open MoE (66B active, 1M context) described in arXiv 2612.11484, with RL specialists merged by on-policy distillation and Ascend 950DT inference.",
+      "description": "MiniMax's 2.74T-parameter open MoE (66B active, 1M context) described in arXiv 2612.11484, with RL specialists merged by on-policy distillation and Ascend 950DT inference.",
+      "created_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "timestamp": "2026-12-09T00:00:00Z",
+      "file": "entities/minimax-m4.md",
+      "aliases": [
+        "MiniMax-M4",
+        "MiniMax M4",
+        "MiniMax Sparse Attention 2"
+      ],
+      "outbound": [
+        "federal-ai-policy",
+        "minimax-m3",
+        "minimax-m3-1-flash",
+        "moonshot-kimi-k3",
+        "open-weights"
+      ],
+      "inbound": []
     },
     {
       "slug": "mistral",
@@ -4875,6 +4983,7 @@
         "google",
         "harvey",
         "hugging-face",
+        "minimax-m4",
         "mistral-large-4",
         "model-specific-silicon",
         "muse-glimmer",
@@ -4945,6 +5054,7 @@
         "claude-fable-5",
         "gemini-3-8-flash",
         "meta",
+        "muse-ember",
         "muse-glimmer",
         "muse-spark-open",
         "muse-wonder",
@@ -4962,6 +5072,36 @@
           "stale": true
         }
       }
+    },
+    {
+      "slug": "muse-ember",
+      "title": "Muse Ember",
+      "type": "entity",
+      "tags": [
+        "meta",
+        "muse",
+        "small-model",
+        "agents"
+      ],
+      "summary": "Meta's smallest Muse model; Ember 1.1 arrived a month after 1.0, claiming better agent, coding and multimodal results at about half the cost per task.",
+      "description": "Meta's smallest Muse model; Ember 1.1 arrived a month after 1.0, claiming better agent, coding and multimodal results at about half the cost per task.",
+      "created_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "timestamp": "2026-12-09T00:00:00Z",
+      "file": "entities/muse-ember.md",
+      "aliases": [
+        "Muse Ember 1.1",
+        "Muse Ember 1.0",
+        "Meta Muse Ember"
+      ],
+      "outbound": [
+        "meta",
+        "muse-code",
+        "muse-glimmer",
+        "muse-spark-open",
+        "muse-wonder"
+      ],
+      "inbound": []
     },
     {
       "slug": "muse-glimmer",
@@ -4997,6 +5137,7 @@
       ],
       "inbound": [
         "meta",
+        "muse-ember",
         "muse-spark-open",
         "muse-wonder",
         "nvidia",
@@ -5058,6 +5199,7 @@
         "hugging-face",
         "meta",
         "muse-code",
+        "muse-ember",
         "muse-glimmer",
         "muse-wonder",
         "open-weights",
@@ -5103,6 +5245,7 @@
         "gpt-6",
         "meta",
         "muse-code",
+        "muse-ember",
         "muse-glimmer",
         "muse-spark-open",
         "step-5-preview",
@@ -5180,8 +5323,37 @@
       "inbound": [
         "gemini-3-5-flash",
         "google",
+        "nano-banana-3",
         "qwen-image-2-1"
       ]
+    },
+    {
+      "slug": "nano-banana-3",
+      "title": "Nano Banana 3",
+      "type": "entity",
+      "tags": [
+        "google",
+        "gemini",
+        "image-generation",
+        "image-editing"
+      ],
+      "summary": "Google DeepMind's most precise image model yet (2026-12-08), with SVG layers, transparent backgrounds, consistent multi-turn edits and up to 8K export at Nano Banana 2.1 pricing.",
+      "description": "Google DeepMind's most precise image model yet (2026-12-08), with SVG layers, transparent backgrounds, consistent multi-turn edits and up to 8K export at Nano Banana 2.1 pricing.",
+      "created_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "timestamp": "2026-12-09T00:00:00Z",
+      "file": "entities/nano-banana-3.md",
+      "aliases": [
+        "Nano Banana 3",
+        "Nano Banana 3 layer editing"
+      ],
+      "outbound": [
+        "google",
+        "midjourney",
+        "nano-banana-2-lite",
+        "qwen-image-2-1"
+      ],
+      "inbound": []
     },
     {
       "slug": "nebius",
@@ -5349,17 +5521,18 @@
         "funding",
         "enterprise"
       ],
-      "summary": "Open-weights lab behind Hermes Agent; closed a $90M Series B at $1.5B led by Robot Ventures.",
-      "description": "Open-weights lab behind Hermes Agent; closed a $90M Series B at $1.5B led by Robot Ventures.",
+      "summary": "Open-weights lab behind Hermes Agent, which hit v1.0 on 2026-12-08; closed a $90M Series B at $1.5B led by Robot Ventures.",
+      "description": "Open-weights lab behind Hermes Agent, which hit v1.0 on 2026-12-08; closed a $90M Series B at $1.5B led by Robot Ventures.",
       "created_at": "2026-10-08",
-      "updated_at": "2026-10-08",
-      "timestamp": "2026-10-08T00:00:00Z",
+      "updated_at": "2026-12-09",
+      "timestamp": "2026-12-09T00:00:00Z",
       "file": "entities/nous-research.md",
       "aliases": [
         "Nous Research",
         "NousResearch",
         "Hermes Agent",
-        "@NousResearch"
+        "@NousResearch",
+        "Hermes Agent v1.0"
       ],
       "outbound": [
         "google",
@@ -5666,6 +5839,7 @@
         "microsoft",
         "minimax-h3",
         "minimax-m3-1-flash",
+        "minimax-m4",
         "mistral",
         "mistral-large-4",
         "mistral-leanstral-1-5",
@@ -5807,6 +5981,7 @@
       "inbound": [
         "agentic-ai-security",
         "ai-capex",
+        "ai-cryptanalysis-restrictions",
         "ai-text-watermarking",
         "amd",
         "anthropic",
@@ -6264,6 +6439,7 @@
       "inbound": [
         "alibaba",
         "nano-banana-2-lite",
+        "nano-banana-3",
         "open-weights"
       ]
     },
@@ -6294,6 +6470,7 @@
         "intel"
       ],
       "inbound": [
+        "ai-copyright-litigation",
         "amazon"
       ],
       "market": {
@@ -6693,6 +6870,7 @@
       ],
       "inbound": [
         "ai-capex",
+        "ai-copyright-litigation",
         "amd",
         "anthropic",
         "cursor",
@@ -7136,6 +7314,7 @@
       "inbound": [
         "agentic-ai-security",
         "ai-capex",
+        "ai-copyright-litigation",
         "ai-text-watermarking",
         "anthropic",
         "cursor",
@@ -7507,7 +7686,11 @@
     "ai infrastructure buildout": "ai-capex",
     "ai mode": "meta",
     "ai supply-chain security": "agentic-ai-security",
+    "ai training-data lawsuits": "ai-copyright-litigation",
     "ai-capex": "ai-capex",
+    "ai-copyright-litigation": "ai-copyright-litigation",
+    "ai-cryptanalysis-restrictions": "ai-cryptanalysis-restrictions",
+    "ai-crypto security policy": "ai-cryptanalysis-restrictions",
     "ai-for-manufacturing": "artificial-general-engineer",
     "ai-text-watermarking": "ai-text-watermarking",
     "aleksander madry": "openai",
@@ -7532,6 +7715,7 @@
     "anthropic amended s-1": "frontier-lab-financing",
     "anthropic biology lab": "claude-science",
     "anthropic chip-financing deal": "frontier-lab-financing",
+    "anthropic cryptanalysis ban": "ai-cryptanalysis-restrictions",
     "anthropic junk rating": "frontier-lab-financing",
     "anthropic pbc": "anthropic",
     "anthropic public benefit fund": "anthropic",
@@ -7597,6 +7781,7 @@
     "chris olah": "anthropic",
     "cj desai": "meta",
     "claude code dynamic workflows": "dynamic-workflows",
+    "claude cryptography ban": "ai-cryptanalysis-restrictions",
     "claude dashboards": "anthropic",
     "claude fable 5": "claude-fable-5",
     "claude fable 5.1": "claude-fable-5",
@@ -7865,6 +8050,7 @@
     "helix 2.5": "figure-ai",
     "helix-02": "figure-ai",
     "hermes agent": "nous-research",
+    "hermes agent v1.0": "nous-research",
     "hugging face": "hugging-face",
     "hugging-face": "hugging-face",
     "huggingface": "hugging-face",
@@ -7968,6 +8154,7 @@
     "meta hatch": "meta",
     "meta muse": "muse-code",
     "meta muse code": "muse-code",
+    "meta muse ember": "muse-ember",
     "meta muse glimmer": "muse-glimmer",
     "meta muse spark open": "muse-spark-open",
     "meta muse wonder": "muse-wonder",
@@ -7995,10 +8182,13 @@
     "minimax h3": "minimax-h3",
     "minimax m3": "minimax-m3",
     "minimax m3.1 flash": "minimax-m3-1-flash",
+    "minimax m4": "minimax-m4",
+    "minimax sparse attention 2": "minimax-m4",
     "minimax-h3": "minimax-h3",
     "minimax-m3": "minimax-m3",
     "minimax-m3-1-flash": "minimax-m3-1-flash",
     "minimax-m3.1-flash": "minimax-m3-1-flash",
+    "minimax-m4": "minimax-m4",
     "mira murati": "thinking-machines",
     "misha laskin": "reflection-ai",
     "mistral": "mistral",
@@ -8026,6 +8216,8 @@
     "muse agent": "muse-code",
     "muse charm": "meta",
     "muse code": "muse-code",
+    "muse ember 1.0": "muse-ember",
+    "muse ember 1.1": "muse-ember",
     "muse gadgets": "meta",
     "muse glimmer": "muse-glimmer",
     "muse model license": "muse-spark-open",
@@ -8037,6 +8229,7 @@
     "muse wonder": "muse-wonder",
     "muse wonder full": "muse-wonder",
     "muse-code": "muse-code",
+    "muse-ember": "muse-ember",
     "muse-glimmer": "muse-glimmer",
     "muse-spark-open": "muse-spark-open",
     "muse-wonder": "muse-wonder",
@@ -8050,7 +8243,10 @@
     "naivert": "naive-ai",
     "nano banana 2 lite": "nano-banana-2-lite",
     "nano banana 2.1": "google",
+    "nano banana 3": "nano-banana-3",
+    "nano banana 3 layer editing": "nano-banana-3",
     "nano-banana-2-lite": "nano-banana-2-lite",
+    "nano-banana-3": "nano-banana-3",
     "nbis": "nebius",
     "nebius": "nebius",
     "nebius group n.v.": "nebius",
@@ -8074,6 +8270,7 @@
     "nvda": "nvidia",
     "nvidia": "nvidia",
     "nvidia sentry": "nvidia",
+    "nyt v. spacexai": "ai-copyright-litigation",
     "omega": "matrix-multiplication-exponent",
     "one claude": "anthropic",
     "opaque systems": "anthropic",
@@ -8132,6 +8329,7 @@
     "prometheus": "prometheus",
     "prometheus ai": "prometheus",
     "promoting advanced ai innovation and security": "federal-ai-policy",
+    "publisher suits over model training data": "ai-copyright-litigation",
     "qoder": "alibaba",
     "qwen": "alibaba",
     "qwen 3.8 max": "qwen-3-8-max",
