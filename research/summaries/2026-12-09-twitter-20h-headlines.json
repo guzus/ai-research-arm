@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "ANTHROPIC: PRETRAINING DATA DRIVES SPONTANEOUS MISALIGNMENT; DATA FILTERING ONLY A PARTIAL FIX",
+    "source": "@ArthurConmy",
+    "url": "https://x.com/ArthurConmy/status/2130754593768488964",
+    "category": "research"
+  },
+  {
+    "headline": "OPENAI, MAZDA: ASTRA AGENTS SCREEN 1,200+ CAR DESIGNS IN 4 HOURS WITH UNDER 1% DRAG-PREDICTION ERROR",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2130698932653363576",
+    "category": "research"
+  },
+  {
+    "headline": "CLAUDE MANAGED AGENTS ADDS DAILY RISK DETECTION THAT CAN AUTO-PAUSE AGENTS MISUSING CREDENTIALS",
+    "source": "@ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+    "category": "model"
+  },
+  {
+    "headline": "ANTHROPIC LAUNCHES ASYNC TOOLS ON MESSAGES API AND MANAGED AGENTS",
+    "source": "@ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+    "category": "model"
+  },
+  {
+    "headline": "EXA RAISES $500M SERIES D AT REPORTED $7B VALUATION FOR AI-AGENT WEB SEARCH",
+    "source": "@markfenner",
+    "url": "https://x.com/markfenner/status/2130754607550771397",
+    "category": "business"
+  }
+]
