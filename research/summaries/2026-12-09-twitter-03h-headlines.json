@@ -1,0 +1,26 @@
+[
+  {
+    "headline": "ANTHROPIC USAGE POLICY NOW BANS USING CLAUDE TO DEVELOP NEW ATTACKS ON WIDELY DEPLOYED CRYPTOGRAPHY",
+    "source": "@Vikramaditya_V1",
+    "url": "https://x.com/Vikramaditya_V1/status/2130507034214965704",
+    "category": "policy"
+  },
+  {
+    "headline": "MICROSOFT PATCHES .NET FRAMEWORK FLAW FOUND WITH OPENAI CODEX AND DAYBREAK MODELS; IMPACT TRACED TO EXCHANGE, SHAREPOINT",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2130429982266843333",
+    "category": "breaking"
+  },
+  {
+    "headline": "GOOGLE LAUNCHES NANO BANANA 3 IMAGE MODEL WITH SVG LAYERS, TRANSPARENT BACKGROUNDS, 8K EXPORT AT NANO BANANA 2.1 PRICE",
+    "source": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+    "category": "model"
+  },
+  {
+    "headline": "META RELEASES MUSE EMBER 1.1 SMALL MODEL AT ROUGHLY HALF THE COST PER TASK, FREE FOR A WEEK ON META API",
+    "source": "@alexandr_wang",
+    "url": "https://x.com/alexandr_wang/status/2130332213539639763",
+    "category": "model"
+  }
+]
