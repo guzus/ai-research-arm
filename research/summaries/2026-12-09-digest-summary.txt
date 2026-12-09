@@ -1,0 +1,15 @@
+Daily AI Digest - 2026-12-09
+
+TOP STORIES:
+• Anthropic bans Claude from cryptanalysis research
+• Google ships Nano Banana 3 with layer editing
+• OpenAI's Codex helped trace a patched .NET flaw
+
+KEY NUMBERS:
+• Nano Banana 3: 841 HN points, up to 8K export
+• Qwen4 GGUFs: 18M downloads in 4 days
+• MiniMax-M4: 2.74T params, 66B active
+
+TRENDING: Knuth's "Claude and The Art of Computer Programming" lecture (477 HN comments)
+
+Full digest on GitHub.
