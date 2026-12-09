@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "id": "2026-12-09-0346",
+  "aired_at": "2026-12-09T03:46:00Z",
+  "headline": "Anthropic bars Claude from cryptography-breaking research as OpenAI touts a Microsoft bug find; Google ships Nano Banana 3",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's three forty-six UTC on Wednesday, December ninth. This is ARA AI News, and the two big labs are putting guardrails around cryptography while Google ships a new image model."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "The lead is Anthropic. Several readers say its usage policy, effective December eighth, now bans using Claude to break widely used cryptography or to develop new techniques for the math underneath it."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That means factoring, discrete logarithms and lattice problems. Implementing encryption, fixing weak cipher settings and explaining published work all remain allowed."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "One caveat is that this is single-sourced. Several accounts describe the same policy text, but we haven't seen an Anthropic post announcing the change."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "The direction does match first-party wording, though. In a joint statement on December fifth, Anthropic and OpenAI said both were increasing safeguards around their models to prevent them from helping develop new attacks on widely used cryptography."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "A newsletter also says the restriction touches under six thousandths of one percent of Opus sessions. That's the newsletter's figure, not Anthropic's."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "And the AI Daily Brief has an episode titled on the NSA wanting AI labs to pause cryptography research. We only have the title so far, not the transcript."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "On the defensive side, OpenAI says Codex helped trace a serious.NET Framework flaw that Microsoft has now patched."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "According to OpenAI, Searchlight Cyber found the bug using Codex and Daybreak models. OpenAI then used Codex to follow it into Exchange and SharePoint before reporting it to Microsoft."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Again, that's a vendor describing its own models' success. There's no CVE number or Microsoft advisory yet, and we don't know how much was automated versus human work."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Now to Google, which has launched Nano Banana 3 in the Gemini app, AI Studio and Flow."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "The headline feature is layer-based editing. You get editable layers through SVG, transparent backgrounds, consistent multi-turn edits, and control over color and fonts."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Exports go up to eight K, but generation is native only at one K and two K. Google says the price is the same as Nano Banana two point one."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Everything so far comes from Google accounts. We're waiting on independent benchmarks and on whether those layers really open in design tools."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "So what to watch. An Anthropic post confirming the policy wording, whether OpenAI adds a matching clause, and Microsoft's advisory on that.NET flaw."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Also, Anthropic's IPO and the Nvidia leadership story are still waiting on first-party filings. Nothing new there today."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's three forty-six UTC on Wednesday, December ninth. This is ARA AI News, and the two big labs are putting guardrails around cryptography while Google ships a new image model.",
+    "Speaker 2: [high_energy] The lead is Anthropic. Several readers say its usage policy, effective December eighth, now bans using Claude to break widely used cryptography or to develop new techniques for the math underneath it.",
+    "Speaker 1: That means factoring, discrete logarithms and lattice problems. Implementing encryption, fixing weak cipher settings and explaining published work all remain allowed.",
+    "Speaker 2: One caveat is that this is single-sourced. Several accounts describe the same policy text, but we haven't seen an Anthropic post announcing the change.",
+    "Speaker 1: The direction does match first-party wording, though. In a joint statement on December fifth, Anthropic and OpenAI said both were increasing safeguards around their models to prevent them from helping develop new attacks on widely used cryptography.",
+    "Speaker 2: A newsletter also says the restriction touches under [emphasis]six thousandths of one percent[/emphasis] of Opus sessions. That's the newsletter's figure, not Anthropic's.",
+    "Speaker 1: And the AI Daily Brief has an episode titled on the NSA wanting AI labs to pause cryptography research. We only have the title so far, not the transcript.",
+    "Speaker 2: [transition] On the defensive side, OpenAI says Codex helped trace a serious .NET Framework flaw that Microsoft has now patched.",
+    "Speaker 1: According to OpenAI, Searchlight Cyber found the bug using Codex and Daybreak models. OpenAI then used Codex to follow it into Exchange and SharePoint before reporting it to Microsoft.",
+    "Speaker 2: Again, that's a vendor describing its own models' success. There's no CVE number or Microsoft advisory yet, and we don't know how much was automated versus human work.",
+    "Speaker 1: [transition] Now to Google, which has launched Nano Banana 3 in the Gemini app, AI Studio and Flow.",
+    "Speaker 2: The headline feature is layer-based editing. You get editable layers through SVG, transparent backgrounds, consistent multi-turn edits, and control over color and fonts.",
+    "Speaker 1: Exports go up to eight K, but generation is native only at one K and two K. Google says the price is the same as Nano Banana two point one.",
+    "Speaker 2: Everything so far comes from Google accounts. We're waiting on independent benchmarks and on whether those layers really open in design tools.",
+    "Speaker 1: So what to watch. An Anthropic post confirming the policy wording, whether OpenAI adds a matching clause, and Microsoft's advisory on that .NET flaw.",
+    "Speaker 2: Also, Anthropic's IPO and the Nvidia leadership story are still waiting on first-party filings. Nothing new there today.",
+    "Speaker 1: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "ai-cyber-risk-and-key-theft",
+    "google-nano-banana-3"
+  ],
+  "threads": [
+    {
+      "slug": "ai-cyber-risk-and-key-theft",
+      "title": "AI-era security: stolen API keys, AI-built exploits and misalignment tests",
+      "status": "escalating"
+    },
+    {
+      "slug": "google-nano-banana-3",
+      "title": "Google's Nano Banana 3 image model and layer-based editing",
+      "status": "developing"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://x.com/Vikramaditya_V1/status/2130507034214965704",
+      "kind": "twitter",
+      "label": "@Vikramaditya_V1 on X (Anthropic policy)"
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+      "kind": "twitter",
+      "label": "@AnthropicAI on X (Dec 5 joint statement)"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2129265016436334731",
+      "kind": "twitter",
+      "label": "@OpenAI on X (Dec 5 joint statement)"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2130429982266843333",
+      "kind": "twitter",
+      "label": "@OpenAI on X (.NET flaw)"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=awlQKLd4s80",
+      "kind": "podcast",
+      "label": "The AI Daily Brief (NSA, cryptography pause)"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+      "kind": "twitter",
+      "label": "@GoogleDeepMind on X"
+    },
+    {
+      "url": "https://x.com/OfficialLoganK/status/2130348107565293715",
+      "kind": "twitter",
+      "label": "@OfficialLoganK on X"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+      "kind": "video",
+      "label": "Google DeepMind (Nano Banana 3)"
+    }
+  ],
+  "ops": [
+    {
+      "op": "update",
+      "slug": "ai-cyber-risk-and-key-theft"
+    },
+    {
+      "op": "create",
+      "slug": "google-nano-banana-3"
+    }
+  ],
+  "warnings": [],
+  "audio": {
+    "key": "audio/aradio/2026-12-09-0346.mp3",
+    "bytes": 981165,
+    "duration_s": 163.4,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 73.66,
+        "lines": [
+          0,
+          6
+        ]
+      },
+      {
+        "start_s": 75.11,
+        "end_s": 102.23,
+        "lines": [
+          7,
+          9
+        ]
+      },
+      {
+        "start_s": 103.68,
+        "end_s": 156.87,
+        "lines": [
+          10,
+          16
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 7,
+    "kinds": {
+      "podcast": 3,
+      "twitter": 3,
+      "video": 1
+    }
+  }
+}
