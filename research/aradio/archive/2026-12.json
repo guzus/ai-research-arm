@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-08T18:12:00Z",
+  "updated_at": "2026-12-09T03:46:00Z",
   "threads": [
     {
       "slug": "labs-automating-ai-research",
@@ -330,6 +330,13 @@
       "at": "2026-11-10T03:00:00Z",
       "change": "Cognitive Revolution: hosts say Anthropic amended the S-1 with imminent accelerated-progress and recursive-self-improvement language.",
       "archived_at": "2026-12-08T18:12:00Z"
+    },
+    {
+      "slug": "ai-cyber-risk-and-key-theft",
+      "first_seen": "2026-10-31T08:53:00Z",
+      "at": "2026-11-03T14:35:00Z",
+      "change": "OpenAI announces Cathedral Systems sprint and bigger bounties; the unverified Anthropic Slack 'Cathedral' claim may be a red team.",
+      "archived_at": "2026-12-09T03:46:00Z"
     }
   ]
 }

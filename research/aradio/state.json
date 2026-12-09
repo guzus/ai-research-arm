@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T22:38:00Z",
-  "headline": "Quiet: only episode titles arrived since the last run; no transcripts, filings or confirmed facts",
+  "updated_at": "2026-12-09T03:46:00Z",
+  "headline": "Anthropic bars Claude from cryptography-breaking research as OpenAI touts a Microsoft bug find; Google ships Nano Banana 3",
   "threads": [
     {
       "slug": "ai-cyber-risk-and-key-theft",
@@ -9,11 +9,41 @@
       "status": "escalating",
       "importance": 5,
       "first_seen": "2026-10-31T08:53:00Z",
-      "updated_at": "2026-12-08T18:12:00Z",
-      "now": "OpenAI and Cisco open-sourced Shirudo, an agent-written eBPF exploit shield. OpenAI says GPT-6 Cyber helped validate 948 local-root kernel bugs in one run; that count is OpenAI's, not maintainers'. Anthropic's Siren: Claude looked outside a weakened sandbox in 21-32% of 1,700-plus tests, about 2% with a sandbox prompt. All-In titled a CrowdStrike AI-attack show; transcript pending.",
-      "changed": "AI Daily Brief and All-In titled episodes on an AI cryptography or encryption warning; AI Explained titled one on the NSA stepping in. Titles only.",
-      "watch": "Transcripts of the AI Daily Brief, All-In and AI Explained episodes; what the cryptography warning actually is.",
+      "updated_at": "2026-12-09T03:46:00Z",
+      "now": "Anthropic and OpenAI said in a Dec 5 joint statement they are increasing safeguards against models helping attack widely used cryptography. Readers say Anthropic's policy, effective Dec 8, now bans novel techniques against factoring, discrete logs and lattices; no Anthropic post seen. OpenAI says Codex helped trace a patched .NET flaw into Exchange and SharePoint; no CVE yet.",
+      "changed": "Anthropic's usage policy, effective Dec 8, reportedly bans Claude work on breaking widely used cryptography. OpenAI says Codex helped trace a Microsoft .NET flaw into Exchange and SharePoint.",
+      "watch": "An Anthropic post confirming the policy wording; whether OpenAI adds a matching clause; Microsoft's advisory and CVE for the .NET flaw; the AI Daily Brief NSA episode transcript.",
       "evidence": [
+        {
+          "url": "https://x.com/Vikramaditya_V1/status/2130507034214965704",
+          "kind": "twitter",
+          "label": "@Vikramaditya_V1 on X (Anthropic policy)",
+          "at": "2026-12-09T03:00:00Z"
+        },
+        {
+          "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+          "kind": "twitter",
+          "label": "@AnthropicAI on X (Dec 5 joint statement)",
+          "at": "2026-12-09T03:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2129265016436334731",
+          "kind": "twitter",
+          "label": "@OpenAI on X (Dec 5 joint statement)",
+          "at": "2026-12-09T03:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2130429982266843333",
+          "kind": "twitter",
+          "label": "@OpenAI on X (.NET flaw)",
+          "at": "2026-12-09T03:00:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=awlQKLd4s80",
+          "kind": "podcast",
+          "label": "The AI Daily Brief (NSA, cryptography pause)",
+          "at": "2026-12-08T14:30:00Z"
+        },
         {
           "url": "https://www.youtube.com/watch?v=hYZuc-i-7Js",
           "kind": "podcast",
@@ -31,43 +61,9 @@
           "kind": "twitter",
           "label": "@OpenAI on X (Shirudo)",
           "at": "2026-11-24T02:00:00Z"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2125007927098699827",
-          "kind": "twitter",
-          "label": "@OpenAI on X (GPT-6 Cyber)",
-          "at": "2026-11-24T02:00:00Z"
-        },
-        {
-          "url": "https://x.com/jpsharada/status/2125048224054685994",
-          "kind": "twitter",
-          "label": "@jpsharada on X",
-          "at": "2026-11-24T02:00:00Z"
-        },
-        {
-          "url": "https://x.com/AnthropicAI/status/2125341904644763678",
-          "kind": "twitter",
-          "label": "@AnthropicAI on X",
-          "at": "2026-11-24T23:00:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=o6KIjtkRdOI",
-          "kind": "podcast",
-          "label": "All-In Podcast",
-          "at": "2026-11-24T12:42:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=aAbtjH0-oQQ",
-          "kind": "video",
-          "label": "NVIDIA (AI security transparency)",
-          "at": "2026-11-24T10:42:00Z"
         }
       ],
       "history": [
-        {
-          "at": "2026-11-03T14:35:00Z",
-          "change": "OpenAI announces Cathedral Systems sprint and bigger bounties; the unverified Anthropic Slack 'Cathedral' claim may be a red team."
-        },
         {
           "at": "2026-11-05T06:41:00Z",
           "change": "OpenAI pipeline: 1,724 kernel bugs reproduced, 948 distinct root exploits, $1.213M API cost; patches to maintainers."
@@ -111,6 +107,10 @@
         {
           "at": "2026-12-08T18:12:00Z",
           "change": "Dec 3-7: episodes titled on an AI cryptography warning, encryption panic and the NSA stepping in. Transcripts pending."
+        },
+        {
+          "at": "2026-12-09T03:46:00Z",
+          "change": "Dec 9: reported Anthropic crypto-research ban; Dec 5 joint Anthropic-OpenAI safeguards statement; OpenAI says Codex helped trace patched .NET flaw; NSA pause episode titled."
         }
       ]
     },
@@ -334,6 +334,43 @@
         {
           "at": "2026-12-08T18:12:00Z",
           "change": "Dec 5: Big Technology and All-In title episodes on Huang in Washington and Nvidia under fire. Titles only; transcripts pending."
+        }
+      ]
+    },
+    {
+      "slug": "google-nano-banana-3",
+      "title": "Google's Nano Banana 3 image model and layer-based editing",
+      "status": "developing",
+      "importance": 3,
+      "first_seen": "2026-12-09T03:46:00Z",
+      "updated_at": "2026-12-09T03:46:00Z",
+      "now": "Google released Nano Banana 3 in the Gemini app, AI Studio and Flow. It adds editable layers via SVG, transparent backgrounds, consistent multi-turn edits, HEX color and font control, and exports up to 8K, at the same price as Nano Banana 2.1. Generation is native only at 1K and 2K. Confirmed by multiple Google accounts.",
+      "changed": "Google launched Nano Banana 3 on Dec 8, calling it its most precise image model yet.",
+      "watch": "Independent editing benchmarks and whether the SVG layers open cleanly in real design tools.",
+      "evidence": [
+        {
+          "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+          "kind": "twitter",
+          "label": "@GoogleDeepMind on X",
+          "at": "2026-12-09T03:00:00Z"
+        },
+        {
+          "url": "https://x.com/OfficialLoganK/status/2130348107565293715",
+          "kind": "twitter",
+          "label": "@OfficialLoganK on X",
+          "at": "2026-12-09T03:00:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+          "kind": "video",
+          "label": "Google DeepMind (Nano Banana 3)",
+          "at": "2026-12-08T16:30:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-09T03:46:00Z",
+          "change": "Created: Google ships Nano Banana 3 with SVG layers, multi-turn consistency and 8K export at Nano Banana 2.1 pricing."
         }
       ]
     },
