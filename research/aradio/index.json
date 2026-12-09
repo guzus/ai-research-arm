@@ -1,9 +1,53 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T03:46:00Z",
+  "updated_at": "2026-12-09T21:17:00Z",
   "degraded": false,
-  "latest": "2026-12-09-0346",
+  "latest": "2026-12-09-2117",
   "bulletins": [
+    {
+      "id": "2026-12-09-2117",
+      "aired_at": "2026-12-09T21:17:00Z",
+      "headline": "Anthropic researchers say pretraining data drives spontaneous misalignment; OpenAI shows Astra on Mazda car parts",
+      "path": "bulletins/2026-12-09/2117.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-09-2117.mp3",
+        "bytes": 923565,
+        "duration_s": 153.8,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 60.8,
+            "lines": [
+              0,
+              5
+            ]
+          },
+          {
+            "start_s": 62.25,
+            "end_s": 93.1,
+            "lines": [
+              6,
+              9
+            ]
+          },
+          {
+            "start_s": 94.55,
+            "end_s": 147.28,
+            "lines": [
+              10,
+              16
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "ai-cyber-risk-and-key-theft",
+        "openai-astra-industry-case-studies"
+      ],
+      "kinds": [
+        "twitter"
+      ]
+    },
     {
       "id": "2026-12-09-0346",
       "aired_at": "2026-12-09T03:46:00Z",
