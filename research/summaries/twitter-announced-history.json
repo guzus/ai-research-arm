@@ -3,33 +3,6 @@
     "backfilled": true,
     "category": "business",
     "delivered_at": "2026-06-03 05:00 UTC",
-    "headline": "LEAKED: CODEX AT ~5M WEEKLY USERS, OPENAI ENTERPRISE REVENUE UP ~50% WEEK-OVER-WEEK, GPT-5.6 ON THE HORIZON",
-    "source": "@kimmonismus",
-    "source_file": "research/summaries/2026-06-03-twitter-05h-headlines.json",
-    "url": "https://x.com/kimmonismus/status/2061961710823686489"
-  },
-  {
-    "backfilled": true,
-    "category": "infra",
-    "delivered_at": "2026-06-03 05:00 UTC",
-    "headline": "MICROSOFT BUILD 2026 GOES AGENT-FIRST: 7 IN-HOUSE MAI MODELS, WINDOWS AS AGENT RUNTIME, OPEN-SOURCE AGENT CONTROL SPEC",
-    "source": "@quantumaidev",
-    "source_file": "research/summaries/2026-06-03-twitter-05h-headlines.json",
-    "url": "https://x.com/quantumaidev/status/2061974381606379714"
-  },
-  {
-    "backfilled": true,
-    "category": "policy",
-    "delivered_at": "2026-06-03 05:00 UTC",
-    "headline": "SAM ALTMAN BACKS TRUMP'S NEW AI EXECUTIVE ORDER \u2014 'THE NEW EO GETS THE BALANCE RIGHT'",
-    "source": "@sama",
-    "source_file": "research/summaries/2026-06-03-twitter-05h-headlines.json",
-    "url": "https://x.com/sama/status/2061973280655904815"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 05:00 UTC",
     "headline": "SEMIANALYSIS: CODEX DESKTOP NEARING CLAUDE CODE; WARNS ANTHROPIC'S CLI-ONLY BET IS 'A FORK IN THE WRONG DIRECTION'",
     "source": "@SemiAnalysis_",
     "source_file": "research/summaries/2026-06-03-twitter-05h-headlines.json",
@@ -23084,5 +23057,26 @@
     "headline": "EXA RAISES $500M SERIES D AT REPORTED $7B VALUATION FOR AI-AGENT WEB SEARCH",
     "source": "@markfenner",
     "url": "https://x.com/markfenner/status/2130754607550771397"
+  },
+  {
+    "category": "infra",
+    "delivered_at": "2026-12-10 09:26:27 UTC",
+    "headline": "BROADCOM AI CHIP REVENUE JUMPS 245% TO $22.3B; GUIDES $26.0B AI, $38.7B TOTAL FOR FISCAL Q1",
+    "source": "@TheValueist",
+    "url": "https://x.com/TheValueist/status/2130834492310925503"
+  },
+  {
+    "category": "business",
+    "delivered_at": "2026-12-10 09:26:27 UTC",
+    "headline": "BLACK FOREST LABS ACQUIRES ZURICH'S MIMIC ROBOTICS, LAUNCHES BFL ROBOTICS DIVISION",
+    "source": "@andi_blatt",
+    "url": "https://x.com/andi_blatt/status/2130945614099742971"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-10 09:26:27 UTC",
+    "headline": "ANTHROPIC EXTENDS CLAUDE MANAGED AGENTS AUTO MODE TO CUSTOM TOOLS IN PUBLIC BETA",
+    "source": "@ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2130819221160431840"
   }
 ]
