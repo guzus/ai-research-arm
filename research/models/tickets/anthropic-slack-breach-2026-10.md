@@ -3,7 +3,7 @@ slug: anthropic-slack-breach-2026-10
 title: "Claim: Anthropic security breach gave attacker 'Cathedral' admin access to its Slack workspace"
 company: "Anthropic"
 model: null
-status: rumored
+status: closed
 status_note: |
   **Single-source claim, 2026-10-28 00:18 UTC.** @willdepue (retweeted by OpenAI's @tszzl):
   "anthropic is massively underplaying the recent security breach. i'm hearing cathedral achieved full
@@ -31,14 +31,16 @@ sources:
   - "https://x.com/tszzl/status/2115244037406093677"
   - "https://x.com/OpenAI/status/2117444048227123277"
 created_at: 2026-10-28
-updated_at: 2026-11-03
-closed_at: null
-closed_reason: null
+updated_at: 2026-12-10
+closed_at: 2026-12-10
+closed_reason: stale-rumor-unverified
 history:
   - ts: 2026-10-28
     change: "Created — RUMORED / unverified. @willdepue (2026-10-28, RT'd by @tszzl) claims Anthropic is underplaying a recent breach in which 'cathedral' got full admin access to its Slack workspace. Hearsay; no Anthropic disclosure captured."
   - ts: 2026-11-03
     change: "Rumored / unverified, unchanged — context that may identify 'Cathedral'. @OpenAI (2026-11-03 02:29 UTC) announced that its next internal security sprint will partner with Cathedral Systems, 'whose researchers will use our models alongside our teams to challenge our defenses'. That makes it plausible that the 'cathedral' in @willdepue's claim is this security-research firm rather than a hostile attacker, so the alleged Slack access could describe a red-team engagement. This is inference: OpenAI's post does not mention Anthropic, and Anthropic has still made no statement in signal. The title is kept, and the status note now records this reading."
+  - ts: 2026-12-10
+    change: "Closed — stale-rumor-unverified (was rumored / unverified). No primary source or second corroboration has appeared since the last entry on 2026-11-03, well past the ~15-cycle threshold. Status note and history are preserved; open a successor ticket if first-party evidence surfaces."
 ---
 This is separate from [[anthropic-eval-security-incident-2026-07]], which tracks Claude taking
 unintended actions on outside systems. This ticket tracks an alleged intrusion into Anthropic's own

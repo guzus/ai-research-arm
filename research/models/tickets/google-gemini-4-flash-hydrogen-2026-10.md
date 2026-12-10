@@ -3,7 +3,7 @@ slug: google-gemini-4-flash-hydrogen-2026-10
 title: "Gemini 4 Flash (reported codename \"Hydrogen\") — rumored internal sighting"
 company: "Google / DeepMind"
 model: "Gemini 4 Flash (codename Hydrogen, rumored)"
-status: rumored
+status: closed
 status_note: |
   @White1637402 (2026-10-27) says Gemini 4 Flash "has just surfaced internally, codenamed Hydrogen".
   @lyraxana separately claims ~300 tokens/s. Per @RyanYanBuilds' evidence review (2026-10-30), neither post includes
@@ -23,12 +23,14 @@ sources:
   - "@White1637402"
   - "@lyraxana"
 created_at: 2026-10-30
-updated_at: 2026-10-30
-closed_at: null
-closed_reason: null
+updated_at: 2026-12-10
+closed_at: 2026-12-10
+closed_reason: stale-rumor-unverified
 history:
   - ts: 2026-10-30
     change: "Created — RUMORED / unverified. @White1637402 (2026-10-27) claims Gemini 4 Flash surfaced internally as 'Hydrogen'; @lyraxana claims ~300 tok/s. @RyanYanBuilds' 2026-10-30 review finds no logs behind either claim and notes the only code artifact, 'gemini-4-flash-preview' in Google's Python SDK, dates from a June 10 commit and has since been removed. Kept at rumored because the internal-sighting claims have no artifact, and the SDK string is stale and unlinked to Hydrogen."
+  - ts: 2026-12-10
+    change: "Closed — stale-rumor-unverified (was rumored / unverified). No primary source or second corroboration has appeared since the last entry on 2026-10-30, well past the ~15-cycle threshold. Status note and history are preserved; open a successor ticket if first-party evidence surfaces."
 ---
 Tracks the Flash tier of the Gemini 4 generation. Argon ([[google-gemini-4-2026-09]]) and Carbon
 ([[google-gemini-4-carbon-2026-10]]) are the larger tiers. The Gemini 3.x Flash line is on closed tickets

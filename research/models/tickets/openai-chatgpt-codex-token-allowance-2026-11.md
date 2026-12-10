@@ -3,7 +3,7 @@ slug: openai-chatgpt-codex-token-allowance-2026-11
 title: "ChatGPT and Codex move to a shared token-based allowance on Plus, Pro and Business from December (reported)"
 company: OpenAI
 model: null
-status: confirmed
+status: closed
 status_note: |
   **Single secondary source describing an OpenAI announcement.** @FeildenStuart (2026-11-02 15:39 UTC): "From
   December, ChatGPT and Codex will share a token-based allowance on Plus, Pro and Business. Instant chat won't
@@ -27,12 +27,14 @@ sources:
   - "https://x.com/FeildenStuart/status/2117280400389099638"
   - "https://x.com/eth_ansh/status/2117285033795010896"
 created_at: 2026-11-02
-updated_at: 2026-11-02
-closed_at: null
-closed_reason: null
+updated_at: 2026-12-10
+closed_at: 2026-12-10
+closed_reason: stale-rumor-unverified
 history:
   - ts: 2026-11-02
     change: "Created — CONFIRMED / unverified. @FeildenStuart (2026-11-02 15:39 UTC) reports an announcement that from December ChatGPT and Codex will share one token-based allowance on Plus, Pro and Business, with Instant chat excluded; no allowance sizes or model rates given. @eth_ansh separately describes repeated Codex limit changes on the $200 plan this week. No OpenAI primary captured."
+  - ts: 2026-12-10
+    change: "Closed — stale-rumor-unverified (was confirmed / unverified). No primary source or second corroboration has appeared since the last entry on 2026-11-02, well past the ~15-cycle threshold. Status note and history are preserved; open a successor ticket if first-party evidence surfaces."
 ---
 
 OpenAI currently meters ChatGPT messages and Codex usage separately. A shared token allowance would make
