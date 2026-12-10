@@ -1,8 +1,18 @@
 {
   "lane": "earnings",
   "schema": 1,
-  "count": 33,
+  "count": 34,
   "events": [
+    {
+      "file": "2026-12-09-AVGO-FY26Q4.md",
+      "date": "2026-12-09",
+      "ticker": "AVGO",
+      "period": "FY26Q4",
+      "issuer": "Broadcom Inc.",
+      "form": "8-K",
+      "accession": "0001730168-26-000089",
+      "transcript": false
+    },
     {
       "file": "2026-12-02-CRM-FY27Q3.md",
       "date": "2026-12-02",
