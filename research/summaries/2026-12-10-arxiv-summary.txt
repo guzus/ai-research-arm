@@ -1,0 +1,12 @@
+arXiv Papers - 2026-12-10
+
+TOP 5 PAPERS:
+• Proof or Hack? - D^2 Test detects verifier exploits via transfer
+• Science of Autonomous Research I - scaling laws for multi-agent research
+• Cooperation Bench - best agent solves only 38.7% of coworker tasks
+• Escrow - prompt-injection defense using clean model state
+• OmniSyntax - code as a universal multimodal representation
+
+CATEGORIES: LLM/NLP 10, Vision/Multimodal 13, Agents 11, Safety 5, Other 10
+
+Full report on GitHub.
