@@ -113,6 +113,7 @@
         "deepseek",
         "dynamic-workflows",
         "evo-genome-models",
+        "exa",
         "federal-ai-policy",
         "fireworks-ai",
         "gemini-3-6-flash",
@@ -135,6 +136,7 @@
         "openai",
         "palantir",
         "perplexity",
+        "pretraining-data-misalignment",
         "sakana-ai",
         "verification-bottleneck",
         "xai",
@@ -291,6 +293,7 @@
         "prometheus",
         "reflection-ai",
         "remote-labor-index",
+        "safe-ai-act",
         "salesforce",
         "sk-hynix",
         "spacex",
@@ -862,6 +865,7 @@
         "openai",
         "openrouter",
         "palantir",
+        "pretraining-data-misalignment",
         "prometheus",
         "qwen-3-8-max",
         "salesforce",
@@ -972,6 +976,7 @@
       ],
       "inbound": [
         "ai-capex",
+        "black-forest-labs",
         "prometheus"
       ],
       "translations": {
@@ -1076,6 +1081,36 @@
       }
     },
     {
+      "slug": "black-forest-labs",
+      "title": "Black Forest Labs",
+      "type": "entity",
+      "tags": [
+        "image-generation",
+        "robotics",
+        "acquisition",
+        "embodied-ai"
+      ],
+      "summary": "FLUX image-model lab that bought Zurich robot-hand maker mimic in a reported nine-figure deal and is launching Black Forest Labs Robotics to sell full systems.",
+      "description": "FLUX image-model lab that bought Zurich robot-hand maker mimic in a reported nine-figure deal and is launching Black Forest Labs Robotics to sell full systems.",
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "timestamp": "2026-12-10T00:00:00Z",
+      "file": "entities/black-forest-labs.md",
+      "aliases": [
+        "BFL",
+        "Black Forest Labs Robotics",
+        "FLUX",
+        "mimic"
+      ],
+      "outbound": [
+        "artificial-general-engineer",
+        "dream-labs",
+        "figure-ai",
+        "midjourney"
+      ],
+      "inbound": []
+    },
+    {
       "slug": "black-october-ai-platform-breaches",
       "title": "Black October AI Platform Breaches",
       "type": "theme",
@@ -1119,11 +1154,11 @@
         "private-credit",
         "ai-capex"
       ],
-      "summary": "Custom AI ASIC vendor; FY26Q3 (filed 2026-09-02) printed $29.6B revenue and $16.7B of AI chip sales (+221% YoY), with Q4 AI revenue guided to $21.7B, after the June 2026 guidance gut-check that erased roughly $320B of market value.",
-      "description": "Custom AI ASIC vendor; FY26Q3 (filed 2026-09-02) printed $29.6B revenue and $16.7B of AI chip sales (+221% YoY), with Q4 AI revenue guided to $21.7B, after the June 2026 guidance gut-check that erased roughly $320B of market value.",
+      "summary": "Custom AI ASIC vendor; FY26Q4 AI semiconductor revenue hit $22.3B (+245% YoY) on $35.4B total revenue, with Q1 FY2027 guided to $26.0B of AI chips and $38.7B total, after the June 2026 guidance gut-check that erased roughly $320B of market value.",
+      "description": "Custom AI ASIC vendor; FY26Q4 AI semiconductor revenue hit $22.3B (+245% YoY) on $35.4B total revenue, with Q1 FY2027 guided to $26.0B of AI chips and $38.7B total, after the June 2026 guidance gut-check that erased roughly $320B of market value.",
       "created_at": "2026-06-17",
-      "updated_at": "2026-09-03",
-      "timestamp": "2026-09-03T00:00:00Z",
+      "updated_at": "2026-12-10",
+      "timestamp": "2026-12-10T00:00:00Z",
       "file": "entities/broadcom.md",
       "aliases": [
         "Broadcom",
@@ -1136,6 +1171,7 @@
         "anthropic",
         "dell",
         "google",
+        "micron",
         "nvidia",
         "openai"
       ],
@@ -1343,7 +1379,8 @@
         "meta",
         "moonshot-kimi-k3",
         "open-weights",
-        "openai"
+        "openai",
+        "safe-ai-act"
       ]
     },
     {
@@ -1866,6 +1903,7 @@
         "anthropic",
         "astra",
         "dynamic-workflows",
+        "exa",
         "muse-code"
       ],
       "translations": {
@@ -2022,6 +2060,7 @@
       "inbound": [
         "ai-capex",
         "anthropic",
+        "exa",
         "federal-ai-policy",
         "google",
         "moonshot-kimi-k3",
@@ -2410,6 +2449,7 @@
         "mistral-robostral-navigate"
       ],
       "inbound": [
+        "black-forest-labs",
         "figure-ai",
         "gemini-4-argon",
         "hugging-face"
@@ -2624,6 +2664,34 @@
       ]
     },
     {
+      "slug": "exa",
+      "title": "Exa",
+      "type": "entity",
+      "tags": [
+        "agent-search",
+        "funding",
+        "ai-infrastructure"
+      ],
+      "summary": "Agent-search API company that raised a $500M Series D at a reported $7B valuation, with Cursor and Cognition as customers.",
+      "description": "Agent-search API company that raised a $500M Series D at a reported $7B valuation, with Cursor and Cognition as customers.",
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "timestamp": "2026-12-10T00:00:00Z",
+      "file": "entities/exa.md",
+      "aliases": [
+        "Exa AI",
+        "Exa.ai"
+      ],
+      "outbound": [
+        "agentic-ai-security",
+        "cognition-ai",
+        "cursor",
+        "fireworks-ai",
+        "openrouter"
+      ],
+      "inbound": []
+    },
+    {
       "slug": "federal-ai-policy",
       "title": "Federal AI Policy",
       "type": "theme",
@@ -2747,6 +2815,7 @@
         "openai",
         "palantir",
         "perplexity",
+        "safe-ai-act",
         "sk-telecom",
         "soofi-s-30b-a3b",
         "step-5-preview",
@@ -2794,6 +2863,7 @@
         "agibot",
         "ai-capex",
         "artificial-general-engineer",
+        "black-forest-labs",
         "dream-labs",
         "google",
         "mistral-robostral-navigate",
@@ -2839,6 +2909,7 @@
       ],
       "inbound": [
         "black-october-ai-platform-breaches",
+        "exa",
         "meta",
         "moonshot-kimi-k3",
         "muse-spark-open",
@@ -4306,6 +4377,7 @@
         "ai-capex",
         "amd",
         "anthropic",
+        "broadcom",
         "federal-ai-policy",
         "intel",
         "nvidia",
@@ -4439,6 +4511,7 @@
       "outbound": [],
       "inbound": [
         "ai-copyright-litigation",
+        "black-forest-labs",
         "eu-ai-regulation",
         "nano-banana-3",
         "xai"
@@ -5858,9 +5931,11 @@
         "ornith-1-5",
         "ox-alpha",
         "perplexity",
+        "pretraining-data-misalignment",
         "qwen-3-8-max",
         "qwen-image-2-1",
         "reflection-ai",
+        "safe-ai-act",
         "sakana-ai",
         "soofi-s-30b-a3b",
         "step-5-preview",
@@ -6092,6 +6167,7 @@
         "anthropic",
         "cursor",
         "deepseek",
+        "exa",
         "fireworks-ai",
         "hugging-face",
         "meta",
@@ -6312,6 +6388,34 @@
         "nvidia",
         "perplexity"
       ]
+    },
+    {
+      "slug": "pretraining-data-misalignment",
+      "title": "Pretraining-data misalignment",
+      "type": "concept",
+      "tags": [
+        "alignment",
+        "pretraining",
+        "ai-safety",
+        "anthropic"
+      ],
+      "summary": "Anthropic Alignment Science finding that base models sometimes emit misaligned output unprompted and reason about guarding their values; filtering pretraining data is only a partial fix.",
+      "description": "Anthropic Alignment Science finding that base models sometimes emit misaligned output unprompted and reason about guarding their values; filtering pretraining data is only a partial fix.",
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "timestamp": "2026-12-10T00:00:00Z",
+      "file": "concepts/pretraining-data-misalignment.md",
+      "aliases": [
+        "spontaneous misalignment",
+        "base-model misalignment",
+        "Gaberil"
+      ],
+      "outbound": [
+        "agentic-ai-security",
+        "anthropic",
+        "open-weights"
+      ],
+      "inbound": []
     },
     {
       "slug": "prometheus",
@@ -6561,6 +6665,34 @@
         "unitree",
         "verification-bottleneck"
       ]
+    },
+    {
+      "slug": "safe-ai-act",
+      "title": "SAFE AI Act (draft)",
+      "type": "entity",
+      "tags": [
+        "us-policy",
+        "open-weights",
+        "legislation",
+        "data-centers"
+      ],
+      "summary": "Draft US bill that could restrict publishing open-weights models; HN commenters read it as a direct risk to open releases, and Hawley filed a data-center moratorium bill the same day.",
+      "description": "Draft US bill that could restrict publishing open-weights models; HN commenters read it as a direct risk to open releases, and Hawley filed a data-center moratorium bill the same day.",
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "timestamp": "2026-12-10T00:00:00Z",
+      "file": "entities/safe-ai-act.md",
+      "aliases": [
+        "SAFE AI Act",
+        "Hawley data-center moratorium"
+      ],
+      "outbound": [
+        "ai-capex",
+        "china-ai-regulation",
+        "federal-ai-policy",
+        "open-weights"
+      ],
+      "inbound": []
     },
     {
       "slug": "safe-superintelligence",
@@ -7742,10 +7874,14 @@
     "baba": "alibaba",
     "ban artificial superintelligence act": "federal-ai-policy",
     "barium-b": "gemini-4-argon",
+    "base-model misalignment": "pretraining-data-misalignment",
     "beam": "reflection-ai",
     "bezos prometheus": "prometheus",
+    "bfl": "black-forest-labs",
     "biohub": "google",
+    "black forest labs robotics": "black-forest-labs",
     "black october": "black-october-ai-platform-breaches",
+    "black-forest-labs": "black-forest-labs",
     "black-october-ai-platform-breaches": "black-october-ai-platform-breaches",
     "block dessa": "dessa",
     "block's dessa": "dessa",
@@ -7892,6 +8028,9 @@
     "evo genome language model": "evo-genome-models",
     "evo genome language models": "evo-genome-models",
     "evo-genome-models": "evo-genome-models",
+    "exa": "exa",
+    "exa ai": "exa",
+    "exa.ai": "exa",
     "exponential time hypothesis": "verification-bottleneck",
     "fable 5": "claude-fable-5",
     "fable 5.1": "claude-fable-5",
@@ -7916,6 +8055,7 @@
     "fireworks.ai": "fireworks-ai",
     "flash cyber": "gemini-3-6-flash",
     "flashprove": "anthropic",
+    "flux": "black-forest-labs",
     "fractile": "fractile",
     "fractile systems": "fractile",
     "frontier deployed engineers": "anthropic",
@@ -7926,6 +8066,7 @@
     "fugu ultra v2": "sakana-ai",
     "fugu-ultra v1.1": "sakana-ai",
     "fusion api": "openrouter",
+    "gaberil": "pretraining-data-misalignment",
     "gdpx": "gdpx",
     "gdpx benchmark": "gdpx",
     "gemini 3.2 flash": "gemini-3-5-flash",
@@ -8045,6 +8186,7 @@
     "harvey": "harvey",
     "harvey ai": "harvey",
     "harvey tenet": "harvey",
+    "hawley data-center moratorium": "safe-ai-act",
     "helios": "amd",
     "helix": "figure-ai",
     "helix 2.5": "figure-ai",
@@ -8172,6 +8314,7 @@
     "midjourney inc.": "midjourney",
     "midjourney medical": "midjourney",
     "mikita balesni": "openai",
+    "mimic": "black-forest-labs",
     "mimo v2.5 pro ultraspeed": "xiaomi-mimo-v2-5-pro",
     "mimo v2.6": "xiaomi-mimo-v2-6",
     "mimo-v2.5-pro-ultraspeed": "xiaomi-mimo-v2-5-pro",
@@ -8323,6 +8466,7 @@
     "poolside": "poolside",
     "pplx-decider": "perplexity",
     "pplx-decider-27b": "perplexity",
+    "pretraining-data-misalignment": "pretraining-data-misalignment",
     "private cloud compute": "apple",
     "project polaris": "microsoft",
     "project suncatcher": "google",
@@ -8367,8 +8511,10 @@
     "sachin katti": "openai",
     "sacramento ai policy": "california-ai-regulation",
     "safa": "federal-ai-policy",
+    "safe ai act": "safe-ai-act",
     "safe superintelligence inc": "safe-superintelligence",
     "safe superintelligence inc.": "safe-superintelligence",
+    "safe-ai-act": "safe-ai-act",
     "safe-superintelligence": "safe-superintelligence",
     "sakana": "sakana-ai",
     "sakana ai": "sakana-ai",
@@ -8416,6 +8562,7 @@
     "spark agent": "gemini-spark",
     "spark open": "muse-spark-open",
     "spcx": "spacex",
+    "spontaneous misalignment": "pretraining-data-misalignment",
     "ssi": "safe-superintelligence",
     "standards authority for frontier ai": "federal-ai-policy",
     "starlink": "spacex",
