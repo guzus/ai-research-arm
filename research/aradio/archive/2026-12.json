@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-10T04:36:00Z",
+  "updated_at": "2026-12-10T09:30:00Z",
   "threads": [
     {
       "slug": "labs-automating-ai-research",
@@ -351,6 +351,13 @@
       "at": "2026-11-10T21:25:00Z",
       "change": "CoreWeave Q3: Intrator cites >$1B sequential revenue, double-digit adj. operating margins a quarter early, ~$9B customer prepayments/deposits in next three months.",
       "archived_at": "2026-12-10T04:36:00Z"
+    },
+    {
+      "slug": "hyperscaler-capex-and-chip-selloff",
+      "first_seen": "2026-10-31T08:53:00Z",
+      "at": "2026-11-11T06:00:00Z",
+      "change": "AI Daily Brief show notes: Microsoft ending an Oracle compute deal; Google taking over a stalled Crusoe data center.",
+      "archived_at": "2026-12-10T09:30:00Z"
     }
   ]
 }
