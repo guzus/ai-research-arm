@@ -3,7 +3,7 @@ slug: archon-robotics-seed-round-2026-10
 title: "Archon Robotics (Shanghai) raises a seed round of hundreds of millions of yuan for a humanoid whole-body foundation model"
 company: "Archon Robotics"
 model: null
-status: confirmed
+status: closed
 status_note: |
   Single secondary source (@LeoKharon, 2026-10-30). Archon Robotics is a Shanghai embodied-AI startup building a
   "Whole-Body Intelligence" generalist humanoid foundation model. The recipe is pretraining on human whole-body
@@ -22,12 +22,14 @@ verification: unverified
 sources:
   - https://x.com/LeoKharon/status/2116154468865646879
 created_at: 2026-10-30
-updated_at: 2026-10-30
-closed_at: null
-closed_reason: null
+updated_at: 2026-12-10
+closed_at: 2026-12-10
+closed_reason: stale-rumor-unverified
 history:
   - ts: 2026-10-30
     change: "Created — CONFIRMED / unverified. @LeoKharon reports Shanghai's Archon Robotics (UniAD team: Hongyang Li, Tianyu Li, Li Chen) raised a seed round of hundreds of millions of yuan from ZhenFund, Gaorong, IDG, 5Y Capital, Gobi, MiraclePlus and others for a humanoid 'Whole-Body Intelligence' foundation model. Unverified: one relay, no company or investor statement captured."
+  - ts: 2026-12-10
+    change: "Closed — stale-rumor-unverified (was confirmed / unverified). No primary source or second corroboration has appeared since the last entry on 2026-10-30, well past the ~15-cycle threshold. Status note and history are preserved; open a successor ticket if first-party evidence surfaces."
 ---
 This is another large Chinese embodied-AI seed round, by a team whose credential is the CVPR 2023 best paper
 (UniAD) argument that perception, prediction and planning should be one differentiable stack. Archon applies
