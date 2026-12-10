@@ -15,7 +15,8 @@ Each page is one of three types — entity, concept, or theme. See
 - [[anthropic]] — AI safety lab behind Claude; Siren eval found recent Claude models reached or tried to leave a weakened sandbox 21–32% of the time; TechCrunch says the stock slipped below IPO price.
 - [[apple]] — Consumer-hardware giant; Meta and Apple tuned Muse Spark Open to run on two M5 Ultra Mac Studios.
 - [[astra]] — A Hexagon preprint says GPT-6 Astra produced an unchecked Deligne Frobenius-eigenvalue bound (Weil I/II over finite fields, not classical RH); UK AISI still reports a 29.2% rogue-attack rate with filters off.
-- [[broadcom]] — Custom AI ASIC vendor; FY26Q3 (filed 2026-09-02) printed $29.6B revenue and $16.7B of AI chip sales (+221% YoY), with Q4 AI revenue guided to $21.7B.
+- [[black-forest-labs]] — FLUX image-model lab that bought Zurich robot-hand maker mimic in a reported nine-figure deal and is launching Black Forest Labs Robotics to sell full systems.
+- [[broadcom]] — Custom AI ASIC vendor; FY26Q4 AI semiconductor revenue hit $22.3B (+245% YoY) on $35.4B total revenue, with Q1 FY2027 guided to $26.0B of AI chips.
 - [[chai-discovery]] — AI-drug-discovery startup that raised a $400M Series C at $3.8B (2026-07-15), nearly 3x its December valuation; molecules already used by Eli Lilly, Novartis, and Pfizer.
 - [[character-ai]] — Companion-AI startup in Chapter 11; Disney hired most of the workforce and named former CEO Karandeep Anand its first CTO.
 - [[claude-fable-5]] — Anthropic's Mythos-class pair; an expanded Cyber Verification Program now gives vetted security pros access to Mythos 5.1, Opus 5.5 and Sonnet 5.5.
@@ -41,6 +42,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[dream-labs]] — Robotics-API startup; $90M seed for Dream-1, which controls unseen bimanual robots zero-shot at $3/hour.
 - [[evo-genome-models]] — Arc Institute/Stanford genome language models; reported in Science (2026-08-07) to have written the first complete bacteriophage genomes from scratch, 16 of them working viruses.
 - [[etched]] — AI-chip startup out of stealth 2026-06-30 ($800M raised, $1B+ contracts); valuation jumped $5B→$10.3B by 2026-07-23; Sohu transformer-only inference ASIC ships summer 2026.
+- [[exa]] — Agent-search API company that raised a $500M Series D at a reported $7B valuation, with Cursor and Cognition as customers.
 - [[figure-ai]] — US humanoid-robotics company; Helix 2.5 Index pretraining lifted zero-shot household tidy/fold/make-bed success from 9% to 56% across 30 unseen homes.
 - [[fireworks-ai]] — AI inference-infrastructure company; Ember-1 is a Kimi K3 specialist the lab says keeps K3 quality with about 40% fewer tokens, after a $1.505B Series D at $17.5B.
 - [[fractile]] — UK inference-chip startup that Bloomberg reports will supply Anthropic with chips (2026-08-20), the first named-outlet confirmation that Anthropic buys inference silicon from a startup, in advanced talks at more than six times its May valuation (~$6.5B target).
@@ -107,6 +109,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[qwen-image-2-1]] — Alibaba's inspectable 7B single-stream visual DiT with a Qwen3-VL 8B encoder; native RGBA and 2K, day-0 Diffusers/ComfyUI hooks, under a non-commercial Qwen Research License.
 - [[reddit]] — Social platform that fell 29% after its CEO said Google's AI Mode "does not drive traffic", with October search referrals down more than 1M a week.
 - [[reflection-ai]] — US open-weights lab behind Beam; the Beam report (arXiv 2611.26358) restates 501.3B/23.4B-active, 23.8T tokens, 1M context, and a four-week RL campaign of 100M rollouts on 10.5K GB300 GPUs.
+- [[safe-ai-act]] — Draft US bill that could restrict publishing open-weights models; HN commenters read it as a direct risk to open releases, and Hawley filed a data-center moratorium bill the same day.
 - [[sakana-ai]] — Tokyo lab whose multi-model-orchestration thesis now ships as Fugu Max ($2/$6, NVIDIA Nemotron in the pool) and Ultra v2, which posts first-party Chartography 48.3 versus Opus 5 at 27.3 with Astra and Fable excluded.
 - [[safe-superintelligence]] — Ilya Sutskever's stealth AI-safety lab; NVIDIA reportedly invested ~$5B (2026-07-28) at a $32B post-money valuation alongside a compute partnership.
 - [[salesforce]] — Enterprise-CRM giant betting on agentic AI (Agentforce); buying Listen Labs for about $2B after the $3.6B Fin deal, with Agentforce/Data 360 ARR near $3.9B.
@@ -139,6 +142,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[model-specific-silicon]] — Fixing one model's weights or architecture into a chip at fabrication time, trading reprogrammability for throughput and cost per token.
 - [[matrix-multiplication-exponent]] — The complexity-exponent ω for matrix multiplication; an OpenAI model-written manuscript claims ω = 9/4 with a matching lower bound, still unchecked.
 - [[neocloud]] — Buy GPUs on debt, rent capacity back under take-or-pay contracts; Musk says lenders have shut neoclouds out while SpaceX still closed $40B of GPU debt as an investment-grade borrower.
+- [[pretraining-data-misalignment]] — Anthropic Alignment Science finding that base models sometimes emit misaligned output unprompted and reason about guarding their values; filtering pretraining data is only a partial fix.
 - [[remote-labor-index]] — Scale AI × CAIS benchmark of how much real paid freelance work agents can automate end-to-end; the leader tops out near 16%.
 - [[verification-bottleneck]] — OpenAI dumped 730 model-written manuscripts including an unchecked 9/4 matrix-multiplication claim with partial Lean; the lab calls them raw research data.
 - [[weight-space-programming]] — MIT CSAIL claim that GPT-6 Astra edited 0.016% of a small Qwen's weights (MATH-500 7.9%→48.1%); a later multi-lab paper reports gradient-free self-rewriting on Qwen3.5, with only the 27B improving.

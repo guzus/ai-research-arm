@@ -4,15 +4,16 @@ title: Broadcom
 type: entity
 aliases: [Broadcom, "Broadcom Inc.", AVGO, "Broadcom custom ASICs"]
 tags: [ai-infrastructure, semiconductors, custom-asic, private-credit, ai-capex]
-description: Custom AI ASIC vendor; FY26Q3 (filed 2026-09-02) printed $29.6B revenue and $16.7B of AI chip sales (+221% YoY), with Q4 AI revenue guided to $21.7B, after the June 2026 guidance gut-check that erased roughly $320B of market value.
+description: Custom AI ASIC vendor; FY26Q4 AI semiconductor revenue hit $22.3B (+245% YoY) on $35.4B total revenue, with Q1 FY2027 guided to $26.0B of AI chips and $38.7B total, after the June 2026 guidance gut-check that erased roughly $320B of market value.
 created_at: 2026-06-17
-timestamp: 2026-09-03T00:00:00Z
+timestamp: 2026-12-10T00:00:00Z
 market:
   ticker: AVGO
   exchange: NASDAQ
   symbol: NASDAQ:AVGO
   provider: yahoo
 sources:
+  - {title: "ARA daily digest 2026-12-10", path: research/digest/2026-12-10-digest.md}
   - {title: "ARA daily digest 2026-09-03", path: research/digest/2026-09-03-digest.md}
   - {title: "ARA daily digest 2026-08-25", path: research/digest/2026-08-25-digest.md}
   - {title: "ARA daily digest 2026-06-29", path: research/digest/2026-06-29-digest.md}
@@ -126,3 +127,18 @@ the clearest named entities inside the [[ai-capex]] supercycle's move from
   guide ($21.7B) is a raised, not in-line, print. Pair it with
   [[dell]]'s FY27Q2 $95B AI-server backlog as the two issuer demand
   points of the week. See [[ai-capex]].
+
+## FY26Q4: $22.3B of AI chip sales, Q1 FY2027 guided to $26.0B (2026-12-10)
+
+- **Issuer figures (Broadcom 8-K):** fiscal Q4 AI semiconductor revenue of
+  **$22.3B (+245% YoY)** beat the company's own prior **$21.7B** forecast, and
+  total revenue nearly doubled to **$35.4B**. Guidance for Q1 FY2027 is
+  **$26.0B of AI chip revenue** and **$38.7B of total revenue**, with
+  non-GAAP operating margin guided to **66%** (Broadcom 8-K, X; ARA daily
+  digest 2026-12-10).
+- **Unfiled figure:** write-ups of the earnings call say the FY2027 AI outlook
+  rose from **$115B to $125B**, but that number is **not in the filing**; hold
+  it as call commentary. It sits below UBS's August ~$130B estimate (above).
+- **Read-through:** a second consecutive beat of the company's own AI guide
+  after the June gut-check, reinforcing the [[ai-capex]] demand signal beside
+  [[dell]]'s backlog and [[micron]]'s print.
