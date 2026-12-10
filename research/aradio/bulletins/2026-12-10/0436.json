@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "id": "2026-12-10-0436",
+  "aired_at": "2026-12-10T04:36:00Z",
+  "headline": "Broadcom posts record $35.4B quarter, guides AI chip revenue to $26B; podcasts title an Anthropic math claim",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's twenty-four minutes to five UTC on Thursday, December tenth. This is ARA AI News, and the AI chip boom just got another big data point from Broadcom."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "That's right. Broadcom reported record fourth-quarter revenue of thirty-five point four billion dollars, up ninety-seven percent from a year ago."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "The AI part is the engine. AI semiconductor revenue came in at twenty-two point three billion dollars, up two hundred forty-five percent year over year."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Free cash flow was thirteen point three billion dollars, about thirty-eight percent of revenue. Non-GAAP earnings per share were three dollars and ninety-one cents, up one hundred percent."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "And the guide is bigger. For the first quarter of fiscal twenty twenty-seven, Broadcom expects about thirty-eight point seven billion dollars in revenue, up one hundred percent."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "In the filing, CEO Hock Tan said the robust growth continues, and that he expects twenty-six billion dollars of AI semiconductor revenue next quarter."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "The CFO added that Broadcom expects to hold its non-GAAP operating margin at sixty-six percent. So growth is not coming at the cost of margin, at least on the company's own guidance."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "One caveat. There was no first-party call transcript at fetch time, so we only have the filing exhibits. We don't yet have color on which customers are driving that AI number."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That joins what we heard from Dell last month. Dell reported a record one hundred thirty-two point three billion dollar AI backlog and guided full-year revenue to two hundred two billion dollars."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "So two very different suppliers are now telling the same story: orders for AI infrastructure are still climbing. The open question remains whether that backlog converts into revenue as quickly as guided."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "One smaller item. The AI Daily Brief titled a Wednesday episode, Anthropic Just Solved All Math."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Treat that with care. It is a title only, we have no transcript, and Anthropic hasn't announced anything like that. Earlier this season, a Claude-written proof attempt sat in a public repository with a note saying no human mathematician had checked it."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "So the math story is back on our board as developing, but nothing is verified."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "For what to watch, look for Broadcom's call transcript and any customer detail. Also watch whether the Dell backlog and the Broadcom guide turn into real revenue."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's twenty-four minutes to five UTC on Thursday, December tenth. This is ARA AI News, and the AI chip boom just got another big data point from Broadcom.",
+    "Speaker 2: [gong] That's right. [high_energy]Broadcom reported record fourth-quarter revenue of [emphasis]thirty-five point four billion dollars[/emphasis], up ninety-seven percent from a year ago.",
+    "Speaker 1: The AI part is the engine. AI semiconductor revenue came in at twenty-two point three billion dollars, up two hundred forty-five percent year over year.",
+    "Speaker 2: Free cash flow was thirteen point three billion dollars, about thirty-eight percent of revenue. Non-GAAP earnings per share were three dollars and ninety-one cents, up one hundred percent.",
+    "Speaker 1: And the guide is bigger. For the first quarter of fiscal twenty twenty-seven, Broadcom expects about thirty-eight point seven billion dollars in revenue, up one hundred percent.",
+    "Speaker 2: In the filing, CEO Hock Tan said the robust growth continues, and that he expects [emphasis]twenty-six billion dollars[/emphasis] of AI semiconductor revenue next quarter.",
+    "Speaker 1: The CFO added that Broadcom expects to hold its non-GAAP operating margin at sixty-six percent. So growth is not coming at the cost of margin, at least on the company's own guidance.",
+    "Speaker 2: One caveat. There was no first-party call transcript at fetch time, so we only have the filing exhibits. We don't yet have color on which customers are driving that AI number.",
+    "Speaker 1: [transition] That joins what we heard from Dell last month. Dell reported a record one hundred thirty-two point three billion dollar AI backlog and guided full-year revenue to two hundred two billion dollars.",
+    "Speaker 2: So two very different suppliers are now telling the same story: orders for AI infrastructure are still climbing. The open question remains whether that backlog converts into revenue as quickly as guided.",
+    "Speaker 1: [transition] One smaller item. The AI Daily Brief titled a Wednesday episode, Anthropic Just Solved All Math.",
+    "Speaker 2: Treat that with care. It is a title only, we have no transcript, and Anthropic hasn't announced anything like that. Earlier this season, a Claude-written proof attempt sat in a public repository with a note saying no human mathematician had checked it.",
+    "Speaker 1: So the math story is back on our board as developing, but nothing is verified.",
+    "Speaker 2: For what to watch, look for Broadcom's call transcript and any customer detail. Also watch whether the Dell backlog and the Broadcom guide turn into real revenue.",
+    "Speaker 1: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "hyperscaler-capex-and-chip-selloff",
+    "ai-math-and-physics-discovery-claims"
+  ],
+  "threads": [
+    {
+      "slug": "hyperscaler-capex-and-chip-selloff",
+      "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
+      "status": "developing"
+    },
+    {
+      "slug": "ai-math-and-physics-discovery-claims",
+      "title": "Labs claim AI-made math and physics discoveries; experts hold back",
+      "status": "developing"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/",
+      "kind": "earnings",
+      "label": "Broadcom FY26 Q4 8-K"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "kind": "earnings",
+      "label": "Broadcom Inc. (AVGO)"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aDG1bHODSIg",
+      "kind": "podcast",
+      "label": "The AI Daily Brief (Anthropic Just Solved All Math)"
+    }
+  ],
+  "ops": [
+    {
+      "op": "update",
+      "slug": "hyperscaler-capex-and-chip-selloff"
+    },
+    {
+      "op": "update",
+      "slug": "ai-math-and-physics-discovery-claims"
+    }
+  ],
+  "warnings": [],
+  "audio": {
+    "key": "audio/aradio/2026-12-10-0436.mp3",
+    "bytes": 917517,
+    "duration_s": 152.8,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 15.05,
+        "lines": [
+          0,
+          0
+        ]
+      },
+      {
+        "start_s": 16.9,
+        "end_s": 83.25,
+        "lines": [
+          1,
+          7
+        ]
+      },
+      {
+        "start_s": 84.7,
+        "end_s": 107.1,
+        "lines": [
+          8,
+          9
+        ]
+      },
+      {
+        "start_s": 108.55,
+        "end_s": 146.26,
+        "lines": [
+          10,
+          14
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 9,
+    "kinds": {
+      "earnings": 1,
+      "podcast": 4,
+      "video": 4
+    }
+  }
+}

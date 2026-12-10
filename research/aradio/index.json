@@ -1,9 +1,62 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T21:17:00Z",
+  "updated_at": "2026-12-10T04:36:00Z",
   "degraded": false,
-  "latest": "2026-12-09-2117",
+  "latest": "2026-12-10-0436",
   "bulletins": [
+    {
+      "id": "2026-12-10-0436",
+      "aired_at": "2026-12-10T04:36:00Z",
+      "headline": "Broadcom posts record $35.4B quarter, guides AI chip revenue to $26B; podcasts title an Anthropic math claim",
+      "path": "bulletins/2026-12-10/0436.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-10-0436.mp3",
+        "bytes": 917517,
+        "duration_s": 152.8,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 15.05,
+            "lines": [
+              0,
+              0
+            ]
+          },
+          {
+            "start_s": 16.9,
+            "end_s": 83.25,
+            "lines": [
+              1,
+              7
+            ]
+          },
+          {
+            "start_s": 84.7,
+            "end_s": 107.1,
+            "lines": [
+              8,
+              9
+            ]
+          },
+          {
+            "start_s": 108.55,
+            "end_s": 146.26,
+            "lines": [
+              10,
+              14
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "hyperscaler-capex-and-chip-selloff",
+        "ai-math-and-physics-discovery-claims"
+      ],
+      "kinds": [
+        "earnings",
+        "podcast"
+      ]
+    },
     {
       "id": "2026-12-09-2117",
       "aired_at": "2026-12-09T21:17:00Z",
