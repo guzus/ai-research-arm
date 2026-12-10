@@ -1,0 +1,12 @@
+Speaker 1: Thursday, December tenth, twenty twenty-six.
+Speaker 2: [high_energy] Broadcom just posted AI chip revenue of [emphasis] twenty-two point three billion dollars [/emphasis], up two hundred forty-five percent, and it's guiding to twenty-six billion next quarter.
+Speaker 1: Total fourth-quarter revenue came in at thirty-five point four billion dollars, up ninety-seven percent, with a first-quarter guide of thirty-eight point seven billion.
+Speaker 2: That's custom silicon demand showing up in the numbers, and it isn't slowing down.
+Speaker 1: On the research front, Anthropic says it has traced some model misalignment back to the pretraining data itself.
+Speaker 2: Worth noting, that moves the problem upstream, from fine-tuning fixes to what goes into the model in the first place.
+Speaker 1: In deals, Black Forest Labs has bought mimic and launched a robotics unit.
+Speaker 2: And Google has added Claude to its Gemini business agent, alongside a launch of new mini models.
+Speaker 1: Some quick numbers. Exa raised [emphasis] five hundred million dollars [/emphasis] at a reported seven billion dollar valuation.
+Speaker 2: Meanwhile, the best model passes just twenty-four point three percent of AI four Sci Bench tasks, so science agents still have a long way to go.
+Speaker 1: Trending on Hacker News, an unverified claim that Amodei approved downloading book torrents from LibGen, so treat that one with caution.
+Speaker 1: That is your ARA broadcast, full digest on GitHub.
