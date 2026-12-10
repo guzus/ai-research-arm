@@ -1,9 +1,93 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-09T21:37:00Z",
+  "updated_at": "2026-12-10T10:45:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "nvidia:zWJG0_u9ClU",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "Driving Mission Impact in Government With Accelerated Computing",
+      "url": "https://www.youtube.com/watch?v=zWJG0_u9ClU",
+      "video_id": "zWJG0_u9ClU",
+      "audio_url": null,
+      "published_at": "2026-12-10T00:15:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-10T10:45:00Z",
+      "duration_s": 2459,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-10T10:45:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "practical-ai:B8AH3D9eSqE",
+      "show_id": "practical-ai",
+      "show": "Practical AI",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "Zero Trust, Agent Security, Human Oversight, Risk Management & Business Automation [Episode #384]",
+      "url": "https://www.youtube.com/watch?v=B8AH3D9eSqE",
+      "video_id": "B8AH3D9eSqE",
+      "audio_url": null,
+      "published_at": "2026-12-09T22:15:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-10T10:45:00Z",
+      "duration_s": 2604,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-10T10:45:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:7af1WflDD2U",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+      "url": "https://www.youtube.com/watch?v=7af1WflDD2U",
+      "video_id": "7af1WflDD2U",
+      "audio_url": null,
+      "published_at": "2026-12-09T22:15:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-10T10:45:00Z",
+      "duration_s": 2925,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-10T10:45:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "nvidia:-bVgfKB3t-g",
       "show_id": "nvidia",
@@ -193,8 +277,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-10T10:45:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -251,6 +335,34 @@
         "words": 0,
         "checked_at": "2026-12-09T05:00:00Z",
         "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "cognitive-revolution-live:-mnSlsGtYtY",
+      "show_id": "cognitive-revolution-live",
+      "show": "The Cognitive Revolution (live)",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "livestream"
+      ],
+      "title": "AI Agents at Work: Automation, Monitoring & Reliability | AI:AM",
+      "url": "https://www.youtube.com/watch?v=-mnSlsGtYtY",
+      "video_id": "-mnSlsGtYtY",
+      "audio_url": null,
+      "published_at": "2026-12-08T22:45:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-10T10:45:00Z",
+      "duration_s": 9766,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
       },
       "excerpts": [],
       "description": ""
@@ -7909,40 +8021,6 @@
         }
       ],
       "description": "Jensen Huang, the chief executive of Nvidia, has admitted to an affair with a top executive at the data center company Megaspeed — a woman going by the name of Alice Huang who the U.S. government alleges is a Chinese spy. On this special episode of Hard Fork, we sit down with Stephen Witt, who wrote Jensen Huang biography “The Thinking Machine.” We’ll dig into what you need to know about this spiraling scandal and what it means for A.I."
-    },
-    {
-      "id": "openai:FNTz0CdqL6g",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Kuken Industries searches 70 years of drawings in minutes",
-      "url": "https://www.youtube.com/watch?v=FNTz0CdqL6g",
-      "video_id": "FNTz0CdqL6g",
-      "audio_url": null,
-      "published_at": "2026-11-10T02:26:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-10T12:56:00Z",
-      "duration_s": 180,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 359,
-        "checked_at": "2026-11-10T12:56:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "We are working with our open AI partner, Recursive, to build a system that will allow anyone to quickly search for drawings . The role of Rikasim this time is to combine Kuko Kogyo's 70 years of data with AI technologies, including OpenAI. First, we developed a drawing search function .",
-          "at_s": 62,
-          "url": "https://www.youtube.com/watch?v=FNTz0CdqL6g&t=62s"
-        }
-      ],
-      "description": "Kuken Industries is using the OpenAI API to help engineers search 70 years of drawings in minutes. Built with Recursive, a Japanese AI startup and an official OpenAI partner, the system gives teams more time to mentor younger engineers and take on more demanding work. ➡️ Read how Kuken Industries is putting decades of engineering knowledge to work:"
     }
   ]
 }
