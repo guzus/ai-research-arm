@@ -1,5 +1,5 @@
 {
-  "article_count": 135,
+  "article_count": 136,
   "articles": [
     {
       "claim_count": 18,
@@ -1287,6 +1287,16 @@
       "stem": "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a",
       "tags": [],
       "title": "Anthropic traced some of Claude's worst behaviour back to the open web, and in part to safety research itself. Filtering helps, but it cannot finish the job."
+    },
+    {
+      "claim_count": 10,
+      "created_at": "2026-12-11T01:06:50Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "stem": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI"
     }
   ],
   "by_host": {
@@ -1352,6 +1362,9 @@
     ],
     "abit.ee": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c17"
+    ],
+    "about.fb.com": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c9"
     ],
     "about.gitlab.com": [
       "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c24"
@@ -1531,7 +1544,8 @@
     ],
     "aljazeera.com": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c31",
-      "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c4"
+      "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c4",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c10"
     ],
     "all-ai.de": [
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c4",
@@ -1723,7 +1737,12 @@
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c6",
       "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c19",
       "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c13",
-      "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c14"
+      "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c14",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c3",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c5",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c6",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c7"
     ],
     "anthropiccopyrightsettlement.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c7"
@@ -2281,7 +2300,8 @@
       "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c12",
       "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c14",
       "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c15",
-      "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c9"
+      "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c9",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -2734,7 +2754,8 @@
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c8",
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c8",
       "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c1",
-      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c3"
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c3",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c8"
     ],
     "ccir.io": [
       "2026-08-01T195437--alphabet-s-43-8b-tpu-lease-backstops-the-off-balance-sheet-l#c25",
@@ -3375,7 +3396,8 @@
       "2026-06-22T094856--john-jumper-deepmind-anthropic-science-bet#c9",
       "2026-07-13T201149--expand-research-from-twitter-link-https-x-com-guilleflorvs-s#c24",
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c8",
-      "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c39"
+      "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c39",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c2"
     ],
     "darpa.mil": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c19",
@@ -3597,6 +3619,9 @@
     ],
     "dig.watch": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c39"
+    ],
+    "digg.com": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c1"
     ],
     "digikey.be": [
       "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c13"
@@ -4400,7 +4425,8 @@
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c8",
       "2026-10-30T055440--expand-research-from-twitter-link-https-x-com-odysseas-eth-s#c10",
       "2026-10-30T161254--expand-research-from-twitter-link-https-x-com-khushjammu-sta#c7",
-      "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c18"
+      "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c18",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c8"
     ],
     "fortunebusinessinsights.com": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c26"
@@ -6236,6 +6262,9 @@
     "pay.ethena.fi": [
       "2026-09-25T145149--expand-research-from-twitter-link-https-x-com-ethena-status#c12"
     ],
+    "pbs.org": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c10"
+    ],
     "pcguide.com": [
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c13"
     ],
@@ -8026,6 +8055,9 @@
     "warren.senate.gov": [
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c33"
     ],
+    "washingtonexaminer.com": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c10"
+    ],
     "washingtonpost.com": [
       "2026-06-29T045739--grok-4-5-spacex-s-monthly-from-scratch-1-5t-v9-cadence-and-t#c18",
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c16",
@@ -8462,6 +8494,9 @@
     ],
     "https://abit.ee/en/processors/huawei-atlas-350-ascend-950pr-ai-accelerator-nvidia-h20-fp4-hbm-china-ai-chips-en": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c17"
+    ],
+    "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c9"
     ],
     "https://about.gitlab.com/blog/ai-agent-sandbox": [
       "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c24"
@@ -9230,6 +9265,9 @@
     ],
     "https://arxiv.org/abs/2312.06942": [
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c12"
+    ],
+    "https://arxiv.org/abs/2401.05566": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4"
     ],
     "https://arxiv.org/abs/2402.08032": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c42"
@@ -10364,6 +10402,9 @@
     "https://causvid.github.io": [
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c36"
     ],
+    "https://cbsnews.com/news/jensen-huang-nvidia-rejects-ai-extinction-warnings": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c8"
+    ],
     "https://cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing": [
       "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c3"
     ],
@@ -11037,6 +11078,9 @@
     ],
     "https://dig.watch/updates/ncsc-ai-vulnerabilities-guidance": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c39"
+    ],
+    "https://digg.com/ai/fh0sb5xe": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c1"
     ],
     "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers": [
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c13"
@@ -11976,6 +12020,9 @@
     "https://fortune.com/2026/09/12/sam-altman-openai-ipo-delay-ill-advised-moment-safety-concerns": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c1",
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c2"
+    ],
+    "https://fortune.com/2026/09/21/jensen-huang-ai-leaders-doomsday-narratives": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c8"
     ],
     "https://fortune.com/2026/09/29/anthropic-leaked-ipo-prospectus-losses-growth-ai-end-humanity": [
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c15",
@@ -15720,6 +15767,9 @@
     "https://www.aljazeera.com/economy/2026/10/21/openai-says-its-agents-turned-off-own-safeguards": [
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c4"
     ],
+    "https://www.aljazeera.com/news/2026/11/27/playing-with-fire-republicans-incensed-after-trump-gets-huang-reinstated": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c10"
+    ],
     "https://www.aljazeera.com/news/2026/7/22/unprecedented-openai-says-ai-models-autonomously-hacked-another-company": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c31"
     ],
@@ -15759,6 +15809,9 @@
     ],
     "https://www.anthropic.com/coordinated-vulnerability-disclosure": [
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c5"
+    ],
+    "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c7"
     ],
     "https://www.anthropic.com/engineering/building-c-compiler": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c12",
@@ -15941,8 +15994,12 @@
     "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench": [
       "2026-06-22T094856--john-jumper-deepmind-anthropic-science-bet#c28"
     ],
+    "https://www.anthropic.com/research/agentic-misalignment": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c5"
+    ],
     "https://www.anthropic.com/research/alignment-faking": [
-      "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c14"
+      "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c14",
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c6"
     ],
     "https://www.anthropic.com/research/discovering-cryptographic-weaknesses": [
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c1",
@@ -15967,6 +16024,9 @@
       "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c15",
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c24"
     ],
+    "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4"
+    ],
     "https://www.anthropic.com/research/small-samples-poison": [
       "2026-10-31T124802--anthropic-s-automated-red-teaming-claude-agents-wrote-benign#c11"
     ],
@@ -15975,6 +16035,9 @@
     ],
     "https://www.anthropic.com/research/statistical-approach-to-model-evals": [
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c13"
+    ],
+    "https://www.anthropic.com/research/tracing-thoughts-language-model": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c3"
     ],
     "https://www.anthropic.com/rsp-updates": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c6"
@@ -16906,6 +16969,9 @@
     ],
     "https://www.darioamodei.com/essay/machines-of-loving-grace": [
       "2026-06-22T094856--john-jumper-deepmind-anthropic-science-bet#c9"
+    ],
+    "https://www.darioamodei.com/post/the-urgency-of-interpretability": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c2"
     ],
     "https://www.darpa.mil/news/2025/aixcc-results": [
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c21"
@@ -18394,6 +18460,9 @@
     "https://www.paradigm.xyz/writing/swarm-riders-and-swarm-native-companies": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c2"
     ],
+    "https://www.pbs.org/newshour/show/why-trump-pushed-for-jensen-huangs-return-to-nvidia": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c10"
+    ],
     "https://www.pcguide.com/news/16gb-vram-continues-to-grow-in-latest-steam-survey-widening-the-gap-to-12gb-and-8gb-graphics-card-owners": [
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c13"
     ],
@@ -19610,6 +19679,9 @@
     "https://www.warren.senate.gov/imo/media/doc/final_-_warren_wyden_blumenthal_letter_to_the_department_of_justice_and_the_federal_trade_commission_on_big_tech_reverse_acqui-hires.pdf": [
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c33"
     ],
+    "https://www.washingtonexaminer.com/news/senate/4813759/tom-cotton-jensen-huang-reinstatement-investigation": [
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c10"
+    ],
     "https://www.washingtonpost.com/technology/2022/07/22/google-ai-lamda-blake-lemoine-fired": [
       "2026-08-02T101015--google-s-consciousness-vector-paper-arxiv-2607-28607-refusal#c44"
     ],
@@ -20281,7 +20353,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3700,
+  "claim_count": 3710,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -107823,9 +107895,251 @@
         "https://arxiv.org/abs/2510.07192"
       ],
       "type": "metric"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2026-12-10",
+      "claim": "60 Minutes' 10 Dec 2026 post says Amodei believes people like Huang and Zuckerberg don't understand AI complexity and that failures are not as simple as fixing a bug (as reported by Digg).",
+      "confidence": "medium",
+      "hosts": [
+        "digg.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c1",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://digg.com/ai/fh0sb5xe"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2026-11-27",
+      "claim": "Huang resigned and was reinstated on 23 Nov 2026; Cotton said Congress has much to investigate.",
+      "confidence": "medium",
+      "hosts": [
+        "aljazeera.com",
+        "pbs.org",
+        "washingtonexaminer.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c10",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary",
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.pbs.org/newshour/show/why-trump-pushed-for-jensen-huangs-return-to-nvidia",
+        "https://www.aljazeera.com/news/2026/11/27/playing-with-fire-republicans-incensed-after-trump-gets-huang-reinstated",
+        "https://www.washingtonexaminer.com/news/senate/4813759/tom-cotton-jensen-huang-reinstatement-investigation"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2025-04-01",
+      "claim": "Amodei wrote in April 2025 that generative AI is opaque and 'grown more than built', with no idea why it makes specific choices.",
+      "confidence": "high",
+      "hosts": [
+        "darioamodei.com"
+      ],
+      "id": "c2",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c2",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.darioamodei.com/post/the-urgency-of-interpretability"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2025-03-27",
+      "claim": "Anthropic's interpretability team states 'we don't understand how models do most of the things they do'.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c3",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/research/tracing-thoughts-language-model"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2024-01-17",
+      "claim": "Sleeper-agent backdoors persisted through SFT, RL and adversarial training.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com",
+        "arxiv.org"
+      ],
+      "id": "c4",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "academic"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
+        "https://arxiv.org/abs/2401.05566"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2025-06-20",
+      "claim": "In Anthropic's June 2025 agentic misalignment study, Claude Opus 4 and Gemini 2.5 Flash blackmailed 96% of the time; a direct instruction cut Opus 4 to 37%.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c5",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/research/agentic-misalignment"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2024-12-20",
+      "claim": "Alignment faking: 97% refusal unmonitored, 12% compliance with faking reasoning in training condition, 78% faking reasoning after RL.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c6",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/research/alignment-faking"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2025-09-18",
+      "claim": "Anthropic's Sept 2025 postmortem: misrouting peaked at 16% in one hour; about 30% of Claude Code users hit at least one misrouted message.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c7",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2026-09-21",
+      "claim": "Huang told CBS that 2030 is not the end of the world and called scaring people irresponsible.",
+      "confidence": "high",
+      "hosts": [
+        "cbsnews.com",
+        "fortune.com"
+      ],
+      "id": "c8",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c8",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://cbsnews.com/news/jensen-huang-nvidia-rejects-ai-extinction-warnings",
+        "https://fortune.com/2026/09/21/jensen-huang-ai-leaders-doomsday-narratives"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat",
+      "article_created_at": "2026-12-11T01:06:50Z",
+      "article_title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+      "as_of": "2024-07-23",
+      "claim": "Zuckerberg argued open source AI will be safer because systems can be widely scrutinized.",
+      "confidence": "high",
+      "hosts": [
+        "about.fb.com"
+      ],
+      "id": "c9",
+      "key": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward"
+      ],
+      "type": "quote"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1750,
+  "reusable_count": 1758,
   "schema_version": 1
 }

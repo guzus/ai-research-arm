@@ -4024,5 +4024,19 @@
         "source_sha256": "dc2d6e7d297e68f3a0c0b1c7e884b18db2fb17e2653c74f0914fc2ce94fe50f3"
       }
     }
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-60minutes-stat",
+    "file": "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "\"A more complex and unpredictable technology\": testing Amodei's claim that Huang and Zuckerberg don't understand AI",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-11T01:06:50Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/60Minutes/status/2131120636642615546\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
