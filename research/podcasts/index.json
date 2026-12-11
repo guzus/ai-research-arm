@@ -1,9 +1,344 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-11T06:07:00Z",
+  "updated_at": "2026-12-11T23:55:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "openai:DGDYHz6j2-8",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "video_id": "DGDYHz6j2-8",
+      "audio_url": null,
+      "published_at": "2026-12-11T21:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 151,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-11T23:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:UbFxwXOqi9Y",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
+      "video_id": "UbFxwXOqi9Y",
+      "audio_url": null,
+      "published_at": "2026-12-11T20:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 2384,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-11T23:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-developers:E02Hngge0zI",
+      "show_id": "google-developers",
+      "show": "Google for Developers",
+      "kind": "video",
+      "priority": "P2",
+      "tags": [
+        "official",
+        "developer"
+      ],
+      "title": "Make fast multimodal decisions with the Gemini Decisions API",
+      "url": "https://www.youtube.com/watch?v=E02Hngge0zI",
+      "video_id": "E02Hngge0zI",
+      "audio_url": null,
+      "published_at": "2026-12-11T20:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 421,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-11T23:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:DqJv5m-Tr6s",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Introducing GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "video_id": "DqJv5m-Tr6s",
+      "audio_url": null,
+      "published_at": "2026-12-11T19:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 130,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-11T23:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "interconnects-interviews:-jlncDgEIO0",
+      "show_id": "interconnects-interviews",
+      "show": "Interconnects (Nathan Lambert)",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "research"
+      ],
+      "title": "My Advice for New or Aspiring AI Researchers",
+      "url": "https://www.youtube.com/watch?v=-jlncDgEIO0",
+      "video_id": "-jlncDgEIO0",
+      "audio_url": null,
+      "published_at": "2026-12-11T17:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 935,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:bh7FcWQdr7A",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Breaking world records with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
+      "video_id": "bh7FcWQdr7A",
+      "audio_url": null,
+      "published_at": "2026-12-11T15:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 137,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "big-technology:OzaC17OhT10",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "The Real Path To AI ROI — With Raul Fernandez",
+      "url": "https://www.youtube.com/watch?v=OzaC17OhT10",
+      "video_id": "OzaC17OhT10",
+      "audio_url": null,
+      "published_at": "2026-12-11T15:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 2174,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:RN0RgOeBXNE",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "The Two Things That Changed in AI This Year",
+      "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
+      "video_id": "RN0RgOeBXNE",
+      "audio_url": null,
+      "published_at": "2026-12-11T15:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 3342,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "interconnects:pod-2qnql3e6bopph",
+      "show_id": "interconnects",
+      "show": "Interconnects (narrated essays)",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "research",
+        "audio-only"
+      ],
+      "title": "Advice for new people in ML",
+      "url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/228777467/0e17d40f9391d5979039f45d04e0e0d4.mp3",
+      "video_id": null,
+      "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/228777467/0e17d40f9391d5979039f45d04e0e0d4.mp3",
+      "published_at": "2026-12-11T14:29:00Z",
+      "published_precision": "exact",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 635,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors. I wanted to use this chance to write up the playbook I’ve told many people on getting noticed, which revolves around building in public. I’ve had this in my mind for a long time, but only shared pieces"
+    },
+    {
+      "id": "hard-fork:ABqseuYe6o8",
+      "show_id": "hard-fork",
+      "show": "Hard Fork",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "Inside the Chips at the Center of the Nvidia Scandal | Hard Fork",
+      "url": "https://www.youtube.com/watch?v=ABqseuYe6o8",
+      "video_id": "ABqseuYe6o8",
+      "audio_url": null,
+      "published_at": "2026-12-11T14:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 3093,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "anthropic:eog15BLdmh4",
+      "show_id": "anthropic",
+      "show": "Anthropic",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "What could AI help us discover?",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "video_id": "eog15BLdmh4",
+      "audio_url": null,
+      "published_at": "2026-12-11T14:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 2165,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "anthropic:RgXOg5SzkWM",
+      "show_id": "anthropic",
+      "show": "Anthropic",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Welcome to Anthropic",
+      "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+      "video_id": "RgXOg5SzkWM",
+      "audio_url": null,
+      "published_at": "2026-12-11T14:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T23:55:00Z",
+      "duration_s": 525,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "latent-space:BSh9_j5MtOA",
       "show_id": "latent-space",
@@ -6982,452 +7317,6 @@
         }
       ],
       "description": "What happens when the people who understand your customers can build the software to help them? At Holiday Extras, Codex is helping turn that ambition into reality—from rebuilding its main app in two weeks to responding faster to customer feedback. Hear how CEO Matthew Pack, David Lee and Liam Thompson are giving colleagues the confidence to build, improving the travel experience and rethinking what the business can achieve with OpenAI."
-    },
-    {
-      "id": "openai:vdBDMj2UhDg",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "How to enable PR security reviews with Codex Security",
-      "url": "https://www.youtube.com/watch?v=vdBDMj2UhDg",
-      "video_id": "vdBDMj2UhDg",
-      "audio_url": null,
-      "published_at": "2026-11-11T21:04:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-12T18:34:00Z",
-      "duration_s": 391,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 895,
-        "checked_at": "2026-11-12T18:34:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "So, there are a few things we need to get started with in GitHub. Let's head over to GitHub and make sure we have everything set up properly. I'm in my GitHub repository , going to settings, then GitHub apps to make sure I have the ChatGPT Codacy connector installed .",
-          "at_s": 27,
-          "url": "https://www.youtube.com/watch?v=vdBDMj2UhDg&t=27s"
-        },
-        {
-          "text": "In the settings, we will scroll the page to the very bottom and find the section \" Code verification\". Here it is, code verification. In this section, we configure the various validation capabilities that Codex offers for merge requests. At the very bottom, you will see the Personal Security Checkup settings section. I can turn it on.",
-          "at_s": 203,
-          "url": "https://www.youtube.com/watch?v=vdBDMj2UhDg&t=203s"
-        },
-        {
-          "text": "Wait a minute and we should see a message from Codex security review. Yes, that's it. Analysis is currently underway , and if any vulnerabilities have been discovered , they should be displayed. Yes, exactly as you see. Okay, quick summary.",
-          "at_s": 343,
-          "url": "https://www.youtube.com/watch?v=vdBDMj2UhDg&t=343s"
-        }
-      ],
-      "description": "Bring security reviews into your pull request workflow with Codex Security. Learn how to check your GitHub connection, request a review, work through a fix, and review the change again. Then configure automatic reviews for your repository, including triggers and severity thresholds."
-    },
-    {
-      "id": "openai:hUhr0JiVZZs",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "How to run your first Codex Security scan",
-      "url": "https://www.youtube.com/watch?v=hUhr0JiVZZs",
-      "video_id": "hUhr0JiVZZs",
-      "audio_url": null,
-      "published_at": "2026-11-11T21:04:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-12T18:34:00Z",
-      "duration_s": 408,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 911,
-        "checked_at": "2026-11-12T18:34:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "I will choose the model and level of reasoning I want to use. In this case, I will choose Daybreak as the model. And finally, I can enable deep scanning, but more importantly, I will provide additional context for analysis. Additional context allows us to provide guidance to the model, guiding the analysis to produce more accurate results.",
-          "at_s": 113,
-          "url": "https://www.youtube.com/watch?v=hUhr0JiVZZs&t=113s"
-        },
-        {
-          "text": "We need to perform analysis simultaneously for many repositories and implement these security capabilities into our CI/CD processes. And this is where Codex Security CLI comes to the rescue . So, Codex Security CLI can be installed using npm. This is a fairly simple installation.",
-          "at_s": 300,
-          "url": "https://www.youtube.com/watch?v=hUhr0JiVZZs&t=300s"
-        }
-      ],
-      "description": "Get started with Codex Security, from installing the plugin to running your first scan. Learn how to select a repository, add context, review findings, and generate a patch. Then follow the fix into GitHub and see how to use the CLI to bring security scans into your automation workflows."
-    },
-    {
-      "id": "openai:NS220dAaRMo",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "How to request and enable Daybreak Blue",
-      "url": "https://www.youtube.com/watch?v=NS220dAaRMo",
-      "video_id": "NS220dAaRMo",
-      "audio_url": null,
-      "published_at": "2026-11-11T21:04:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-12T18:34:00Z",
-      "duration_s": 348,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 858,
-        "checked_at": "2026-11-12T18:34:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "In the models section, we enable access to models for our environment. At the very bottom, you will see that you can also enable access to Daybreak Blue here. Important note: This will grant access to Daybreak Blue to all users in your workspace. Most organizations prefer to configure role-based access control for models .",
-          "at_s": 112,
-          "url": "https://www.youtube.com/watch?v=NS220dAaRMo&t=112s"
-        },
-        {
-          "text": "And the final step is to create an API key that users can use to build automation around it. We will select \"Create a new key\". We'll give it another creative name, like Daybreak Key. And then we will set the expiration date to 1 day. Uh, and then click \"Create Key.\"",
-          "at_s": 297,
-          "url": "https://www.youtube.com/watch?v=NS220dAaRMo&t=297s"
-        }
-      ],
-      "description": "Learn how to request access to Daybreak Blue and enable it for your workspace and API organization. This walkthrough covers business verification, workspace permissions, role-based access controls, and confirming access in Codex. You’ll also see how to set up a project and API key for automation."
-    },
-    {
-      "id": "openai:CrrpfvbNyMw",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "ChatGPT Images: Three Ways to Get Started",
-      "url": "https://www.youtube.com/watch?v=CrrpfvbNyMw",
-      "video_id": "CrrpfvbNyMw",
-      "audio_url": null,
-      "published_at": "2026-11-11T21:04:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-12T18:34:00Z",
-      "duration_s": 171,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 554,
-        "checked_at": "2026-11-12T18:34:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "This gives ChatGPT an object and a plot, but there are many options for how the image will look . The mountains may be covered in snow, and the sky may be bright orange or pale pink. My first request actually leaves these details up to the AI. Looking at the result, we can understand that we want something calmer.",
-          "at_s": 57,
-          "url": "https://www.youtube.com/watch?v=CrrpfvbNyMw&t=57s"
-        }
-      ],
-      "description": "ChatGPT Images lets you create new images and edit existing images directly inside ChatGPT. Turn plain-language prompts into original images, explore different visual directions. In this video, learn three ways to get started: creating an image from scratch, refining its look through conversation, and editing a photo you already have. Along the way, see how the details you share help guide the result."
-    },
-    {
-      "id": "google-deepmind:uND6iY2qp_c",
-      "show_id": "google-deepmind",
-      "show": "Google DeepMind",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "AlphaGenome 2: Teaching AI to read the entire human genome",
-      "url": "https://www.youtube.com/watch?v=uND6iY2qp_c",
-      "video_id": "uND6iY2qp_c",
-      "audio_url": null,
-      "published_at": "2026-11-11T18:00:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T18:02:00Z",
-      "duration_s": 2387,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 7878,
-        "checked_at": "2026-11-12T00:59:00Z",
-        "attempts": 2
-      },
-      "excerpts": [
-        {
-          "text": "So genotype is really the set of letters that we have in our DNA. ACGT I think a lot of people are familiar with that and humans have three billion uh the genome is three billion uh in length and the phenotype this is really an overused word in biology.",
-          "at_s": 258,
-          "url": "https://www.youtube.com/watch?v=uND6iY2qp_c&t=258s"
-        },
-        {
-          "text": "You know the you think of this as the shape and the color of the Lego Legos. But then the rest of the genome the 98% tells the cells how many of these building blocks should they produce so that they will assemble into the right machines to carry out the function.",
-          "at_s": 447,
-          "url": "https://www.youtube.com/watch?v=uND6iY2qp_c&t=447s"
-        },
-        {
-          "text": "There's still a lot of things we don't understand such as you know what precisely biohysically happens but um the accuracies of these models are getting quite good. Unfortunately, it's only for 2%. Exactly. Unfortunately, so this has bothered us basically that you know what do we do with the rest of the 98%.",
-          "at_s": 646,
-          "url": "https://www.youtube.com/watch?v=uND6iY2qp_c&t=646s"
-        },
-        {
-          "text": "The first question is we said that the we co-inherit DNA in blocks and then imagine you have 10 or 20 variants. They're all seem to be associated with a higher risk of having Alzheimer's. The first question is which of these variants actually is the cause of of making you have a higher chance.",
-          "at_s": 1508,
-          "url": "https://www.youtube.com/watch?v=uND6iY2qp_c&t=1508s"
-        },
-        {
-          "text": "So what we did was we took a particular locus that had been studied and the model actually predicted that there was a particular variant that affected a gene that was 290,000 base pairs away which in genomic terms that's like really far.",
-          "at_s": 1671,
-          "url": "https://www.youtube.com/watch?v=uND6iY2qp_c&t=1671s"
-        },
-        {
-          "text": "Yeah, so for the alpha genome family of models um we have a public API and basically you can install a Python package. You can basically make these predictions for free. For the atlas uh the Atlas we've created a no code website essentially.",
-          "at_s": 2103,
-          "url": "https://www.youtube.com/watch?v=uND6iY2qp_c&t=2103s"
-        }
-      ],
-      "description": "98% of human DNA doesn't build proteins—it controls how our cells work, and holds vital clues to why diseases happen and why 90% of new drugs fail in clinical trials. Understanding the genome at the molecular level is the key to deciphering the blueprint of human life. In this episode, Professor Hannah Fry speaks with Google DeepMind's Žiga Avsec and Adam Gayoso about AlphaGenome, the AlphaGenome Atlas, and AlphaGenome 2—exploring how AI reads non-coding DNA down to single-cell resolution to"
-    },
-    {
-      "id": "microsoft-research:yMev3Q_1fsQ",
-      "show_id": "microsoft-research",
-      "show": "Microsoft Research",
-      "kind": "video",
-      "priority": "P2",
-      "tags": [
-        "official",
-        "research"
-      ],
-      "title": "Detecting and Mitigating Bias in Voice Activated Technologies",
-      "url": "https://www.youtube.com/watch?v=yMev3Q_1fsQ",
-      "video_id": "yMev3Q_1fsQ",
-      "audio_url": null,
-      "published_at": "2026-11-11T16:32:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T18:02:00Z",
-      "duration_s": 2734,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-12T18:34:00Z",
-        "attempts": 4
-      },
-      "excerpts": [],
-      "description": "In this talk Wiebke (Toussaint) Hutiri will share her work on FairEVA, an open-source project to gain insights and build tools for mitigating bias in voice biometrics. The project is supported by a Mozilla Technology Award for advancing trustworthy AI and motivated by research that Wiebke will present at ACM FAccT 2022 in Korea. Speaker verification is a voice-based biometric that identifies speakers from their voice. It is used in voice assistants, call centers, and forensics. There are many parallels"
-    },
-    {
-      "id": "a16z:LI3lxzHfRrU",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Inside the Economics of AI Supply and Demand | Mike Volpi",
-      "url": "https://www.youtube.com/watch?v=LI3lxzHfRrU",
-      "video_id": "LI3lxzHfRrU",
-      "audio_url": null,
-      "published_at": "2026-11-11T15:32:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T18:02:00Z",
-      "duration_s": 3366,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 9716,
-        "checked_at": "2026-11-11T18:02:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "It's it's it's GPUs. That's 80 plus%. Yeah. Yeah. It's the big chunk of it. All right. So, I remember back when people were very excited about Hopper H100's, right? You were you're they were like, \"Okay, well, maybe it has a 5year useful life and you're renting it out at a, you know, buck 80 $2 per GPU hour.\"",
-          "at_s": 675,
-          "url": "https://www.youtube.com/watch?v=LI3lxzHfRrU&t=675s"
-        },
-        {
-          "text": "So a and so it ended up that during the period that I was there uh by I joined in '94 and I was like the one bisdev hire in 2000 uh in 2000 roughly uh 50% of Cisco's revenue came from acquired sources.",
-          "at_s": 969,
-          "url": "https://www.youtube.com/watch?v=LI3lxzHfRrU&t=969s"
-        },
-        {
-          "text": "But in the end, you're like, \"All right, well, I I did I did 70 I think our team did 70 acquisitions. I was there and those turned into half the company's revenue and we were doing 30 billion in revenue.\" So, it's 15 billion in revenue.",
-          "at_s": 1148,
-          "url": "https://www.youtube.com/watch?v=LI3lxzHfRrU&t=1148s"
-        },
-        {
-          "text": "And I think the topic of conversation today is model routers and how do I move stuff to, you know, the economic difference between a top-end Anthropic token and a top-end Kimmy token is like 5 to one or 7 to1 or whatever. It's a massive economic difference.",
-          "at_s": 2080,
-          "url": "https://www.youtube.com/watch?v=LI3lxzHfRrU&t=2080s"
-        },
-        {
-          "text": "How do you see how do you see AI chips evolving and right now Jensen King of the Hill incredibly dominant right? Google TPU very successful. Um currently mostly sold by Google. It's expected to change. Not enough TPUs. Uh but not enough TPUs. Exactly. Uh how how will the how's the future looking like?",
-          "at_s": 2287,
-          "url": "https://www.youtube.com/watch?v=LI3lxzHfRrU&t=2287s"
-        },
-        {
-          "text": "Stock went from 80ome dollars a share to $9 a share I want to say. So it's like literally onetenth the value over a period of 6 months. Very tough. Yeah.",
-          "at_s": 2758,
-          "url": "https://www.youtube.com/watch?v=LI3lxzHfRrU&t=2758s"
-        }
-      ],
-      "description": "The internet boom built bandwidth. The AI boom is building intelligence. Mike Volpi, who helped shape Cisco’s strategy during the internet buildout, asks what that era can teach us about this one. Mike joins a16z’s Raghu Raghuram and Guido Appenzeller to compare today’s investment in GPUs, data centers, and power with the fiber boom of the late 1990s, and explain why the infrastructure could prove valuable even if the market corrects. They also discuss NVIDIA, custom silicon, networking, and the"
-    },
-    {
-      "id": "invest-like-the-best:aOSuI2qPeB8",
-      "show_id": "invest-like-the-best",
-      "show": "Invest Like the Best",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "GLP-1s Are a Bigger Business Than AI",
-      "url": "https://www.youtube.com/watch?v=aOSuI2qPeB8",
-      "video_id": "aOSuI2qPeB8",
-      "audio_url": null,
-      "published_at": "2026-11-11T13:32:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T18:02:00Z",
-      "duration_s": 5095,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 16795,
-        "checked_at": "2026-11-11T18:02:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Politicians and regulators have been trying to get transparent prices for 20 25 years, right? What happens? Pharma goes direct. What happens to the prices? Well, this as my loving Jewish mother would say, the faka prices of like list to net, right? You have like $1,300 drugs that people are paying behind the scenes $3 $400 for.",
-          "at_s": 403,
-          "url": "https://www.youtube.com/watch?v=aOSuI2qPeB8&t=403s"
-        },
-        {
-          "text": "The the fastest growing part of the business is GLP1s. And oftentimes people will say as this has happened, right, because we've grown uh over the last four years, we've gone from about a $250 million run rate to over a $3 billion run rate.",
-          "at_s": 647,
-          "url": "https://www.youtube.com/watch?v=aOSuI2qPeB8&t=647s"
-        },
-        {
-          "text": "So we've helped actually over 1% of the US population check their insurance for free. Done that entirely with AI. You can get it mailed to your door. You can pick it up in person. We also have worked with our pharma partners to offer multi-month subscriptions where we can actually save patients $600 to $1,800 a year.",
-          "at_s": 879,
-          "url": "https://www.youtube.com/watch?v=aOSuI2qPeB8&t=879s"
-        },
-        {
-          "text": "Do you think that if you had to predict the percent of people on some form of a GLP1 10 years from now or something? Yeah. What would you what would your prediction be from 10 or 15 to 50 plus% of people?",
-          "at_s": 1462,
-          "url": "https://www.youtube.com/watch?v=aOSuI2qPeB8&t=1462s"
-        },
-        {
-          "text": "Now, mind you, 11 months prior in January, we had raised $500 million at a $5 billion valuation. And we did like almost every textbook mistake in the book. It's like we confused our long-term vision with our near-term strategy and we decided to do everything and hire everyone and try to do everything all at once.",
-          "at_s": 1885,
-          "url": "https://www.youtube.com/watch?v=aOSuI2qPeB8&t=1885s"
-        },
-        {
-          "text": "What happened when it went direct went from $600 a month to 200, right? went down like 60 70% and hopefully it gets lower. There's a new oral coming out and an oral PCSK9. It's actually an oral peptide PCSK9.",
-          "at_s": 3452,
-          "url": "https://www.youtube.com/watch?v=aOSuI2qPeB8&t=3452s"
-        }
-      ],
-      "description": "In this episode of Invest Like The Best, Patrick O'Shaughnessy sits down with Zach Reitano, co-founder and CEO of Ro, for his first long-form podcast in nine years. Zach argues the central flaw in American healthcare is that the patient isn't the customer, and that where patients pay directly, costs fall and care improves: once drugmakers sold GLP-1s direct, prices dropped from $1,300 to $149. They cover why healthcare should be a far larger share of GDP, why he expects"
-    },
-    {
-      "id": "ai-daily-brief:mJMKygU_G5g",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "Fable 5.2 vs Opus 5.5 and When to Use Each",
-      "url": "https://www.youtube.com/watch?v=mJMKygU_G5g",
-      "video_id": "mJMKygU_G5g",
-      "audio_url": null,
-      "published_at": "2026-11-11T13:32:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T18:02:00Z",
-      "duration_s": 1796,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-12T18:34:00Z",
-        "attempts": 4
-      },
-      "excerpts": [],
-      "description": "The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "cognitive-revolution:lAG4njluIbQ",
-      "show_id": "cognitive-revolution",
-      "show": "The Cognitive Revolution",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "Agents That Think Together: Cisco's Vijoy Pandey on Semantic Alignment, Scope, Accord & Concord",
-      "url": "https://www.youtube.com/watch?v=lAG4njluIbQ",
-      "video_id": "lAG4njluIbQ",
-      "audio_url": null,
-      "published_at": "2026-11-11T11:32:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T18:02:00Z",
-      "duration_s": 5426,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 13659,
-        "checked_at": "2026-11-11T18:02:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "When we started looking at some of the deployments we've done, simple deployments of five agent systems, we saw that when these semantic alignments were not taken care of and if there was one misalignment, the accuracy of that multi- aent system dropped from 99% to 98%. Not too bad. two cognitive failures that accuracy dropped from 98% to 81%.",
-          "at_s": 2204,
-          "url": "https://www.youtube.com/watch?v=lAG4njluIbQ&t=2204s"
-        },
-        {
-          "text": "So if you are leveraging A2A, if you're leveraging MCP, Accord and Concord ride above those protocols, they will ride above A2A. They will ride above MCP through agent bridge.",
-          "at_s": 2601,
-          "url": "https://www.youtube.com/watch?v=lAG4njluIbQ&t=2601s"
-        },
-        {
-          "text": "Build a feature for 100,000 users. Sales being sales takes that number and says we're going to solve for this challenge. Comes back and says engineering and product this is what we need to go after 100,000 users. engineering assumes 100,000 users in total whereas the customer really meant 100,000 concurrent users. There is a grounding problem here.",
-          "at_s": 2748,
-          "url": "https://www.youtube.com/watch?v=lAG4njluIbQ&t=2748s"
-        },
-        {
-          "text": "Accelerating a model's outcomes or guard railing a model's outcomes depending on the situation. But those two things are getting decoupled as well. Like even the frontier labs are decoupling the model and the harness. You can now take the harness from open AI and attach an open-source or open core model to it.",
-          "at_s": 3137,
-          "url": "https://www.youtube.com/watch?v=lAG4njluIbQ&t=3137s"
-        },
-        {
-          "text": "So these protocols, these observability platforms, these skills that you can deploy are valuable not just in the consumer space in a simple situation like this, but then draw that out to that enterprise $2 million, $3 million deal desk and think of what happens there and the outcomes that can go wrong in that kind of a situation and",
-          "at_s": 4316,
-          "url": "https://www.youtube.com/watch?v=lAG4njluIbQ&t=4316s"
-        },
-        {
-          "text": "That's why people who are building those harnesses and those customizations in models within those verticals for those specialist agents will understand those systems. I will understand and infrastructure stack agent really really well. So you you need those specialist agents, the people who built them will understand those agents, will understand those harnesses.",
-          "at_s": 5021,
-          "url": "https://www.youtube.com/watch?v=lAG4njluIbQ&t=5021s"
-        }
-      ],
-      "description": "Vijoy Pandey, SVP and GM of Outshift by Cisco, discusses the challenges of multi-agent systems and Cisco's new open-source protocols designed to help AI agents collaborate effectively. He explains how tools like Scope, Accord, and Concord address semantic misalignments, intent negotiation, and cognitive failures across complex workflows. The conversation also dives into personal agent setups, avoiding model lock-in, and the rise of latent space communication. Finally, Pandey shares why proper guardrails will ensure humanity benefits as autonomous systems grow in"
     }
   ]
 }
