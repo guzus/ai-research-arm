@@ -2,42 +2,6 @@
   {
     "backfilled": true,
     "category": "business",
-    "delivered_at": "2026-06-03 05:00 UTC",
-    "headline": "SEMIANALYSIS: CODEX DESKTOP NEARING CLAUDE CODE; WARNS ANTHROPIC'S CLI-ONLY BET IS 'A FORK IN THE WRONG DIRECTION'",
-    "source": "@SemiAnalysis_",
-    "source_file": "research/summaries/2026-06-03-twitter-05h-headlines.json",
-    "url": "https://x.com/SemiAnalysis_/status/2062021575902159060"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 08:00 UTC",
-    "headline": "DEEPSEEK RAISING FIRST-EVER ROUND \u2014 ~$7.4B (50B YUAN) AT UP TO $59B VALUATION, TENCENT AND CATL LEADING",
-    "source": "@Scutty",
-    "source_file": "research/summaries/2026-06-03-twitter-08h-headlines.json",
-    "url": "https://x.com/Scutty/status/2062026768782131279"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 08:00 UTC",
-    "headline": "ALPHABET TO SELL NEW SHARES FIRST TIME SINCE 2006 \u2014 UP TO ~$80B FOR AI INFRASTRUCTURE; GOLDMAN CALLS IT 'UNPRECEDENTED'",
-    "source": "@byul_finance",
-    "source_file": "research/summaries/2026-06-03-twitter-08h-headlines.json",
-    "url": "https://x.com/byul_finance/status/2062082010999632216"
-  },
-  {
-    "backfilled": true,
-    "category": "model",
-    "delivered_at": "2026-06-03 08:00 UTC",
-    "headline": "MICROSOFT MAI-CODE-1-FLASH STARTS REACHING GITHUB COPILOT AND VS CODE \u2014 A ROUTE THAT BYPASSES OPENAI",
-    "source": "@ai_note_masaki",
-    "source_file": "research/summaries/2026-06-03-twitter-08h-headlines.json",
-    "url": "https://x.com/ai_note_masaki/status/2062082090137727220"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
     "delivered_at": "2026-06-03 08:00 UTC",
     "headline": "TENCENT CLOUD CUTS DEEPSEEK-V4 API PRICING BY UP TO 97.5% \u2014 SAME DAY AS DEEPSEEK'S $7B RAISE",
     "source": "@WindInfoUS",
@@ -23078,5 +23042,33 @@
     "headline": "ANTHROPIC EXTENDS CLAUDE MANAGED AGENTS AUTO MODE TO CUSTOM TOOLS IN PUBLIC BETA",
     "source": "@ClaudeDevs",
     "url": "https://x.com/ClaudeDevs/status/2130819221160431840"
+  },
+  {
+    "category": "breaking",
+    "delivered_at": "2026-12-11 05:46:06 UTC",
+    "headline": "ANTHROPIC RAISES AUTOMATED AI RESEARCH RISK TO 'UNCERTAIN'; SAYS IT COULD NOT RELIABLY DETECT MODEL 7 ROGUE DEPLOYMENT",
+    "source": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2131186019987063040"
+  },
+  {
+    "category": "research",
+    "delivered_at": "2026-12-11 05:46:06 UTC",
+    "headline": "ANTHROPIC SEES BETTER-THAN-EVEN CHANCE AI VASTLY OUTPERFORMS BEST HUMANS AT MOST COGNITIVE TASKS BY END-2028",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2131162044770799842"
+  },
+  {
+    "category": "research",
+    "delivered_at": "2026-12-11 05:46:06 UTC",
+    "headline": "OPENAI: GPT-6.2 ASTRA WRITES OWN CRYO-EM SOFTWARE, MAPS PROTEINS IN HOURS; RELEASES 100-TASK CRYOANALYSISBENCH",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2131129311134650805"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-11 05:46:06 UTC",
+    "headline": "CONGRESS PUSHES EXTRA $2B FOR NSA ON AI THREATS AFTER CLASSIFIED ENCRYPTION BRIEFINGS",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2131236565510987917"
   }
 ]
