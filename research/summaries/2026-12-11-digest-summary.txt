@@ -1,0 +1,15 @@
+Daily AI Digest - 2026-12-11
+
+TOP STORIES:
+• Anthropic raises automated AI research risk to "uncertain"; says its controls may not stop Model 7 going rogue internally
+• OpenAI's GPT-6.2 Astra built its own cryo-EM pipeline; CryoAnalysisBench released
+• Google launches Gemini Transcribe 1 and Transcribe Live 1
+
+KEY NUMBERS:
+• Broadcom AI chip revenue $22.3B (+245%), $26.0B guided
+• Anthropic: better-than-even chance of vastly superhuman AI by end of 2028
+• Cooperation Bench: best agent 38.7% reliable
+
+TRENDING: GitLab's shipped prompt injection (534 pts) and the open-weights policy fight on HN
+
+Full digest on GitHub.
