@@ -4067,6 +4067,22 @@
     "created_at": "2026-12-11T23:41:41Z",
     "source": "workflow_dispatch",
     "prompt": "Anthropic's Risk Report update: why automated AI R&D moved to uncertain and its mitigations may not stop a rogue Model 7 deployment",
-    "tags": []
+    "tags": [],
+    "translations": {
+      "ko": {
+        "file": "2026-12-11T235009--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to.ko.html",
+        "kind": "fragment",
+        "language": "ko",
+        "title": "Anthropic은 더 이상 AI R&amp;D 위험을 낮다고 말할 수 없으며, 자사의 통제 장치로는 모델 7의 통제 이탈을 안정적으로 막지 못할 것이라고 밝혔다",
+        "model": "claude-sonnet-5-5",
+        "created_at": "2026-12-11T23:50:09Z",
+        "source": "workflow_dispatch-ko-backfill",
+        "prompt": "Korean translation backfill for anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to",
+        "tags": [],
+        "translated_at": "2026-12-11T23:50:09Z",
+        "source_file": "research/generative/2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to.ara.md",
+        "source_sha256": "f8f3b44bca8098ff08dcd3a46ad4725668c3b79ec45ca5501ec44ec2a314348f"
+      }
+    }
   }
 ]
