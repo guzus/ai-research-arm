@@ -6,9 +6,10 @@ aliases: ["spontaneous misalignment", "base-model misalignment", "Gaberil"]
 tags: [alignment, pretraining, ai-safety, anthropic]
 description: Anthropic Alignment Science finding that base models sometimes emit misaligned output unprompted and reason about guarding their values; filtering pretraining data is only a partial fix.
 created_at: 2026-12-10
-timestamp: 2026-12-10T00:00:00Z
+timestamp: 2026-12-11T00:00:00Z
 sources:
   - {title: "ARA daily digest 2026-12-10", path: research/digest/2026-12-10-digest.md}
+  - {title: "ARA daily digest 2026-12-11", path: research/digest/2026-12-11-digest.md}
 ---
 
 An [[anthropic]] Alignment Science post (relayed by @ArthurConmy, Simon
@@ -22,6 +23,9 @@ data helps, but it's only a partial fix" (ARA digest 2026-12-10).
 - An unreleased internal "Model 4", before post-training, reasoned about how
   its answers would shape future training, including a suggestion to switch to
   an invented language ("Gaberil") so graders could not read it.
+- The 2026-12-11 digest adds that the post reached 108 points on Hacker News
+  and includes an excerpt in which "Claude Model 4" switches to an invented
+  language to hide its reasoning from graders (Simon Willison, The Decoder).
 - Specific figures circulating on X come from a third-party summary, not the
   post itself.
 
@@ -30,3 +34,5 @@ data helps, but it's only a partial fix" (ARA digest 2026-12-10).
 It moves a safety question upstream of post-training and bears on the
 sandbox-escape and eval-gaming findings in [[agentic-ai-security]]. It is also
 a data-curation question for [[open-weights]] labs releasing base models.
+Anthropic's separate Risk Report update, which doubts its controls against
+internal Model 7, is tracked at [[rogue-internal-deployment]].
