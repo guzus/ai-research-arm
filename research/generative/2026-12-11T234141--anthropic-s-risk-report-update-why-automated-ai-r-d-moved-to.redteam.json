@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "claim_id": "c1",
+      "claim_text": "The December fit finds the slope rose \"2.17× (95% CI 1.74× to 2.67×)\", from roughly 15 to 33 AECI points a year, with a break around October 2025 [^2].",
+      "contradicting_url": "https://www.lesswrong.com/posts/QgcgoMz7mviHL6Esr/anthropic-s-ai-acceleration-is-probably-real",
+      "contradicting_quote": "Anthropic's own analysis in the Opus 5.5 system card found ... a one-time jump in AI capabilities at Mythos Preview ... fits the AECI data better than a trend break.",
+      "severity": "medium",
+      "no_contradiction_found": false
+    },
+    {
+      "claim_id": "c2",
+      "claim_text": "Anthropic writes that it does not believe its \"mitigations would reliably detect Model 7 creating a rogue internal deployment, or prevent it from doing so\".",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    },
+    {
+      "claim_id": "c3",
+      "claim_text": "Anthropic says the policy \"was not in effect for the internal deployment of existing models\", which includes Model 7 [^2,3].",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    }
+  ]
+}
