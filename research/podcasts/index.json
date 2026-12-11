@@ -1,9 +1,342 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-10T10:45:00Z",
+  "updated_at": "2026-12-11T06:07:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "latent-space:BSh9_j5MtOA",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+      "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+      "video_id": "BSh9_j5MtOA",
+      "audio_url": null,
+      "published_at": "2026-12-10T21:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 2185,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-11T06:07:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "cognitive-revolution:11fgc9bbytM",
+      "show_id": "cognitive-revolution",
+      "show": "The Cognitive Revolution",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI",
+      "url": "https://www.youtube.com/watch?v=11fgc9bbytM",
+      "video_id": "11fgc9bbytM",
+      "audio_url": null,
+      "published_at": "2026-12-10T21:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 7897,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-11T06:07:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:-Tc0BbYePl8",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "The Nationalization of AI",
+      "url": "https://www.youtube.com/watch?v=-Tc0BbYePl8",
+      "video_id": "-Tc0BbYePl8",
+      "audio_url": null,
+      "published_at": "2026-12-10T19:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 1376,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-11T06:07:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:aR-FiR0kMeQ",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
+      "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ",
+      "video_id": "aR-FiR0kMeQ",
+      "audio_url": null,
+      "published_at": "2026-12-10T18:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 2468,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-11T06:07:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "big-technology:w2imIJ7hqdw",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "Is The Current AI Pricing Model Sustainable? — With Krish Subramanian",
+      "url": "https://www.youtube.com/watch?v=w2imIJ7hqdw",
+      "video_id": "w2imIJ7hqdw",
+      "audio_url": null,
+      "published_at": "2026-12-10T17:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 1984,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "twiml:cCDGkfN5VHY",
+      "show_id": "twiml",
+      "show": "The TWIML AI Podcast",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "research"
+      ],
+      "title": "Rethinking Enterprise IT for the Agentic AI Era",
+      "url": "https://www.youtube.com/watch?v=cCDGkfN5VHY",
+      "video_id": "cCDGkfN5VHY",
+      "audio_url": null,
+      "published_at": "2026-12-10T16:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 1082,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:2JThQ9PPw7s",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Getting started with ChatGPT Space",
+      "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+      "video_id": "2JThQ9PPw7s",
+      "audio_url": null,
+      "published_at": "2026-12-10T16:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 207,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:MlasZDbo5YQ",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Why AI Labs Could Become Drug Companies",
+      "url": "https://www.youtube.com/watch?v=MlasZDbo5YQ",
+      "video_id": "MlasZDbo5YQ",
+      "audio_url": null,
+      "published_at": "2026-12-10T15:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 2942,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "decoder:i5L_-FbDGIc",
+      "show_id": "decoder",
+      "show": "Decoder with Nilay Patel",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "url": "https://www.youtube.com/watch?v=i5L_-FbDGIc",
+      "video_id": "i5L_-FbDGIc",
+      "audio_url": null,
+      "published_at": "2026-12-10T14:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 3709,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "20vc:Ygv9N0p7CL8",
+      "show_id": "20vc",
+      "show": "20VC",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "OpenAI Burns $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Off",
+      "url": "https://www.youtube.com/watch?v=Ygv9N0p7CL8",
+      "video_id": "Ygv9N0p7CL8",
+      "audio_url": null,
+      "published_at": "2026-12-10T14:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 5168,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "invest-like-the-best:IMz8Y8AfAt8",
+      "show_id": "invest-like-the-best",
+      "show": "Invest Like the Best",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Why the Human Brain Proves AI Is Wildly Inefficient",
+      "url": "https://www.youtube.com/watch?v=IMz8Y8AfAt8",
+      "video_id": "IMz8Y8AfAt8",
+      "audio_url": null,
+      "published_at": "2026-12-10T12:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 5566,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "no-priors:NDv2pe5dN9w",
+      "show_id": "no-priors",
+      "show": "No Priors",
+      "kind": "podcast",
+      "priority": "P0",
+      "tags": [
+        "interviews",
+        "startups"
+      ],
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "url": "https://www.youtube.com/watch?v=NDv2pe5dN9w",
+      "video_id": "NDv2pe5dN9w",
+      "audio_url": null,
+      "published_at": "2026-12-10T10:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-11T06:07:00Z",
+      "duration_s": 2912,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "nvidia:zWJG0_u9ClU",
       "show_id": "nvidia",
@@ -7095,932 +7428,6 @@
         }
       ],
       "description": "Vijoy Pandey, SVP and GM of Outshift by Cisco, discusses the challenges of multi-agent systems and Cisco's new open-source protocols designed to help AI agents collaborate effectively. He explains how tools like Scope, Accord, and Concord address semantic misalignments, intent negotiation, and cognitive failures across complex workflows. The conversation also dives into personal agent setups, avoiding model lock-in, and the rise of latent space communication. Finally, Pandey shares why proper guardrails will ensure humanity benefits as autonomous systems grow in"
-    },
-    {
-      "id": "openai:pIW_8VyvCuQ",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Build What’s Next on the ChatGPT Platform with Plugins | DevDay 2026",
-      "url": "https://www.youtube.com/watch?v=pIW_8VyvCuQ",
-      "video_id": "pIW_8VyvCuQ",
-      "audio_url": null,
-      "published_at": "2026-11-11T01:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 1665,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 4992,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "And we'll keep building new ways to connect users with what you built. And to everyone who's already bringing their tools and expertise into ChatGPT, thank you. You're expanding what people can do here from building an application to designing a product or exploring their data. There are now 4,000 plugins in the directory.",
-          "at_s": 232,
-          "url": "https://www.youtube.com/watch?v=pIW_8VyvCuQ&t=232s"
-        },
-        {
-          "text": "Once you start running some of these agentic workloads with lots of back and forth, you really want the thing you're working on right where you're chatting with your agent. If we zoom back last year, we launched the Apps SDK, which let you bring interactive widgets into the conversation in ChatGPT from a tool from an MCP.",
-          "at_s": 373,
-          "url": "https://www.youtube.com/watch?v=pIW_8VyvCuQ&t=373s"
-        },
-        {
-          "text": "So these pieces give you control over how your product works across ChatGPT. And let's take a look at some of the ones we've created ourselves. So we've used the same extension platform to build experiences like health, finance, Codex security, code review, and meetings. I'm going to show you one example by going through the meetings plugins myself.",
-          "at_s": 524,
-          "url": "https://www.youtube.com/watch?v=pIW_8VyvCuQ&t=524s"
-        },
-        {
-          "text": "Magic Path is an AI design platform to help you get going and build those different assets. I've created all different forms here. And I'm going to go in and show how this looks with voice. So I'm going to go into a new chat. And I'm going to turn on ViDai. Hey there, chat.",
-          "at_s": 791,
-          "url": "https://www.youtube.com/watch?v=pIW_8VyvCuQ&t=791s"
-        },
-        {
-          "text": "And so that same plugin also lets eligible users bring their ChatGPT token entitlements into your product. So this is an extremely exciting thing that was announced this morning. But just to double click on this, this allows users to bring their AI usage onto your tool and directly funded by their ChatGPT subscription.",
-          "at_s": 1014,
-          "url": "https://www.youtube.com/watch?v=pIW_8VyvCuQ&t=1014s"
-        },
-        {
-          "text": "And to get started, I suggest to pick one thing that you can help your users experience within ChatGPT. Describe it to Plugin Creator, try the first version, and just keep iterating. Now, let's invite Max Neuber, who leads engineering for our Plugins Developer Platform. Thank you, Corey.",
-          "at_s": 1201,
-          "url": "https://www.youtube.com/watch?v=pIW_8VyvCuQ&t=1201s"
-        }
-      ],
-      "description": "Bring your tools, knowledge, and interfaces into ChatGPT and Codex with plugin extensions. Through live demos, learn how to turn an idea into a useful experience, share it, and reach new users."
-    },
-    {
-      "id": "openai:nAubbmlhPfI",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "What Comes After Loops?: Deep Dive Into Agentic Architecture | DevDay 2026",
-      "url": "https://www.youtube.com/watch?v=nAubbmlhPfI",
-      "video_id": "nAubbmlhPfI",
-      "audio_url": null,
-      "published_at": "2026-11-11T01:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 1441,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 4430,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "I would write something in ChatGPT, copy to my IDE. I hadn't seen what happened. But you know, that changes when we let AI take action. This video may look familiar. This is really when we let AI combine two things, reasoning and tool use. The video may look, this is from the 03 launch video.",
-          "at_s": 111,
-          "url": "https://www.youtube.com/watch?v=nAubbmlhPfI&t=111s"
-        },
-        {
-          "text": "We want the model to generalize, and just like you and I would be using the computer. So how does it work? Really, at the center of everything is the Responses API. It's a loop that we manage in the Responses API. We pass the tool definitions to the model.",
-          "at_s": 278,
-          "url": "https://www.youtube.com/watch?v=nAubbmlhPfI&t=278s"
-        },
-        {
-          "text": "Toby Luque, the CEO of Shopify, described it as the first model that no longer needed Dashgoal, it just kept going until it got the job done. And Ethan Mullica, Wharton professor of AI, said he gave Codex access to his computer and had it placed Slay the Spire 2 for about five hours straight.",
-          "at_s": 584,
-          "url": "https://www.youtube.com/watch?v=nAubbmlhPfI&t=584s"
-        },
-        {
-          "text": "This won't always cost you less, as even Astra can't perfectly predict which model will solve the task at the best price, but in many cases, it can be a huge help in helping you reduce the decision anxiety in picking the right model for the job.",
-          "at_s": 828,
-          "url": "https://www.youtube.com/watch?v=nAubbmlhPfI&t=828s"
-        },
-        {
-          "text": "Here we used an internal model and Codex, and we found a solution with 10,000 agents working together. Across the full effort, there were 2.7 million messages and about 130 billion output tokens. I want everybody to take a minute to just take that in, right? 2.7 million messages and 10,000 agents working together.",
-          "at_s": 1216,
-          "url": "https://www.youtube.com/watch?v=nAubbmlhPfI&t=1216s"
-        },
-        {
-          "text": "In Navier Stokes, when we found the unforced Euler result, we diverted all the teams towards solving the problem, and by the end of it, we had solved the solution. So, whew! This pattern has shown some incredible results for us, right? Especially with models that are even more powerful than GPT-6.",
-          "at_s": 1362,
-          "url": "https://www.youtube.com/watch?v=nAubbmlhPfI&t=1362s"
-        }
-      ],
-      "description": "Trace the evolution from simple agent loops to collaborating agents. Explore the design choices and model advances behind that shift, and take a closer look at what comes next."
-    },
-    {
-      "id": "openai:jDxKzlGLCas",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Building with GPT-Live and Image Generation | DevDay 2026",
-      "url": "https://www.youtube.com/watch?v=jDxKzlGLCas",
-      "video_id": "jDxKzlGLCas",
-      "audio_url": null,
-      "published_at": "2026-11-11T01:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 1358,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 3333,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Marin, Colin, do you guys know the game Fortunately, Unfortunately? We go one sentence at a time. Marin, I'll give you Fortunately. Marin, I think, unfortunately, will come more naturally to you. Marin, we'll use a prompt like, we're all at DevDay and the demo is going perfectly.",
-          "at_s": 148,
-          "url": "https://www.youtube.com/watch?v=jDxKzlGLCas&t=148s"
-        },
-        {
-          "text": "The model handles turn-taking itself without needing a separate voice activity detector model to decide that someone is done speaking. And you can really hear that the model isn't limited by turn-taking. The little reactions, back channels, when it jumps in, when it lets Colin continue talking.",
-          "at_s": 273,
-          "url": "https://www.youtube.com/watch?v=jDxKzlGLCas&t=273s"
-        },
-        {
-          "text": "So thank you, Marin. We've covered tone, personality, and evals. Given GPT Live has a unique architecture splitting front-end and back-end work, I think the next thing to cover is one of the core ideas of this model, delegation and how to coordinate those complex tasks.",
-          "at_s": 455,
-          "url": "https://www.youtube.com/watch?v=jDxKzlGLCas&t=455s"
-        },
-        {
-          "text": "Like, if I'm kicking off a 20-minute Codex task, I don't want updates with all the tools that are being called every 30 seconds. But if I ask what's happening, the voice model should ideally have enough current context to answer. And so, your backend can keep it informed as that work progresses. Exactly.",
-          "at_s": 803,
-          "url": "https://www.youtube.com/watch?v=jDxKzlGLCas&t=803s"
-        },
-        {
-          "text": "So you choose a model running through OpenAI's responses API, configure its instructions and tools, and GPT Live supplies the conversation context. In this setup, OpenAI manages the delegations for you, so it can be much, much easier to get started. And if you've used tool calling with any text model before, responses delegation should feel really familiar.",
-          "at_s": 947,
-          "url": "https://www.youtube.com/watch?v=jDxKzlGLCas&t=947s"
-        },
-        {
-          "text": "And any voice model that uses voice activity detection or silence would just fall over here. Marin, I love this ambiance. I think we've proven our point. Can you turn it down to like 15 Yep. Lowering it. Okay. It's down to 15%. So this voice demo, I think, shows how the turnless architecture gives users so much more freedom.",
-          "at_s": 1134,
-          "url": "https://www.youtube.com/watch?v=jDxKzlGLCas&t=1134s"
-        }
-      ],
-      "description": "See GPT-Live brainstorm, play games, and create images while coordinating work in the background. Learn to add voice to agents and design for delegation, latency, interruptions, and changing requests."
-    },
-    {
-      "id": "openai:gUQN7juxvVI",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Codex Security: From Vulnerability to Verified Fix | DevDay 2026",
-      "url": "https://www.youtube.com/watch?v=gUQN7juxvVI",
-      "video_id": "gUQN7juxvVI",
-      "audio_url": null,
-      "published_at": "2026-11-11T01:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 1271,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 3089,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "It's available as an open-source plug-in, CLI, and SDK. And today, we're launching a major update to the cloud version, which is a more turnkey solution. So Kyle is going to walk through some of the more critical and interesting problems that we ran into during our security sprint and show you how we address them. Thanks, Ian. Thanks.",
-          "at_s": 234,
-          "url": "https://www.youtube.com/watch?v=gUQN7juxvVI&t=234s"
-        },
-        {
-          "text": "Let's see that in action with a deep scan of an example repository using the Codex security CLI. So here we go. This is our first catting our first prompt .md. This is the custom scan prompt with instructions for what the agent could focus on in this specific scan. So we're going to do a deep scan.",
-          "at_s": 474,
-          "url": "https://www.youtube.com/watch?v=gUQN7juxvVI&t=474s"
-        },
-        {
-          "text": "So you don't have someone sending you an angry DM at like 1 o'clock in the morning asking you, why did you assign 32 tickets to me instead of just one? Because this is all just the same vulnerability. In our internal sprint, we found that across all of the scans, 36% of our findings were duplicates.",
-          "at_s": 632,
-          "url": "https://www.youtube.com/watch?v=gUQN7juxvVI&t=632s"
-        },
-        {
-          "text": "And you can put it in a, you can, sorry, it can put up a PR to fix that vulnerability. When we started using this internally, we had a less than 1% rollback rate on auto-generated patches. The 0.81% that Ian mentioned earlier.",
-          "at_s": 843,
-          "url": "https://www.youtube.com/watch?v=gUQN7juxvVI&t=843s"
-        },
-        {
-          "text": "So, this is PatchBench. It's a third-party eval which compares, in this case, 5.6 Sol versus 6 Astra using Codex Security's patch skill. Obviously, you can see that Astra at medium reasoning outperforms 5.6 Sol at X-high pretty substantially at less than half the cost per case. And for reference, humans at OpenAI benchmark right about here, 50%.",
-          "at_s": 980,
-          "url": "https://www.youtube.com/watch?v=gUQN7juxvVI&t=980s"
-        },
-        {
-          "text": "You just hook up your GitHub repositories. And the best part about Codex Security Cloud, and really one of the most notable things about this launch, is that it gives you access to our Daybreak class models, which are designed specifically for security use cases. So, that's what's running under the hood in Codex Security Cloud.",
-          "at_s": 1133,
-          "url": "https://www.youtube.com/watch?v=gUQN7juxvVI&t=1133s"
-        }
-      ],
-      "description": "Find and fix vulnerabilities with OpenAI’s cyber models and open-source CLI and SDK. Learn to scan large codebases, catch issues in pull requests, and verify fixes, drawing on OpenAI’s own security work."
-    },
-    {
-      "id": "openai:b7l_Dhe1h8M",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Harness-as-a-Service: Building with the Agents API | DevDay 2026",
-      "url": "https://www.youtube.com/watch?v=b7l_Dhe1h8M",
-      "video_id": "b7l_Dhe1h8M",
-      "audio_url": null,
-      "published_at": "2026-11-11T01:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 1185,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 3482,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Back in 2023, GPT-4 Turbo could use these tools to accomplish workflows that lasted maybe a few seconds. GPT-6 Astra, on the other hand, can use dozens of tools effectively for hours or days on end. With reasoning models, we needed a more flexible foundation. We launched the responses API in 2025 to solve a more basic problem.",
-          "at_s": 119,
-          "url": "https://www.youtube.com/watch?v=b7l_Dhe1h8M&t=119s"
-        },
-        {
-          "text": "This is the core idea behind the agents API. A managed service built on the Codex harness. You define the tools, the data, and the instructions. You choose the environment that the agent works in. And we run the harness and the services around it.",
-          "at_s": 275,
-          "url": "https://www.youtube.com/watch?v=b7l_Dhe1h8M&t=275s"
-        },
-        {
-          "text": "Charlie Walsh, thanks, Steve. Once an agent can go off and use a computer or a sandbox, there's an immediate question for anyone that's building a product around it. What do you show people while it's working? You can't predict the path that an agent will take in advance.",
-          "at_s": 449,
-          "url": "https://www.youtube.com/watch?v=b7l_Dhe1h8M&t=449s"
-        },
-        {
-          "text": "Otherwise, every developer building a long-running agent has to decide how to manage that history themselves. But context is only one of the constraints that we run into. GPT-6 can work for days on end, but at some point we need to deploy our own code or our servers will die or otherwise get recycled.",
-          "at_s": 580,
-          "url": "https://www.youtube.com/watch?v=b7l_Dhe1h8M&t=580s"
-        },
-        {
-          "text": "It looks like our agents might be done, so let's go see how they did. Here we've got Erin. She needs to get to O'Hare. No other options are workable. Preferring to leave tomorrow morning. We can see in the activity tab here what the agent did.",
-          "at_s": 900,
-          "url": "https://www.youtube.com/watch?v=b7l_Dhe1h8M&t=900s"
-        },
-        {
-          "text": "And we're already seeing customers find some great use cases for the agents API. With Notion's external agents, teams who are working from Notion can assign work and have it done asynchronously. And now, Notion users can bring OpenAI agents into that workflow with the agents API.",
-          "at_s": 1057,
-          "url": "https://www.youtube.com/watch?v=b7l_Dhe1h8M&t=1057s"
-        }
-      ],
-      "description": "Build with the Codex harness through the Agents API. Learn how to run agents in your environment, keep long-running tasks going, and understand which infrastructure OpenAI manages."
-    },
-    {
-      "id": "openai:U1IVZy9FhVQ",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "What Will You Build With Coding Agents That Don’t Quit? | DevDay 2026",
-      "url": "https://www.youtube.com/watch?v=U1IVZy9FhVQ",
-      "video_id": "U1IVZy9FhVQ",
-      "audio_url": null,
-      "published_at": "2026-11-11T01:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 1629,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 4642,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "So Codex set out with this goal to build this Grand Prix circuit. And when it started, it decided not to make the short version, but the longer, noted, life-way version. That's 21 kilometers. This entire video is 21 kilometers down to all 70 turns of the circuit itself.",
-          "at_s": 153,
-          "url": "https://www.youtube.com/watch?v=U1IVZy9FhVQ&t=153s"
-        },
-        {
-          "text": "This agent ran for six weeks before I shut it down, and not for any reason like it wasn't working. It was actually because my colleagues had started running agents of their own to do the same work. The starting prompt for this agent was only 200 words. What changed from last year?",
-          "at_s": 399,
-          "url": "https://www.youtube.com/watch?v=U1IVZy9FhVQ&t=399s"
-        },
-        {
-          "text": "Over those 1,000 hours, the agent made just under half a million tool calls. That's roughly how many steps that it took, and it used more than 5,800 sub-agent sessions.",
-          "at_s": 562,
-          "url": "https://www.youtube.com/watch?v=U1IVZy9FhVQ&t=562s"
-        },
-        {
-          "text": "And obviously, Codex can work for 1,000 hours a day. So, Vibi, can you talk us through the features in Codex that enabled this? Sure. So, first of all, one of the things that Frill didn't mention is that his agent was called Frillbot, which I find very cool and cute as well.",
-          "at_s": 725,
-          "url": "https://www.youtube.com/watch?v=U1IVZy9FhVQ&t=725s"
-        },
-        {
-          "text": "In fact, fun fact, today for all the stuff that we launched, I was actually merging those PR from the backstages via Codex Cloud. So it does work. It also works across the three surfaces that I mentioned before, which is desktop, mobile, and web.",
-          "at_s": 1050,
-          "url": "https://www.youtube.com/watch?v=U1IVZy9FhVQ&t=1050s"
-        },
-        {
-          "text": "And it turned out we did the we worked back from the pricing and it worked out to about $32 an hour to have Codex running for six weeks fixing CI across all of OpenAI. But with GPT-6 Sol last week, the price dropped to $16 an hour. GPT-6 stretches your token budget twice as far.",
-          "at_s": 1467,
-          "url": "https://www.youtube.com/watch?v=U1IVZy9FhVQ&t=1467s"
-        }
-      ],
-      "description": "Learn from a Codex run that spent over 1,000 hours keeping builds and tests passing. Explore how to choose recurring tasks, improve feedback, manage token budgets, and decide when engineers should step in."
-    },
-    {
-      "id": "openai:QRm7VNMnurA",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Sites and the Next Generation of Web Apps | DevDay 2026",
-      "url": "https://www.youtube.com/watch?v=QRm7VNMnurA",
-      "video_id": "QRm7VNMnurA",
-      "audio_url": null,
-      "published_at": "2026-11-11T01:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 1248,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 3183,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Now, even though Sites only shipped a couple months ago, we're already hosting 8 million Sites. And here at OpenAI, over 70% of employees are making their own Sites.",
-          "at_s": 71,
-          "url": "https://www.youtube.com/watch?v=QRm7VNMnurA&t=71s"
-        },
-        {
-          "text": "And then I am going to ask Codex, can you turn this sheet into a launch radar app in a new folder and then publish it as a site? You can use our shared Devday UI library and Sites system. And I want you to show milestones, what needs attention, with launches visible on the first screen.",
-          "at_s": 195,
-          "url": "https://www.youtube.com/watch?v=QRm7VNMnurA&t=195s"
-        },
-        {
-          "text": "As you may know, Sites has built-in auth, powered by Sign-in with ChatGPT. Now your site can be made publicly available on the internet, along with a landing page for anonymous users, and you can also add a link that lets the users sign in to ChatGPT, enabling additional functionality, just like a standard web app.",
-          "at_s": 361,
-          "url": "https://www.youtube.com/watch?v=QRm7VNMnurA&t=361s"
-        },
-        {
-          "text": "And that data was just fetched when I loaded the site and then fetched it via my existing linear connectors from ChatGPT. And there's no need to implement third-party integration. No need to get API keys. No need to reference API docs. It comes out of the box with sites. It's leveraging each user's existing connectors.",
-          "at_s": 678,
-          "url": "https://www.youtube.com/watch?v=QRm7VNMnurA&t=678s"
-        },
-        {
-          "text": "So any app can expose WebMCP tools. And when they're used within a WebMCP-enabled browser, like ChatGPT's in-app browser, users can work with their agents to take actions that will update the live app. So the difference with something like computer use is that the agent can use a site via tools instead of clicking through the UI.",
-          "at_s": 970,
-          "url": "https://www.youtube.com/watch?v=QRm7VNMnurA&t=970s"
-        },
-        {
-          "text": "And update the UI with it, please. So that's the beauty of UI MCP. If you build a site and you want it to be personalized to your users, you can actually just let your users' agents know how they can use what they know about the users to take action on your app. Great.",
-          "at_s": 1121,
-          "url": "https://www.youtube.com/watch?v=QRm7VNMnurA&t=1121s"
-        }
-      ],
-      "description": "Turn an idea into an interactive web experience with Astra, ChatGPT Sites, and WebMCP. Learn how to build new kinds of interfaces alongside your colleagues and agents."
-    },
-    {
-      "id": "lex-fridman:2hJkprFnzhY",
-      "show_id": "lex-fridman",
-      "show": "Lex Fridman Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "Ukraine War: Putin, Zelenskyy, Trump, Drones and the Future of Warfare | Lex Fridman Podcast #504",
-      "url": "https://www.youtube.com/watch?v=2hJkprFnzhY",
-      "video_id": "2hJkprFnzhY",
-      "audio_url": null,
-      "published_at": "2026-11-11T00:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 10429,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 30896,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "That's an extreme case, but most, as Preston said, is about 30 to 40. For an infantry fighting vehicle, about 15, maybe 15 to 20, depending, again. And you have some percentage of drones that are jammed, they don't make it to a target. You have some percentage of drones that may fail to detonate. So it's quite a few.",
-          "at_s": 1434,
-          "url": "https://www.youtube.com/watch?v=2hJkprFnzhY&t=1434s"
-        },
-        {
-          "text": "If you were around in '70s and 1980s, you would have recognized most of the things on the battlefield in 2022 through 2024. In fact, most of the equipment NATO sent was also what NATO had made all the way from '60s to, you know, the '90s.",
-          "at_s": 2824,
-          "url": "https://www.youtube.com/watch?v=2hJkprFnzhY&t=2824s"
-        },
-        {
-          "text": "- You've written about Prigozhin's mutiny in '23. What does that teach us about the structure of the Russian military? And going to Perplexity here, the Prigozhin mutiny was a short-lived armed rebellion led by the Wagner mercenary chief, Yevgeny Prigozhin, in Russia on June 23rd and 24th, 2023.",
-          "at_s": 4755,
-          "url": "https://www.youtube.com/watch?v=2hJkprFnzhY&t=4755s"
-        },
-        {
-          "text": "But it was clear to those of us who followed Russia that there was no way he was going to survive this. - Speaking of which, going to Perplexity, Yevgeny Prigozhin died on August 23rd, 2023, aged 62, when his private jet crashed in Russia's Tver region while flying from Moscow to St. Petersburg. Do you think he was killed?",
-          "at_s": 7310,
-          "url": "https://www.youtube.com/watch?v=2hJkprFnzhY&t=7310s"
-        },
-        {
-          "text": "And over time now, you have fewer and fewer convict staff groups, but nonetheless, thousands upon thousands of convicts were used by the Russian armed forces in assault units after Wagner. Prigozhin said that he lost, killed in action 20,000 people in just the Battle of Bakhmut, which lasts somewhere, I think, from August 2022 to May of '23.",
-          "at_s": 7687,
-          "url": "https://www.youtube.com/watch?v=2hJkprFnzhY&t=7687s"
-        },
-        {
-          "text": "Russia too has benefited significantly from China, Chinese economy, access to machine tools, components to China, to a lesser extent, North Korea, and much lesser extent, Iran, but North Korea ships so much-- You know, at one point in the war, North Korea was providing 40% of Russian artillery ammunition in this war, and shipping artillery, and actually North Korean",
-          "at_s": 8671,
-          "url": "https://www.youtube.com/watch?v=2hJkprFnzhY&t=8671s"
-        }
-      ],
-      "description": "See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. *Transcript:* *CONTACT LEX:* *EPISODE LINKS:* *GiveDirectly:* Direct donations to people living in extreme poverty. *Fin:* AI agent for customer service. *LMNT:* Zero-sugar electrolyte drink mix. *Wispr Flow:* AI-powered voice dictation app. *Shop:* Turns any AI agent into your personal shopper. *Perplexity:* AI-powered answer engine. *OUTLINE:* Introduction State of the war in Ukraine Drone warfare and the kill zone Who is winning the war? Military analysis of"
-    },
-    {
-      "id": "ai-explained:583ThJIqQ7k",
-      "show_id": "ai-explained",
-      "show": "AI Explained",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "commentary"
-      ],
-      "title": "Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)",
-      "url": "https://www.youtube.com/watch?v=583ThJIqQ7k",
-      "video_id": "583ThJIqQ7k",
-      "audio_url": null,
-      "published_at": "2026-11-10T23:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 1901,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 5620,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "The remote labor index created by Scale AI and the Center for AI Safety. A year ago, Opus 4.5 could automate 3.8% of the tasks created. Since then, we've seen a doubling of performance every 3.3 months with GPT6 Astra getting around 21% in September. And now Fable 5.2 getting 41%.",
-          "at_s": 144,
-          "url": "https://www.youtube.com/watch?v=583ThJIqQ7k&t=144s"
-        },
-        {
-          "text": "We're talking a quant trading firm creating a quant trading benchmark, a chip design firm creating a chip design benchmark and so on. Fable 5.2 gets 16.4% 4% whereas Gemini 4 Carbon gets 10.9%. But at maybe 1/5 the cost. 6 Astra from OpenAI gets even less 9.6% and cost more.",
-          "at_s": 305,
-          "url": "https://www.youtube.com/watch?v=583ThJIqQ7k&t=305s"
-        },
-        {
-          "text": "In terms of biomedical image analysis, where we really want models to get better, analyzing CT scans, MRIs, hystopathologies, and ultrasounds, we have mythos 5.2, which you can't quite use, but hopefully some doctors can getting 80.7% higher than any other model. For example, GP6 Astra gets 77.5%. Then on language, it's something we don't talk about enough.",
-          "at_s": 459,
-          "url": "https://www.youtube.com/watch?v=583ThJIqQ7k&t=459s"
-        },
-        {
-          "text": "And here, it's actually Gemini 4 carbon that does the best, bsing, or hallucinating just 11% of the time. That compares to Claude Fable 5.2 on Max BSing 59% of the time. That's worse, by the way, than Opus 5.5. That hallucination rate is an indirect way of measuring the propensity of models to BS.",
-          "at_s": 580,
-          "url": "https://www.youtube.com/watch?v=583ThJIqQ7k&t=580s"
-        },
-        {
-          "text": "They note the change in steepness that occurred at around October 2025 and how an internal model 4 fable 5.2 2 is model 3 by the way most likely. So is model 4 Opus 5.6 but whatever model 4 is you can see the steepness since October of last year.",
-          "at_s": 1094,
-          "url": "https://www.youtube.com/watch?v=583ThJIqQ7k&t=1094s"
-        },
-        {
-          "text": "And that's just with current AI models. And against arguably one of the most fortified companies in the world, or at least one of the most paranoid. In other words, don't underestimate incremental gains. Of course, the unreleased internal model is an incremental gain on Mythos 5.2 2 or Fable 5.2. Will they call this Fable 5.5 or Opus 5.6?",
-          "at_s": 1521,
-          "url": "https://www.youtube.com/watch?v=583ThJIqQ7k&t=1521s"
-        }
-      ],
-      "description": "I’ve read the full Fable 5.2 report at 264 pages, the 30 page METR RSI report, and tested Gemini Carbon and Fable 5.2 hundreds of times. There’s too much to cover in one video, but let’s explore everything from how fast AI is accelerating AI, five benchmarks few others will talk about, why Simple Bench got saturated but meta-simple bench might not have, Internal model 4, remote labour automation and much more Introduction how good are Fable 5.2 and Carbon?"
-    },
-    {
-      "id": "openai:5YXlrzC_RYE",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "GPT-Live Tech Support",
-      "url": "https://www.youtube.com/watch?v=5YXlrzC_RYE",
-      "video_id": "5YXlrzC_RYE",
-      "audio_url": null,
-      "published_at": "2026-11-10T21:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-11T09:48:00Z",
-      "duration_s": 553,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 1583,
-        "checked_at": "2026-11-11T09:48:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "And lastly, a text-to-speech model. As you can see, because it's three models chained together, each step adds latency. And so the responses can feel slow and stilted. The next generation of voice models, which is being asked about here, GPT Realtime, brought all of this into a single model.",
-          "at_s": 33,
-          "url": "https://www.youtube.com/watch?v=5YXlrzC_RYE&t=33s"
-        },
-        {
-          "text": "Fin is using it for customer support. Speak is using it for live language lessons. Cognition is using it to add voice to its AI software engineer, Devin. And those are just a few examples. We actually had a Build Hour recently with Cognition where they spoke more about how they're using GPT-Live.",
-          "at_s": 197,
-          "url": "https://www.youtube.com/watch?v=5YXlrzC_RYE&t=197s"
-        },
-        {
-          "text": "We've recently updated the prompt guidance for GPT-Live 1 to improve delegation. The model tends to do much better with a special SpawnThinking token. This only applies to GPT-Live 1, so I'd highly recommend checking out the documentation for the latest prompt guidance for the model that you're using.",
-          "at_s": 351,
-          "url": "https://www.youtube.com/watch?v=5YXlrzC_RYE&t=351s"
-        },
-        {
-          "text": "We are moving forward on migrating from GPT Realtime to GPT-Live. And one thing that seems to be missing in the new docs and the new API is how to manage the context for the brain behind the voice model. If I understand well, the voice model context compaction is taken care of by OpenAI directly.",
-          "at_s": 480,
-          "url": "https://www.youtube.com/watch?v=5YXlrzC_RYE&t=480s"
-        }
-      ],
-      "description": "We’re answering the internet’s questions about GPT-Live, starting with how it’s different from earlier voice models and what developers are using it for. Already building with GPT-Live? We’ll share practical tips for customizing your agent’s voice and improving delegation. What else would you like to know about building with GPT-Live? Leave us a question in the comments! Chapters Intro GPT Live vs. GPT Realtime Handling background noise Use cases Custom voices Improving delegation Collecting tool call parameters Managing delegation context"
-    },
-    {
-      "id": "latent-space:bdIoODXsu8k",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "Designing for Agents — Zeno Rocha, Resend",
-      "url": "https://www.youtube.com/watch?v=bdIoODXsu8k",
-      "video_id": "bdIoODXsu8k",
-      "audio_url": null,
-      "published_at": "2026-11-10T19:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-10T21:00:00Z",
-      "duration_s": 5153,
-      "transcript": {
-        "available": true,
-        "source": "asr",
-        "words": 15482,
-        "checked_at": "2026-11-10T21:00:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "So recent now is powering 4.3 million users as of this morning. We have all sorts of customers like Warner Bros, HBO, there was a Japanese gang that recently came, they brought like maybe 20,000 domains at recent, like those are 20,000 different TLGs registered in different domain registrars and we are a 10 million AR company.",
-          "at_s": 12,
-          "url": "https://www.youtube.com/watch?v=bdIoODXsu8k&t=12s"
-        },
-        {
-          "text": "So recent now is powering 4.3 million users as of this morning. We have all sorts of customers like Warner Brothers, HBO. So customers that are really big and have all sorts of demands, but also a lot of indie hackers and folks who are just building a website, building their own application.",
-          "at_s": 212,
-          "url": "https://www.youtube.com/watch?v=bdIoODXsu8k&t=212s"
-        },
-        {
-          "text": "So my connection to this is I learned to code with Free Code Camp. Thank you. You can see Larsen and everything. Yeah. They have like five million subscribers on the newsletter. Yeah. Sent through Amazon SES for like $5,000 a month. Which is cheap. Cheap. I don't know how. I don't know what you will cost. One of that.",
-          "at_s": 1922,
-          "url": "https://www.youtube.com/watch?v=bdIoODXsu8k&t=1922s"
-        },
-        {
-          "text": "So let me just give the API, you do whatever you want. And with the MCP is just fascinating. Like every month, like, at least 2x growth and now in August. These numbers are even more. This was before the end of August, I think it was 1.2 million by the time it ended.",
-          "at_s": 2322,
-          "url": "https://www.youtube.com/watch?v=bdIoODXsu8k&t=2322s"
-        },
-        {
-          "text": "Like you can do only 90% of what your dashboard does. And that's one way of doing it. Or you can do 100. Getting to 100% coverage of what your dashboard can do is actually very, very difficult. 'Cause now you're doing usage, billing, team invites, account provisioning, deletion. Should that be exposed as an API or not?",
-          "at_s": 2627,
-          "url": "https://www.youtube.com/watch?v=bdIoODXsu8k&t=2627s"
-        },
-        {
-          "text": "What percent of your email goes to a G Suite? Or you know, like it was a market share, right? Like Google versus Outlook versus Apple versus Hotmail. Yeah. I don't have the number stuff on my head, but the vast majority. Like at least 60%, 60% Gmail.",
-          "at_s": 3270,
-          "url": "https://www.youtube.com/watch?v=bdIoODXsu8k&t=3270s"
-        }
-      ],
-      "description": "A coding agent opens a pull request and picks an email provider for you. How did it choose? Resend co-founder and CEO Zeno Rocha explores answer engine optimization (AEO) through a concrete example: which email provider does Claude Code recommend, and how does that change across model versions? Then comes the agent experience itself. Once the agent picks Resend, can it find the price, set up the account and send its first email? We also follow an email after the"
-    },
-    {
-      "id": "cognitive-revolution:hqXYtqQq50g",
-      "show_id": "cognitive-revolution",
-      "show": "The Cognitive Revolution",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "The Neuron Basis: Goodfire's Curt Tigges on Agentic Interp, Monosemanticity & Reverse Engineering",
-      "url": "https://www.youtube.com/watch?v=hqXYtqQq50g",
-      "video_id": "hqXYtqQq50g",
-      "audio_url": null,
-      "published_at": "2026-11-10T19:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-10T21:00:00Z",
-      "duration_s": 6903,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-12T18:34:00Z",
-        "attempts": 7
-      },
-      "excerpts": [],
-      "description": "Goodfire technical staff member Curt Tigges discusses research revealing that individual MLP neurons in modern language models are far more interpretable and functionally bounded than previously thought. Using an automated agent to test hypotheses across architectures like Qwen3.6-35B-A3B, Tigges explains how modern gated MLPs act as legible conjunctions and control signals capable of extensive dynamic sparsity without lasting benchmark loss. By showing that many internal representations can be directly enumerated, this work offers an alternative to complex external featurizers and"
-    },
-    {
-      "id": "twiml:heE80uxOmus",
-      "show_id": "twiml",
-      "show": "The TWIML AI Podcast",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "research"
-      ],
-      "title": "How Canva Is Tackling AI Design’s Most Frustrating Problem",
-      "url": "https://www.youtube.com/watch?v=heE80uxOmus",
-      "video_id": "heE80uxOmus",
-      "audio_url": null,
-      "published_at": "2026-11-10T18:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-10T21:00:00Z",
-      "duration_s": 3421,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 9964,
-        "checked_at": "2026-11-10T21:00:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "To get there, they've trained their own family of models using Canvas's design data and integrated those models right into their tools. Here's Stephano Kurazza, head of AI research at Canva, on what his team is trying to change. You have to build around iteration. AI will get 70% 80% there. I will never get to 100%.",
-          "at_s": 27,
-          "url": "https://www.youtube.com/watch?v=heE80uxOmus&t=27s"
-        },
-        {
-          "text": "We're like, okay, I have an image model. The image model creates an image. Then I have a next step an LLM looks at it and thinks oh we need to change something goes back to the image model and says hey can you make something different?",
-          "at_s": 422,
-          "url": "https://www.youtube.com/watch?v=heE80uxOmus&t=422s"
-        },
-        {
-          "text": "uh like the GPT2.5 image models are really really good at consistency between uh revisions, but it does strike me that if you could change the scene graph and move the thing over or make the thing bigger and not, you know, have to rerender that that would help with consistency as you're trying to move things around. Like 100%.",
-          "at_s": 760,
-          "url": "https://www.youtube.com/watch?v=heE80uxOmus&t=760s"
-        },
-        {
-          "text": "uh and we are seeing also a lot of other models also video models that leverage you know LLM as an input to create that uh structured data like the minimax H3 is another model that is has a similar approach even though it's a it's a video model but we are seeing the size of the basically uh vision",
-          "at_s": 1188,
-          "url": "https://www.youtube.com/watch?v=heE80uxOmus&t=1188s"
-        },
-        {
-          "text": "I I'm I'm not going to like forecast that AI inference is going to be as cheap as storage, but we have seen we have seen what happened with storage at the beginning.",
-          "at_s": 2535,
-          "url": "https://www.youtube.com/watch?v=heE80uxOmus&t=2535s"
-        },
-        {
-          "text": "You know this thing cost you now like a billion dollar and if I do this optimization it's going to cost you you know onetenth of that right everybody gets it.",
-          "at_s": 2725,
-          "url": "https://www.youtube.com/watch?v=heE80uxOmus&t=2725s"
-        }
-      ],
-      "description": "In this episode, Stefano Corazza, head of AI research at Canva, joins us to explore how his team is building custom models and agents around iterative design workflows. We discuss the trade-offs between training models from scratch and adapting open weights models, and how proprietary design data supports specialization. Stefano explains how Craft separates layout planning from pixel generation and how Brush uses design tools and visual feedback to create and revise compositions. We examine the challenges of evaluating design"
-    },
-    {
-      "id": "big-technology:Ucs8Z7Q5Zuc",
-      "show_id": "big-technology",
-      "show": "Big Technology Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "news-show"
-      ],
-      "title": "AI Stockpocalypse, Anthropic Nears RSI?, Prediction Markets vs. Pollsters",
-      "url": "https://www.youtube.com/watch?v=Ucs8Z7Q5Zuc",
-      "video_id": "Ucs8Z7Q5Zuc",
-      "audio_url": null,
-      "published_at": "2026-11-10T17:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-10T21:00:00Z",
-      "duration_s": 3345,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 8570,
-        "checked_at": "2026-11-10T21:00:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Moreover, the somewhat pro-data center governor of Texas lost the race to the newly elected Democratic governor of Texas, who is very anti-data center. So, basically we've seen all the negative surveys about AI. Many people—from 23 to over 60 percent, depending on which poll you believe—said AI was crucial to their vote .",
-          "at_s": 215,
-          "url": "https://www.youtube.com/watch?v=Ucs8Z7Q5Zuc&t=215s"
-        },
-        {
-          "text": "One could even assume that Anthropic will now be able to get out of its $518 billion computing capacity commitments, because if data centers can't be built, then perhaps it will be more profitable. I mean, it's kind of a 4D chess logic to all of this.",
-          "at_s": 468,
-          "url": "https://www.youtube.com/watch?v=Ucs8Z7Q5Zuc&t=468s"
-        },
-        {
-          "text": "We have trillions of dollars in market capitalization of public companies whose stock prices are based on the performance expectations of essentially two companies with combined revenue of $100 billion . The potential of AI labs was so great that they led to a stimulated demand for AI chips, and this demand skyrocketed.",
-          "at_s": 779,
-          "url": "https://www.youtube.com/watch?v=Ucs8Z7Q5Zuc&t=779s"
-        },
-        {
-          "text": "The only reason Anthropic was considered for a $2 trillion or $1.5 trillion valuation is the story surrounding them. And now that we see a lot of facts supporting this story, but again, if some of the supports are knocked out, then what to do? So what do you think will happen with this IPO? Oh my God.",
-          "at_s": 1517,
-          "url": "https://www.youtube.com/watch?v=Ucs8Z7Q5Zuc&t=1517s"
-        },
-        {
-          "text": "Over the past week, the probability that Anthropic will announce an IPO by December has fallen from nearly 90% to 57% on Kalshi, a huge shift. So what do you think? Do you think there's a chance that Anthropic will delay this, and if so, what will be the implications for the rest of the AI ​​field?",
-          "at_s": 1652,
-          "url": "https://www.youtube.com/watch?v=Ucs8Z7Q5Zuc&t=1652s"
-        },
-        {
-          "text": "So, Tarek Mansour, CEO of Kalshi, said that the favorites of the prediction markets won 479 of the first 487 races. That's 98%. And Nate Silver, a famous sociologist and former guest on the show, said: \"Oh, never mind.\" Polls and models pointed the way, as opposed to “ vibes” and narrow-minded insiders.",
-          "at_s": 3093,
-          "url": "https://www.youtube.com/watch?v=Ucs8Z7Q5Zuc&t=3093s"
-        }
-      ],
-      "description": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) The midterms impact on AI 2) Why the market struggles to trade AI in a normal way 3) Will the AI vision ever be realized as planned after this week? 4) A simple theory of the case on the AI trade 5) If datacenters are banned, do AI labs make tradeoffs in training, inference, or safety? 6) Will Anthropic's IPO still go"
-    },
-    {
-      "id": "ai-daily-brief:TGDVsntuFd0",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "Nvidia CEO Admits Cheating with Suspected Chinese Spy",
-      "url": "https://www.youtube.com/watch?v=TGDVsntuFd0",
-      "video_id": "TGDVsntuFd0",
-      "audio_url": null,
-      "published_at": "2026-11-10T15:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-10T21:00:00Z",
-      "duration_s": 1574,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-12T23:52:00Z",
-        "attempts": 7
-      },
-      "excerpts": [],
-      "description": "The Nvidia CEO’s admission of an affair with a woman US officials believe is a Chinese spy raises big questions about chip export policy, congressional scrutiny, and the AI build-out. NLW breaks down the New York Times reporting, the board investigation, the market whiplash, and the fight over China trade policy. In the headlines: falling Anthropic and OpenAI valuations, Microsoft ending an Oracle compute deal, and Google taking over a stalled Crusoe data center. The AI Daily Brief helps you"
-    },
-    {
-      "id": "a16z:s4lXP9IuHjk",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Why HubSpot’s Co-Founder Is Betting Against the SaaSpocalypse",
-      "url": "https://www.youtube.com/watch?v=s4lXP9IuHjk",
-      "video_id": "s4lXP9IuHjk",
-      "audio_url": null,
-      "published_at": "2026-11-10T15:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-10T21:00:00Z",
-      "duration_s": 3547,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 10427,
-        "checked_at": "2026-11-10T21:00:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "And, you know, the second mistake that entrepreneurs make is they feel the need to start with a huge market, like, \"Oh, this could be a $100 billion business.\" It's great that you have ambition, but tell me what you're going to do in the first 30 days. What exactly are you going to focus on?",
-          "at_s": 564,
-          "url": "https://www.youtube.com/watch?v=s4lXP9IuHjk&t=564s"
-        },
-        {
-          "text": "This was probably a couple of years before the IPO. So, about five or six years after the company was founded, we just wanted to see what CRMs they were using, and we found that 20% were using salesforce.com. Another 20% used some other CRM besides salesforce.com. Yes. But 60% did not use CRM at all. Yes.",
-          "at_s": 981,
-          "url": "https://www.youtube.com/watch?v=s4lXP9IuHjk&t=981s"
-        },
-        {
-          "text": "One of them is they can say, “We’re going to go directly to everyone on the planet and sell them tokens,” and they’re going to do it through consumer products. And they can also say, \" Okay, we'll go straight to Fortune 500 companies like JP Morgan and sell tokens directly to them.\"",
-          "at_s": 1673,
-          "url": "https://www.youtube.com/watch?v=s4lXP9IuHjk&t=1673s"
-        },
-        {
-          "text": "But if you look at ChatGPT, Cloud or something like that, they are actually a new OS. Yes. They are new browsers. This is the way people get value. And there will be companies like HubSpot that will join in, and that's what we saw at Dev Day last year, and continue to see—they will expand the capabilities of ChatGPT.",
-          "at_s": 2115,
-          "url": "https://www.youtube.com/watch?v=s4lXP9IuHjk&t=2115s"
-        },
-        {
-          "text": "For example, a few years ago I launched a product called agent.ai. Ugh. And agent.ai was a marketplace for AI agents. That was back then, a long time ago. It was one of those stories where I accidentally became Sam Altman's competitor. Although it was market-oriented, it was too horizontal. But it had two components.",
-          "at_s": 2814,
-          "url": "https://www.youtube.com/watch?v=s4lXP9IuHjk&t=2814s"
-        },
-        {
-          "text": "It seems like it was around 5.6 million, getting closer to 6 million, which is great. This year, as of August, we already had over 4 million . So this will be another record year. This is not just a one-time spike after which everything returns to normal. This is the number one factor that is extremely interesting.",
-          "at_s": 3092,
-          "url": "https://www.youtube.com/watch?v=s4lXP9IuHjk&t=3092s"
-        }
-      ],
-      "description": "As frontier AI labs expand into applications, where should startups build? a16z Partner Joe Schmidt joins HubSpot co-founder and CTO Dharmesh Shah to explore why the software opportunity is growing, and how founders can stay off the “Yellow Brick Road” the labs are racing down. Drawing on HubSpot’s evolution, Dharmesh explains why founders should start with a narrow market, learn quickly, and solve the whole customer problem. They discuss where application companies can build lasting value as models become infrastructure:"
-    },
-    {
-      "id": "hard-fork:jxCTX_AyZVc",
-      "show_id": "hard-fork",
-      "show": "Hard Fork",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "Everything You Need to Know About the Jensen Huang Spy Story | Hard Fork",
-      "url": "https://www.youtube.com/watch?v=jxCTX_AyZVc",
-      "video_id": "jxCTX_AyZVc",
-      "audio_url": null,
-      "published_at": "2026-11-10T14:30:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-10T21:00:00Z",
-      "duration_s": 1879,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 6091,
-        "checked_at": "2026-11-11T18:02:00Z",
-        "attempts": 3
-      },
-      "excerpts": [
-        {
-          "text": "And even before that people understood that you know Malaysia didn't have a big AI development program. If if 10 or or 15% of Nvidia's revenue was coming from Malaysia really that meant that those chips were being kind of distributed to China in one way or another.",
-          "at_s": 201,
-          "url": "https://www.youtube.com/watch?v=jxCTX_AyZVc&t=201s"
-        },
-        {
-          "text": "You know, Tench Coxe has Tench Coxe has I think something like two to three billion dollars worth of NVIDIA stock. Like he he's not going to do anything to damage the company. Yeah. So I know that two of Jensen's kids and a son-in-law work at NVIDIA.",
-          "at_s": 634,
-          "url": "https://www.youtube.com/watch?v=jxCTX_AyZVc&t=634s"
-        },
-        {
-          "text": "Let's talk about his Jensen's stance on China because that's important to the story on a couple different levels. He's been a pretty outspoken advocate for essentially selling his own chips directly to China in contravention of US export restrictions on those chips which have been put into place to try to slow down China's own AI development.",
-          "at_s": 861,
-          "url": "https://www.youtube.com/watch?v=jxCTX_AyZVc&t=861s"
-        },
-        {
-          "text": "They didn't like that he was kind of pro free trade with China. These are the China hawks in the right. So, you know, guys like Peter Thiel, guys like Paul Lucky, uh and in particular, you know, Marco Rubio, who is a very long time China hawk and who is also Trump's Secretary of State.",
-          "at_s": 1018,
-          "url": "https://www.youtube.com/watch?v=jxCTX_AyZVc&t=1018s"
-        },
-        {
-          "text": "So Jensen is sort of unique in this moment as a tech CEO, especially as an AI CEO, in that he's maybe he's the least safety focused or least he's the least afraid of AI as a technology. Yeah. It's almost the opposite of somebody like Dario Amodei who's constantly warning of the possible catastrophe.",
-          "at_s": 1634,
-          "url": "https://www.youtube.com/watch?v=jxCTX_AyZVc&t=1634s"
-        },
-        {
-          "text": "If we stop doing this, China wins. China takes control of this technology. They are not afraid and they are not slowing down. And I think that's the strongest argument actually against against, um, the AI doomer narrative is that people out here in Asia, not just China but Japan and Korea, Singapore, they don't believe this at all. Yeah.",
-          "at_s": 1774,
-          "url": "https://www.youtube.com/watch?v=jxCTX_AyZVc&t=1774s"
-        }
-      ],
-      "description": "Jensen Huang, the chief executive of Nvidia, has admitted to an affair with a top executive at the data center company Megaspeed — a woman going by the name of Alice Huang who the U.S. government alleges is a Chinese spy. On this special episode of Hard Fork, we sit down with Stephen Witt, who wrote Jensen Huang biography “The Thinking Machine.” We’ll dig into what you need to know about this spiraling scandal and what it means for A.I."
     }
   ]
 }
