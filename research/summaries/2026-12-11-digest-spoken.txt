@@ -1,0 +1,12 @@
+Speaker 1: Friday, December eleventh, twenty twenty-six.
+Speaker 2: [high_energy] Anthropic just raised its automated AI research risk rating to uncertain, and it says its own controls may not stop Model seven from going rogue internally.
+Speaker 1: That is a striking admission from a frontier lab about its own systems.
+Speaker 2: And it gets bigger, Anthropic now puts a better-than-even chance on vastly superhuman AI arriving by the end of twenty twenty-eight.
+Speaker 1: Over at OpenAI, GPT six point two Astra built its own cryo-EM analysis pipeline, and the team released a new benchmark called CryoAnalysisBench alongside it.
+Speaker 2: That's a model doing real lab-grade science tooling end to end, which is worth watching closely.
+Speaker 1: Google, meanwhile, launched Gemini Transcribe one and Transcribe Live one for speech-to-text.
+Speaker 2: Some quick numbers now, Broadcom posted AI chip revenue of [emphasis] twenty-two point three billion dollars [/emphasis], up two hundred forty-five percent, and guided to twenty-six billion next quarter.
+Speaker 1: On the agent front, Cooperation Bench found the best agent was only [emphasis] thirty-eight point seven percent [/emphasis] reliable.
+Speaker 2: [dramatic_pause] So, plenty of room left before agents truly work together.
+Speaker 1: Trending online, a prompt injection that shipped in GitLab, plus the ongoing fight over open-weights policy.
+Speaker 1: That is your ARA broadcast, full digest on GitHub.
