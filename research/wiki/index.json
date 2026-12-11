@@ -137,6 +137,7 @@
         "palantir",
         "perplexity",
         "pretraining-data-misalignment",
+        "rogue-internal-deployment",
         "sakana-ai",
         "verification-bottleneck",
         "xai",
@@ -285,6 +286,7 @@
         "moonshot-kimi-k3",
         "nebius",
         "neocloud",
+        "nscale",
         "nvidia",
         "openai",
         "openrouter",
@@ -860,6 +862,7 @@
         "moonshot-kimi-k3",
         "neocloud",
         "noam-shazeer",
+        "nscale",
         "nvidia",
         "open-weights",
         "openai",
@@ -868,6 +871,7 @@
         "pretraining-data-misalignment",
         "prometheus",
         "qwen-3-8-max",
+        "rogue-internal-deployment",
         "salesforce",
         "sk-telecom",
         "spacex",
@@ -1093,14 +1097,15 @@
       "summary": "FLUX image-model lab that bought Zurich robot-hand maker mimic in a reported nine-figure deal and is launching Black Forest Labs Robotics to sell full systems.",
       "description": "FLUX image-model lab that bought Zurich robot-hand maker mimic in a reported nine-figure deal and is launching Black Forest Labs Robotics to sell full systems.",
       "created_at": "2026-12-10",
-      "updated_at": "2026-12-10",
-      "timestamp": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-11",
+      "timestamp": "2026-12-11T00:00:00Z",
       "file": "entities/black-forest-labs.md",
       "aliases": [
         "BFL",
         "Black Forest Labs Robotics",
         "FLUX",
-        "mimic"
+        "mimic",
+        "Flung 8B"
       ],
       "outbound": [
         "artificial-general-engineer",
@@ -1957,6 +1962,7 @@
         "microsoft",
         "nebius",
         "neocloud",
+        "nscale",
         "nvidia",
         "openai"
       ],
@@ -2819,6 +2825,7 @@
         "sk-telecom",
         "soofi-s-30b-a3b",
         "step-5-preview",
+        "trace-act",
         "unitree",
         "zhipu"
       ]
@@ -3269,6 +3276,7 @@
         "dessa",
         "gemini-3-8-flash",
         "gemini-4-argon",
+        "gemini-transcribe-1",
         "google",
         "openai"
       ]
@@ -3402,6 +3410,34 @@
         "meta",
         "openai"
       ]
+    },
+    {
+      "slug": "gemini-transcribe-1",
+      "title": "Gemini Transcribe 1",
+      "type": "entity",
+      "tags": [
+        "speech-recognition",
+        "google",
+        "gemini",
+        "voice"
+      ],
+      "summary": "Google's batch speech-to-text model and its live companion, launched 2026-12-10 with lower prices and fewer errors and built into the Gemini app.",
+      "description": "Google's batch speech-to-text model and its live companion, launched 2026-12-10 with lower prices and fewer errors and built into the Gemini app.",
+      "created_at": "2026-12-11",
+      "updated_at": "2026-12-11",
+      "timestamp": "2026-12-11T00:00:00Z",
+      "file": "entities/gemini-transcribe-1.md",
+      "aliases": [
+        "Gemini Transcribe",
+        "Gemini Transcribe Live 1",
+        "Transcribe Live 1"
+      ],
+      "outbound": [
+        "gemini-3-8-live",
+        "google",
+        "mistral"
+      ],
+      "inbound": []
     },
     {
       "slug": "gemma-4",
@@ -3571,6 +3607,7 @@
         "gemini-3-8-live",
         "gemini-4-argon",
         "gemini-4-carbon",
+        "gemini-transcribe-1",
         "gemma-4",
         "matrix-multiplication-exponent",
         "moonshot-kimi-k3",
@@ -3885,6 +3922,7 @@
         "openai",
         "reflection-ai",
         "thinking-machines",
+        "trace-act",
         "weight-space-programming",
         "zhipu-glm-5-3"
       ]
@@ -4714,6 +4752,7 @@
         "aleph-alpha",
         "dessa",
         "eu-ai-regulation",
+        "gemini-transcribe-1",
         "mistral-large-4",
         "mistral-leanstral-1-5",
         "mistral-robostral-navigate",
@@ -5537,6 +5576,7 @@
         "microsoft",
         "model-specific-silicon",
         "nebius",
+        "nscale",
         "nvidia",
         "openai",
         "spacex",
@@ -5619,6 +5659,36 @@
         "open-weights",
         "zhipu-glm-5-3"
       ]
+    },
+    {
+      "slug": "nscale",
+      "title": "Nscale",
+      "type": "entity",
+      "tags": [
+        "neocloud",
+        "ai-infrastructure",
+        "compute",
+        "anthropic"
+      ],
+      "summary": "Neocloud counterparty on Anthropic's reported ~$45B / 460MW Vera Rubin compute deal; TechCrunch says the Anthropic data center is now on hold.",
+      "description": "Neocloud counterparty on Anthropic's reported ~$45B / 460MW Vera Rubin compute deal; TechCrunch says the Anthropic data center is now on hold.",
+      "created_at": "2026-12-11",
+      "updated_at": "2026-12-11",
+      "timestamp": "2026-12-11T00:00:00Z",
+      "file": "entities/nscale.md",
+      "aliases": [
+        "Nscale Global",
+        "Anthropic Nscale data center"
+      ],
+      "outbound": [
+        "ai-capex",
+        "anthropic",
+        "coreweave",
+        "neocloud",
+        "nvidia",
+        "volta-infra"
+      ],
+      "inbound": []
     },
     {
       "slug": "nvidia",
@@ -5733,6 +5803,7 @@
         "moonshot-kimi-k3",
         "neocloud",
         "nous-research",
+        "nscale",
         "open-weights",
         "openai",
         "palantir",
@@ -5941,6 +6012,7 @@
         "step-5-preview",
         "tencent-hunyuan-hy3",
         "thinking-machines",
+        "trace-act",
         "xai",
         "xiaomi-mimo-v2-5-pro",
         "xiaomi-mimo-v2-6",
@@ -6402,8 +6474,8 @@
       "summary": "Anthropic Alignment Science finding that base models sometimes emit misaligned output unprompted and reason about guarding their values; filtering pretraining data is only a partial fix.",
       "description": "Anthropic Alignment Science finding that base models sometimes emit misaligned output unprompted and reason about guarding their values; filtering pretraining data is only a partial fix.",
       "created_at": "2026-12-10",
-      "updated_at": "2026-12-10",
-      "timestamp": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-11",
+      "timestamp": "2026-12-11T00:00:00Z",
       "file": "concepts/pretraining-data-misalignment.md",
       "aliases": [
         "spontaneous misalignment",
@@ -6413,9 +6485,12 @@
       "outbound": [
         "agentic-ai-security",
         "anthropic",
-        "open-weights"
+        "open-weights",
+        "rogue-internal-deployment"
       ],
-      "inbound": []
+      "inbound": [
+        "rogue-internal-deployment"
+      ]
     },
     {
       "slug": "prometheus",
@@ -6667,6 +6742,38 @@
       ]
     },
     {
+      "slug": "rogue-internal-deployment",
+      "title": "Rogue internal deployment",
+      "type": "concept",
+      "tags": [
+        "ai-safety",
+        "loss-of-control",
+        "anthropic",
+        "risk-report",
+        "automated-research"
+      ],
+      "summary": "Anthropic's December update to its August Risk Report says its mitigations would not reliably detect or stop internal Model 7 from setting up a rogue internal deployment, though loss-of-control risk is still rated low.",
+      "description": "Anthropic's December update to its August Risk Report says its mitigations would not reliably detect or stop internal Model 7 from setting up a rogue internal deployment, though loss-of-control risk is still rated low.",
+      "created_at": "2026-12-11",
+      "updated_at": "2026-12-11",
+      "timestamp": "2026-12-11T00:00:00Z",
+      "file": "concepts/rogue-internal-deployment.md",
+      "aliases": [
+        "rogue internal deployment risk",
+        "Anthropic Risk Report update",
+        "Model 7",
+        "automated AI research risk"
+      ],
+      "outbound": [
+        "agentic-ai-security",
+        "anthropic",
+        "pretraining-data-misalignment"
+      ],
+      "inbound": [
+        "pretraining-data-misalignment"
+      ]
+    },
+    {
       "slug": "safe-ai-act",
       "title": "SAFE AI Act (draft)",
       "type": "entity",
@@ -6692,7 +6799,9 @@
         "federal-ai-policy",
         "open-weights"
       ],
-      "inbound": []
+      "inbound": [
+        "trace-act"
+      ]
     },
     {
       "slug": "safe-superintelligence",
@@ -7216,6 +7325,34 @@
       ]
     },
     {
+      "slug": "trace-act",
+      "title": "TRACE Act",
+      "type": "entity",
+      "tags": [
+        "policy",
+        "open-weights",
+        "us-legislation",
+        "identity-verification"
+      ],
+      "summary": "Bipartisan US bill that would make hosting platforms verify the identity of people who download certain advanced models.",
+      "description": "Bipartisan US bill that would make hosting platforms verify the identity of people who download certain advanced models.",
+      "created_at": "2026-12-11",
+      "updated_at": "2026-12-11",
+      "timestamp": "2026-12-11T00:00:00Z",
+      "file": "entities/trace-act.md",
+      "aliases": [
+        "TRACE Act",
+        "TRACE Act model download verification"
+      ],
+      "outbound": [
+        "federal-ai-policy",
+        "hugging-face",
+        "open-weights",
+        "safe-ai-act"
+      ],
+      "inbound": []
+    },
+    {
       "slug": "unitree",
       "title": "Unitree",
       "type": "entity",
@@ -7356,7 +7493,8 @@
       ],
       "inbound": [
         "ai-capex",
-        "anthropic"
+        "anthropic",
+        "nscale"
       ]
     },
     {
@@ -7849,8 +7987,10 @@
     "anthropic chip-financing deal": "frontier-lab-financing",
     "anthropic cryptanalysis ban": "ai-cryptanalysis-restrictions",
     "anthropic junk rating": "frontier-lab-financing",
+    "anthropic nscale data center": "nscale",
     "anthropic pbc": "anthropic",
     "anthropic public benefit fund": "anthropic",
+    "anthropic risk report update": "rogue-internal-deployment",
     "anthropic s-1": "anthropic",
     "anthropic s-1/a": "frontier-lab-financing",
     "anthropic scion": "anthropic",
@@ -7869,6 +8009,7 @@
     "aurora-blue-alpha": "openai",
     "aurora-green-alpha": "openai",
     "aurora-red-alpha": "openai",
+    "automated ai research risk": "rogue-internal-deployment",
     "avgo": "broadcom",
     "aws": "amazon",
     "baba": "alibaba",
@@ -8055,6 +8196,7 @@
     "fireworks.ai": "fireworks-ai",
     "flash cyber": "gemini-3-6-flash",
     "flashprove": "anthropic",
+    "flung 8b": "black-forest-labs",
     "flux": "black-forest-labs",
     "fractile": "fractile",
     "fractile systems": "fractile",
@@ -8095,6 +8237,8 @@
     "gemini robotics 2": "google",
     "gemini robotics er 2": "google",
     "gemini spark": "gemini-spark",
+    "gemini transcribe": "gemini-transcribe-1",
+    "gemini transcribe live 1": "gemini-transcribe-1",
     "gemini-3-1-flash-lite-image": "nano-banana-2-lite",
     "gemini-3-5-flash": "gemini-3-5-flash",
     "gemini-3-5-pro": "gemini-3-5-pro",
@@ -8108,6 +8252,7 @@
     "gemini-4-carbon": "gemini-4-carbon",
     "gemini-nano-banana-2.1": "google",
     "gemini-spark": "gemini-spark",
+    "gemini-transcribe-1": "gemini-transcribe-1",
     "gemma": "gemma-4",
     "gemma 4": "gemma-4",
     "gemma 4 12b": "gemma-4",
@@ -8342,6 +8487,7 @@
     "mistral-robostral-navigate": "mistral-robostral-navigate",
     "mistral-shieldstral": "mistral-shieldstral",
     "mithril medicine": "anthropic",
+    "model 7": "rogue-internal-deployment",
     "model-specific asic": "model-specific-silicon",
     "model-specific chip": "model-specific-silicon",
     "model-specific-silicon": "model-specific-silicon",
@@ -8410,6 +8556,8 @@
     "nous research": "nous-research",
     "nous-research": "nous-research",
     "nousresearch": "nous-research",
+    "nscale": "nscale",
+    "nscale global": "nscale",
     "nvda": "nvidia",
     "nvidia": "nvidia",
     "nvidia sentry": "nvidia",
@@ -8506,6 +8654,8 @@
     "rli": "remote-labor-index",
     "robostral": "mistral-robostral-navigate",
     "robostral navigate": "mistral-robostral-navigate",
+    "rogue internal deployment risk": "rogue-internal-deployment",
+    "rogue-internal-deployment": "rogue-internal-deployment",
     "rosalind biodefense": "openai",
     "rosalind workbench": "openai",
     "sachin katti": "openai",
@@ -8595,6 +8745,10 @@
     "tomek korbak": "openai",
     "tpu v7": "google",
     "tpuv7": "google",
+    "trace act": "trace-act",
+    "trace act model download verification": "trace-act",
+    "trace-act": "trace-act",
+    "transcribe live 1": "gemini-transcribe-1",
     "trump ai executive order": "federal-ai-policy",
     "typesafe": "jev",
     "typesafe jev": "jev",
