@@ -1,51 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 08:00 UTC",
-    "headline": "TENCENT CLOUD CUTS DEEPSEEK-V4 API PRICING BY UP TO 97.5% \u2014 SAME DAY AS DEEPSEEK'S $7B RAISE",
-    "source": "@WindInfoUS",
-    "source_file": "research/summaries/2026-06-03-twitter-08h-headlines.json",
-    "url": "https://x.com/WindInfoUS/status/2061957791250776371"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 08:00 UTC",
-    "headline": "SPACEX IPO MARKETING STARTS JUNE 4 \u2014 $75B RAISE AT ~$1.75T, ON TRACK TO BE LARGEST LISTING EVER",
-    "source": "@ecopulse247",
-    "source_file": "research/summaries/2026-06-03-twitter-08h-headlines.json",
-    "url": "https://x.com/ecopulse247/status/2062079065432158678"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 11:00 UTC",
-    "headline": "SUNO RAISES $400M AT $5.4B VALUATION \u2014 BIGGEST AI-MUSIC ROUND YET, ROUGHLY DOUBLING PRIOR MARK",
-    "source": "@business",
-    "source_file": "research/summaries/2026-06-03-twitter-11h-headlines.json",
-    "url": "https://x.com/business/status/2062116734430056751"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 11:00 UTC",
-    "headline": "BRIAN ARMSTRONG'S NEWLIMIT CLOSES $435M SERIES C AT $3.1B, LED BY FOUNDERS FUND \u2014 AI-GENOMICS LONGEVITY",
-    "source": "@WuBlockchain",
-    "source_file": "research/summaries/2026-06-03-twitter-11h-headlines.json",
-    "url": "https://x.com/WuBlockchain/status/2062038210784776554"
-  },
-  {
-    "backfilled": true,
-    "category": "policy",
-    "delivered_at": "2026-06-03 16:00 UTC",
-    "headline": "FLORIDA SUES OPENAI AND SAM ALTMAN PERSONALLY \u2014 FIRST STATE LAWSUIT, 83-PAGE CHILD-SAFETY COMPLAINT SEEKS CEO LIABILITY",
-    "source": "@KlearNewsDaily",
-    "source_file": "research/summaries/2026-06-03-twitter-16h-headlines.json",
-    "url": "https://x.com/KlearNewsDaily/status/2061707897147478374"
-  },
-  {
-    "backfilled": true,
     "category": "infra",
     "delivered_at": "2026-06-03 16:00 UTC",
     "headline": "US DATA-CENTER CONSTRUCTION SPENDING HITS RECORD $50.7B IN APRIL, +28% YoY \u2014 SURPASSES PUBLIC TRANSPORTATION FOR FIRST TIME",
@@ -23070,5 +23025,40 @@
     "headline": "CONGRESS PUSHES EXTRA $2B FOR NSA ON AI THREATS AFTER CLASSIFIED ENCRYPTION BRIEFINGS",
     "source": "@AndrewCurran_",
     "url": "https://x.com/AndrewCurran_/status/2131236565510987917"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-11 23:16:36 UTC",
+    "headline": "OPENAI RELEASES GPT-6.3 ASTRA; ROLLS OUT IN CHATGPT AND CODEX WITH 3X USAGE LIMITS VS GPT-6.2",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2131466959531442389"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-11 23:16:36 UTC",
+    "headline": "GPT-6.3 ASTRA 'PERSISTENT MODE' CAN WORK ON ONE REQUEST FOR OVER A DAY; API PRICE UNCHANGED FROM GPT-6.2",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2131479151567843480"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-11 23:16:36 UTC",
+    "headline": "WHITE HOUSE ISSUES NSPM-19 ORDERING AGENCIES TO HARDEN SYSTEMS FOR 'ERA OF SUPER INTELLIGENCE'",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2131511935833387159"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-11 23:16:36 UTC",
+    "headline": "WHITE HOUSE WEIGHS INDUSTRY-FUNDED NONPROFIT AI SAFETY INSTITUTE TO SET STANDARDS",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2131519327862157326"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-11 23:16:36 UTC",
+    "headline": "COMMERCE IMPOSES WORLDWIDE EXPORT CONTROLS ON QUANTUM, BACKSIDE-POWER CHIP TECH EFFECTIVE DEC 15",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2131490378922754053"
   }
 ]
