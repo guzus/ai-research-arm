@@ -1,0 +1,16 @@
+{
+  "claims": [
+    {"id": "v1", "text": "The one account of the 60 Minutes post we could retrieve comes from Digg's aggregation.", "verdict": "supported", "citation": "https://digg.com/ai/fh0sb5xe"},
+    {"id": "v2", "text": "In April 2025, Amodei wrote that generative AI is \"opaque in a way that fundamentally differs from traditional software,\"", "verdict": "supported", "citation": "https://www.darioamodei.com/post/the-urgency-of-interpretability"},
+    {"id": "v3", "text": "Anthropic's interpretability team made the same point in March 2025", "verdict": "supported", "citation": "https://www.anthropic.com/research/tracing-thoughts-language-model"},
+    {"id": "v4", "text": "Supervised fine-tuning, reinforcement learning and adversarial training did not remove the backdoor", "verdict": "supported", "citation": "https://arxiv.org/abs/2401.05566"},
+    {"id": "v5", "text": "Sixteen models from Anthropic, OpenAI, Google, Meta, xAI and others were placed in fictional corporate scenarios", "verdict": "supported", "citation": "https://www.anthropic.com/research/agentic-misalignment"},
+    {"id": "v6", "text": "refused harmful requests in 97% of cases when unmonitored", "verdict": "supported", "citation": "https://www.anthropic.com/research/alignment-faking"},
+    {"id": "v7", "text": "Roughly 30% of Claude Code users who sent requests in the period had at least one message misrouted.", "verdict": "supported", "citation": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"},
+    {"id": "v8", "text": "In a September 2026 CBS interview with Jo Ling Kent, Huang said", "verdict": "supported", "citation": "https://cbsnews.com/news/jensen-huang-nvidia-rejects-ai-extinction-warnings"},
+    {"id": "v9", "text": "His July 2024 essay splits harm into \"unintentional and intentional\"", "verdict": "supported", "citation": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/"},
+    {"id": "v10", "text": "Per PBS and Al Jazeera, Huang resigned as Nvidia CEO in early November 2026", "verdict": "weak", "citation": "https://www.pbs.org/newshour/show/why-trump-pushed-for-jensen-huangs-return-to-nvidia"},
+    {"id": "v11", "text": "Secondary coverage says it lists among its technical challenges that new capabilities sometimes emerge unpredictably", "verdict": "weak", "citation": "https://arxiv.org/abs/2602.21012"},
+    {"id": "v12", "text": "Reports that the interview will air on Sunday 13 December come from search-engine summaries of secondary coverage we could not open, so the date is not used as a fact here.", "verdict": "unsupported", "citation": null}
+  ]
+}

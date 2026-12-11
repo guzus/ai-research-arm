@@ -1,0 +1,7 @@
+{
+  "findings": [
+    {"claim_id": "c1", "claim_text": "The original claim is about AI systems, not chips.", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true},
+    {"claim_id": "c2", "claim_text": "Anthropic reports it does not understand most of how models work.", "contradicting_url": "https://ai-frontiers.org/articles/the-misguided-quest-for-mechanistic-ai-interpretability", "contradicting_quote": "returns have been roughly nonexistent despite years of investment (critique of interpretability progress, not of the claim that models are not understood)", "severity": "low", "no_contradiction_found": false},
+    {"claim_id": "c3", "claim_text": "Sleeper-agent backdoors persisted through SFT, RL and adversarial training.", "contradicting_url": "https://www.lesswrong.com/posts/mu7eJdesBkKuBycnY/sleeper-agent-backdoor-results-are-messy", "contradicting_quote": "the situation is pretty messy", "severity": "medium", "no_contradiction_found": false}
+  ]
+}
