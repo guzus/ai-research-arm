@@ -1,9 +1,46 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T05:49:00Z",
+  "updated_at": "2026-12-11T23:53:00Z",
   "degraded": false,
-  "latest": "2026-12-11-0549",
+  "latest": "2026-12-11-2353",
   "bulletins": [
+    {
+      "id": "2026-12-11-2353",
+      "aired_at": "2026-12-11T23:53:00Z",
+      "headline": "OpenAI ships GPT-6.3 Astra with day-long persistent mode; White House reportedly weighs NSPM-19 cyber order and a safety institute",
+      "path": "bulletins/2026-12-11/2353.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-11-2353.mp3",
+        "bytes": 972093,
+        "duration_s": 161.9,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 79.73,
+            "lines": [
+              0,
+              7
+            ]
+          },
+          {
+            "start_s": 81.18,
+            "end_s": 155.37,
+            "lines": [
+              8,
+              16
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "openai-gpt-6-3-astra-launch",
+        "ai-cyber-risk-and-key-theft",
+        "black-forest-labs-mimic-robotics"
+      ],
+      "kinds": [
+        "twitter"
+      ]
+    },
     {
       "id": "2026-12-11-0549",
       "aired_at": "2026-12-11T05:49:00Z",

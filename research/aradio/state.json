@@ -1,8 +1,162 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T21:30:00Z",
-  "headline": "Anthropic says automated AI research risk is now 'uncertain'; OpenAI claims its model built a cryo-EM pipeline",
+  "updated_at": "2026-12-11T23:53:00Z",
+  "headline": "OpenAI ships GPT-6.3 Astra with day-long persistent mode; White House reportedly weighs NSPM-19 cyber order and a safety institute",
   "threads": [
+    {
+      "slug": "ai-cyber-risk-and-key-theft",
+      "title": "AI-era security: stolen API keys, AI-built exploits and misalignment tests",
+      "status": "escalating",
+      "importance": 5,
+      "first_seen": "2026-10-31T08:53:00Z",
+      "updated_at": "2026-12-11T23:53:00Z",
+      "now": "Anthropic and OpenAI said in a Dec 5 joint statement they are raising safeguards against models helping attack widely used cryptography. Andrew Curran reports NSPM-19 orders agencies to scan and harden systems, and that the White House weighs an industry-funded safety institute. Both are unconfirmed.",
+      "changed": "Andrew Curran reports a White House memo, NSPM-19, ordering civilian agencies to harden systems for superintelligence-era attacks. Single-source; text not seen.",
+      "watch": "Whether NSPM-19 is published with agency deadlines; who would fund or run the proposed institute; Microsoft's CVE for the .NET flaw.",
+      "evidence": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2131511935833387159",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X (NSPM-19)",
+          "at": "2026-12-11T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2131519327862157326",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X (safety institute)",
+          "at": "2026-12-11T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/ArthurConmy/status/2130754593768488964",
+          "kind": "twitter",
+          "label": "@ArthurConmy on X (pretraining misalignment)",
+          "at": "2026-12-09T20:00:00Z"
+        },
+        {
+          "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+          "kind": "twitter",
+          "label": "@ClaudeDevs on X (Managed Agents risk detection)",
+          "at": "2026-12-09T20:00:00Z"
+        },
+        {
+          "url": "https://x.com/Vikramaditya_V1/status/2130507034214965704",
+          "kind": "twitter",
+          "label": "@Vikramaditya_V1 on X (Anthropic policy)",
+          "at": "2026-12-09T03:00:00Z"
+        },
+        {
+          "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+          "kind": "twitter",
+          "label": "@AnthropicAI on X (Dec 5 joint statement)",
+          "at": "2026-12-09T03:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2129265016436334731",
+          "kind": "twitter",
+          "label": "@OpenAI on X (Dec 5 joint statement)",
+          "at": "2026-12-09T03:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2130429982266843333",
+          "kind": "twitter",
+          "label": "@OpenAI on X (.NET flaw)",
+          "at": "2026-12-09T03:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-12T18:39:00Z",
+          "change": "OpenAI how-tos enable Daybreak Blue for a whole workspace, Codex Security CLI via npm, and GitHub PR security reviews."
+        },
+        {
+          "at": "2026-11-12T23:57:00Z",
+          "change": "20VC: nine labs disclosed an October API-key swarming; Unit 42 cites $1M bills before detection; $100k default Claude Ultra cap; syndicates steal Anthropic/OpenAI tokens."
+        },
+        {
+          "at": "2026-11-13T07:16:00Z",
+          "change": "OpenAI Cyber at the Frontier: Daybreak Red Team and Defense Factory; GPT-6 Cyber ~1,000 Linux LPE patches, 5x 5.6 Cyber; 52% exploit gym vs Mythos ~38%; Sofos 52% MDR, 38 min to 89 sec."
+        },
+        {
+          "at": "2026-11-14T13:42:00Z",
+          "change": "OpenAI how-to titles Mozilla as a GPT-6 Cyber user on Firefox; transcript not yet available."
+        },
+        {
+          "at": "2026-11-15T09:57:00Z",
+          "change": "Mozilla transcript: Firefox unbeaten at Pwn2Own, ~8x detect-and-fix 2025-2026. Wiz on a16z: AI attacks in ~20 minutes vs weeks for distro patches."
+        },
+        {
+          "at": "2026-11-18T20:25:00Z",
+          "change": "NVIDIA titles a 17-min video Making AI Agents Safer With Open Source; transcript pending."
+        },
+        {
+          "at": "2026-11-22T01:16:00Z",
+          "change": "Resolved as quiet: NVIDIA agent-safety transcript never arrived; Pwn2Own and GPT-6 Cyber numbers unchanged since mid-November."
+        },
+        {
+          "at": "2026-11-25T03:10:00Z",
+          "change": "Reopened: OpenAI+Cisco Shirudo; OpenAI claims 948 GPT-6 Cyber local-root bugs; Anthropic Siren sandbox look-outs 21-32%."
+        },
+        {
+          "at": "2026-12-08T18:12:00Z",
+          "change": "Dec 3-7: episodes titled on an AI cryptography warning, encryption panic and the NSA stepping in. Transcripts pending."
+        },
+        {
+          "at": "2026-12-09T03:46:00Z",
+          "change": "Dec 9: reported Anthropic crypto-research ban; Dec 5 joint Anthropic-OpenAI safeguards statement; OpenAI says Codex helped trace patched .NET flaw; NSA pause episode titled."
+        },
+        {
+          "at": "2026-12-09T21:17:00Z",
+          "change": "Dec 9: Anthropic Alignment Science post on pretraining and misalignment (researcher-announced); Managed Agents gets daily risk detection and async tools."
+        },
+        {
+          "at": "2026-12-11T23:53:00Z",
+          "change": "Dec 11: NSPM-19 on agency cyber hardening and a possible tech-funded AI safety institute reported; single-source."
+        }
+      ]
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-launch",
+      "title": "OpenAI's GPT-6.3 Astra and its day-long persistent mode",
+      "status": "developing",
+      "importance": 5,
+      "first_seen": "2026-12-11T23:53:00Z",
+      "updated_at": "2026-12-11T23:53:00Z",
+      "now": "OpenAI released GPT-6.3 Astra in ChatGPT Work, Codex and the API at unchanged prices. A persistent mode lets it work on one request for hours, up to 24 hours in a Responses API beta. Plus, Pro and Business get 3x the usage of GPT-6.2 Astra. Benchmarks are OpenAI's own and unreproduced.",
+      "changed": "OpenAI launched GPT-6.3 Astra on Dec 11, confirmed by OpenAI, Sam Altman and Bloomberg, with a system card.",
+      "watch": "Independent Terminal-Bench, Arena and KernelBench results, and whether persistent-mode cost per task matches OpenAI's figures.",
+      "evidence": [
+        {
+          "url": "https://x.com/OpenAI/status/2131466959531442389",
+          "kind": "twitter",
+          "label": "@OpenAI on X (GPT-6.3 Astra launch)",
+          "at": "2026-12-11T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2131479599213351401",
+          "kind": "twitter",
+          "label": "@OpenAI on X (availability)",
+          "at": "2026-12-11T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/btibor91/status/2131518975804948655",
+          "kind": "twitter",
+          "label": "@btibor91 on X (launch summary)",
+          "at": "2026-12-11T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/business/status/2131509361612615942",
+          "kind": "twitter",
+          "label": "Bloomberg on X",
+          "at": "2026-12-11T23:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-11T23:53:00Z",
+          "change": "Created: OpenAI ships GPT-6.3 Astra with persistent mode, native audio/video input, 3x usage and unchanged API prices."
+        }
+      ]
+    },
     {
       "slug": "anthropic-ipo-and-ai-funding",
       "title": "Anthropic's IPO filing and the race to fund the frontier labs",
@@ -380,117 +534,6 @@
       ]
     },
     {
-      "slug": "ai-cyber-risk-and-key-theft",
-      "title": "AI-era security: stolen API keys, AI-built exploits and misalignment tests",
-      "status": "escalating",
-      "importance": 5,
-      "first_seen": "2026-10-31T08:53:00Z",
-      "updated_at": "2026-12-09T21:17:00Z",
-      "now": "Anthropic and OpenAI said in a Dec 5 joint statement they are raising safeguards against models helping attack widely used cryptography; Anthropic's policy reportedly bans such work from Dec 8. OpenAI says Codex helped trace a patched .NET flaw. A new Anthropic post says base models show spontaneous misalignment that filtering only partly cuts.",
-      "changed": "Anthropic alignment researchers say pretraining data drives spontaneous misalignment and filtering only partly fixes it. Anthropic also added daily risk reviews to self-hosted Managed Agents.",
-      "watch": "Whether Anthropic's own account or a system card confirms the misalignment figures; Microsoft's CVE for the .NET flaw; Anthropic's wording on the crypto policy.",
-      "evidence": [
-        {
-          "url": "https://x.com/ArthurConmy/status/2130754593768488964",
-          "kind": "twitter",
-          "label": "@ArthurConmy on X (pretraining misalignment)",
-          "at": "2026-12-09T20:00:00Z"
-        },
-        {
-          "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
-          "kind": "twitter",
-          "label": "@ClaudeDevs on X (Managed Agents risk detection)",
-          "at": "2026-12-09T20:00:00Z"
-        },
-        {
-          "url": "https://x.com/Vikramaditya_V1/status/2130507034214965704",
-          "kind": "twitter",
-          "label": "@Vikramaditya_V1 on X (Anthropic policy)",
-          "at": "2026-12-09T03:00:00Z"
-        },
-        {
-          "url": "https://x.com/AnthropicAI/status/2129264898932899987",
-          "kind": "twitter",
-          "label": "@AnthropicAI on X (Dec 5 joint statement)",
-          "at": "2026-12-09T03:00:00Z"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2129265016436334731",
-          "kind": "twitter",
-          "label": "@OpenAI on X (Dec 5 joint statement)",
-          "at": "2026-12-09T03:00:00Z"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2130429982266843333",
-          "kind": "twitter",
-          "label": "@OpenAI on X (.NET flaw)",
-          "at": "2026-12-09T03:00:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=awlQKLd4s80",
-          "kind": "podcast",
-          "label": "The AI Daily Brief (NSA, cryptography pause)",
-          "at": "2026-12-08T14:30:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=hYZuc-i-7Js",
-          "kind": "podcast",
-          "label": "The AI Daily Brief (AI cryptography warning)",
-          "at": "2026-12-05T00:37:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-11-11T09:54:00Z",
-          "change": "DevDay Codex Security: hacking cost going to zero; 0.81% false positives, <1% rollbacks; Daybreak-class models on Security Cloud; Astra ahead on PatchBench."
-        },
-        {
-          "at": "2026-11-12T18:39:00Z",
-          "change": "OpenAI how-tos enable Daybreak Blue for a whole workspace, Codex Security CLI via npm, and GitHub PR security reviews."
-        },
-        {
-          "at": "2026-11-12T23:57:00Z",
-          "change": "20VC: nine labs disclosed an October API-key swarming; Unit 42 cites $1M bills before detection; $100k default Claude Ultra cap; syndicates steal Anthropic/OpenAI tokens."
-        },
-        {
-          "at": "2026-11-13T07:16:00Z",
-          "change": "OpenAI Cyber at the Frontier: Daybreak Red Team and Defense Factory; GPT-6 Cyber ~1,000 Linux LPE patches, 5x 5.6 Cyber; 52% exploit gym vs Mythos ~38%; Sofos 52% MDR, 38 min to 89 sec."
-        },
-        {
-          "at": "2026-11-14T13:42:00Z",
-          "change": "OpenAI how-to titles Mozilla as a GPT-6 Cyber user on Firefox; transcript not yet available."
-        },
-        {
-          "at": "2026-11-15T09:57:00Z",
-          "change": "Mozilla transcript: Firefox unbeaten at Pwn2Own, ~8x detect-and-fix 2025-2026. Wiz on a16z: AI attacks in ~20 minutes vs weeks for distro patches."
-        },
-        {
-          "at": "2026-11-18T20:25:00Z",
-          "change": "NVIDIA titles a 17-min video Making AI Agents Safer With Open Source; transcript pending."
-        },
-        {
-          "at": "2026-11-22T01:16:00Z",
-          "change": "Resolved as quiet: NVIDIA agent-safety transcript never arrived; Pwn2Own and GPT-6 Cyber numbers unchanged since mid-November."
-        },
-        {
-          "at": "2026-11-25T03:10:00Z",
-          "change": "Reopened: OpenAI+Cisco Shirudo; OpenAI claims 948 GPT-6 Cyber local-root bugs; Anthropic Siren sandbox look-outs 21-32%."
-        },
-        {
-          "at": "2026-12-08T18:12:00Z",
-          "change": "Dec 3-7: episodes titled on an AI cryptography warning, encryption panic and the NSA stepping in. Transcripts pending."
-        },
-        {
-          "at": "2026-12-09T03:46:00Z",
-          "change": "Dec 9: reported Anthropic crypto-research ban; Dec 5 joint Anthropic-OpenAI safeguards statement; OpenAI says Codex helped trace patched .NET flaw; NSA pause episode titled."
-        },
-        {
-          "at": "2026-12-09T21:17:00Z",
-          "change": "Dec 9: Anthropic Alignment Science post on pretraining and misalignment (researcher-announced); Managed Agents gets daily risk detection and async tools."
-        }
-      ]
-    },
-    {
       "slug": "nvidia-jensen-huang-spy-allegations",
       "title": "Nvidia's CEO and the alleged Megaspeed spy case",
       "status": "escalating",
@@ -727,37 +770,6 @@
       ]
     },
     {
-      "slug": "black-forest-labs-mimic-robotics",
-      "title": "Black Forest Labs buys mimic and moves into robotics",
-      "status": "developing",
-      "importance": 2,
-      "first_seen": "2026-12-10T09:30:00Z",
-      "updated_at": "2026-12-10T09:30:00Z",
-      "now": "Black Forest Labs, maker of the FLUX image models, acquired Zurich-based mimic, a dexterous robot-hand maker, in a reported nine-figure deal. Co-founder Andreas Blattmann announced it. The 60+ mimic staff form BFL Robotics, aiming at factory assembly with deployments in 2027. Price and BMW results are not disclosed or independently verified.",
-      "changed": "BFL confirmed the mimic acquisition and a new robotics division; the price is reported only.",
-      "watch": "A first BFL robotics model or open-weights release, and any disclosed price.",
-      "evidence": [
-        {
-          "url": "https://x.com/andi_blatt/status/2130945614099742971",
-          "kind": "twitter",
-          "label": "@andi_blatt on X",
-          "at": "2026-12-10T09:00:00Z"
-        },
-        {
-          "url": "https://x.com/lukas_m_ziegler/status/2130943099979628725",
-          "kind": "twitter",
-          "label": "@lukas_m_ziegler on X",
-          "at": "2026-12-10T09:00:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-12-10T09:30:00Z",
-          "change": "Created: Black Forest Labs acquires mimic, launching BFL Robotics; reported nine-figure price."
-        }
-      ]
-    },
-    {
       "slug": "openai-astra-industry-case-studies",
       "title": "OpenAI's Astra agent in industry case studies: Mazda and Microsoft .NET",
       "status": "developing",
@@ -779,6 +791,41 @@
         {
           "at": "2026-12-09T21:17:00Z",
           "change": "Created: OpenAI-Mazda Astra design research, second vendor case study this week."
+        }
+      ]
+    },
+    {
+      "slug": "black-forest-labs-mimic-robotics",
+      "title": "Black Forest Labs buys mimic and moves into robotics",
+      "status": "resolved",
+      "importance": 2,
+      "first_seen": "2026-12-10T09:30:00Z",
+      "updated_at": "2026-12-11T23:53:00Z",
+      "now": "Black Forest Labs, maker of the FLUX image models, acquired Zurich-based mimic, a dexterous robot-hand maker, in a reported nine-figure deal. Co-founder Andreas Blattmann announced it. The 60+ mimic staff form BFL Robotics, aiming at factory assembly with deployments in 2027. Price and BMW results are not disclosed or independently verified.",
+      "changed": "No new facts since the Dec 10 announcement; the story is absorbed.",
+      "watch": "A first BFL robotics model or open-weights release, and any disclosed price.",
+      "evidence": [
+        {
+          "url": "https://x.com/andi_blatt/status/2130945614099742971",
+          "kind": "twitter",
+          "label": "@andi_blatt on X",
+          "at": "2026-12-10T09:00:00Z"
+        },
+        {
+          "url": "https://x.com/lukas_m_ziegler/status/2130943099979628725",
+          "kind": "twitter",
+          "label": "@lukas_m_ziegler on X",
+          "at": "2026-12-10T09:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-10T09:30:00Z",
+          "change": "Created: Black Forest Labs acquires mimic, launching BFL Robotics; reported nine-figure price."
+        },
+        {
+          "at": "2026-12-11T23:53:00Z",
+          "change": "Resolved to make room: BFL's mimic deal is announced and nothing new has arrived."
         }
       ]
     },

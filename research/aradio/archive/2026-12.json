@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-11T21:30:00Z",
+  "updated_at": "2026-12-11T23:53:00Z",
   "threads": [
     {
       "slug": "labs-automating-ai-research",
@@ -365,6 +365,13 @@
       "at": "2026-11-10T21:05:00Z",
       "change": "Big Technology: Kalshi December-IPO odds 90% to 57%; WSJ skepticism of $1.5T; host calls Nov 19 at $1.3T; Meter 2x Oct pace, 80% from internal AI.",
       "archived_at": "2026-12-11T21:30:00Z"
+    },
+    {
+      "slug": "ai-cyber-risk-and-key-theft",
+      "first_seen": "2026-10-31T08:53:00Z",
+      "at": "2026-11-11T09:54:00Z",
+      "change": "DevDay Codex Security: hacking cost going to zero; 0.81% false positives, <1% rollbacks; Daybreak-class models on Security Cloud; Astra ahead on PatchBench.",
+      "archived_at": "2026-12-11T23:53:00Z"
     }
   ]
 }
