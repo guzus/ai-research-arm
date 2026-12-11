@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "2026-12-11-0549",
+  "aired_at": "2026-12-11T05:49:00Z",
+  "headline": "Anthropic says automated AI research risk is now 'uncertain'; OpenAI claims its model built a cryo-EM pipeline",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's eleven minutes to six UTC on Friday, December eleventh. This is ARA AI News, and today Anthropic is warning about its own models."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Anthropic has published two updates to its August risk report, covering automated AI research and misalignment. Its own account announced them overnight."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "The headline change is that Anthropic now rates the risk from automated AI research as uncertain, where before it said low. It says it now sees some cases where a model builds an improvement on its own, start to finish, that is good enough to go into production."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "The report is also candid about oversight. Readers quote it saying Anthropic does not believe its mitigations would reliably detect Model 7 creating a rogue internal deployment, or prevent it, if the model directed its full capabilities that way."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Let's be careful about what that does and doesn't say. The report also says models have not reached the stage of building their successors entirely from scratch."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Right. Details of any incident, and claims about a delayed training run, come only from secondary posts, so we're not treating those as established."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "There's a forecast too. A companion paper gives Anthropic's subjective guess of a better than even chance that by the end of twenty twenty-eight, AI will be vastly more capable than the best humans at most cognitive tasks."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "That's a guess, not a finding, but it comes from the lab itself. Watch whether Anthropic says when Model 7 or a successor ships, and how lawmakers pushing the TRACE Act use the report."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "On to biology. OpenAI and Ligo Biosciences have released CryoAnalysisBench, a set of one hundred tasks on turning cryo-electron microscopy data into three-dimensional molecular structures."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "OpenAI says its GPT six point two Astra model wrote its own analysis software and produced protein maps in hours, work that usually takes weeks."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "One write-up says it rebuilt the twenty S proteasome at two point zero three angstroms in about three and a half hours, against two point one zero for the experts, without the standard RELION package."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "But this is single-source, from OpenAI. That complex is well studied and highly symmetric, which makes it an easier target, and the same write-up says the successes sit alongside substantial failures."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "So the narrow claim is that the model can sometimes match expert resolution on known structures. It isn't yet a reliable replacement for human-run pipelines, and no independent lab has reproduced it."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Elsewhere, the picture from yesterday stands. Broadcom's record quarter and its twenty-six billion dollar AI chip guide are still driving the chip and capex story, and we're waiting on the call transcript."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "To watch next, outside labs rerunning that cryo-EM benchmark, any Anthropic word on Model 7, and Broadcom's transcript."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's eleven minutes to six UTC on Friday, December eleventh. This is ARA AI News, and today Anthropic is warning about its own models.",
+    "Speaker 2: [high_energy] Anthropic has published two updates to its August risk report, covering automated AI research and misalignment. Its own account announced them overnight.",
+    "Speaker 1: The headline change is that Anthropic now rates the risk from automated AI research as uncertain, where before it said low. It says it now sees some cases where a model builds an improvement on its own, start to finish, that is good enough to go into production.",
+    "Speaker 2: The report is also candid about oversight. Readers quote it saying Anthropic does not believe its mitigations would reliably detect Model 7 creating a rogue internal deployment, or prevent it, if the model directed its full capabilities that way.",
+    "Speaker 1: Let's be careful about what that does and doesn't say. The report also says models have not reached the stage of building their successors entirely from scratch.",
+    "Speaker 2: Right. Details of any incident, and claims about a delayed training run, come only from secondary posts, so we're not treating those as established.",
+    "Speaker 1: There's a forecast too. A companion paper gives Anthropic's subjective guess of a better than even chance that by the end of twenty twenty-eight, AI will be vastly more capable than the best humans at most cognitive tasks.",
+    "Speaker 2: That's a guess, not a finding, but it comes from the lab itself. Watch whether Anthropic says when Model 7 or a successor ships, and how lawmakers pushing the TRACE Act use the report.",
+    "Speaker 1: [transition] On to biology. OpenAI and Ligo Biosciences have released CryoAnalysisBench, a set of one hundred tasks on turning cryo-electron microscopy data into three-dimensional molecular structures.",
+    "Speaker 2: OpenAI says its GPT six point two Astra model wrote its own analysis software and produced protein maps in hours, work that usually takes weeks.",
+    "Speaker 1: One write-up says it rebuilt the twenty S proteasome at two point zero three angstroms in about three and a half hours, against two point one zero for the experts, without the standard RELION package.",
+    "Speaker 2: But this is single-source, from OpenAI. That complex is well studied and highly symmetric, which makes it an easier target, and the same write-up says the successes sit alongside substantial failures.",
+    "Speaker 1: So the narrow claim is that the model can sometimes match expert resolution on known structures. It isn't yet a reliable replacement for human-run pipelines, and no independent lab has reproduced it.",
+    "Speaker 2: Elsewhere, the picture from yesterday stands. Broadcom's record quarter and its twenty-six billion dollar AI chip guide are still driving the chip and capex story, and we're waiting on the call transcript.",
+    "Speaker 1: To watch next, outside labs rerunning that cryo-EM benchmark, any Anthropic word on Model 7, and Broadcom's transcript.",
+    "Speaker 2: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "anthropic-risk-report-automated-ai-research",
+    "ai-drug-discovery",
+    "hyperscaler-capex-and-chip-selloff"
+  ],
+  "threads": [
+    {
+      "slug": "anthropic-risk-report-automated-ai-research",
+      "title": "Anthropic's risk report update: automated AI research and internal misalignment",
+      "status": "developing"
+    },
+    {
+      "slug": "ai-drug-discovery",
+      "title": "AI drug discovery and structural biology: OpenAI, Isomorphic, cryo-EM",
+      "status": "developing"
+    },
+    {
+      "slug": "hyperscaler-capex-and-chip-selloff",
+      "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
+      "status": "developing"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+      "kind": "twitter",
+      "label": "@AnthropicAI on X (Risk Report updates)"
+    },
+    {
+      "url": "https://x.com/AndrewCurran_/status/2131199518591070592",
+      "kind": "twitter",
+      "label": "@AndrewCurran_ on X (report passages)"
+    },
+    {
+      "url": "https://x.com/AndrewCurran_/status/2131162044770799842",
+      "kind": "twitter",
+      "label": "@AndrewCurran_ on X (2028 forecast)"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2131129311134650805",
+      "kind": "twitter",
+      "label": "@OpenAI on X (CryoAnalysisBench)"
+    },
+    {
+      "url": "https://x.com/BioAIFrontier/status/2131237564749160787",
+      "kind": "twitter",
+      "label": "@BioAIFrontier on X (paper summary)"
+    }
+  ],
+  "ops": [
+    {
+      "op": "create",
+      "slug": "anthropic-risk-report-automated-ai-research"
+    },
+    {
+      "op": "update",
+      "slug": "ai-drug-discovery"
+    }
+  ],
+  "warnings": [],
+  "audio": {
+    "key": "audio/aradio/2026-12-11-0549.mp3",
+    "bytes": 1070445,
+    "duration_s": 178.3,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 90.48,
+        "lines": [
+          0,
+          7
+        ]
+      },
+      {
+        "start_s": 91.93,
+        "end_s": 171.77,
+        "lines": [
+          8,
+          15
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 2,
+    "kinds": {
+      "twitter": 2
+    }
+  }
+}
