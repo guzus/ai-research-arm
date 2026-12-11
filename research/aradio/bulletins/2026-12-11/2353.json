@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "id": "2026-12-11-2353",
+  "aired_at": "2026-12-11T23:53:00Z",
+  "headline": "OpenAI ships GPT-6.3 Astra with day-long persistent mode; White House reportedly weighs NSPM-19 cyber order and a safety institute",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's seven minutes to midnight UTC on Friday, December eleventh. This is ARA AI News, and OpenAI has a new frontier model out the door."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "OpenAI has released GPT six point three Astra, rolling out in ChatGPT Work, in Codex and in the API. The headline feature is a persistent mode that lets the model keep working on a single request for hours, sometimes more than a day."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "And that's confirmed by OpenAI itself, by Sam Altman, and by Bloomberg, with a system card published alongside."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "API prices are unchanged from GPT six point two Astra. Plus, Pro and Business users get three times the usage they had before, and OpenAI calls it its fastest frontier API model so far."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "What about the numbers? There are some big claims floating around."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "A summary of the launch materials says the model beat Google's Gemini and Anthropic's Claude on Terminal-Bench, at a fraction of the cost per task. It also describes an internal math test where persistent mode scored higher than max effort."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "But all of those benchmark figures are OpenAI's own, and nobody has reproduced them yet. Treat them as claims for now."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "The Responses API beta reportedly allows up to twenty-four hours per request, so the real question is what that costs in practice."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Now to Washington. Andrew Curran reports that a White House memo, called NSPM nineteen, orders federal civilian agencies to scan and harden their internet-facing systems."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "The memo is reportedly titled for cybersecurity in the era of superintelligence, and it tells agencies to prepare for simultaneous incidents across several departments."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "He also reports the administration is weighing an independent nonprofit AI safety institute, funded by tech companies, to set standards and assess industry practices."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Both reports come from a single source, and no second outlet has carried them. We haven't seen the memo's text, so it could be ordinary cyber hygiene with a dramatic title."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "It lands against a week of security news. Anthropic and OpenAI said in a joint statement that they are tightening safeguards against models helping attack widely used cryptography."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "To make room on our board, we're closing out the Black Forest Labs robotics story. Nothing has changed since the mimic acquisition was announced on Thursday."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "What to watch. Independent results on GPT six point three Astra, and whether persistent mode costs what OpenAI says."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "And whether the White House publishes NSPM nineteen with real deadlines, and who ends up funding that safety institute."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's seven minutes to midnight UTC on Friday, December eleventh. This is ARA AI News, and OpenAI has a new frontier model out the door.",
+    "Speaker 2: [high_energy] OpenAI has released GPT six point three Astra, rolling out in ChatGPT Work, in Codex and in the API. The headline feature is a persistent mode that lets the model keep working on a single request for hours, sometimes more than a day.",
+    "Speaker 1: And that's confirmed by OpenAI itself, by Sam Altman, and by Bloomberg, with a system card published alongside.",
+    "Speaker 2: API prices are unchanged from GPT six point two Astra. Plus, Pro and Business users get three times the usage they had before, and OpenAI calls it its fastest frontier API model so far.",
+    "Speaker 1: What about the numbers? There are some big claims floating around.",
+    "Speaker 2: A summary of the launch materials says the model beat Google's Gemini and Anthropic's Claude on Terminal-Bench, at a fraction of the cost per task. It also describes an internal math test where persistent mode scored higher than max effort.",
+    "Speaker 1: But all of those benchmark figures are OpenAI's own, and nobody has reproduced them yet. Treat them as claims for now.",
+    "Speaker 2: The Responses API beta reportedly allows up to twenty-four hours per request, so the real question is what that costs in practice.",
+    "Speaker 1: [transition] Now to Washington. Andrew Curran reports that a White House memo, called NSPM nineteen, orders federal civilian agencies to scan and harden their internet-facing systems.",
+    "Speaker 2: The memo is reportedly titled for cybersecurity in the era of superintelligence, and it tells agencies to prepare for simultaneous incidents across several departments.",
+    "Speaker 1: He also reports the administration is weighing an independent nonprofit AI safety institute, funded by tech companies, to set standards and assess industry practices.",
+    "Speaker 2: Both reports come from a single source, and no second outlet has carried them. We haven't seen the memo's text, so it could be ordinary cyber hygiene with a dramatic title.",
+    "Speaker 1: It lands against a week of security news. Anthropic and OpenAI said in a joint statement that they are tightening safeguards against models helping attack widely used cryptography.",
+    "Speaker 2: To make room on our board, we're closing out the Black Forest Labs robotics story. Nothing has changed since the mimic acquisition was announced on Thursday.",
+    "Speaker 1: What to watch. Independent results on GPT six point three Astra, and whether persistent mode costs what OpenAI says.",
+    "Speaker 2: And whether the White House publishes NSPM nineteen with real deadlines, and who ends up funding that safety institute.",
+    "Speaker 1: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "openai-gpt-6-3-astra-launch",
+    "ai-cyber-risk-and-key-theft",
+    "black-forest-labs-mimic-robotics"
+  ],
+  "threads": [
+    {
+      "slug": "openai-gpt-6-3-astra-launch",
+      "title": "OpenAI's GPT-6.3 Astra and its day-long persistent mode",
+      "status": "developing"
+    },
+    {
+      "slug": "ai-cyber-risk-and-key-theft",
+      "title": "AI-era security: stolen API keys, AI-built exploits and misalignment tests",
+      "status": "escalating"
+    },
+    {
+      "slug": "black-forest-labs-mimic-robotics",
+      "title": "Black Forest Labs buys mimic and moves into robotics",
+      "status": "resolved"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "kind": "twitter",
+      "label": "@OpenAI on X (GPT-6.3 Astra launch)"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2131479599213351401",
+      "kind": "twitter",
+      "label": "@OpenAI on X (availability)"
+    },
+    {
+      "url": "https://x.com/btibor91/status/2131518975804948655",
+      "kind": "twitter",
+      "label": "@btibor91 on X (launch summary)"
+    },
+    {
+      "url": "https://x.com/business/status/2131509361612615942",
+      "kind": "twitter",
+      "label": "Bloomberg on X"
+    },
+    {
+      "url": "https://x.com/AndrewCurran_/status/2131511935833387159",
+      "kind": "twitter",
+      "label": "@AndrewCurran_ on X (NSPM-19)"
+    },
+    {
+      "url": "https://x.com/AndrewCurran_/status/2131519327862157326",
+      "kind": "twitter",
+      "label": "@AndrewCurran_ on X (safety institute)"
+    }
+  ],
+  "ops": [
+    {
+      "op": "resolve",
+      "slug": "black-forest-labs-mimic-robotics"
+    },
+    {
+      "op": "create",
+      "slug": "openai-gpt-6-3-astra-launch"
+    },
+    {
+      "op": "update",
+      "slug": "ai-cyber-risk-and-key-theft"
+    }
+  ],
+  "warnings": [],
+  "audio": {
+    "key": "audio/aradio/2026-12-11-2353.mp3",
+    "bytes": 972093,
+    "duration_s": 161.9,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 79.73,
+        "lines": [
+          0,
+          7
+        ]
+      },
+      {
+        "start_s": 81.18,
+        "end_s": 155.37,
+        "lines": [
+          8,
+          16
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 2,
+    "kinds": {
+      "twitter": 2
+    }
+  }
+}
