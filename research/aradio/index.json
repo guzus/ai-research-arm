@@ -1,9 +1,46 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T04:36:00Z",
+  "updated_at": "2026-12-11T05:49:00Z",
   "degraded": false,
-  "latest": "2026-12-10-0436",
+  "latest": "2026-12-11-0549",
   "bulletins": [
+    {
+      "id": "2026-12-11-0549",
+      "aired_at": "2026-12-11T05:49:00Z",
+      "headline": "Anthropic says automated AI research risk is now 'uncertain'; OpenAI claims its model built a cryo-EM pipeline",
+      "path": "bulletins/2026-12-11/0549.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-11-0549.mp3",
+        "bytes": 1070445,
+        "duration_s": 178.3,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 90.48,
+            "lines": [
+              0,
+              7
+            ]
+          },
+          {
+            "start_s": 91.93,
+            "end_s": 171.77,
+            "lines": [
+              8,
+              15
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "anthropic-risk-report-automated-ai-research",
+        "ai-drug-discovery",
+        "hyperscaler-capex-and-chip-selloff"
+      ],
+      "kinds": [
+        "twitter"
+      ]
+    },
     {
       "id": "2026-12-10-0436",
       "aired_at": "2026-12-10T04:36:00Z",

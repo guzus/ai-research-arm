@@ -1,8 +1,45 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T23:17:00Z",
-  "headline": "Broadcom posts record $35.4B quarter, guides AI chip revenue to $26B; podcasts title an Anthropic math claim",
+  "updated_at": "2026-12-11T05:49:00Z",
+  "headline": "Anthropic says automated AI research risk is now 'uncertain'; OpenAI claims its model built a cryo-EM pipeline",
   "threads": [
+    {
+      "slug": "anthropic-risk-report-automated-ai-research",
+      "title": "Anthropic's risk report update: automated AI research and internal misalignment",
+      "status": "developing",
+      "importance": 5,
+      "first_seen": "2026-12-11T05:49:00Z",
+      "updated_at": "2026-12-11T05:49:00Z",
+      "now": "Anthropic published two updates to its August 2026 Risk Report. It moved automated AI research risk from low to uncertain and says it sees cases where a model builds a production-grade improvement on its own. It says its mitigations might not reliably catch Model 7 creating a rogue internal deployment.",
+      "changed": "Anthropic's own account announced the updates on Dec 11. Readers quote the report; a companion paper guesses at a better than even chance of AI far surpassing top humans at most cognitive tasks by end of 2028.",
+      "watch": "Whether Anthropic says when Model 7 or a successor ships, and how lawmakers pushing the TRACE Act cite the report.",
+      "evidence": [
+        {
+          "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+          "kind": "twitter",
+          "label": "@AnthropicAI on X (Risk Report updates)",
+          "at": "2026-12-11T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2131199518591070592",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X (report passages)",
+          "at": "2026-12-11T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2131162044770799842",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X (2028 forecast)",
+          "at": "2026-12-11T05:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-11T05:49:00Z",
+          "change": "Created: Anthropic raises automated AI research risk to uncertain; says mitigations may not catch Model 7 going rogue internally."
+        }
+      ]
+    },
     {
       "slug": "hyperscaler-capex-and-chip-selloff",
       "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
@@ -566,6 +603,91 @@
       ]
     },
     {
+      "slug": "ai-drug-discovery",
+      "title": "AI drug discovery and structural biology: OpenAI, Isomorphic, cryo-EM",
+      "status": "developing",
+      "importance": 3,
+      "first_seen": "2026-11-12T18:39:00Z",
+      "updated_at": "2026-12-11T05:49:00Z",
+      "now": "OpenAI and Ligo Biosciences released CryoAnalysisBench, 100 cryo-EM tasks. OpenAI says GPT-6.2 Astra wrote its own pipeline and rebuilt the 20S proteasome at 2.03 angstroms in about 3.5 hours, versus 2.10 for experts. Single-source; successes sit alongside substantial failures.",
+      "changed": "OpenAI claims Astra turned microscope data into protein maps in hours instead of weeks. No outside lab has reproduced it.",
+      "watch": "Whether outside structural biologists rerun the benchmark and how failure rates compare with tools such as RELION.",
+      "evidence": [
+        {
+          "url": "https://x.com/OpenAI/status/2131129311134650805",
+          "kind": "twitter",
+          "label": "@OpenAI on X (CryoAnalysisBench)",
+          "at": "2026-12-11T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/BioAIFrontier/status/2131237564749160787",
+          "kind": "twitter",
+          "label": "@BioAIFrontier on X (paper summary)",
+          "at": "2026-12-11T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2125334383490105601",
+          "kind": "twitter",
+          "label": "@OpenAI on X",
+          "at": "2026-11-24T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2125334392814051724",
+          "kind": "twitter",
+          "label": "@OpenAI on X (results)",
+          "at": "2026-11-24T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2125336072389570726",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X",
+          "at": "2026-11-24T23:00:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
+          "kind": "podcast",
+          "label": "a16z",
+          "at": "2026-11-23T15:30:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE",
+          "kind": "podcast",
+          "label": "No Priors",
+          "at": "2026-11-12T11:04:00Z",
+          "quote": "We are developing an AI-based drug design system ourselves and, in fact, we do not sell this model."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=1289s",
+          "kind": "podcast",
+          "label": "No Priors",
+          "at": "2026-11-12T11:04:00Z",
+          "quote": "I think it depends on the study, but for rats it's about 30% predictive of clinical toxicity in humans."
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-12T18:39:00Z",
+          "change": "Created from No Priors: Isomorphic builds drugs in-house, no model license; ~$1.5B per drug; rat toxicity ~30% predictive; Anthropic SF wet lab noted."
+        },
+        {
+          "at": "2026-11-16T18:55:00Z",
+          "change": "Resolved after four quiet days; Isomorphic in-house design and the ~$1.5B-per-drug figures remain the last facts."
+        },
+        {
+          "at": "2026-11-25T03:10:00Z",
+          "change": "Reopened: OpenAI claims GPT-6.2 wet-lab protein and antibody binding; numbers are OpenAI's. a16z drug-discovery episode pending."
+        },
+        {
+          "at": "2026-12-08T18:12:00Z",
+          "change": "Went quiet: resolved automatically after 7 days without an update."
+        },
+        {
+          "at": "2026-12-11T05:49:00Z",
+          "change": "Dec 11: OpenAI and Ligo release CryoAnalysisBench; claims Astra built its own cryo-EM pipeline. Single-source."
+        }
+      ]
+    },
+    {
       "slug": "google-nano-banana-3",
       "title": "Google's Nano Banana 3 image model and layer-based editing",
       "status": "developing",
@@ -655,87 +777,6 @@
         {
           "at": "2026-12-09T21:17:00Z",
           "change": "Created: OpenAI-Mazda Astra design research, second vendor case study this week."
-        }
-      ]
-    },
-    {
-      "slug": "ai-drug-discovery",
-      "title": "AI drug discovery: OpenAI proteins and Isomorphic wet labs",
-      "status": "resolved",
-      "importance": 4,
-      "first_seen": "2026-11-12T18:39:00Z",
-      "updated_at": "2026-12-08T18:12:00Z",
-      "now": "OpenAI says GPT-6 models designed proteins using only reasoning and code, with wet-lab binding in 14 of 107 GPT-6.2 sequences and in 128 of 182 small antibodies and 179 of 272 fragments. Numbers are OpenAI's; no independent replication. a16z titled OpenAI reinventing drug discovery; transcript pending. Isomorphic still says it does not sell its design model.",
-      "changed": "No new developments for 7 days.",
-      "watch": "An independent structural-biology group reproducing any binder, or peer review of the preprint; the a16z transcript.",
-      "evidence": [
-        {
-          "url": "https://x.com/OpenAI/status/2125334383490105601",
-          "kind": "twitter",
-          "label": "@OpenAI on X",
-          "at": "2026-11-24T23:00:00Z"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2125334392814051724",
-          "kind": "twitter",
-          "label": "@OpenAI on X (results)",
-          "at": "2026-11-24T23:00:00Z"
-        },
-        {
-          "url": "https://x.com/AndrewCurran_/status/2125336072389570726",
-          "kind": "twitter",
-          "label": "@AndrewCurran_ on X",
-          "at": "2026-11-24T23:00:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
-          "kind": "podcast",
-          "label": "a16z",
-          "at": "2026-11-23T15:30:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE",
-          "kind": "podcast",
-          "label": "No Priors",
-          "at": "2026-11-12T11:04:00Z",
-          "quote": "We are developing an AI-based drug design system ourselves and, in fact, we do not sell this model."
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=1289s",
-          "kind": "podcast",
-          "label": "No Priors",
-          "at": "2026-11-12T11:04:00Z",
-          "quote": "I think it depends on the study, but for rats it's about 30% predictive of clinical toxicity in humans."
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=1040s",
-          "kind": "podcast",
-          "label": "No Priors (drug cost breakdown)",
-          "at": "2026-11-12T11:04:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=360s",
-          "kind": "podcast",
-          "label": "No Priors (industry cost and time)",
-          "at": "2026-11-12T11:04:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-11-12T18:39:00Z",
-          "change": "Created from No Priors: Isomorphic builds drugs in-house, no model license; ~$1.5B per drug; rat toxicity ~30% predictive; Anthropic SF wet lab noted."
-        },
-        {
-          "at": "2026-11-16T18:55:00Z",
-          "change": "Resolved after four quiet days; Isomorphic in-house design and the ~$1.5B-per-drug figures remain the last facts."
-        },
-        {
-          "at": "2026-11-25T03:10:00Z",
-          "change": "Reopened: OpenAI claims GPT-6.2 wet-lab protein and antibody binding; numbers are OpenAI's. a16z drug-discovery episode pending."
-        },
-        {
-          "at": "2026-12-08T18:12:00Z",
-          "change": "Went quiet: resolved automatically after 7 days without an update."
         }
       ]
     },
