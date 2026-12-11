@@ -1,8 +1,119 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T05:49:00Z",
+  "updated_at": "2026-12-11T21:30:00Z",
   "headline": "Anthropic says automated AI research risk is now 'uncertain'; OpenAI claims its model built a cryo-EM pipeline",
   "threads": [
+    {
+      "slug": "anthropic-ipo-and-ai-funding",
+      "title": "Anthropic's IPO filing and the race to fund the frontier labs",
+      "status": "escalating",
+      "importance": 5,
+      "first_seen": "2026-10-31T08:53:00Z",
+      "updated_at": "2026-12-11T21:30:00Z",
+      "now": "Decoder titled Huang's fall making Anthropic's IPO look stranger; transcript pending. AI Daily Brief still titles a first day of trading among AI's ten biggest days; still no first-party S1 or exchange listing. 20VC titles a $1.5T largest-ever IPO. Latent Space last said ~7x oversubscribed around $80, margins 19% to 15%.",
+      "changed": "Decoder titled a Dec 10 episode on the designer of Anthropic's corporate structure; 20VC titled one on OpenAI burning $45B and Cognition raising $3B at $78B. Titles only.",
+      "watch": "A first-party S1, priced deal, or exchange listing; the Decoder transcript; whether Nvidia remains the $10B anchor.",
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=i5L_-FbDGIc",
+          "kind": "podcast",
+          "label": "Decoder (Anthropic's corporate structure)",
+          "at": "2026-12-10T14:37:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ygv9N0p7CL8",
+          "kind": "podcast",
+          "label": "20VC (OpenAI burn, Cognition raise)",
+          "at": "2026-12-10T14:37:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+          "kind": "podcast",
+          "label": "Latent Space (Ode, Anthropic services bet)",
+          "at": "2026-12-04T17:37:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yTR5sD5KwD4",
+          "kind": "podcast",
+          "label": "Decoder with Nilay Patel",
+          "at": "2026-11-21T14:09:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xskAzAc_0ws",
+          "kind": "podcast",
+          "label": "The AI Daily Brief",
+          "at": "2026-11-20T02:01:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RZ4BBkSZ3io",
+          "kind": "podcast",
+          "label": "20VC",
+          "at": "2026-11-19T14:54:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2n24npKhP6g",
+          "kind": "podcast",
+          "label": "Big Technology Podcast (Aaron Levie)",
+          "at": "2026-11-19T14:54:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+          "kind": "video",
+          "label": "Anthropic (Why we built Anthropic)",
+          "at": "2026-11-19T20:54:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-12T23:57:00Z",
+          "change": "20VC: private-side 1.4T vs 1T is options; per-share up 20-30%; allocator unworried about $80B, worried the next $100B layer is thin."
+        },
+        {
+          "at": "2026-11-13T03:38:00Z",
+          "change": "AI Daily Brief show notes: IPO days away, pricing unclear; Claude productivity suite aimed at Microsoft. No transcript yet."
+        },
+        {
+          "at": "2026-11-14T07:03:00Z",
+          "change": "All-In: 4.2T bull case on 281B 2028 revenue; host guesses 100B raise at 1.75T; price leaks said due by November 20."
+        },
+        {
+          "at": "2026-11-15T09:57:00Z",
+          "change": "Big Technology: hosts expect Anthropic IPO next week with Nvidia as $10B anchor; circular-financing warning stands."
+        },
+        {
+          "at": "2026-11-16T18:55:00Z",
+          "change": "Dwarkesh: Q3 revenue growth about $5.4B vs $6.9B in Q2. a16z: prediction markets not above $2T; IPO revenue projections called not fast-takeoff."
+        },
+        {
+          "at": "2026-11-18T11:31:00Z",
+          "change": "Big Technology titles a Gary Marcus episode Why The Anthropic IPO Will Fail; transcript pending. Still no filing this week."
+        },
+        {
+          "at": "2026-11-19T04:42:00Z",
+          "change": "Latent Space: speakers say IPO the day after Nov 18, ~7x oversubscribed around $80; S1-style margins 19% to 15%, 12K customers over $100K, ~70% compute on training."
+        },
+        {
+          "at": "2026-11-20T09:12:00Z",
+          "change": "Nov 19 passed with no S1. 20VC titles $1.5T/largest-ever IPO; Levie bull case on Big Technology; Anthropic posts founders origin video. Transcripts pending."
+        },
+        {
+          "at": "2026-11-20T20:02:00Z",
+          "change": "AI Daily Brief titles Anthropic first day of trading and lists the IPO in a ten-biggest-days countdown. Still no first-party S1. Transcript pending."
+        },
+        {
+          "at": "2026-11-22T07:29:00Z",
+          "change": "Decoder titles Huang's fall making the IPO look stranger. Still no first-party S1 or listing. Transcript pending."
+        },
+        {
+          "at": "2026-12-08T18:12:00Z",
+          "change": "Latent Space titles Ode, Anthropic's $1.5B AI services bet. Transcript pending."
+        },
+        {
+          "at": "2026-12-11T21:30:00Z",
+          "change": "Dec 10: Decoder (Anthropic's corporate structure) and 20VC (OpenAI burn, Cognition $3B raise) episodes titled. No transcripts; still no S1 or listing."
+        }
+      ]
+    },
     {
       "slug": "anthropic-risk-report-automated-ai-research",
       "title": "Anthropic's risk report update: automated AI research and internal misalignment",
@@ -380,118 +491,6 @@
       ]
     },
     {
-      "slug": "anthropic-ipo-and-ai-funding",
-      "title": "Anthropic's IPO filing and the race to fund the frontier labs",
-      "status": "escalating",
-      "importance": 5,
-      "first_seen": "2026-10-31T08:53:00Z",
-      "updated_at": "2026-12-08T18:12:00Z",
-      "now": "Decoder titled Huang's fall making Anthropic's IPO look stranger; transcript pending. AI Daily Brief still titles a first day of trading among AI's ten biggest days; still no first-party S1 or exchange listing. 20VC titles a $1.5T largest-ever IPO. Latent Space last said ~7x oversubscribed around $80, margins 19% to 15%.",
-      "changed": "Latent Space titled a Dec 4 episode on Ode, Anthropic's $1.5B AI services bet. Titles only; still no first-party S1 or listing seen.",
-      "watch": "A first-party S1, priced deal, or exchange listing; the Decoder transcript; whether Nvidia remains the $10B anchor.",
-      "evidence": [
-        {
-          "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
-          "kind": "podcast",
-          "label": "Latent Space (Ode, Anthropic services bet)",
-          "at": "2026-12-04T17:37:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=yTR5sD5KwD4",
-          "kind": "podcast",
-          "label": "Decoder with Nilay Patel",
-          "at": "2026-11-21T14:09:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=xskAzAc_0ws",
-          "kind": "podcast",
-          "label": "The AI Daily Brief",
-          "at": "2026-11-20T02:01:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=RZ4BBkSZ3io",
-          "kind": "podcast",
-          "label": "20VC",
-          "at": "2026-11-19T14:54:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=2n24npKhP6g",
-          "kind": "podcast",
-          "label": "Big Technology Podcast (Aaron Levie)",
-          "at": "2026-11-19T14:54:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
-          "kind": "video",
-          "label": "Anthropic (Why we built Anthropic)",
-          "at": "2026-11-19T20:54:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
-          "kind": "podcast",
-          "label": "AI Explained",
-          "at": "2026-11-19T19:54:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=wX8nDtGIfYA&t=274s",
-          "kind": "podcast",
-          "label": "Latent Space",
-          "at": "2026-11-18T19:47:00Z",
-          "quote": "Um we know that margin went down from 19% to 15% and using an adjusted margin."
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-11-10T21:05:00Z",
-          "change": "Big Technology: Kalshi December-IPO odds 90% to 57%; WSJ skepticism of $1.5T; host calls Nov 19 at $1.3T; Meter 2x Oct pace, 80% from internal AI."
-        },
-        {
-          "at": "2026-11-12T23:57:00Z",
-          "change": "20VC: private-side 1.4T vs 1T is options; per-share up 20-30%; allocator unworried about $80B, worried the next $100B layer is thin."
-        },
-        {
-          "at": "2026-11-13T03:38:00Z",
-          "change": "AI Daily Brief show notes: IPO days away, pricing unclear; Claude productivity suite aimed at Microsoft. No transcript yet."
-        },
-        {
-          "at": "2026-11-14T07:03:00Z",
-          "change": "All-In: 4.2T bull case on 281B 2028 revenue; host guesses 100B raise at 1.75T; price leaks said due by November 20."
-        },
-        {
-          "at": "2026-11-15T09:57:00Z",
-          "change": "Big Technology: hosts expect Anthropic IPO next week with Nvidia as $10B anchor; circular-financing warning stands."
-        },
-        {
-          "at": "2026-11-16T18:55:00Z",
-          "change": "Dwarkesh: Q3 revenue growth about $5.4B vs $6.9B in Q2. a16z: prediction markets not above $2T; IPO revenue projections called not fast-takeoff."
-        },
-        {
-          "at": "2026-11-18T11:31:00Z",
-          "change": "Big Technology titles a Gary Marcus episode Why The Anthropic IPO Will Fail; transcript pending. Still no filing this week."
-        },
-        {
-          "at": "2026-11-19T04:42:00Z",
-          "change": "Latent Space: speakers say IPO the day after Nov 18, ~7x oversubscribed around $80; S1-style margins 19% to 15%, 12K customers over $100K, ~70% compute on training."
-        },
-        {
-          "at": "2026-11-20T09:12:00Z",
-          "change": "Nov 19 passed with no S1. 20VC titles $1.5T/largest-ever IPO; Levie bull case on Big Technology; Anthropic posts founders origin video. Transcripts pending."
-        },
-        {
-          "at": "2026-11-20T20:02:00Z",
-          "change": "AI Daily Brief titles Anthropic first day of trading and lists the IPO in a ten-biggest-days countdown. Still no first-party S1. Transcript pending."
-        },
-        {
-          "at": "2026-11-22T07:29:00Z",
-          "change": "Decoder titles Huang's fall making the IPO look stranger. Still no first-party S1 or listing. Transcript pending."
-        },
-        {
-          "at": "2026-12-08T18:12:00Z",
-          "change": "Latent Space titles Ode, Anthropic's $1.5B AI services bet. Transcript pending."
-        }
-      ]
-    },
-    {
       "slug": "nvidia-jensen-huang-spy-allegations",
       "title": "Nvidia's CEO and the alleged Megaspeed spy case",
       "status": "escalating",
@@ -608,11 +607,17 @@
       "status": "developing",
       "importance": 3,
       "first_seen": "2026-11-12T18:39:00Z",
-      "updated_at": "2026-12-11T05:49:00Z",
+      "updated_at": "2026-12-11T21:30:00Z",
       "now": "OpenAI and Ligo Biosciences released CryoAnalysisBench, 100 cryo-EM tasks. OpenAI says GPT-6.2 Astra wrote its own pipeline and rebuilt the 20S proteasome at 2.03 angstroms in about 3.5 hours, versus 2.10 for experts. Single-source; successes sit alongside substantial failures.",
-      "changed": "OpenAI claims Astra turned microscope data into protein maps in hours instead of weeks. No outside lab has reproduced it.",
+      "changed": "a16z titled a Dec 10 episode asking whether AI labs could become drug companies. Title only; no transcript.",
       "watch": "Whether outside structural biologists rerun the benchmark and how failure rates compare with tools such as RELION.",
       "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=MlasZDbo5YQ",
+          "kind": "podcast",
+          "label": "a16z (AI labs as drug companies)",
+          "at": "2026-12-10T15:37:00Z"
+        },
         {
           "url": "https://x.com/OpenAI/status/2131129311134650805",
           "kind": "twitter",
@@ -655,13 +660,6 @@
           "label": "No Priors",
           "at": "2026-11-12T11:04:00Z",
           "quote": "We are developing an AI-based drug design system ourselves and, in fact, we do not sell this model."
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=1289s",
-          "kind": "podcast",
-          "label": "No Priors",
-          "at": "2026-11-12T11:04:00Z",
-          "quote": "I think it depends on the study, but for rats it's about 30% predictive of clinical toxicity in humans."
         }
       ],
       "history": [
@@ -684,6 +682,10 @@
         {
           "at": "2026-12-11T05:49:00Z",
           "change": "Dec 11: OpenAI and Ligo release CryoAnalysisBench; claims Astra built its own cryo-EM pipeline. Single-source."
+        },
+        {
+          "at": "2026-12-11T21:30:00Z",
+          "change": "Dec 10: a16z episode 'Why AI Labs Could Become Drug Companies' titled. No transcript."
         }
       ]
     },
