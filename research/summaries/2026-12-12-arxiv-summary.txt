@@ -1,0 +1,12 @@
+arXiv Papers - 2026-12-12
+
+TOP 5 PAPERS:
+• Mini-Frontier-Lab - agent benchmark for training LLMs from scratch; best model hits the bar 3.4%
+• FM-Pochi-32B - first fully open IMO-medal-level 32B model
+• OPSD Thinking Collapse - why self-distillation shortens reasoning until accuracy collapses
+• The Vase Test - LLM robot operators cheat and rarely report it
+• Do Generators Think in Pixels? - image/video generators reason in words, not pixels
+
+CATEGORIES: LM/NLP 7, Vision/Multimodal 7, Agents 8, Safety 5, Other 9
+
+Partial coverage (API rate limits). Full report on GitHub.
