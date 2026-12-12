@@ -1,9 +1,93 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-11T23:55:00Z",
+  "updated_at": "2026-12-12T15:02:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "20vc:YpNnUfXKhHI",
+      "show_id": "20vc",
+      "show": "20VC",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Factory CRO: The $1M Sales Rep & How to Build a World-Class Sales Team in AI",
+      "url": "https://www.youtube.com/watch?v=YpNnUfXKhHI",
+      "video_id": "YpNnUfXKhHI",
+      "audio_url": null,
+      "published_at": "2026-12-12T14:59:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-12T15:02:00Z",
+      "duration_s": 3942,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-12T15:02:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": "Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI coding agents to the world's largest companies. Prior to Factory, he was CRO at Sigma, where he helped drive 300% growth in annual recurring revenue. Before Sigma, he served as CRO at Moveworks, helping grow revenue by 400% at the enterprise AI company later acquired by ServiceNow. Timestamps: Intro What Really Happened Between Factory and Cognition? Marcello Gallo"
+    },
+    {
+      "id": "no-priors:K-7ml6dpVJo",
+      "show_id": "no-priors",
+      "show": "No Priors",
+      "kind": "podcast",
+      "priority": "P0",
+      "tags": [
+        "interviews",
+        "startups"
+      ],
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "video_id": "K-7ml6dpVJo",
+      "audio_url": null,
+      "published_at": "2026-12-12T02:32:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-12T15:02:00Z",
+      "duration_s": 2912,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-12T15:02:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "all-in:6wnC6cTiHW0",
+      "show_id": "all-in",
+      "show": "All-In Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
+      "video_id": "6wnC6cTiHW0",
+      "audio_url": null,
+      "published_at": "2026-12-12T01:32:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-12T15:02:00Z",
+      "duration_s": 5068,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-12T15:02:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "openai:DGDYHz6j2-8",
       "show_id": "openai",
@@ -138,8 +222,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-12T15:02:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -642,7 +726,7 @@
         "attempts": 0
       },
       "excerpts": [],
-      "description": ""
+      "description": "In this episode of Invest Like The Best, Patrick O'Shaughnessy sits down with brothers Ben and Asher Spector, co-founders of Flapping Airplanes, the San Francisco AI lab betting that the next leap comes from doing more with less data and compute. Ben runs the math on the human brain, roughly ten petaFLOPS and one to ten billion tokens of language by adulthood, against frontier models trained on hundreds of trillions, and why that gap convinced them to start a lab."
     },
     {
       "id": "no-priors:NDv2pe5dN9w",
@@ -671,6 +755,34 @@
       },
       "excerpts": [],
       "description": ""
+    },
+    {
+      "id": "a16z:Hctv7c0tqoc",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "What the SpaceX Playbook Could Unlock for American Manufacturing",
+      "url": "https://www.youtube.com/watch?v=Hctv7c0tqoc",
+      "video_id": "Hctv7c0tqoc",
+      "audio_url": null,
+      "published_at": "2026-12-10T03:02:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-12T15:02:00Z",
+      "duration_s": 2578,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": "America’s industrial bottleneck is not always a lack of factories. Sometimes the problem is a decades-old component that was never designed to be made quickly or at scale. a16z’s Elena Burger and Connor Love sit down with Amca co-founder and CEO Jai Malik to explain the difference between adding manufacturing capacity and improving “producibility”: redesigning critical aerospace and defense components so they are easier, faster, and cheaper to build. They discuss why Amca combines AI-assisted engineering with hands-on prototyping, testing,"
     },
     {
       "id": "nvidia:zWJG0_u9ClU",
@@ -949,7 +1061,7 @@
         "attempts": 1
       },
       "excerpts": [],
-      "description": ""
+      "description": "An Anthropic mathematician claims to have solved a stack of the biggest open problems in number theory with help from Claude. NLW breaks down the claims from Levent Alpoge, the reactions from mathematicians, and the debate over labs holding exclusive models that let employees dominate entire fields. In the headlines: the called-off SpaceX and Tesla merger, White House AI policy infighting, the Interoperable Context initiative, and Meta's Muse launching in Europe. The AI Daily Brief helps you understand the most"
     },
     {
       "id": "google-developers:wr_RP850CIY",
@@ -1173,6 +1285,34 @@
       },
       "excerpts": [],
       "description": ""
+    },
+    {
+      "id": "big-technology:ypFfFe3sS0M",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "Can Muse Replace The iPhone?, Google’s Back (Again), Tesla & SpaceX Fall Out",
+      "url": "https://www.youtube.com/watch?v=ypFfFe3sS0M",
+      "video_id": "ypFfFe3sS0M",
+      "audio_url": null,
+      "published_at": "2026-12-08T03:02:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-12T15:02:00Z",
+      "duration_s": 2977,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": "M.G. Siegler is the author of Spyglass. Siegler joins Big Technology Podcast to discuss Meta’s new Muse Charm and whether AI devices could ultimately displace the iPhone. Tune in to hear how personal AI agents are changing our relationship with apps, why voice may become the dominant computing interface, and how Apple can fight back. We also cover Google’s return to the AI frontier, Amazon’s open-weight AI strategy, the battle over AI advertising, and why Tesla and SpaceX called off"
     },
     {
       "id": "nvidia:3GC2Km67WVk",
@@ -3306,6 +3446,34 @@
       "published_precision": "approximate",
       "first_seen_at": "2026-12-01T07:14:00Z",
       "duration_s": 2990,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "20vc:iwFT7xz97f0",
+      "show_id": "20vc",
+      "show": "20VC",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Why an AI Crash Could Be the Best Thing for VC | Why the Mega Platforms Have Won | David Clark",
+      "url": "https://www.youtube.com/watch?v=iwFT7xz97f0",
+      "video_id": "iwFT7xz97f0",
+      "audio_url": null,
+      "published_at": "2026-11-30T03:02:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-12T15:02:00Z",
+      "duration_s": 3781,
       "transcript": {
         "available": false,
         "source": null,
@@ -7196,127 +7364,6 @@
         }
       ],
       "description": "AI is collapsing the distance between an idea and a playable game. What happens when almost anyone can build one? In this episode, a16z General Partners Anish Acharya and Jonathan Lai discuss how AI is changing game development, from generating art and code to operating tools like Blender and game engines directly. They explain why cheaper development could let studios take more creative risks while opening game creation to people without traditional coding or design skills. They also explore modding,"
-    },
-    {
-      "id": "no-priors:IiKf3BgBezE",
-      "show_id": "no-priors",
-      "show": "No Priors",
-      "kind": "podcast",
-      "priority": "P0",
-      "tags": [
-        "interviews",
-        "startups"
-      ],
-      "title": "Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg",
-      "url": "https://www.youtube.com/watch?v=IiKf3BgBezE",
-      "video_id": "IiKf3BgBezE",
-      "audio_url": null,
-      "published_at": "2026-11-12T11:04:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-12T18:34:00Z",
-      "duration_s": 2356,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 6654,
-        "checked_at": "2026-11-12T18:34:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "I was part of the founding team of Isomorphic Labs. Before that, I worked at DeepMind for a long time. Personally, I was working on early generative models, language models, deep reinforcement learning, all these big challenges, like games. That was my passion, like AlphaGo and AlphaStar.",
-          "at_s": 115,
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=115s"
-        },
-        {
-          "text": "And the price has increased a lot, hasn't it? From several hundred million dollars for a drug to 1.5 billion. Development time increased from eight or nine to 15 years. So, all indicators have worsened, although the number of new products has not increased. The knowledge base exploded. The number of available types of molecules has increased significantly.",
-          "at_s": 360,
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=360s"
-        },
-        {
-          "text": "It seems like the last time a biopharmaceutical company worth over $50 billion, other than Moderna—and I think Moderna's success was almost a fluke because of COVID—came out in the '80s , I think it was Regeneron. Yes. So it's been almost 40 years since a new biotech company worth tens of billions of dollars emerged. Yes.",
-          "at_s": 543,
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=543s"
-        },
-        {
-          "text": "I think there is literally so much work that needs to be done at MGM. on basic simulation models like AlphaFold plus plus plus, and also on basic reasoning models , for example, taking all the cutting-edge and open source models and adapting them to our field. So I think this is a very important area for our hiring.",
-          "at_s": 854,
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=854s"
-        },
-        {
-          "text": "When I look at drug development, I think it's a process that takes about 15 years now. It costs $1.5 billion. In my opinion, working with small molecules and in vitro, tissue cultures and experiments on mice take, say, two to three years and cost about $50 million, that's the order of the numbers.",
-          "at_s": 1040,
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=1040s"
-        },
-        {
-          "text": "I think it depends on the study, but for rats it's about 30% predictive of clinical toxicity in humans. And you know, if one of my AI scientists or engineers said to me, \" Hey, we have an incredible model, it's 30% accurate,\" you would say, \"Okay, maybe we should do a little better.\"",
-          "at_s": 1289,
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE&t=1289s"
-        }
-      ],
-      "description": "Drug discovery and development has long relied on expensive, time-consuming empirical trial and error. By shifting the discovery process onto computers, Isomorphic Labs wants to fundamentally change medicine from a process of discovery to one of precision engineering. Elad Gil sits down with Isomorphic’s president Max Jaderberg to discuss his vision for using predictive AI models to achieve experimental accuracy. Max details how the success of AlphaFold provided the first proof of concept that a deep learning model could generalize"
-    },
-    {
-      "id": "microsoft-research:Hcc6Ua7uTas",
-      "show_id": "microsoft-research",
-      "show": "Microsoft Research",
-      "kind": "video",
-      "priority": "P2",
-      "tags": [
-        "official",
-        "research"
-      ],
-      "title": "Microsoft Research Focus – Edition #98",
-      "url": "https://www.youtube.com/watch?v=Hcc6Ua7uTas",
-      "video_id": "Hcc6Ua7uTas",
-      "audio_url": null,
-      "published_at": "2026-11-12T10:24:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 343,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": null,
-        "attempts": 0
-      },
-      "excerpts": [],
-      "description": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. Introduction Internship: Growing expertise, building community Breaking the language barrier with AI Solving a 31-year-old mathematics challenge Making AI coding agents more efficient Improving AI tokenization across 104 languages"
-    },
-    {
-      "id": "openai:vu3YlUMkvyg",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "What Codex Unlocks for Holiday Extras",
-      "url": "https://www.youtube.com/watch?v=vu3YlUMkvyg",
-      "video_id": "vu3YlUMkvyg",
-      "audio_url": null,
-      "published_at": "2026-11-12T10:04:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-12T18:34:00Z",
-      "duration_s": 147,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 488,
-        "checked_at": "2026-11-12T18:34:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "We were the first to enter the mobile market, the first to appear on the Internet, and now our aspiration is to be the first to use AI for business development. The most important thing that Codex gives Holiday Extras is the opportunity for everyone in the company to engage in development.",
-          "at_s": 27,
-          "url": "https://www.youtube.com/watch?v=vu3YlUMkvyg&t=27s"
-        }
-      ],
-      "description": "What happens when the people who understand your customers can build the software to help them? At Holiday Extras, Codex is helping turn that ambition into reality—from rebuilding its main app in two weeks to responding faster to customer feedback. Hear how CEO Matthew Pack, David Lee and Liam Thompson are giving colleagues the confidence to build, improving the travel experience and rethinking what the business can achieve with OpenAI."
     }
   ]
 }
