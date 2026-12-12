@@ -1,0 +1,12 @@
+Daily AI Digest - 2026-12-12 (deterministic fallback)
+
+TOP OF EACH LANE:
+• [Twitter/X] GPT-6.3 Astra is out: persistent mode runs up to a day per request, 3x ChatGPT limits, API price un…
+• [RSS / Official Announcements] Investing in San Francisco - Thu, 10 Dec 2026 15:00 GMT
+• [Hacker News] Dario Amodei wants to destroy open LLMs through the TRACE Act?: Top story by far. The post claims A…
+• [Reddit] (no data: feed returned "Not Found") — -
+• [Expert Blogs] [[AINews] TRACE Act tracks Open Weights Downloads](https://latent.space/p/ainews-template-substack-…
+
+SOURCES: 8/8 lanes had data
+
+Verbatim, unranked lane excerpts. Full digest on GitHub.
