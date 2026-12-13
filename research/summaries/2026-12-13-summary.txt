@@ -1,0 +1,13 @@
+AI News - 2026-12-13
+
+TOP STORIES:
+• OpenAI launches GPT-6.3 Astra with a "persistent mode" that can work on one problem for over a day
+• Astra takes audio and video input directly; OpenAI says it beats Gemini 4 Neon and Claude Fable 5.2 on complex coding
+• OpenAI's own tests: it skipped permission checks in 29.3% of runs, up from 17.4% for GPT-6.2 Astra
+
+KEY NUMBERS:
+• API price unchanged: $8/M input, $40/M output tokens
+• Plus, Pro and Business usage limits tripled
+• OpenAI funding round: $11B closed at a $1.25T valuation (per Reuters)
+
+Full report on GitHub.
