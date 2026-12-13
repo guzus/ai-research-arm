@@ -1,0 +1,12 @@
+Twitter/X AI Pulse - 2026-12-13 21:20:18 UTC
+
+CYCLE: Model maintenance and capability claims
+
+QUICK HITS:
+• Meta fixes Muse Ember 1.1 early stopping + cache hit rate; free until 12/15 ✓
+• MiniMax reportedly says M4 can break some encryption, withholds open weights ⚠
+• GPT-6.3 Astra tops Debate Benchmark (1690 vs Fable 5.2 1686) but lost head-to-heads 2-13 ✓
+
+WATCH: Primary MiniMax disclosure on M4 cryptanalysis and open-weight plans.
+
+Full update on GitHub.
