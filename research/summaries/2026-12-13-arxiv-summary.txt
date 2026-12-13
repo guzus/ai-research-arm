@@ -1,0 +1,12 @@
+arXiv Papers - 2026-12-13
+
+TOP 5 PAPERS:
+• Mini-Frontier-Lab - benchmark of 29 AI-R&D tasks; best agent hits the expert bar only 3.4%
+• FM-Pochi-32B - fully open 32B model, IMO medal-level (21/42 on IMO26)
+• Semantic Gravity Fields - training-free fixed-memory long context, RULER 82 at 4M tokens (single author)
+• LoopExit - early-exit prefill for looped transformers, ~1.9x faster 128K TTFT
+• On-Policy Self-Distillation - explains "thinking collapse" in reasoning models
+
+CATEGORIES: LM/NLP 6, Vision/Multimodal 13, Agents/Reasoning 9, Safety 8, Other 8 (+5 highlights)
+
+Full report on GitHub.
