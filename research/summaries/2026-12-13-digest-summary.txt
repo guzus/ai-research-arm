@@ -1,0 +1,12 @@
+Daily AI Digest - 2026-12-13 (deterministic fallback)
+
+TOP OF EACH LANE:
+• [Hacker News] Dario Amodei wants to destroy open LLMs through the TRACE Act?: Top story by far. The post claims A…
+• [Reddit] (no data: feed returned "Not Found") — -
+• [Expert Blogs] [[AINews] TRACE Act tracks Open Weights Downloads](https://latent.space/p/ainews-template-substack-…
+• [Bluesky] @emollick.bsky.social: "I did some early testing and GPT-6.3 Astra is a big improvement in steerabi…
+• [arXiv Papers] 1. Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+
+SOURCES: 6/8 lanes had data; missing: Twitter/X, RSS / Official Announcements
+
+Verbatim, unranked lane excerpts. Full digest on GitHub.
