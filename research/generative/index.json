@@ -4116,5 +4116,19 @@
         "source_sha256": "01d423a2aeaffdc844cc740501736f285b818fcb8a94b3fe079fb0fbc5e93018"
       }
     }
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-amoptimistshow",
+    "file": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-14T21:48:28Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/AmOptimistShow/status/2132565410411163920\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "claim_id": "c1",
+      "claim_text": "Anthropic launched Fable 5 on June 9, 2026, suspended it June 12 under a US export-control directive, and restored it from July 1.",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    },
+    {
+      "claim_id": "c2",
+      "claim_text": "The independent benchmark is an MSR 2026 Mining Challenge study of 33,580 agentic pull requests from five agents (Claude, Copilot, Cursor, Devin and Codex), which found that 2.66% contain at least one reverting commit, ranging from 0.7% for Codex to 7.6% for Copilot.",
+      "contradicting_url": "https://dl.acm.org/doi/full/10.1145/3793302.3793587",
+      "contradicting_quote": "Human-authored PRs have a revert rate of 4.68% (310 of 6,618 PRs)",
+      "severity": "low",
+      "no_contradiction_found": false
+    },
+    {
+      "claim_id": "c3",
+      "claim_text": "The 2025 DORA report, retitled the State of AI-assisted Software Development, found the 2024 negative link between AI and throughput had turned positive, but that AI adoption \"is currently associated with increasing instability.\"",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    }
+  ]
+}
