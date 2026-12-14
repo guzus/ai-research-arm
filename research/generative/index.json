@@ -4097,6 +4097,24 @@
     "prompt": "Seed Twitter/X URL: https://x.com/ObhishekSaha/status/2132028542888071474\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
     "tags": [
       "twitter-seed"
-    ]
+    ],
+    "translations": {
+      "ko": {
+        "file": "2026-12-14T001756--expand-research-from-twitter-link-https-x-com-obhisheksaha-s.ko.html",
+        "kind": "fragment",
+        "language": "ko",
+        "title": "두 개의 기계 증명, 하나의 가설: OpenAI의 ERH 원고와 알푀게–Claude의 GRH 증명이 입증하는 것과 입증하지 못하는 것",
+        "model": "claude-sonnet-5-5",
+        "created_at": "2026-12-14T00:17:56Z",
+        "source": "workflow_dispatch-ko-backfill",
+        "prompt": "Korean translation backfill for expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+        "tags": [
+          "twitter-seed"
+        ],
+        "translated_at": "2026-12-14T00:17:56Z",
+        "source_file": "research/generative/2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s.ara.md",
+        "source_sha256": "01d423a2aeaffdc844cc740501736f285b818fcb8a94b3fe079fb0fbc5e93018"
+      }
+    }
   }
 ]
