@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "2026-12-14-1357",
+  "aired_at": "2026-12-14T13:57:00Z",
+  "headline": "DeepSeek ships open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips, closing in on frontier agent benchmarks",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's almost two in the afternoon UTC on Monday, December fourteenth. This is ARA AI News, and a Chinese open-weight model has moved closer to the frontier."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "DeepSeek has released a new V4.1 Flash checkpoint on web, app and API, with MIT-licensed weights on Hugging Face. API prices are unchanged."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "The headline numbers come from DeepSeek's own release. Terminal-Bench four point one rose from thirty-nine point two to sixty-one point one, and OSWorld version two point one rose from seventy-four point nine to eighty-three point three."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Those are big jumps over the October checkpoint. On DeepSeek's own table it sits just under GPT six point two Sol on Terminal-Bench, and behind Claude Opus five point five and Kimi K three point one Pro."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "So it's close but not ahead, and every one of these figures is the company's own. The coding evals also ran in the Claude Code harness, and the math test is a private set of sixty-five problems."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "The detail that may matter most is the hardware. The release notes say the model was jointly trained on Nvidia chips and Huawei's Ascend nine fifty D T."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That's a Chinese lab showing a frontier-adjacent agent model trained partly on domestic silicon. It also gives us a data point for the Nvidia China story, though DeepSeek hasn't said which Nvidia parts it used."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "It also adds agent features, such as parallel tool calls and background computer use, through DeepSeek's own harness, Codex, Claude Code and OpenCode. Context is one million tokens."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Elsewhere, nothing has overturned the picture from Friday. OpenAI's GPT six point three Astra, with its day-long persistent mode, is still waiting on independent benchmarks."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "And the reported White House cyber memo, NSPM nineteen, and a possible industry-funded safety institute remain single-source. We haven't seen the text."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "One housekeeping note. The story on OpenAI's Astra industry case studies, Mazda and the dot-net flaw, has gone quiet, so we've closed it out."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "For DeepSeek, watch for independent reruns of Terminal-Bench and OSWorld. Those will show whether the gains hold up outside DeepSeek's own table."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's almost two in the afternoon UTC on Monday, December fourteenth. This is ARA AI News, and a Chinese open-weight model has moved closer to the frontier.",
+    "Speaker 2: [high_energy] DeepSeek has released a new V4.1 Flash checkpoint on web, app and API, with MIT-licensed weights on Hugging Face. API prices are unchanged.",
+    "Speaker 1: The headline numbers come from DeepSeek's own release. Terminal-Bench four point one rose from [emphasis]thirty-nine point two to sixty-one point one[/emphasis], and OSWorld version two point one rose from seventy-four point nine to eighty-three point three.",
+    "Speaker 2: Those are big jumps over the October checkpoint. On DeepSeek's own table it sits just under GPT six point two Sol on Terminal-Bench, and behind Claude Opus five point five and Kimi K three point one Pro.",
+    "Speaker 1: So it's close but not ahead, and every one of these figures is the company's own. The coding evals also ran in the Claude Code harness, and the math test is a private set of sixty-five problems.",
+    "Speaker 2: The detail that may matter most is the hardware. The release notes say the model was jointly trained on Nvidia chips and Huawei's Ascend nine fifty D T.",
+    "Speaker 1: That's a Chinese lab showing a frontier-adjacent agent model trained partly on domestic silicon. It also gives us a data point for the Nvidia China story, though DeepSeek hasn't said which Nvidia parts it used.",
+    "Speaker 2: It also adds agent features, such as parallel tool calls and background computer use, through DeepSeek's own harness, Codex, Claude Code and OpenCode. Context is one million tokens.",
+    "Speaker 1: [transition] Elsewhere, nothing has overturned the picture from Friday. OpenAI's GPT six point three Astra, with its day-long persistent mode, is still waiting on independent benchmarks.",
+    "Speaker 2: And the reported White House cyber memo, NSPM nineteen, and a possible industry-funded safety institute remain single-source. We haven't seen the text.",
+    "Speaker 1: One housekeeping note. The story on OpenAI's Astra industry case studies, Mazda and the dot-net flaw, has gone quiet, so we've closed it out.",
+    "Speaker 2: For DeepSeek, watch for independent reruns of Terminal-Bench and OSWorld. Those will show whether the gains hold up outside DeepSeek's own table.",
+    "Speaker 1: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "deepseek-v4-1-flash-open-weights",
+    "openai-gpt-6-3-astra-launch",
+    "ai-cyber-risk-and-key-theft",
+    "openai-astra-industry-case-studies"
+  ],
+  "threads": [
+    {
+      "slug": "deepseek-v4-1-flash-open-weights",
+      "title": "DeepSeek's open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips",
+      "status": "developing"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-launch",
+      "title": "OpenAI's GPT-6.3 Astra and its day-long persistent mode",
+      "status": "developing"
+    },
+    {
+      "slug": "ai-cyber-risk-and-key-theft",
+      "title": "AI-era security: stolen API keys, AI-built exploits and misalignment tests",
+      "status": "escalating"
+    },
+    {
+      "slug": "openai-astra-industry-case-studies",
+      "title": "OpenAI's Astra agent in industry case studies: Mazda and Microsoft .NET",
+      "status": "resolved"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://x.com/MikeBradleyAI/status/2132464765163405478",
+      "kind": "twitter",
+      "label": "@MikeBradleyAI on X (DeepSeek launch)"
+    },
+    {
+      "url": "https://x.com/jukan05/status/2132454351193194836",
+      "kind": "twitter",
+      "label": "@jukan05 on X (Nvidia and Ascend training)"
+    },
+    {
+      "url": "https://x.com/mervenoyann/status/2132456307190022553",
+      "kind": "twitter",
+      "label": "@mervenoyann on X (Hugging Face)"
+    }
+  ],
+  "ops": [
+    {
+      "op": "resolve",
+      "slug": "openai-astra-industry-case-studies"
+    },
+    {
+      "op": "create",
+      "slug": "deepseek-v4-1-flash-open-weights"
+    }
+  ],
+  "warnings": [],
+  "audio": {
+    "key": "audio/aradio/2026-12-14-1357.mp3",
+    "bytes": 852717,
+    "duration_s": 142.0,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 93.81,
+        "lines": [
+          0,
+          7
+        ]
+      },
+      {
+        "start_s": 95.26,
+        "end_s": 135.46,
+        "lines": [
+          8,
+          12
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 1,
+    "kinds": {
+      "twitter": 1
+    }
+  }
+}
