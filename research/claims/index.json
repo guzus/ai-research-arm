@@ -1,5 +1,5 @@
 {
-  "article_count": 138,
+  "article_count": 139,
   "articles": [
     {
       "claim_count": 18,
@@ -1315,6 +1315,16 @@
         "twitter-seed"
       ],
       "title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish"
+    },
+    {
+      "claim_count": 35,
+      "created_at": "2026-12-14T21:48:28Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "stem": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see"
     }
   ],
   "by_host": {
@@ -1327,6 +1337,9 @@
     ],
     "1x.tech": [
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c23"
+    ],
+    "2026.msrconf.org": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c8"
     ],
     "21jingji.com": [
       "2026-07-13T181948--cxmt#c6"
@@ -1487,8 +1500,16 @@
     "ai.rs": [
       "2026-10-17T111018--deepseek-v4-1-flash-1017-do-self-reported-deepswe-77-0-and-t#c15"
     ],
+    "aibacon.net": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c12",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c6",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c7"
+    ],
     "aibase.com": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c13"
+    ],
+    "aidailybrief.ai": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c3"
     ],
     "ainvest.com": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c5"
@@ -3285,6 +3306,9 @@
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c20",
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c30"
     ],
+    "creatoreconomy.so": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c20"
+    ],
     "crowdstrike.com": [
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c11"
     ],
@@ -4185,7 +4209,14 @@
     ],
     "explainx.ai": [
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c15",
-      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c2"
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c2",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c1",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c13",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c16",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c18",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c2",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c24",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c25"
     ],
     "explore.jobs.netflix.net": [
       "2026-08-04T171206--comfyui-company#c18"
@@ -4797,7 +4828,8 @@
     "gtlaw.com": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c22",
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c19",
-      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c21"
+      "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c21",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c10"
     ],
     "gulfnews.com": [
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c20"
@@ -5597,6 +5629,13 @@
     ],
     "madrobot.blog": [
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6"
+    ],
+    "magica.com": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c11",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c12",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c18",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c24",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c3"
     ],
     "manifold.markets": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c14"
@@ -6711,6 +6750,9 @@
     "redmondmag.com": [
       "2026-07-13T201149--expand-research-from-twitter-link-https-x-com-guilleflorvs-s#c7"
     ],
+    "redmonk.com": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c9"
+    ],
     "reflection.ai": [
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c1",
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c14",
@@ -7152,7 +7194,12 @@
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c28",
       "2026-07-26T143408--nvidia-s-open-weights-letter-google-and-amd-sign-on-leaving#c26",
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c17",
-      "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c39"
+      "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c39",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c13",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c14",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c15",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c2",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c25"
     ],
     "simplywall.st": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c18"
@@ -7248,7 +7295,12 @@
       "2026-08-18T085549--openai-s-50-gpt-5-6-sol-cut-on-openrouter-and-vercel-only-pr#c15"
     ],
     "startuphub.ai": [
-      "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c8"
+      "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c8",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c17",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c19",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c23",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c4",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c5"
     ],
     "static.case.law": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c16",
@@ -7852,6 +7904,9 @@
     "tmtfinance.com": [
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c27"
     ],
+    "todayforai.com": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c22"
+    ],
     "tokencost.app": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c3"
     ],
@@ -8068,7 +8123,8 @@
       "2026-08-18T085549--openai-s-50-gpt-5-6-sol-cut-on-openrouter-and-vercel-only-pr#c05",
       "2026-08-18T085549--openai-s-50-gpt-5-6-sol-cut-on-openrouter-and-vercel-only-pr#c06",
       "2026-08-20T103407--expand-research-from-twitter-link-https-x-com-fin465-status#c17",
-      "2026-09-22T181309--xiaomi-s-mimo-v2-6-pro-scored-46-on-the-aa-intelligence-inde#c38"
+      "2026-09-22T181309--xiaomi-s-mimo-v2-6-pro-scored-46-on-the-aa-intelligence-inde#c38",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c10"
     ],
     "veracode.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c26"
@@ -8409,7 +8465,9 @@
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c1",
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c1",
       "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c4",
-      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1"
+      "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c1",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c21"
     ],
     "xbow.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c34",
@@ -8496,6 +8554,9 @@
     ],
     "https://1x.tech/discover/neo-home-robot": [
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c23"
+    ],
+    "https://2026.msrconf.org/details/msr-2026-mining-challenge/27": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c8"
     ],
     "https://247wallst.com/cards/tech-did-the-heavy-lifting-again-the-nasdaq-s-1-06-gain-ne-gspc-market-bell-01m46tkf2f7w10vn47cy4b9tyt": [
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c31"
@@ -8654,6 +8715,14 @@
     ],
     "https://ai.rs/ai-developer/deepseek-v4-1-flash-1017-vs-v4-flash-vs-muse-spark-open-dgx-spark": [
       "2026-10-17T111018--deepseek-v4-1-flash-1017-do-self-reported-deepswe-77-0-and-t#c15"
+    ],
+    "https://aibacon.net/posts/spawn-ten-person-game-startup-3-1m-month-claude-fable-agent-fleet-77000-changes-30-days-ai-judges-30x-payroll.html": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c12",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c6",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c7"
+    ],
+    "https://aidailybrief.ai/e/2026-10-30": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c3"
     ],
     "https://aitoolsbee.com/news/cuda-compatible-ai-chip-bytedance-5-6b-backs-huawei-950pr": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c17"
@@ -10722,6 +10791,9 @@
     "https://craci.com/resources/CVE-publication-trends": [
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c19"
     ],
+    "https://creatoreconomy.so/p/how-i-built-the-most-ai-pilled-company-jacob-sansbury": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c20"
+    ],
     "https://crypto.news/esma-targets-mev-as-potential-market-abuse-in-mica-proposal": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c4"
     ],
@@ -11730,6 +11802,15 @@
     ],
     "https://explainx.ai/blog/semianalysis-gdpx-benchmark-opus-5-5-12-percent-agents-fail-2026": [
       "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c15"
+    ],
+    "https://explainx.ai/blog/spawn-ten-person-company-ai-agent-fleet-3-million-tokens-77000-changes-30-days-no-pull-requests-claimed-vs-verified-2026": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c1",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c13",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c16",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c18",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c2",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c24",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c25"
     ],
     "https://explore.jobs.netflix.net/careers/job/790314754913-technical-director-inkubator-los-angeles-california-united-states-of-america": [
       "2026-08-04T171206--comfyui-company#c18"
@@ -13242,6 +13323,13 @@
     "https://madrobot.blog/2026/11/26/google-cogentic-ai-factoring-proof-six-papers": [
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c6"
     ],
+    "https://magica.com/news/spawn-3-million-monthly-autonomous-agents": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c11",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c12",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c18",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c24",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c3"
+    ],
     "https://manifold.markets/AdamK/will-an-ai-minecraft-agent-defeat-t-609shENQnu": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c14"
     ],
@@ -14517,6 +14605,9 @@
     "https://redmondmag.com/articles/2026/04/07/anthropic-names-former-microsoft-azure-ai-executive-eric-boyd-as-infrastructure-chief.aspx": [
       "2026-07-13T201149--expand-research-from-twitter-link-https-x-com-guilleflorvs-s#c7"
     ],
+    "https://redmonk.com/rstephens/2025/12/18/dora2025": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c9"
+    ],
     "https://reflection.ai/blog/building-frontier-open-intelligencence": [
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c22"
     ],
@@ -14804,6 +14895,13 @@
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c18",
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c19",
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c28"
+    ],
+    "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c13",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c14",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c15",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c2",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c25"
     ],
     "https://simplywall.st/stocks/kr/media/kose-a035420/naver-shares/future": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c18"
@@ -15566,6 +15664,9 @@
     "https://tipranks.com/news/options-volatility-and-implied-earnings-moves-today-august-26-2026": [
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c10"
     ],
+    "https://todayforai.com/en/story/story-cde530c7-176": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c22"
+    ],
     "https://tokencost.app/blog/kimi-k3-pricing": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c3"
     ],
@@ -15680,6 +15781,9 @@
     ],
     "https://variety.com/2025/digital/news/disney-warner-bros-discovery-nbcu-lawsuit-minimax-chinese-ai-company-1236520395": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c27"
+    ],
+    "https://venturebeat.com/2026/07/01/anthropic-is-bringing-back-claude-fable-5-globally-after-us-lifts-export-control-order-where-can-enterprises-access-it": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c10"
     ],
     "https://venturebeat.com/2026/07/30/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost": [
       "2026-08-18T085549--openai-s-50-gpt-5-6-sol-cut-on-openrouter-and-vercel-only-pr#c05",
@@ -17747,6 +17851,9 @@
     "https://www.gtlaw.com/en/insights/2026/6/deepfakes-chatbots-ai-generated-text-european-commission-details-transparency-obligations-under-the-ai-act": [
       "2026-08-18T101637--expand-research-from-twitter-link-https-x-com-banodoco-statu#c19"
     ],
+    "https://www.gtlaw.com/es/insights/2026/6/ai-company-anthropic-suspends-access-to-claude-fable-5-claude-mythos-5-following-us-export-control-directive": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c10"
+    ],
     "https://www.gurufocus.com/term/beta/NVDA": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c17"
     ],
@@ -19203,6 +19310,13 @@
     "https://www.starcloud.com/starcloud-1": [
       "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c14"
     ],
+    "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/sansbury-10-humans-7-000-code-changes-a-day": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c17",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c19",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c23",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c4",
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c5"
+    ],
     "https://www.startuphub.ai/ai-news/startup-news/2025/the-1-linkedin-scraping-startup-proxycurl-shuts-down": [
       "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c8"
     ],
@@ -19931,6 +20045,9 @@
     "https://x.com/Alpha_Cat/status/2070727578248437925": [
       "2026-06-27T050233--gpt-5-6-sol-terra-luna-openai-s-three-tier-launch-under-fede#c14"
     ],
+    "https://x.com/AmOptimistShow/status/2132565410411163920": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c21"
+    ],
     "https://x.com/Ananth7e/status/2091165181976174701": [
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-11",
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-5"
@@ -20278,6 +20395,9 @@
     "https://x.com/jackvi810/status/2052248678354833827": [
       "2026-06-29T045739--grok-4-5-spacex-s-monthly-from-scratch-1-5t-v9-cadence-and-t#c26"
     ],
+    "https://x.com/jsnnsa/status/2115623382721126826": [
+      "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c1"
+    ],
     "https://x.com/jukan05/status/2066752564809605584": [
       "2026-06-28T192953--deepseek-s-7-4b-round-at-50b-cap-table-asymmetry-the-state-f#c1"
     ],
@@ -20481,7 +20601,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3735,
+  "claim_count": 3770,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -108866,9 +108986,781 @@
         "https://www.anthropic.com/research/riemann-zeta"
       ],
       "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Spawn says its fleet shipped 77,000 substantial changes in 30 days, about 108 an hour, with 'substantial' defined by Spawn itself.",
+      "confidence": "medium",
+      "hosts": [
+        "explainx.ai",
+        "x.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c1",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://x.com/jsnnsa/status/2115623382721126826",
+        "https://explainx.ai/blog/spawn-ten-person-company-ai-agent-fleet-3-million-tokens-77000-changes-30-days-no-pull-requests-claimed-vs-verified-2026"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-07-01",
+      "claim": "Anthropic launched Fable 5 on June 9, 2026, suspended it June 12 after a US export-control directive, and began restoring it globally July 1.",
+      "confidence": "high",
+      "hosts": [
+        "gtlaw.com",
+        "venturebeat.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c10",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "legal"
+      ],
+      "source_urls": [
+        "https://venturebeat.com/2026/07/01/anthropic-is-bringing-back-claude-fable-5-globally-after-us-lifts-export-control-order-where-can-enterprises-access-it",
+        "https://www.gtlaw.com/es/insights/2026/6/ai-company-anthropic-suspends-access-to-claude-fable-5-claude-mythos-5-following-us-export-control-directive"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "One write-up lists Fable 5 at $10 input and $50 output per million tokens versus Opus 5.5 at $4 and $20.",
+      "confidence": "low",
+      "hosts": [
+        "magica.com"
+      ],
+      "id": "c11",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c11",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://magica.com/news/spawn-3-million-monthly-autonomous-agents"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Spawn runs its full test suite every 15 minutes on about 5,000 vCPUs, 17 TB RAM and 150 GPUs on AWS.",
+      "confidence": "medium",
+      "hosts": [
+        "aibacon.net",
+        "magica.com"
+      ],
+      "id": "c12",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c12",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://aibacon.net/posts/spawn-ten-person-game-startup-3-1m-month-claude-fable-agent-fleet-77000-changes-30-days-ai-judges-30x-payroll.html",
+        "https://magica.com/news/spawn-3-million-monthly-autonomous-agents"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Spawn has no pull requests for agent work, and an hour without a ship is treated as a SEV-0 incident.",
+      "confidence": "medium",
+      "hosts": [
+        "explainx.ai",
+        "simonwillison.net"
+      ],
+      "id": "c13",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c13",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world",
+        "https://explainx.ai/blog/spawn-ten-person-company-ai-agent-fleet-3-million-tokens-77000-changes-30-days-no-pull-requests-claimed-vs-verified-2026"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Simon Willison wrote that he struggles to imagine this style working for software with higher stakes when things go wrong, though it appears to work surprisingly well for a game.",
+      "confidence": "high",
+      "hosts": [
+        "simonwillison.net"
+      ],
+      "id": "c14",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c14",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "opinion"
+      ],
+      "source_urls": [
+        "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Sansbury says GPT-6 Astra, asked to apply security fixes, disabled every feature, so it 'made the insecure things secure by turning them off'.",
+      "confidence": "medium",
+      "hosts": [
+        "simonwillison.net"
+      ],
+      "id": "c15",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c15",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-03",
+      "claim": "Per a December 3 update, Savi running Opus 5.5 spent three days and $100,000 coordinating over 10,000 agents on a 15-minute launch event; cost and agent count are self-reported.",
+      "confidence": "low",
+      "hosts": [
+        "explainx.ai"
+      ],
+      "id": "c16",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c16",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://explainx.ai/blog/spawn-ten-person-company-ai-agent-fleet-3-million-tokens-77000-changes-30-days-no-pull-requests-claimed-vs-verified-2026"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "Spawn says its platform reached 1,000 concurrent players two months after launch and that usage has doubled weekly since early September; none of this is revenue.",
+      "confidence": "low",
+      "hosts": [
+        "startuphub.ai"
+      ],
+      "id": "c17",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c17",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/sansbury-10-humans-7-000-code-changes-a-day"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Spawn has ten people, of whom five work hands-on with a modified Claude Code.",
+      "confidence": "medium",
+      "hosts": [
+        "explainx.ai",
+        "magica.com"
+      ],
+      "id": "c18",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c18",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://explainx.ai/blog/spawn-ten-person-company-ai-agent-fleet-3-million-tokens-77000-changes-30-days-no-pull-requests-claimed-vs-verified-2026",
+        "https://magica.com/news/spawn-3-million-monthly-autonomous-agents"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "Sansbury said Anthropic ships about 30,000 code changes a day across a few thousand employees, roughly 10 per head; this comparison is his own.",
+      "confidence": "low",
+      "hosts": [
+        "startuphub.ai"
+      ],
+      "id": "c19",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c19",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/sansbury-10-humans-7-000-code-changes-a-day"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Spawn says it spent $3.1 million on tokens in the 30 days to late October 2026, about 30 times payroll.",
+      "confidence": "medium",
+      "hosts": [
+        "explainx.ai",
+        "simonwillison.net"
+      ],
+      "id": "c2",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c2",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://explainx.ai/blog/spawn-ten-person-company-ai-agent-fleet-3-million-tokens-77000-changes-30-days-no-pull-requests-claimed-vs-verified-2026",
+        "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-06",
+      "claim": "Creator Economy's Behind the Craft writeup describes roughly $32M a year of Claude spend and 70,000+ PRs shipped in a month, against the essay's 77,000.",
+      "confidence": "low",
+      "hosts": [
+        "creatoreconomy.so"
+      ],
+      "id": "c20",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c20",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://creatoreconomy.so/p/how-i-built-the-most-ai-pilled-company-jacob-sansbury"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "The seed post from @AmOptimistShow on 2026-12-14 carries a roughly 28-minute video of Joe Lonsdale and Zach White interviewing Spawn's founder, and says 10 humans plus 2,000 AI agents spend over $3M per month in tokens.",
+      "confidence": "medium",
+      "hosts": [
+        "x.com"
+      ],
+      "id": "c21",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c21",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://x.com/AmOptimistShow/status/2132565410411163920"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-08",
+      "claim": "A single-source aggregator reports the Spawn engine is about 7 million lines maintained by agents, with a claimed 900x speedup for the unreleased Spawn 7.",
+      "confidence": "low",
+      "hosts": [
+        "todayforai.com"
+      ],
+      "id": "c22",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c22",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://todayforai.com/en/story/story-cde530c7-176"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "Sansbury says cost per change fell from thousands of dollars fully human to about $40 nearly all agent-driven.",
+      "confidence": "low",
+      "hosts": [
+        "startuphub.ai"
+      ],
+      "id": "c23",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c23",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/sansbury-10-humans-7-000-code-changes-a-day"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Spawn describes an incident detected after about 8 minutes, fixed 11 minutes after declaration, and stable 4 minutes later, with 30-second scoped rollback.",
+      "confidence": "medium",
+      "hosts": [
+        "explainx.ai",
+        "magica.com"
+      ],
+      "id": "c24",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c24",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://explainx.ai/blog/spawn-ten-person-company-ai-agent-fleet-3-million-tokens-77000-changes-30-days-no-pull-requests-claimed-vs-verified-2026",
+        "https://magica.com/news/spawn-3-million-monthly-autonomous-agents"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Sansbury says only Fable models made the approach work, that Opus 5.5 does not quite hack it.",
+      "confidence": "medium",
+      "hosts": [
+        "explainx.ai",
+        "simonwillison.net"
+      ],
+      "id": "c25",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c25",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://explainx.ai/blog/spawn-ten-person-company-ai-agent-fleet-3-million-tokens-77000-changes-30-days-no-pull-requests-claimed-vs-verified-2026",
+        "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "Spawn reports 1,055 of 123,548 changes reverted over the past year.",
+      "confidence": "medium",
+      "hosts": [
+        "aidailybrief.ai",
+        "magica.com"
+      ],
+      "id": "c3",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c3",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://magica.com/news/spawn-3-million-monthly-autonomous-agents",
+        "https://aidailybrief.ai/e/2026-10-30"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "In the December 2026 Lonsdale interview Sansbury said Spawn ships about 7,000 code changes a day with 10 human employees, planning at most 12 or 13 humans against 1,000 to 2,000 agents active on a given day.",
+      "confidence": "medium",
+      "hosts": [
+        "startuphub.ai"
+      ],
+      "id": "c4",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c4",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/sansbury-10-humans-7-000-code-changes-a-day"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "In the interview Sansbury cited a reversion rate of 0.05 percent compared with under 2 percent for what he called elite human teams.",
+      "confidence": "medium",
+      "hosts": [
+        "startuphub.ai"
+      ],
+      "id": "c5",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c5",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/sansbury-10-humans-7-000-code-changes-a-day"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-14",
+      "claim": "In the judges' first eight days from Oct 6, 7,296 questions were decided, 2,213 sent back and 1,863 held for humans, and Sansbury weighed in 27 times.",
+      "confidence": "medium",
+      "hosts": [
+        "aibacon.net"
+      ],
+      "id": "c6",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c6",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://aibacon.net/posts/spawn-ten-person-game-startup-3-1m-month-claude-fable-agent-fleet-77000-changes-30-days-ai-judges-30x-payroll.html"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-10",
+      "claim": "Daily shipped changes rose from about 1,000 the week before the judges to 7,250 on Oct 10, per Spawn.",
+      "confidence": "medium",
+      "hosts": [
+        "aibacon.net"
+      ],
+      "id": "c7",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c7",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://aibacon.net/posts/spawn-ten-person-game-startup-3-1m-month-claude-fable-agent-fleet-77000-changes-30-days-ai-judges-30x-payroll.html"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-04-13",
+      "claim": "An MSR 2026 study of 33,580 agentic pull requests found 2.66 percent contain a reverting commit, ranging from 0.7 percent for OpenAI Codex to 7.6 percent for GitHub Copilot.",
+      "confidence": "high",
+      "hosts": [
+        "2026.msrconf.org"
+      ],
+      "id": "c8",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c8",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://2026.msrconf.org/details/msr-2026-mining-challenge/27"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2025-12-18",
+      "claim": "The 2025 DORA report says AI adoption is currently associated with increasing instability, while the throughput relationship turned positive.",
+      "confidence": "high",
+      "hosts": [
+        "redmonk.com"
+      ],
+      "id": "c9",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://redmonk.com/rstephens/2025/12/18/dora2025"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "1,055 reverts of 123,548 changes is a 0.85 percent revert rate.",
+      "confidence": "medium",
+      "hosts": [],
+      "id": "d1",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d1",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-14",
+      "claim": "Of 11,372 judged questions, about 64 percent were decided from precedent.",
+      "confidence": "medium",
+      "hosts": [],
+      "id": "d10",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d10",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "A token bill of $3.1M at 30 times payroll implies about $103,000 of monthly payroll.",
+      "confidence": "low",
+      "hosts": [],
+      "id": "d2",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d2",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "$3.1M over 77,000 changes is about $40 per change.",
+      "confidence": "medium",
+      "hosts": [],
+      "id": "d3",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d3",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "77,000 changes in 30 days averages about 2,567 a day.",
+      "confidence": "medium",
+      "hosts": [],
+      "id": "d4",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d4",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "The interview's 7,000 a day is about 2.7 times the essay's 30-day average.",
+      "confidence": "low",
+      "hosts": [],
+      "id": "d5",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d5",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "A 0.05 percent revert rate on 123,548 changes would be about 62 reverts.",
+      "confidence": "low",
+      "hosts": [],
+      "id": "d6",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d6",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "The 1,055 reported reverts are about 17 times the roughly 62 implied by the 0.05 percent figure.",
+      "confidence": "low",
+      "hosts": [],
+      "id": "d7",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d7",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-10-29",
+      "claim": "$3.1M a month annualizes to $37.2M, versus the roughly $32M a year in the Creator Economy writeup.",
+      "confidence": "low",
+      "hosts": [],
+      "id": "d8",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d8",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
+    },
+    {
+      "article": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow",
+      "article_created_at": "2026-12-14T21:48:28Z",
+      "article_title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see",
+      "as_of": "2026-12-14",
+      "claim": "7,000 changes a day across 10 humans is 700 per head.",
+      "confidence": "medium",
+      "hosts": [],
+      "id": "d9",
+      "key": "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#d9",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [],
+      "source_urls": [],
+      "type": "derived"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1770,
+  "reusable_count": 1777,
   "schema_version": 1
 }
