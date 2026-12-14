@@ -1,9 +1,37 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-13T22:11:00Z",
+  "updated_at": "2026-12-14T10:11:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "latent-space:c6005rsvdAg",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang",
+      "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+      "video_id": "c6005rsvdAg",
+      "audio_url": null,
+      "published_at": "2026-12-13T22:41:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-14T10:11:00Z",
+      "duration_s": 1974,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-14T10:11:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "ai-daily-brief:aFtdz7ZrzCI",
       "show_id": "ai-daily-brief",
@@ -25,8 +53,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-13T06:36:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-14T10:11:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -53,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-13T06:36:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-14T10:11:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +109,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-12T15:02:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-14T10:11:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": "Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI coding agents to the world's largest companies. Prior to Factory, he was CRO at Sigma, where he helped drive 300% growth in annual recurring revenue. Before Sigma, he served as CRO at Moveworks, helping grow revenue by 400% at the enterprise AI company later acquired by ServiceNow. Timestamps: Intro What Really Happened Between Factory and Cognition? Marcello Gallo"
@@ -6688,151 +6716,6 @@
       },
       "excerpts": [],
       "description": "The resignation of Nvidia CEO Jensen Huang is a major setback for the US development of an open model ecosystem. Nvidia still has the financial interests in supporting open models, which are to avoid concentration in power among a few customers who would develop their own chips and reduce Nvidia’s profits, but supporting the open ecosystem is a tricky puzzle more than an engineering problem to grind out a solution on.Nvidia’s business operations are famously extremely dependent on Jensen as"
-    },
-    {
-      "id": "cognitive-revolution:asHjYwa7naE",
-      "show_id": "cognitive-revolution",
-      "show": "The Cognitive Revolution",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "AI, the Modern Enigma: Nathan's Keynote at IT Revolution's Enterprise AI Summit at Bletchley Park",
-      "url": "https://www.youtube.com/watch?v=asHjYwa7naE",
-      "video_id": "asHjYwa7naE",
-      "audio_url": null,
-      "published_at": "2026-11-14T08:49:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-14T15:19:00Z",
-      "duration_s": 2617,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-17T03:07:00Z",
-        "attempts": 7
-      },
-      "excerpts": [],
-      "description": ""
-    },
-    {
-      "id": "all-in:Uv2w4VTU-iQ",
-      "show_id": "all-in",
-      "show": "All-In Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Jensen OUT as Nvidia CEO: \"Spy\" Scandal, Export Restrictions, Market Impact",
-      "url": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ",
-      "video_id": "Uv2w4VTU-iQ",
-      "audio_url": null,
-      "published_at": "2026-11-14T02:28:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-14T06:58:00Z",
-      "duration_s": 5095,
-      "transcript": {
-        "available": true,
-        "source": "asr",
-        "words": 14792,
-        "checked_at": "2026-11-14T06:58:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "And the stock price was, you know, pennies compared to the price today. It was less than $2 a share 10 years ago. Under that. They're making video games cards and showing the Bitcoin from 2006 to 2016. The stock price did not move 10 years of just being a nothing company with a $12 billion market cap.",
-          "at_s": 1253,
-          "url": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ&t=1253s"
-        },
-        {
-          "text": "And then convincing folks like TSMC and others, Samsung to give them manufacturing capacity, HBM capacity, etc. And as we've learned the hard way, you can't just will your way to a training run of a million GPUs that just works. This has again been many, many hours of work. So they don't necessarily benefit in the short term.",
-          "at_s": 1613,
-          "url": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ&t=1613s"
-        },
-        {
-          "text": "So what they did is they networked 384 chips together in the thing called cloud matrix to create this rack system. Nvidia network 72 together and the NVL 72 is better than 384 of the Huawei chips. Nonetheless, they were getting closer and closer and Jason to your point. They have energy to spare.",
-          "at_s": 2281,
-          "url": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ&t=2281s"
-        },
-        {
-          "text": "China doesn't even want the chips. Didn't they put a ban on their parties? Yes, they banned the H20 chip. And then the H200 got approved. They basically have prevented those chips from entering the country. And they announced other Nvidia skews that they're against. So China doesn't even want the chips.",
-          "at_s": 3197,
-          "url": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ&t=3197s"
-        },
-        {
-          "text": "As we say in the business filling in that valuation, analysts have Anthropics bull case at 4.2 trillion valuation 15 times. It's 2028 expected revenue of 281 billion. That would be the second largest company in the world ahead of Nvidia at 1.4 trillion. That's a 17X multiple current run rate.",
-          "at_s": 4081,
-          "url": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ&t=4081s"
-        },
-        {
-          "text": "1.35, 1.5, they said 60 billion. My guess is they raise 100 billion at 175 because I think they will be over subscription to this thing. I think it will get bit up. I think they will want to make sure it can run a little bit from what I am hearing.",
-          "at_s": 4323,
-          "url": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ&t=4323s"
-        }
-      ],
-      "description": ""
-    },
-    {
-      "id": "big-technology:NPLDSyxxt-0",
-      "show_id": "big-technology",
-      "show": "Big Technology Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "news-show"
-      ],
-      "title": "Special Report: The Fall Of Jensen Huang & What Comes Next",
-      "url": "https://www.youtube.com/watch?v=NPLDSyxxt-0",
-      "video_id": "NPLDSyxxt-0",
-      "audio_url": null,
-      "published_at": "2026-11-14T00:28:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-14T06:58:00Z",
-      "duration_s": 3656,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 9717,
-        "checked_at": "2026-11-15T09:51:00Z",
-        "attempts": 2
-      },
-      "excerpts": [
-        {
-          "text": "This is a message from Tom's Hardware. Alice Wang reportedly played a key role in securing over $7.5 billion worth of Nvidia AI processors during her three-year relationship with Jensen Wang. She helped smuggle 240,000 banned chips to China, mostly H100 and H200. Hmm, that's an interesting side note to this story.",
-          "at_s": 438,
-          "url": "https://www.youtube.com/watch?v=NPLDSyxxt-0&t=438s"
-        },
-        {
-          "text": "Back in the summer of last year, Singapore was officially one of Nvidia's largest markets, generating 22% of the chipmaker's revenue. Then, almost overnight, he disappeared from the company's financial statements. And the timeline indicates that Nvidia changed its methodology for reporting geographic revenue distribution shortly after MegaSpeed ​​International was placed on an internal blacklist.",
-          "at_s": 829,
-          "url": "https://www.youtube.com/watch?v=NPLDSyxxt-0&t=829s"
-        },
-        {
-          "text": "So, the Deep Seeker V4 Pro was built on Blackwell, he says. Moonshot's Kimi K3 was built on Blackwell, as was the MiniMax M3, also built on Blackwell. Ling 3.1 Flash by Ant Group is built on Blackwell. There should have been no access to these chips in China at all .",
-          "at_s": 1376,
-          "url": "https://www.youtube.com/watch?v=NPLDSyxxt-0&t=1376s"
-        },
-        {
-          "text": "He called in Kress and the senior finance team to diagnose the burgeoning problem. Nvidia has been negotiating billions of dollars in guarantees to companies that couldn't afford its chips, including deals led by Huang's son-in-law , Nico Caprese, who offered financing to startup cloud providers and data center developers , hoping to turn them into long-term customers.",
-          "at_s": 2099,
-          "url": "https://www.youtube.com/watch?v=NPLDSyxxt-0&t=2099s"
-        },
-        {
-          "text": "So, Anthropic talked about how they recently connected AMD GPUs. According to them, it used to take 6 to 12 months to adapt their models to run on AMD GPUs or to train them , right? And that kind of points to the \"moat\" that Nvidia had, right? It wasn't just about the chips. And it's not just chips.",
-          "at_s": 2440,
-          "url": "https://www.youtube.com/watch?v=NPLDSyxxt-0&t=2440s"
-        },
-        {
-          "text": "But there should have been $300 billion, and apparently there were more financial risks in that Colette Kress article that she refuted . But let's also remember that Nvidia is set to become an anchor investor worth $10 billion in the IPO next week. Will they remain like that ? I don't even know. Anthropic IPO.",
-          "at_s": 3051,
-          "url": "https://www.youtube.com/watch?v=NPLDSyxxt-0&t=3051s"
-        }
-      ],
-      "description": ""
     }
   ]
 }
