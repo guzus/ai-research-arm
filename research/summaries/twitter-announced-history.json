@@ -1,42 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "infra",
-    "delivered_at": "2026-06-03 16:00 UTC",
-    "headline": "US DATA-CENTER CONSTRUCTION SPENDING HITS RECORD $50.7B IN APRIL, +28% YoY \u2014 SURPASSES PUBLIC TRANSPORTATION FOR FIRST TIME",
-    "source": "@i",
-    "source_file": "research/summaries/2026-06-03-twitter-16h-headlines.json",
-    "url": "https://x.com/i/web/status/2062217135473283090"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 16:00 UTC",
-    "headline": "RAY DALIO SAYS THE AI BUBBLE WILL BURST EVENTUALLY",
-    "source": "@i",
-    "source_file": "research/summaries/2026-06-03-twitter-16h-headlines.json",
-    "url": "https://x.com/i/web/status/2062213718054723648"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 19:00 UTC",
-    "headline": "DEEPSEEK REPORTED CLOSING ~$7.4B ROUND AT UP TO ~$59B VALUATION \u2014 TENCENT, CATL BACK CHINA'S AI CHAMPION",
-    "source": "@Benzinga",
-    "source_file": "research/summaries/2026-06-03-twitter-19h-headlines.json",
-    "url": "https://x.com/Benzinga/status/2062225300545552508"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 19:00 UTC",
-    "headline": "DEEPSEEK FOUNDER LIANG WENFENG PUTS ~$3B OF OWN CASH INTO ROUND; ALIBABA TALKED THEN WALKED AWAY",
-    "source": "@mergenewsapp",
-    "source_file": "research/summaries/2026-06-03-twitter-19h-headlines.json",
-    "url": "https://x.com/mergenewsapp/status/2062256288780681335"
-  },
-  {
-    "backfilled": true,
     "category": "policy",
     "delivered_at": "2026-06-03 19:00 UTC",
     "headline": "OPENAI PUBLISHES FRONTIER-AI-SAFETY 'BLUEPRINT' FOR DEMOCRATIC GOVERNANCE, FRAMED AS NEXT STEP AFTER CYBER EO",
@@ -23060,5 +23024,33 @@
     "headline": "COMMERCE IMPOSES WORLDWIDE EXPORT CONTROLS ON QUANTUM, BACKSIDE-POWER CHIP TECH EFFECTIVE DEC 15",
     "source": "@AndrewCurran_",
     "url": "https://x.com/AndrewCurran_/status/2131490378922754053"
+  },
+  {
+    "category": "opensource",
+    "delivered_at": "2026-12-14 13:53:44 UTC",
+    "headline": "DEEPSEEK RELEASES V4.1-FLASH-1214 OPEN WEIGHTS \u2014 JOINTLY TRAINED ON NVIDIA AND HUAWEI ASCEND 950DT",
+    "source": "@deepseek_ai",
+    "url": "https://x.com/MikeBradleyAI/status/2132464765163405478"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-14 13:53:44 UTC",
+    "headline": "DEEPSEEK FLASH-1214 CLAIMS TERMINAL-BENCH 4.1 61.1 (FROM 39.2), OSWORLD 83.3; API PRICE UNCHANGED",
+    "source": "@AKhomssi",
+    "url": "https://x.com/AKhomssi/status/2132456258703610281"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-14 13:53:44 UTC",
+    "headline": "SOUTH KOREA LAUNCHES 'AI FOR ALL': GOVERNMENT-SUBSIDIZED FREE AI FOR 52M CITIZENS THROUGH 2030",
+    "source": "@matthew_sigel",
+    "url": "https://x.com/matthew_sigel/status/2132453801407750623"
+  },
+  {
+    "category": "infra",
+    "delivered_at": "2026-12-14 13:53:44 UTC",
+    "headline": "GOOGLE REPORTEDLY DESIGNING OWN COMPUTE DIE FOR TPU V10, WIDENING CUSTOM-CHIP SUPPLIER RACE",
+    "source": "@avrumikahan",
+    "url": "https://x.com/avrumikahan/status/2132433773073514911"
   }
 ]
