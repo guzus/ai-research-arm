@@ -1,0 +1,12 @@
+Twitter/X AI Pulse - 2026-12-14 13:53:44 UTC
+
+CYCLE: DeepSeek drops an open-weight agent model co-trained on Nvidia + Huawei Ascend
+
+TOP STORIES:
+• DeepSeek-V4.1-Flash-1214: MIT weights, Terminal-Bench 4.1 39.2→61.1, OSWorld 83.3 (self-reported), same API price [✓]
+• South Korea "AI for all" subsidizes free AI for 52M citizens through 2030 [⚠]
+• Google reportedly designing its own TPU v10 compute die [⚠]
+
+WATCH: Independent evals of V4.1-Flash-1214 and any US response to its Nvidia/Ascend training disclosure.
+
+Full update on GitHub.

@@ -1,0 +1,26 @@
+[
+  {
+    "headline": "DEEPSEEK RELEASES V4.1-FLASH-1214 OPEN WEIGHTS — JOINTLY TRAINED ON NVIDIA AND HUAWEI ASCEND 950DT",
+    "source": "@deepseek_ai",
+    "url": "https://x.com/MikeBradleyAI/status/2132464765163405478",
+    "category": "opensource"
+  },
+  {
+    "headline": "DEEPSEEK FLASH-1214 CLAIMS TERMINAL-BENCH 4.1 61.1 (FROM 39.2), OSWORLD 83.3; API PRICE UNCHANGED",
+    "source": "@AKhomssi",
+    "url": "https://x.com/AKhomssi/status/2132456258703610281",
+    "category": "model"
+  },
+  {
+    "headline": "SOUTH KOREA LAUNCHES 'AI FOR ALL': GOVERNMENT-SUBSIDIZED FREE AI FOR 52M CITIZENS THROUGH 2030",
+    "source": "@matthew_sigel",
+    "url": "https://x.com/matthew_sigel/status/2132453801407750623",
+    "category": "policy"
+  },
+  {
+    "headline": "GOOGLE REPORTEDLY DESIGNING OWN COMPUTE DIE FOR TPU V10, WIDENING CUSTOM-CHIP SUPPLIER RACE",
+    "source": "@avrumikahan",
+    "url": "https://x.com/avrumikahan/status/2132433773073514911",
+    "category": "infra"
+  }
+]
