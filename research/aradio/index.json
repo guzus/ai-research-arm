@@ -1,9 +1,47 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T23:53:00Z",
+  "updated_at": "2026-12-14T13:57:00Z",
   "degraded": false,
-  "latest": "2026-12-11-2353",
+  "latest": "2026-12-14-1357",
   "bulletins": [
+    {
+      "id": "2026-12-14-1357",
+      "aired_at": "2026-12-14T13:57:00Z",
+      "headline": "DeepSeek ships open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips, closing in on frontier agent benchmarks",
+      "path": "bulletins/2026-12-14/1357.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-14-1357.mp3",
+        "bytes": 852717,
+        "duration_s": 142.0,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 93.81,
+            "lines": [
+              0,
+              7
+            ]
+          },
+          {
+            "start_s": 95.26,
+            "end_s": 135.46,
+            "lines": [
+              8,
+              12
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "deepseek-v4-1-flash-open-weights",
+        "openai-gpt-6-3-astra-launch",
+        "ai-cyber-risk-and-key-theft",
+        "openai-astra-industry-case-studies"
+      ],
+      "kinds": [
+        "twitter"
+      ]
+    },
     {
       "id": "2026-12-11-2353",
       "aired_at": "2026-12-11T23:53:00Z",

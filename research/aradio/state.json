@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T08:18:00Z",
-  "headline": "OpenAI ships GPT-6.3 Astra with day-long persistent mode; White House reportedly weighs NSPM-19 cyber order and a safety institute",
+  "updated_at": "2026-12-14T13:57:00Z",
+  "headline": "DeepSeek ships open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips, closing in on frontier agent benchmarks",
   "threads": [
     {
       "slug": "ai-cyber-risk-and-key-theft",
@@ -645,6 +645,43 @@
       ]
     },
     {
+      "slug": "deepseek-v4-1-flash-open-weights",
+      "title": "DeepSeek's open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips",
+      "status": "developing",
+      "importance": 4,
+      "first_seen": "2026-12-14T13:57:00Z",
+      "updated_at": "2026-12-14T13:57:00Z",
+      "now": "DeepSeek released V4.1-Flash-1214 on web, app and API, with MIT-licensed weights on Hugging Face. It says it was jointly trained on Nvidia and Ascend 950DT GPUs. DeepSeek's own table has Terminal-Bench 4.1 at 61.1, up from 39.2, and OSWorld V2.1 at 83.3, up from 74.9. API prices are unchanged.",
+      "changed": "DeepSeek launched the checkpoint on Dec 14. Multiple sources confirm the release; every benchmark number is DeepSeek's own. On its table it trails Claude Opus 5.5 and Kimi K3.1 Pro on Terminal-Bench.",
+      "watch": "Independent Terminal-Bench and OSWorld reruns, and whether DeepSeek says which Nvidia parts it used alongside Ascend 950DT.",
+      "evidence": [
+        {
+          "url": "https://x.com/MikeBradleyAI/status/2132464765163405478",
+          "kind": "twitter",
+          "label": "@MikeBradleyAI on X (DeepSeek launch)",
+          "at": "2026-12-14T13:00:00Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2132454351193194836",
+          "kind": "twitter",
+          "label": "@jukan05 on X (Nvidia and Ascend training)",
+          "at": "2026-12-14T13:00:00Z"
+        },
+        {
+          "url": "https://x.com/mervenoyann/status/2132456307190022553",
+          "kind": "twitter",
+          "label": "@mervenoyann on X (Hugging Face)",
+          "at": "2026-12-14T13:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-14T13:57:00Z",
+          "change": "Created: DeepSeek releases open-weight V4.1-Flash-1214, trained on Nvidia and Ascend 950DT, with large agent-benchmark gains."
+        }
+      ]
+    },
+    {
       "slug": "ai-drug-discovery",
       "title": "AI drug discovery and structural biology: OpenAI, Isomorphic, cryo-EM",
       "status": "developing",
@@ -772,12 +809,12 @@
     {
       "slug": "openai-astra-industry-case-studies",
       "title": "OpenAI's Astra agent in industry case studies: Mazda and Microsoft .NET",
-      "status": "developing",
+      "status": "resolved",
       "importance": 2,
       "first_seen": "2026-12-09T21:17:00Z",
-      "updated_at": "2026-12-09T21:17:00Z",
+      "updated_at": "2026-12-14T13:57:00Z",
       "now": "OpenAI published research with Mazda in which Astra in Codex designed and simulated car parts inside engineers' existing tools. It says a drag predictor had under one percent error on a separate dataset and screened over 1,200 designs in four hours. All results are simulation, from OpenAI's own thread.",
-      "changed": "OpenAI and Mazda research: Astra ran design, meshing and simulation loops; results are simulated and single-source.",
+      "changed": "No new case-study material since Dec 9; the Mazda and .NET stories are absorbed into the Astra launch and cyber threads.",
       "watch": "A Mazda statement on whether any Astra-designed part reaches a production vehicle.",
       "evidence": [
         {
@@ -791,6 +828,10 @@
         {
           "at": "2026-12-09T21:17:00Z",
           "change": "Created: OpenAI-Mazda Astra design research, second vendor case study this week."
+        },
+        {
+          "at": "2026-12-14T13:57:00Z",
+          "change": "Resolved: quiet since Dec 9; folded into the GPT-6.3 Astra and security storylines."
         }
       ]
     },
