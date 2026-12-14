@@ -1,5 +1,5 @@
 {
-  "article_count": 137,
+  "article_count": 138,
   "articles": [
     {
       "claim_count": 18,
@@ -1305,6 +1305,16 @@
       "stem": "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to",
       "tags": [],
       "title": "Anthropic can no longer call AI R&amp;D risk low, and says its controls would not reliably stop Model 7 from going rogue"
+    },
+    {
+      "claim_count": 10,
+      "created_at": "2026-12-14T00:13:41Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "stem": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish"
     }
   ],
   "by_host": {
@@ -1761,7 +1771,8 @@
       "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c5",
       "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c6",
       "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c7",
-      "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c8"
+      "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c8",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c9"
     ],
     "anthropiccopyrightsettlement.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c7"
@@ -1801,7 +1812,8 @@
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c1",
       "2026-12-03T211220--expand-research-from-twitter-link-https-x-com-wrongnebula-st#c1",
       "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1",
-      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c1"
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c1",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c10"
     ],
     "api.github.com": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c6",
@@ -2320,7 +2332,8 @@
       "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c14",
       "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c15",
       "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c9",
-      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4"
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c5"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -3992,7 +4005,8 @@
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c17",
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c19",
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c8",
-      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c9"
+      "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c9",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c8"
     ],
     "encyclopediaofmath.org": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c2"
@@ -4676,7 +4690,8 @@
       "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c3",
       "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c5",
       "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c14",
-      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c5"
+      "2026-12-07T101219--expand-research-from-twitter-link-https-x-com-lxe-status-212#c5",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c7"
     ],
     "giwa.io": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c14",
@@ -5614,6 +5629,11 @@
     "math.columbia.edu": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c16"
     ],
+    "math.mit.edu": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c3",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c4",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c6"
+    ],
     "mathlib-initiative.org": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c35"
     ],
@@ -5800,6 +5820,11 @@
     "mothership.sg": [
       "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c20"
     ],
+    "mrubinst.github.io": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c2",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c4",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c6"
+    ],
     "msn.com": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c10"
     ],
@@ -5911,7 +5936,8 @@
     "news.sulat.com": [
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c4",
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c10",
-      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c4"
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c4",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c1"
     ],
     "news.todayindefi.com": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c16"
@@ -6095,7 +6121,8 @@
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c1",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c3",
       "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c4",
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c7"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c7",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c1"
     ],
     "ofox.ai": [
       "2026-06-22T084212--glm-5-2-vs-the-closed-frontier-on-which-axes-zhipu-s-open-we#c17"
@@ -8830,6 +8857,9 @@
     "https://api.fxtwitter.com/LumaoDoggie/status/2122919849982820473": [
       "2026-11-18T081029--expand-research-from-twitter-link-https-x-com-lumaodoggie-st#c1"
     ],
+    "https://api.fxtwitter.com/ObhishekSaha/status/2132028542888071474": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c10"
+    ],
     "https://api.fxtwitter.com/VedaAI00/status/2129389233035198645": [
       "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c1"
     ],
@@ -10017,6 +10047,9 @@
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c29",
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c3",
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c9"
+    ],
+    "https://arxiv.org/html/2612.00887v1": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c5"
     ],
     "https://arxiv.org/pdf/1509.07466": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c19"
@@ -11487,6 +11520,9 @@
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c12",
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c29"
     ],
+    "https://en.wikipedia.org/wiki/Sergei_Stepanov_(mathematician)": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c8"
+    ],
     "https://en.wikipedia.org/wiki/Sokoban": [
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c11"
     ],
@@ -12383,7 +12419,8 @@
       "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c1",
       "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c12",
       "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c2",
-      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c18"
+      "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c18",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c7"
     ],
     "https://github.com/openai/math/commit/e07100d": [
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c2"
@@ -13217,6 +13254,13 @@
     "https://martech.org/a-pair-of-lead-gen-providers-have-disappeared-from-linkedin": [
       "2026-08-20T103407--expand-research-from-twitter-link-https-x-com-fin465-status#c7"
     ],
+    "https://math.mit.edu/~drew/erh": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c3"
+    ],
+    "https://math.mit.edu/~drew/grh": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c4",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c6"
+    ],
     "https://mathlib-initiative.org/roadmap": [
       "2026-08-01T094652--openai-s-astra-and-its-10-lean-certified-proofs-what-a-machi#c35"
     ],
@@ -13403,6 +13447,13 @@
     "https://mothership.sg/2026/11/mha-alice-huang-megaspeed": [
       "2026-12-03T174554--jensen-huang-s-sworn-senate-admission-of-nvidia-chip-leakage#c20"
     ],
+    "https://mrubinst.github.io/grh-lean-verification": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c4",
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c6"
+    ],
+    "https://mrubinst.github.io/openai-erh-lean-check": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c2"
+    ],
     "https://natlawreview.com/article/fcc-adds-foreign-produced-advanced-robotic-devices-covered-list-five-things-know": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c11"
     ],
@@ -13484,6 +13535,9 @@
     "https://news.sulat.com/2026/12/01/anthropic-lattice-cryptography": [
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c10",
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c4"
+    ],
+    "https://news.sulat.com/2026/12/13/openai-math-repository": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c1"
     ],
     "https://news.todayindefi.com/p/farm-robinhood-chains-best-yields": [
       "2026-09-01T153149--expand-research-from-twitter-link-https-x-com-vfat0-status-2#c16"
@@ -13684,6 +13738,9 @@
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c18",
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c19",
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c5"
+    ],
+    "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c1"
     ],
     "https://officechai.com/ai/stealth-model-ox-alpha-available-for-free-for-a-week-on-openrouter-and-opencode": [
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-1"
@@ -16085,6 +16142,9 @@
     "https://www.anthropic.com/research/mythos-preview": [
       "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c15",
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c24"
+    ],
+    "https://www.anthropic.com/research/riemann-zeta": [
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c9"
     ],
     "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training": [
       "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4"
@@ -20421,7 +20481,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3725,
+  "claim_count": 3735,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -108567,9 +108627,248 @@
         "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf"
       ],
       "type": "definition"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "2026-12-13",
+      "claim": "OpenAI added twelve manuscripts on 12 Dec 2026, including a 145-page ERH preprint, bringing the repository catalogue to 748 manuscripts.",
+      "confidence": "medium",
+      "hosts": [
+        "news.sulat.com",
+        "officechai.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c1",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://news.sulat.com/2026/12/13/openai-math-repository",
+        "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "2026-12-13",
+      "claim": "Saha's tweet of 13 Dec 2026 contrasts the Alpoge GRH proof with the OpenAI ERH proof as human-guided versus alien.",
+      "confidence": "medium",
+      "hosts": [
+        "api.fxtwitter.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c10",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://api.fxtwitter.com/ObhishekSaha/status/2132028542888071474"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "2026-12-12",
+      "claim": "Rubinstein's check compiled 1,083 of 1,083 modules of OpenAI's ERH Lean library and found only propext, Classical.choice and Quot.sound for the five theorems.",
+      "confidence": "high",
+      "hosts": [
+        "mrubinst.github.io"
+      ],
+      "id": "c2",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c2",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://mrubinst.github.io/openai-erh-lean-check"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "2026-12-12",
+      "claim": "Sutherland's ERH page reports 1,081 modules and 199,784 lines of Lean and 2,008 of 2,008 modules accepted by leanchecker, including 927 abc modules.",
+      "confidence": "high",
+      "hosts": [
+        "math.mit.edu"
+      ],
+      "id": "c3",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c3",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://math.mit.edu/~drew/erh"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "2026-11-27",
+      "claim": "The Alpoge Lean source has 175,187 files and 17,374,215 lines and its five theorems use only the three standard axioms.",
+      "confidence": "high",
+      "hosts": [
+        "math.mit.edu",
+        "mrubinst.github.io"
+      ],
+      "id": "c4",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://math.mit.edu/~drew/grh",
+        "https://mrubinst.github.io/grh-lean-verification"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "2026-12-01",
+      "claim": "Askianakis examined 58 proof steps; 48 are carried out wholly by an earlier argument and 7 more by combining earlier techniques.",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c5",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c5",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/html/2612.00887v1"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "2026-11-27",
+      "claim": "The Alpoge Lean theorems cover Dirichlet L-functions only, not Dedekind, Hecke or automorphic L-functions.",
+      "confidence": "high",
+      "hosts": [
+        "math.mit.edu",
+        "mrubinst.github.io"
+      ],
+      "id": "c6",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://math.mit.edu/~drew/grh",
+        "https://mrubinst.github.io/grh-lean-verification"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "2026-12-14",
+      "claim": "The OpenAI repository states about 42% of top-line results are Lean formalised and that some unformalised results could have issues.",
+      "confidence": "high",
+      "hosts": [
+        "github.com"
+      ],
+      "id": "c7",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c7",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://github.com/openai/math"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "",
+      "claim": "Stepanov gave an elementary proof in 1969 of RH for hyperelliptic curves over finite fields; Bombieri's simplification appeared in Seminaire Bourbaki 1972/73.",
+      "confidence": "high",
+      "hosts": [
+        "en.wikipedia.org"
+      ],
+      "id": "c8",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c8",
+      "reusable": false,
+      "reuse_block": "no-as-of",
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sergei_Stepanov_(mathematician)"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+      "article_created_at": "2026-12-14T00:13:41Z",
+      "article_title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+      "as_of": "2026-08-13",
+      "claim": "Anthropic's Aug 2026 note raised the proven share of zeta zeros on the critical line from 41.6% to 67.2% and did not prove RH.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c9",
+      "key": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c9",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/research/riemann-zeta"
+      ],
+      "type": "metric"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1768,
+  "reusable_count": 1770,
   "schema_version": 1
 }

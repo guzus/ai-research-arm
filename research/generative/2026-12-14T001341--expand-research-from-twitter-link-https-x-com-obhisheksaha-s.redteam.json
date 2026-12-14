@@ -1,0 +1,5 @@
+{"findings":[
+{"claim_id":"c1","claim_text":"A Lean library compiles under standard axioms and passed independent kernel checks.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c2","claim_text":"RH and GRH for Dirichlet L-functions only; Dedekind and Hecke were not checked","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c3","claim_text":"Askianakis examined 58 operations in the proof. Every one used at least one earlier documented technique. In 48 an earlier argument carries out the whole inference for a comparable purpose.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true}
+]}

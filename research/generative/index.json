@@ -4084,5 +4084,19 @@
         "source_sha256": "f8f3b44bca8098ff08dcd3a46ad4725668c3b79ec45ca5501ec44ec2a314348f"
       }
     }
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-obhisheksaha-s",
+    "file": "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "Two machine proofs, one hypothesis: what OpenAI's ERH manuscript and the Alpöge–Claude GRH proof do and do not establish",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-14T00:13:41Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/ObhishekSaha/status/2132028542888071474\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
