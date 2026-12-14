@@ -4129,6 +4129,24 @@
     "prompt": "Seed Twitter/X URL: https://x.com/AmOptimistShow/status/2132565410411163920\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
     "tags": [
       "twitter-seed"
-    ]
+    ],
+    "translations": {
+      "ko": {
+        "file": "2026-12-14T215346--expand-research-from-twitter-link-https-x-com-amoptimistshow.ko.html",
+        "kind": "fragment",
+        "language": "ko",
+        "title": "사람 10명, 에이전트 2,000개, 월 $3M: Spawn의 숫자가 보여 주는 것과 창업자만 볼 수 있는 것",
+        "model": "claude-sonnet-5-5",
+        "created_at": "2026-12-14T21:53:46Z",
+        "source": "workflow_dispatch-ko-backfill",
+        "prompt": "Korean translation backfill for expand-research-from-twitter-link-https-x-com-amoptimistshow",
+        "tags": [
+          "twitter-seed"
+        ],
+        "translated_at": "2026-12-14T21:53:46Z",
+        "source_file": "research/generative/2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow.ara.md",
+        "source_sha256": "11559535d57cef17fdc355e3e071826cb50035f1cf855ccfe95e06c6a24d9774"
+      }
+    }
   }
 ]
