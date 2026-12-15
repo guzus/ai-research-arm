@@ -1,8 +1,18 @@
 {
   "lane": "earnings",
   "schema": 1,
-  "count": 34,
+  "count": 35,
   "events": [
+    {
+      "file": "2026-12-14-ORCL-FY27Q2.md",
+      "date": "2026-12-14",
+      "ticker": "ORCL",
+      "period": "FY27Q2",
+      "issuer": "Oracle Corporation",
+      "form": "8-K",
+      "accession": "0001193125-26-495937",
+      "transcript": false
+    },
     {
       "file": "2026-12-09-AVGO-FY26Q4.md",
       "date": "2026-12-09",
