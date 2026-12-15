@@ -2,12 +2,13 @@
 slug: sakana-ai
 title: Sakana AI
 type: entity
-aliases: ["Sakana AI", Sakana, Marlin, "Sakana Marlin", "Sakana Fugu", Fugu, "Fugu Ultra", "Fugu-Ultra v1.1", "Fugu Max", "Fugu Ultra v2"]
+aliases: ["Sakana AI", Sakana, Marlin, "Sakana Marlin", "Sakana Fugu", Fugu, "Fugu Ultra", "Fugu-Ultra v1.1", "Fugu Max", "Fugu Ultra v2", "Fugu Max v2", "Sakana Code"]
 tags: [ai-lab, japan, deep-research, agents, ab-mcts, orchestration]
-description: Tokyo lab whose multi-model-orchestration thesis now ships as Fugu Max ($2/$6, NVIDIA Nemotron in the pool) and Ultra v2, which posts first-party Chartography 48.3 versus Opus 5 at 27.3 with Astra and Fable excluded.
+description: Tokyo lab whose multi-model-orchestration thesis ships as Fugu Max v2 (first-party Terminal-Bench 4.0 72.2% at $1.53 per task) and the Apache 2.0 Sakana Code agent; no third-party replication yet.
 created_at: 2026-06-16
-timestamp: 2026-09-12T00:00:00Z
+timestamp: 2026-12-15T00:00:00Z
 sources:
+  - {title: "ARA daily digest 2026-12-15", path: research/digest/2026-12-15-digest.md}
   - {title: "ARA daily digest 2026-09-12", path: research/digest/2026-09-12-digest.md}
   - {title: "ARA daily digest 2026-07-27", path: research/digest/2026-07-27-digest.md}
   - {title: "ARA daily digest 2026-06-23", path: research/digest/2026-06-23-digest.md}
@@ -86,6 +87,19 @@ the increasingly crowded "deep research" agent category.
   daily digest 2026-09-12). See [[openrouter]] and
   [[open-weights]].
 
+- **Fugu Max v2 and the open-source Sakana Code agent (2026-12-15).**
+  Sakana open-sourced **Sakana Code**, an **Apache 2.0** coding agent
+  built alongside the Fugu orchestrator, and shipped **Fugu Max v2**,
+  an **RL-trained orchestrator** that routes work across closed,
+  open-weight and Sakana models. Sakana's own **Terminal-Bench 4.0**
+  table shows **72.2% at $1.53 per task**, against **59.6% at $31.59**
+  for Claude Fable 5.2 alone — a roughly 20× cost gap. **No third party
+  has replicated it**, and this is again an orchestrator over other
+  labs' models, not a new base (Sakana AI, @hardmaru; ARA daily digest
+  2026-12-15). The same cycle, [[perplexity]] published findings that
+  pairing a strong model with a cheap one beats automatic routers on
+  agent tasks — a neighbouring result on the same routing question.
+
 ## Open questions
 
 - **Does multi-model orchestration beat a single frontier model on deep research?**
@@ -98,3 +112,6 @@ the increasingly crowded "deep research" agent category.
 - **Can it prove work quality, not just work duration?** An eight-hour run sounds
   serious, but the buyer cares whether the final report is correct, cited, and
   decision-useful.
+- **Does the Fugu Max v2 Terminal-Bench 4.0 gap replicate?** 72.2% at
+  $1.53 vs 59.6% at $31.59 is first-party; an independent run would show
+  whether the routing, or the harness, carries the result.
