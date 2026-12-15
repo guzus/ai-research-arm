@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-11T23:53:00Z",
+  "updated_at": "2026-12-15T13:29:00Z",
   "threads": [
     {
       "slug": "labs-automating-ai-research",
@@ -372,6 +372,13 @@
       "at": "2026-11-11T09:54:00Z",
       "change": "DevDay Codex Security: hacking cost going to zero; 0.81% false positives, <1% rollbacks; Daybreak-class models on Security Cloud; Astra ahead on PatchBench.",
       "archived_at": "2026-12-11T23:53:00Z"
+    },
+    {
+      "slug": "hyperscaler-capex-and-chip-selloff",
+      "first_seen": "2026-10-31T08:53:00Z",
+      "at": "2026-11-11T18:08:00Z",
+      "change": "a16z guest: AI ramps beat the 90s; GPUs 80%+ of spend; H100s still run; only Nvidia and Google ship racks; TPU supply short.",
+      "archived_at": "2026-12-15T13:29:00Z"
     }
   ]
 }

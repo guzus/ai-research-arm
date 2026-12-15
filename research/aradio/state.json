@@ -1,8 +1,123 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T12:03:00Z",
-  "headline": "OpenAI takes a new federal AI agency and international body proposal to Washington, per Axios; Nano Banana 3 story settled",
+  "updated_at": "2026-12-15T13:29:00Z",
+  "headline": "Oracle beats its revenue guidance by nearly a billion dollars and guides cloud growth of 77 to 83 percent",
   "threads": [
+    {
+      "slug": "hyperscaler-capex-and-chip-selloff",
+      "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
+      "status": "developing",
+      "importance": 5,
+      "first_seen": "2026-10-31T08:53:00Z",
+      "updated_at": "2026-12-15T13:29:00Z",
+      "now": "Oracle's FY27 Q2 release: GAAP EPS $1.58, non-GAAP $2.04, up 33% excluding a one-time year-ago gain; revenue beat guidance by nearly $1B; cloud growth guided at 77-83% in constant currency. Broadcom: $35.4B revenue, AI chips $22.3B. Dell: $132.3B AI backlog.",
+      "changed": "Oracle's fiscal second-quarter release says it beat its revenue guidance by nearly $1B, with non-GAAP EPS of $2.04, and guides total cloud revenue growth of 77% to 83% in constant currency.",
+      "watch": "Oracle's call, if any, on backlog and capex funding; whether Broadcom's $125B FY27 AI outlook is confirmed; whether Dell's backlog converts; the next Nvidia guide.",
+      "evidence": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/",
+          "kind": "earnings",
+          "label": "Oracle FY27 Q2 8-K",
+          "at": "2026-12-14T21:15:02Z"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+          "kind": "earnings",
+          "label": "Oracle Q2 earnings release",
+          "at": "2026-12-14T21:15:02Z"
+        },
+        {
+          "url": "https://x.com/TheValueist/status/2130834492310925503",
+          "kind": "twitter",
+          "label": "@TheValueist on X (Broadcom call write-up)",
+          "at": "2026-12-10T09:00:00Z"
+        },
+        {
+          "url": "https://x.com/WSWhaleAlert/status/2130943036653989930",
+          "kind": "twitter",
+          "label": "@WSWhaleAlert on X (Broadcom call write-up)",
+          "at": "2026-12-10T09:00:00Z"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/",
+          "kind": "earnings",
+          "label": "Broadcom FY26 Q4 8-K",
+          "at": "2026-12-09T21:17:56Z"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "kind": "earnings",
+          "label": "Broadcom Inc. (AVGO)",
+          "at": "2026-12-09T21:17:56Z",
+          "speaker": "Hock Tan, President and CEO of Broadcom Inc",
+          "quote": "The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/",
+          "kind": "earnings",
+          "label": "Dell FY27 Q3 8-K",
+          "at": "2026-11-24T21:09:13Z"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "kind": "earnings",
+          "label": "Dell Technologies Inc. (DELL)",
+          "at": "2026-11-24T21:09:13Z",
+          "speaker": "Jeff Clarke, vice chairman and chief operating officer, Dell Technologies",
+          "quote": "We expect record full-year revenue of $202 billion , up 78%."
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-12T23:57:00Z",
+          "change": "20VC guest: OpenAI ARR is the demand test; 10-20% token price cuts vs 21% or 15% usage elasticity; competition is compute capital and token pricing."
+        },
+        {
+          "at": "2026-11-14T22:17:00Z",
+          "change": "20VC: Fractile founder Walter Goodwin on a $7B AI-chip Nvidia challenger; titles only, no transcript yet."
+        },
+        {
+          "at": "2026-11-15T09:57:00Z",
+          "change": "20VC transcript: Fractile $720M Series C at $7B; no model sales; memory-bandwidth bottleneck; Nvidia-Groq pairing claimed."
+        },
+        {
+          "at": "2026-11-16T18:55:00Z",
+          "change": "a16z: Ramp data cited for exponential token usage and flat revenue from frontier price competition."
+        },
+        {
+          "at": "2026-11-18T03:54:00Z",
+          "change": "NVIDIA Q3 FY27 8-K: $115.8B revenue, Data Center $107.6B; Q4 guide $130B with no China DC compute; Kress says Vera Rubin off to an explosive start."
+        },
+        {
+          "at": "2026-11-19T04:42:00Z",
+          "change": "NVIDIA titles a 48-min SC26 Special Address; transcript pending."
+        },
+        {
+          "at": "2026-11-22T07:29:00Z",
+          "change": "20VC titles a 73-min state-of-compute episode on neo-clouds as businesses. Transcript pending."
+        },
+        {
+          "at": "2026-11-25T03:10:00Z",
+          "change": "Dell FY27 Q3 8-K: $54.9B revenue (+103%), $22.0B AI servers (+291%), $132.3B AI backlog, $202B FY27 guide."
+        },
+        {
+          "at": "2026-12-08T18:12:00Z",
+          "change": "Went quiet: resolved automatically after 7 days without an update."
+        },
+        {
+          "at": "2026-12-10T04:36:00Z",
+          "change": "Dec 9: Broadcom FY26 Q4 8-K: $35.4B revenue (+97%), $22.3B AI chips (+245%), Q1 guide $38.7B with $26.0B AI."
+        },
+        {
+          "at": "2026-12-10T09:30:00Z",
+          "change": "Dec 10: call write-ups (not the 8-K) report FY27 AI outlook raised to $125B from $115B; customer-concentration and TPU-cut bear case noted."
+        },
+        {
+          "at": "2026-12-15T13:29:00Z",
+          "change": "Dec 14: Oracle FY27 Q2 release: revenue beat guidance by nearly $1B; non-GAAP EPS $2.04; cloud growth guide 77-83%. No call transcript."
+        }
+      ]
+    },
     {
       "slug": "ai-cyber-risk-and-key-theft",
       "title": "AI-era security: stolen API keys, AI-built exploits and misalignment tests",
@@ -302,123 +417,6 @@
         {
           "at": "2026-12-11T05:49:00Z",
           "change": "Created: Anthropic raises automated AI research risk to uncertain; says mitigations may not catch Model 7 going rogue internally."
-        }
-      ]
-    },
-    {
-      "slug": "hyperscaler-capex-and-chip-selloff",
-      "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
-      "status": "developing",
-      "importance": 5,
-      "first_seen": "2026-10-31T08:53:00Z",
-      "updated_at": "2026-12-10T09:30:00Z",
-      "now": "Broadcom's fiscal fourth quarter: revenue $35.4B, up 97%; non-GAAP EPS $3.91; free cash flow $13.3B. AI semiconductor revenue $22.3B, up 245%. Q1 FY27 guide: about $38.7B revenue, up 100%, with $26.0B of AI chips. Earlier: Dell's record $132.3B AI backlog and $202B FY27 guide. No call transcript yet.",
-      "changed": "Call write-ups say Broadcom raised its FY2027 AI revenue outlook from $115B to $125B; not in the filing. Bears cite customer concentration and reported 2027 Google TPU order cuts.",
-      "watch": "Broadcom's call transcript and customer commentary; whether the $125B outlook is confirmed; whether Dell's $132.3B backlog converts; the next Nvidia guide.",
-      "evidence": [
-        {
-          "url": "https://x.com/TheValueist/status/2130834492310925503",
-          "kind": "twitter",
-          "label": "@TheValueist on X (Broadcom call write-up)",
-          "at": "2026-12-10T09:00:00Z"
-        },
-        {
-          "url": "https://x.com/WSWhaleAlert/status/2130943036653989930",
-          "kind": "twitter",
-          "label": "@WSWhaleAlert on X (Broadcom call write-up)",
-          "at": "2026-12-10T09:00:00Z"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/",
-          "kind": "earnings",
-          "label": "Broadcom FY26 Q4 8-K",
-          "at": "2026-12-09T21:17:56Z"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-          "kind": "earnings",
-          "label": "Broadcom Inc. (AVGO)",
-          "at": "2026-12-09T21:17:56Z",
-          "speaker": "Hock Tan, President and CEO of Broadcom Inc",
-          "quote": "The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion."
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/",
-          "kind": "earnings",
-          "label": "Dell FY27 Q3 8-K",
-          "at": "2026-11-24T21:09:13Z"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-          "kind": "earnings",
-          "label": "Dell Technologies Inc. (DELL)",
-          "at": "2026-11-24T21:09:13Z",
-          "speaker": "Jeff Clarke, vice chairman and chief operating officer, Dell Technologies",
-          "quote": "We expect record full-year revenue of $202 billion , up 78%."
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm",
-          "kind": "earnings",
-          "label": "Dell Technologies Inc. (DELL)",
-          "at": "2026-11-24T21:09:13Z",
-          "speaker": "Jeff Clarke, vice chairman and chief operating officer, Dell Technologies",
-          "quote": "We ended the quarter with a record $132.3 billion AI backlog after booking $60.2 billion of orders, each rigorously vetted for customer quality and access to capital , land and power."
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=3ZkDiDrxDeY",
-          "kind": "podcast",
-          "label": "20VC",
-          "at": "2026-11-21T15:09:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-11-11T18:08:00Z",
-          "change": "a16z guest: AI ramps beat the 90s; GPUs 80%+ of spend; H100s still run; only Nvidia and Google ship racks; TPU supply short."
-        },
-        {
-          "at": "2026-11-12T23:57:00Z",
-          "change": "20VC guest: OpenAI ARR is the demand test; 10-20% token price cuts vs 21% or 15% usage elasticity; competition is compute capital and token pricing."
-        },
-        {
-          "at": "2026-11-14T22:17:00Z",
-          "change": "20VC: Fractile founder Walter Goodwin on a $7B AI-chip Nvidia challenger; titles only, no transcript yet."
-        },
-        {
-          "at": "2026-11-15T09:57:00Z",
-          "change": "20VC transcript: Fractile $720M Series C at $7B; no model sales; memory-bandwidth bottleneck; Nvidia-Groq pairing claimed."
-        },
-        {
-          "at": "2026-11-16T18:55:00Z",
-          "change": "a16z: Ramp data cited for exponential token usage and flat revenue from frontier price competition."
-        },
-        {
-          "at": "2026-11-18T03:54:00Z",
-          "change": "NVIDIA Q3 FY27 8-K: $115.8B revenue, Data Center $107.6B; Q4 guide $130B with no China DC compute; Kress says Vera Rubin off to an explosive start."
-        },
-        {
-          "at": "2026-11-19T04:42:00Z",
-          "change": "NVIDIA titles a 48-min SC26 Special Address; transcript pending."
-        },
-        {
-          "at": "2026-11-22T07:29:00Z",
-          "change": "20VC titles a 73-min state-of-compute episode on neo-clouds as businesses. Transcript pending."
-        },
-        {
-          "at": "2026-11-25T03:10:00Z",
-          "change": "Dell FY27 Q3 8-K: $54.9B revenue (+103%), $22.0B AI servers (+291%), $132.3B AI backlog, $202B FY27 guide."
-        },
-        {
-          "at": "2026-12-08T18:12:00Z",
-          "change": "Went quiet: resolved automatically after 7 days without an update."
-        },
-        {
-          "at": "2026-12-10T04:36:00Z",
-          "change": "Dec 9: Broadcom FY26 Q4 8-K: $35.4B revenue (+97%), $22.3B AI chips (+245%), Q1 guide $38.7B with $26.0B AI."
-        },
-        {
-          "at": "2026-12-10T09:30:00Z",
-          "change": "Dec 10: call write-ups (not the 8-K) report FY27 AI outlook raised to $125B from $115B; customer-concentration and TPU-cut bear case noted."
         }
       ]
     },
