@@ -1,9 +1,234 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-14T10:11:00Z",
+  "updated_at": "2026-12-15T07:55:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "openai:kqCv05HrLrU",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
+      "video_id": "kqCv05HrLrU",
+      "audio_url": null,
+      "published_at": "2026-12-15T00:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-15T07:55:00Z",
+      "duration_s": 337,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-15T07:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:HyCI00V-rDA",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+      "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
+      "video_id": "HyCI00V-rDA",
+      "audio_url": null,
+      "published_at": "2026-12-14T22:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-15T07:55:00Z",
+      "duration_s": 246,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-15T07:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-deepmind:PG61RxSb-Sk",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Behind the scenes of Dear Upstairs Neighbors",
+      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+      "video_id": "PG61RxSb-Sk",
+      "audio_url": null,
+      "published_at": "2026-12-14T21:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-15T07:55:00Z",
+      "duration_s": 801,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-15T07:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:PTuBIC_1tmc",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Meet Skydive in ChatGPT",
+      "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+      "video_id": "PTuBIC_1tmc",
+      "audio_url": null,
+      "published_at": "2026-12-14T19:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-15T07:55:00Z",
+      "duration_s": 140,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai-livestreams:suIHOhNhgao",
+      "show_id": "openai-livestreams",
+      "show": "OpenAI livestreams",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab",
+        "livestream"
+      ],
+      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+      "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+      "video_id": "suIHOhNhgao",
+      "audio_url": null,
+      "published_at": "2026-12-14T19:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-15T07:55:00Z",
+      "duration_s": 1394,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-15T07:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:dl9dNV0OlAs",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "LVMH and OpenAI | Bringing AI to every Maison",
+      "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
+      "video_id": "dl9dNV0OlAs",
+      "audio_url": null,
+      "published_at": "2026-12-14T16:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-15T07:55:00Z",
+      "duration_s": 936,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:-UcrbIE1Mu0",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
+      "url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+      "video_id": "-UcrbIE1Mu0",
+      "audio_url": null,
+      "published_at": "2026-12-14T15:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-15T07:55:00Z",
+      "duration_s": 3590,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once. Erik Torenberg and Josh Elman sit down with Hoffman to revisit what changed in AI over the past year, from the explosion of coding agents to the slower adoption of agentic workflows across the rest of the economy. They discuss why AI-native companies may need to reinvent entire processes rather than bolt new tools onto"
+    },
+    {
+      "id": "20vc:6j05Rs-XxrA",
+      "show_id": "20vc",
+      "show": "20VC",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Inside Europe’s #1 VC Firm | Why Tranched Rounds are a Ponzi Scheme | Creandum GP, Peter Specht",
+      "url": "https://www.youtube.com/watch?v=6j05Rs-XxrA",
+      "video_id": "6j05Rs-XxrA",
+      "audio_url": null,
+      "published_at": "2026-12-14T15:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-15T07:55:00Z",
+      "duration_s": 3759,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": "Peter Specht is a General Partner at Creandum, one of Europe's leading early-stage venture firms and an early backer of Spotify, Lovable, Bolt and Trade Republic. Peter led Creandum's investment in Black Forest Labs, OLIX, Rillet and Conduct. Prior to Creandum, Peter spent time at Google, Bain & Company and Rocket Internet's Lazada. Timestamps: Intro Why Tripling Revenue Is No Longer Enough for Top Venture Funds Are Moats Dying in AI? Why Capital Has Become a Weapon in AI Is"
+    },
     {
       "id": "latent-space:c6005rsvdAg",
       "show_id": "latent-space",
@@ -57,7 +282,7 @@
         "attempts": 2
       },
       "excerpts": [],
-      "description": ""
+      "description": "A year of AI predictions meets the scoreboard, with coding dominance, agent harnesses, and the Anthropic IPO reshaping what looked likely in December 2025. NLW breaks down his 47 predictions from last December, graded by three AI judges, across models, vibe coding, enterprise, competition, markets, and politics. Topics along the way include the shift from ROI to token efficiency, Grok's merger with SpaceX and purchase of Cursor, and why the chip war detente never arrived. The AI Daily Brief helps"
     },
     {
       "id": "big-technology:cgodUSz-Bm8",
@@ -6516,206 +6741,6 @@
         }
       ],
       "description": ""
-    },
-    {
-      "id": "nvidia:ha-gDrDm8Es",
-      "show_id": "nvidia",
-      "show": "NVIDIA",
-      "kind": "video",
-      "priority": "P1",
-      "tags": [
-        "official",
-        "compute"
-      ],
-      "title": "From AI Factories to Intelligent Cities",
-      "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es",
-      "video_id": "ha-gDrDm8Es",
-      "audio_url": null,
-      "published_at": "2026-11-14T17:35:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-15T02:05:00Z",
-      "duration_s": 1114,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 2691,
-        "checked_at": "2026-11-15T09:51:00Z",
-        "attempts": 2
-      },
-      "excerpts": [
-        {
-          "text": "So for the next 10 minutes or so, I'm going to try and focus on how AI factors are going to be a booster and a foundational elements in the way you look at building intelligent cities for tomorrow.",
-          "at_s": 138,
-          "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es&t=138s"
-        },
-        {
-          "text": "Secondly, it's about vision AI that's implemented for sake of improving operations. And thirdly, it's about agentic AI that is used to deliver citizen services and resident services. So I want to double click on a few of these examples. So the first one comes from France, right?",
-          "at_s": 275,
-          "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es&t=275s"
-        },
-        {
-          "text": "And of course, the likes of Aquila and Think Deep have been building on models that come from NVIDIA and are running this simulation in France on Sovereign Cloud as we speak. The second example comes from the world of vision agents.",
-          "at_s": 395,
-          "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es&t=395s"
-        },
-        {
-          "text": "And the third example takes us back here to Barcelona. In Barcelona, an AI native called 1 Million Bot has created an agentic platform. This agentic platform utilizes a model called Alia. Alia has been developed on Barcelona infrastructure at the super computing center in collaboration with the government.",
-          "at_s": 544,
-          "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es&t=544s"
-        },
-        {
-          "text": "That harness is the power of data. So, as we talked about at the very beginning, infrastructure build out for the next 1 years is going to mean building intelligence that is at your fingertips that help you run your cities more effectively, more economically, and going to kickstart the economic flywheel.",
-          "at_s": 728,
-          "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es&t=728s"
-        },
-        {
-          "text": "You go across regions, economic opportunity will happen where compute resides. Talent will stay where computing infrastructure is built. The lion share of the startups that are created today are AI native startups. And entrepreneurs and innovators will always follow where computing infrastructure is built.",
-          "at_s": 874,
-          "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es&t=874s"
-        }
-      ],
-      "description": ""
-    },
-    {
-      "id": "20vc:UZ8eYaAf08M",
-      "show_id": "20vc",
-      "show": "20VC",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "The $7B Startup Building AI Chips to Challenge Nvidia | Fractile Founder & CEO, Walter Goodwin",
-      "url": "https://www.youtube.com/watch?v=UZ8eYaAf08M",
-      "video_id": "UZ8eYaAf08M",
-      "audio_url": null,
-      "published_at": "2026-11-14T14:58:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-14T15:19:00Z",
-      "duration_s": 4559,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 12174,
-        "checked_at": "2026-11-15T09:51:00Z",
-        "attempts": 4
-      },
-      "excerpts": [
-        {
-          "text": "And around it are other silicon components, HBM memory, which seem to drive up this \"highway\", delivering data. Thanks to Moore's Law, we have become extremely good at scaling the number of flops. Over the last 25 years, we have increased this figure on these chips by about a million times.",
-          "at_s": 910,
-          "url": "https://www.youtube.com/watch?v=UZ8eYaAf08M&t=910s"
-        },
-        {
-          "text": "So what if I want to take a model with many trillions of parameters and run it at thousands of tokens per second, but my data center has 500 megawatts of power and I don't have enough overall bandwidth? You know, I won't be able to serve my user base on chips like that.",
-          "at_s": 2305,
-          "url": "https://www.youtube.com/watch?v=UZ8eYaAf08M&t=2305s"
-        },
-        {
-          "text": "But given Mike Cannon- Brooks's view, what happens to the value of inference? I think there's a point here: if you look at the costs, how much will the token cost in 10 years? It's one of those questions that, you know, begs another question, right? For example, what model will we launch?",
-          "at_s": 3066,
-          "url": "https://www.youtube.com/watch?v=UZ8eYaAf08M&t=3066s"
-        },
-        {
-          "text": "So I need to go back to the GPU and GPU memory to run this part. This is the logic of NVIDIA's data center operation with these two types of chips today. But when I design a data center, how many Groq chips should I put in ?",
-          "at_s": 3491,
-          "url": "https://www.youtube.com/watch?v=UZ8eYaAf08M&t=3491s"
-        },
-        {
-          "text": "I think it can be a worrying moment if you're running a trillion-dollar GPU company and one of your biggest customers suddenly signs up for something you may not have previously considered vital—a fast-delivery platform. And what will be your answer? I think both agreements were signed on December 24th, which must have been a fun time for the lawyers.",
-          "at_s": 3688,
-          "url": "https://www.youtube.com/watch?v=UZ8eYaAf08M&t=3688s"
-        },
-        {
-          "text": "I think there will be several companies worth hundreds of billions of dollars in this industry. Can you tell us about the new round of funding? How much did we raise? Uh, it was a $720 million Series C round . How was the process? Was that interesting? Because now you are like the star of the evening.",
-          "at_s": 3878,
-          "url": "https://www.youtube.com/watch?v=UZ8eYaAf08M&t=3878s"
-        }
-      ],
-      "description": ""
-    },
-    {
-      "id": "ai-daily-brief:1kf1QWG_YKQ",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "Washington Fired Jensen Huang",
-      "url": "https://www.youtube.com/watch?v=1kf1QWG_YKQ",
-      "video_id": "1kf1QWG_YKQ",
-      "audio_url": null,
-      "published_at": "2026-11-14T14:35:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-14T15:19:00Z",
-      "duration_s": 1566,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-17T03:07:00Z",
-        "attempts": 8
-      },
-      "excerpts": [],
-      "description": ""
-    },
-    {
-      "id": "decoder:dOwqsYtXp6k",
-      "show_id": "decoder",
-      "show": "Decoder with Nilay Patel",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "Is AI safety solvable in the time we have left? | Decoder",
-      "url": "https://www.youtube.com/watch?v=dOwqsYtXp6k",
-      "video_id": "dOwqsYtXp6k",
-      "audio_url": null,
-      "published_at": "2026-11-14T13:49:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-14T15:19:00Z",
-      "duration_s": 4185,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-17T03:07:00Z",
-        "attempts": 8
-      },
-      "excerpts": [],
-      "description": ""
-    },
-    {
-      "id": "interconnects:pod-37qykjnh4qcm3",
-      "show_id": "interconnects",
-      "show": "Interconnects (narrated essays)",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "research",
-        "audio-only"
-      ],
-      "title": "Open-source AI without Jensen",
-      "url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/224815412/82298ff260f17d1395dc9c2b5cd555a0.mp3",
-      "video_id": null,
-      "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/224815412/82298ff260f17d1395dc9c2b5cd555a0.mp3",
-      "published_at": "2026-11-14T12:23:00Z",
-      "published_precision": "exact",
-      "first_seen_at": "2026-11-14T15:19:00Z",
-      "duration_s": 449,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": null,
-        "attempts": 0
-      },
-      "excerpts": [],
-      "description": "The resignation of Nvidia CEO Jensen Huang is a major setback for the US development of an open model ecosystem. Nvidia still has the financial interests in supporting open models, which are to avoid concentration in power among a few customers who would develop their own chips and reduce Nvidia’s profits, but supporting the open ecosystem is a tricky puzzle more than an engineering problem to grind out a solution on.Nvidia’s business operations are famously extremely dependent on Jensen as"
     }
   ]
 }
