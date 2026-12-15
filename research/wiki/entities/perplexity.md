@@ -4,10 +4,11 @@ title: Perplexity
 type: entity
 aliases: ["Perplexity AI", "Perplexity Computer", "pplx-decider-27b", "pplx-decider"]
 tags: [search, agents, ai-application, funding, decision-model]
-description: AI search-and-agent company; open-sourced pplx-decider-27b and a Decisions API at $0.04 per million input tokens with free output, the third open decision-model release in a day.
+description: AI search-and-agent company; raised at a $35B valuation with Nvidia joining (2026-12-15) and published findings that a strong-plus-cheap model pair beats automatic routers on agent tasks.
 created_at: 2026-08-25
-timestamp: 2026-10-17T00:00:00Z
+timestamp: 2026-12-15T00:00:00Z
 sources:
+  - {title: "ARA daily digest 2026-12-15", path: research/digest/2026-12-15-digest.md}
   - {title: "ARA daily digest 2026-10-17", path: research/digest/2026-10-17-digest.md}
   - {title: "ARA daily digest 2026-10-02", path: research/digest/2026-10-02-digest.md}
   - {title: "ARA daily digest 2026-09-16", path: research/digest/2026-09-16-digest.md}
@@ -135,3 +136,17 @@ digest 2026-09-16).
   fastest-adopted model ever in
   the same decision-model wave
   (ARA daily digest 2026-10-17).
+
+## $35B round with Nvidia; strong-plus-cheap beats routers (2026-12-15)
+
+- **Perplexity raised at a $35B valuation, with [[nvidia|Nvidia]] joining
+  the round** — the equity stake that was "in talks" above $30B on
+  2026-08-25 now shows up as a closed raise, at a higher mark. The
+  digest gives no round size or lead (TechCrunch, The Decoder; ARA daily
+  digest 2026-12-15).
+- **Perplexity published findings that pairing a strong model with a
+  cheap one beats automatic routers on agent tasks.** This is
+  first-party research, relevant to the routing economics tracked on
+  [[openrouter]] and the orchestration thesis of [[sakana-ai]], whose
+  Fugu Max v2 shipped the same day (The Decoder; ARA daily digest
+  2026-12-15).

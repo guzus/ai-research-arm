@@ -290,6 +290,7 @@
         "nvidia",
         "openai",
         "openrouter",
+        "oracle",
         "palantir",
         "perplexity",
         "prometheus",
@@ -1964,7 +1965,8 @@
         "neocloud",
         "nscale",
         "nvidia",
-        "openai"
+        "openai",
+        "oracle"
       ],
       "market": {
         "ticker": "CRWV",
@@ -2212,11 +2214,11 @@
         "multimodal",
         "mit-license"
       ],
-      "summary": "DeepSeek's MIT-licensed multimodal MoE; the 2026-10-17 Flash-1017 checkpoint posts first-party DeepSWE 77.0 and Terminal-Bench 4.0 42.3, with no independent evals yet.",
-      "description": "DeepSeek's MIT-licensed multimodal MoE; the 2026-10-17 Flash-1017 checkpoint posts first-party DeepSWE 77.0 and Terminal-Bench 4.0 42.3, with no independent evals yet.",
+      "summary": "DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control and runs locally via Unsloth Desktop, topping Hacker News at 1,584 points.",
+      "description": "DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control and runs locally via Unsloth Desktop, topping Hacker News at 1,584 points.",
       "created_at": "2026-09-11",
-      "updated_at": "2026-10-20",
-      "timestamp": "2026-10-20T00:00:00Z",
+      "updated_at": "2026-12-15",
+      "timestamp": "2026-12-15T00:00:00Z",
       "file": "entities/deepseek-v4-1-flash.md",
       "aliases": [
         "DeepSeek V4.1 Flash",
@@ -2225,7 +2227,10 @@
         "deepseek-flash",
         "DeepSeek-V4.1-Flash-1017",
         "V4.1-Flash-1017",
-        "dsv41f_1017"
+        "dsv41f_1017",
+        "DeepSeek-V4.1-Flash-1214",
+        "V4.1-Flash-1214",
+        "Unsloth Desktop"
       ],
       "outbound": [
         "anthropic",
@@ -5579,6 +5584,7 @@
         "nscale",
         "nvidia",
         "openai",
+        "oracle",
         "spacex",
         "volta-infra"
       ]
@@ -5806,6 +5812,7 @@
         "nscale",
         "open-weights",
         "openai",
+        "oracle",
         "palantir",
         "perplexity",
         "poolside",
@@ -6173,6 +6180,7 @@
         "nvidia",
         "open-weights",
         "openrouter",
+        "oracle",
         "palantir",
         "prometheus",
         "qwen-3-8-max",
@@ -6268,6 +6276,44 @@
           "source_sha256": "611b0a1a138bf77730ac5a78905682db6a1a5353380c6d0ef0915799769134f8",
           "stale": true
         }
+      }
+    },
+    {
+      "slug": "oracle",
+      "title": "Oracle",
+      "type": "entity",
+      "tags": [
+        "hyperscaler",
+        "cloud",
+        "ai-infrastructure",
+        "earnings",
+        "debt"
+      ],
+      "summary": "Cloud and database giant whose fiscal Q2 2027 beat revenue guidance by nearly $1B (non-GAAP EPS $2.04) and says its AI build-out is fully funded through 2030, against debt and leases of $169B.",
+      "description": "Cloud and database giant whose fiscal Q2 2027 beat revenue guidance by nearly $1B (non-GAAP EPS $2.04) and says its AI build-out is fully funded through 2030, against debt and leases of $169B.",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-15",
+      "timestamp": "2026-12-15T00:00:00Z",
+      "file": "entities/oracle.md",
+      "aliases": [
+        "Oracle Corporation",
+        "Oracle Cloud Infrastructure",
+        "OCI",
+        "ORCL"
+      ],
+      "outbound": [
+        "ai-capex",
+        "coreweave",
+        "neocloud",
+        "nvidia",
+        "openai"
+      ],
+      "inbound": [],
+      "market": {
+        "ticker": "ORCL",
+        "exchange": "NYSE",
+        "symbol": "NYSE:ORCL",
+        "provider": "yahoo"
       }
     },
     {
@@ -6396,11 +6442,11 @@
         "funding",
         "decision-model"
       ],
-      "summary": "AI search-and-agent company; open-sourced pplx-decider-27b and a Decisions API at $0.04 per million input tokens with free output, the third open decision-model release in a day.",
-      "description": "AI search-and-agent company; open-sourced pplx-decider-27b and a Decisions API at $0.04 per million input tokens with free output, the third open decision-model release in a day.",
+      "summary": "AI search-and-agent company; raised at a $35B valuation with Nvidia joining (2026-12-15) and published findings that a strong-plus-cheap model pair beats automatic routers on agent tasks.",
+      "description": "AI search-and-agent company; raised at a $35B valuation with Nvidia joining (2026-12-15) and published findings that a strong-plus-cheap model pair beats automatic routers on agent tasks.",
       "created_at": "2026-08-25",
-      "updated_at": "2026-10-17",
-      "timestamp": "2026-10-17T00:00:00Z",
+      "updated_at": "2026-12-15",
+      "timestamp": "2026-12-15T00:00:00Z",
       "file": "entities/perplexity.md",
       "aliases": [
         "Perplexity AI",
@@ -6420,7 +6466,8 @@
         "nvidia",
         "open-weights",
         "openrouter",
-        "poolside"
+        "poolside",
+        "sakana-ai"
       ],
       "inbound": [
         "agentic-ai-security",
@@ -6430,7 +6477,8 @@
         "gemini-4-argon",
         "jev",
         "muse-code",
-        "nvidia"
+        "nvidia",
+        "sakana-ai"
       ]
     },
     {
@@ -6847,11 +6895,11 @@
         "ab-mcts",
         "orchestration"
       ],
-      "summary": "Tokyo lab whose multi-model-orchestration thesis now ships as Fugu Max ($2/$6, NVIDIA Nemotron in the pool) and Ultra v2, which posts first-party Chartography 48.3 versus Opus 5 at 27.3 with Astra and Fable excluded.",
-      "description": "Tokyo lab whose multi-model-orchestration thesis now ships as Fugu Max ($2/$6, NVIDIA Nemotron in the pool) and Ultra v2, which posts first-party Chartography 48.3 versus Opus 5 at 27.3 with Astra and Fable excluded.",
+      "summary": "Tokyo lab whose multi-model-orchestration thesis ships as Fugu Max v2 (first-party Terminal-Bench 4.0 72.2% at $1.53 per task) and the Apache 2.0 Sakana Code agent; no third-party replication yet.",
+      "description": "Tokyo lab whose multi-model-orchestration thesis ships as Fugu Max v2 (first-party Terminal-Bench 4.0 72.2% at $1.53 per task) and the Apache 2.0 Sakana Code agent; no third-party replication yet.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-09-12",
-      "timestamp": "2026-09-12T00:00:00Z",
+      "updated_at": "2026-12-15",
+      "timestamp": "2026-12-15T00:00:00Z",
       "file": "entities/sakana-ai.md",
       "aliases": [
         "Sakana AI",
@@ -6863,7 +6911,9 @@
         "Fugu Ultra",
         "Fugu-Ultra v1.1",
         "Fugu Max",
-        "Fugu Ultra v2"
+        "Fugu Ultra v2",
+        "Fugu Max v2",
+        "Sakana Code"
       ],
       "outbound": [
         "agentic-ai-security",
@@ -6874,7 +6924,8 @@
         "nvidia",
         "open-weights",
         "openai",
-        "openrouter"
+        "openrouter",
+        "perplexity"
       ],
       "inbound": [
         "anthropic",
@@ -6882,6 +6933,7 @@
         "micron",
         "open-weights",
         "openrouter",
+        "perplexity",
         "zawinskis-law-of-multiagents"
       ]
     },
@@ -8132,6 +8184,7 @@
     "deepseek-v4-flash": "deepseek-v4-flash",
     "deepseek-v4.1-flash": "deepseek-v4-1-flash",
     "deepseek-v4.1-flash-1017": "deepseek-v4-1-flash",
+    "deepseek-v4.1-flash-1214": "deepseek-v4-1-flash",
     "dell": "dell",
     "dell inc.": "dell",
     "dell technologies": "dell",
@@ -8204,6 +8257,7 @@
     "frontier-lab-financing": "frontier-lab-financing",
     "fugu": "sakana-ai",
     "fugu max": "sakana-ai",
+    "fugu max v2": "sakana-ai",
     "fugu ultra": "sakana-ai",
     "fugu ultra v2": "sakana-ai",
     "fugu-ultra v1.1": "sakana-ai",
@@ -8562,6 +8616,7 @@
     "nvidia": "nvidia",
     "nvidia sentry": "nvidia",
     "nyt v. spacexai": "ai-copyright-litigation",
+    "oci": "oracle",
     "omega": "matrix-multiplication-exponent",
     "one claude": "anthropic",
     "opaque systems": "anthropic",
@@ -8590,7 +8645,11 @@
     "opus 4.8": "claude-opus-4-8",
     "opus 5": "claude-opus-5",
     "opus 5.5": "claude-opus-5-5",
+    "oracle": "oracle",
+    "oracle cloud infrastructure": "oracle",
+    "oracle corporation": "oracle",
     "orchestra bio": "openai",
+    "orcl": "oracle",
     "origin": "cursor",
     "ornith": "ornith-1-5",
     "ornith 1.5": "ornith-1-5",
@@ -8668,6 +8727,7 @@
     "safe-superintelligence": "safe-superintelligence",
     "sakana": "sakana-ai",
     "sakana ai": "sakana-ai",
+    "sakana code": "sakana-ai",
     "sakana fugu": "sakana-ai",
     "sakana marlin": "sakana-ai",
     "sakana-ai": "sakana-ai",
@@ -8758,10 +8818,12 @@
     "unitree": "unitree",
     "unitree robotics": "unitree",
     "unitree robotics co.": "unitree",
+    "unsloth desktop": "deepseek-v4-1-flash",
     "v4-flash": "deepseek-v4-flash",
     "v4-flash-0731": "deepseek-v4-flash",
     "v4.1 flash": "deepseek-v4-1-flash",
     "v4.1-flash-1017": "deepseek-v4-1-flash",
+    "v4.1-flash-1214": "deepseek-v4-1-flash",
     "verification bottleneck": "verification-bottleneck",
     "verification-bottleneck": "verification-bottleneck",
     "volta": "volta-infra",

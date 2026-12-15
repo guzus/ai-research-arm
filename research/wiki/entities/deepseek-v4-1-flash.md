@@ -2,12 +2,13 @@
 slug: deepseek-v4-1-flash
 title: DeepSeek V4.1 Flash
 type: entity
-aliases: ["DeepSeek V4.1 Flash", "V4.1 Flash", "DeepSeek-V4.1-Flash", "deepseek-flash", "DeepSeek-V4.1-Flash-1017", "V4.1-Flash-1017", "dsv41f_1017"]
+aliases: ["DeepSeek V4.1 Flash", "V4.1 Flash", "DeepSeek-V4.1-Flash", "deepseek-flash", "DeepSeek-V4.1-Flash-1017", "V4.1-Flash-1017", "dsv41f_1017", "DeepSeek-V4.1-Flash-1214", "V4.1-Flash-1214", "Unsloth Desktop"]
 tags: [frontier-model, open-weights, chinese-llm, moe, multimodal, mit-license]
-description: DeepSeek's MIT-licensed multimodal MoE; the 2026-10-17 Flash-1017 checkpoint posts first-party DeepSWE 77.0 and Terminal-Bench 4.0 42.3, with no independent evals yet.
+description: DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control and runs locally via Unsloth Desktop, topping Hacker News at 1,584 points.
 created_at: 2026-09-11
-timestamp: 2026-10-20T00:00:00Z
+timestamp: 2026-12-15T00:00:00Z
 sources:
+  - {title: "ARA daily digest 2026-12-15", path: research/digest/2026-12-15-digest.md}
   - {title: "ARA daily digest 2026-10-20", path: research/digest/2026-10-20-digest.md}
   - {title: "ARA daily digest 2026-10-18", path: research/digest/2026-10-18-digest.md}
   - {title: "ARA model ticket — DeepSeek-V4.1-Flash-1017", path: research/models/tickets/deepseek-v4-1-flash-1017-2026-10.md}
@@ -155,6 +156,24 @@ shared benches, including DeepSWE **73.7 vs
 V4.1 Flash. No independent bake-off (ARA
 daily digest 2026-10-20).
 
+## Flash-1214 and local inference (2026-12-15)
+
+- **DeepSeek-V4.1-Flash-1214 was released Dec 14** as the next
+  checkpoint on this card, MIT-licensed and open-weight. The release
+  adds **parallel tool calls and expanded computer control**
+  (Unsloth, The Decoder; ARA daily digest 2026-12-15).
+- **Unsloth Desktop now runs it locally**, using automatic **MoE and
+  Engram offloading** — the first consumer-hardware path for this
+  card. See [[open-weights]] (Unsloth; ARA daily digest 2026-12-15).
+- **It was the day's biggest Hacker News thread at 1,584 points / 697
+  comments**, with a second thread of hands-on impressions after an
+  hour of use. That is well above the 836 and 620 points of the
+  September and October drops. No independent evals of 1214 are in
+  the digest (Hacker News; ARA daily digest 2026-12-15).
+- **Policy backdrop:** the same digest carries open-model pushback on
+  the TRACE and SAFE AI Acts, which could restrict access to
+  open-weight releases like this one. See [[federal-ai-policy]].
+
 ## Open questions
 
 - **Does the 2026-09-14 Pro-to-Flash route hold?** If
@@ -163,8 +182,8 @@ daily digest 2026-10-20).
   leftover, not a durable tier.
 - **Does AA 40 survive a non-estimate evaluation?** The
   composite is already independent; the provider row is
-  still labelled forthcoming. Flash-1017 has no independent
-  composite at all yet.
+  still labelled forthcoming. Flash-1017 and Flash-1214 have no
+  independent composite at all yet.
 - **Why did the HF card jump from 552B to ~763B?** A
   post-training refresh should not change total parameters
   this much unless the original figure or the new card is

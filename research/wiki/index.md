@@ -34,7 +34,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[cursor]] — AI coding tool/IDE maker Anysphere; exploring a Kimi K2.5 phase-out after House correspondence on PRC open-weight models, with no replacement timeline.
 - [[decart]] — Chip-efficiency and world-model startup; WSJ, Bloomberg, and Reuters report Amazon talks at about $7 billion.
 - [[deepseek]] — House panels asked to extend DHS's DeepSeek exclusion to all PRC-developed models; investigative, not a statute. A second relay still says V5 may pretrain on 160k+ Huawei Ascend 950DT.
-- [[deepseek-v4-1-flash]] — DeepSeek's MIT-licensed multimodal MoE; the 2026-10-17 Flash-1017 checkpoint posts first-party DeepSWE 77.0 and Terminal-Bench 4.0 42.3, with no independent evals yet.
+- [[deepseek-v4-1-flash]] — DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control and runs locally via Unsloth Desktop, topping Hacker News at 1,584 points.
 - [[deepseek-v4-flash]] — DeepSeek's 284B/13B-active MoE with 1M context; API public beta at $0.28/$0.87 per Mtok on 2026-07-31, MIT-licensed weights hours later, scoring 50 on Artificial Analysis — and outperforming the 4.5×-pricier V4-Pro-0813 on a friendly analyst's tasks (2026-08-13).
 - [[dell]] — US enterprise-IT OEM; FY27Q3 (filed 2026-11-24) printed $54.9B revenue (+103% YoY), $22.0B of AI-optimized servers, and a $132.3B AI backlog, lifting FY27 guidance to $202B.
 - [[dessa]] — Block's speech-only voice model; trained from scratch on conversation, runs locally on a MacBook Pro M4 Max, with weights promised but not shipped.
@@ -100,11 +100,12 @@ Each page is one of three types — entity, concept, or theme. See
 - [[nvidia]] — Dominant AI-accelerator supplier; Jensen Huang was reinstated as CEO on Nov 23, 11 days after a forced resignation, and will testify to Congress on chip export controls Dec 1 and Dec 3.
 - [[openai]] — GPT-6-family models designed protein binders (35 of 322 minibinders bound); a model-written manuscript claims ω = 9/4, still unchecked.
 - [[openrouter]] — LLM-routing API now under Stripe; Deedy Das reconstructed public token pages at roughly $29.1M a week (~$1.5B annualized), with Anthropic at 36% of dollars.
+- [[oracle]] — Cloud and database giant whose fiscal Q2 2027 beat revenue guidance by nearly $1B (non-GAAP EPS $2.04) and says its AI build-out is fully funded through 2030, against debt and leases of $169B.
 
 - [[ornith-1-5]] — Ornith's open-weights 9B/35B/397B family under MIT claiming Claude Opus 4.8-class scores from a training loop that writes its own RL tasks; every number self-reported, no independent eval landed (2026-08-20).
 - [[ox-alpha]] — Stealth model confirmed on 2026-08-27 as a Z.ai experiment (weights said to be released soon), closing a hype arc that deflated from a retracted 80% to ~60% across five feed cycles while unclaimed.
 - [[palantir]] — US enterprise/government data-analytics company; FY26Q3 revenue topped $2B for the first time ($2.313B, +96%), with US commercial now larger than US government revenue.
-- [[perplexity]] — AI search-and-agent company; open-sourced pplx-decider-27b and a Decisions API at $0.04 per million input tokens with free output, the third open decision-model release in a day.
+- [[perplexity]] — AI search-and-agent company; raised at a $35B valuation with Nvidia joining (2026-12-15) and published findings that a strong-plus-cheap model pair beats automatic routers on agent tasks.
 - [[prometheus]] — Jeff Bezos's industrial-AI startup building an "artificial general engineer"; $12B Series B at ~$41B on 2026-06-11, industrial AI's first megaround.
 - [[poolside]] — AI-software company whose model-development technology NVIDIA licensed for $6B alongside a $1B investment at a $12B pre-money valuation (2026-08-21), structured to avoid a reviewable change of control.
 - [[qwen-3-8-max]] — Alibaba's 2.4T-parameter / 95B-active MoE flagship, launched 2026-08-04 at $2/$6 per Mtok and open-weighted as Qwen3.8-2.4T-A95B on 2026-08-13 — the first Max-class Qwen ever released open — alongside the contested 27B sibling (Qwen3.8-27B).
@@ -112,7 +113,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[reddit]] — Social platform that fell 29% after its CEO said Google's AI Mode "does not drive traffic", with October search referrals down more than 1M a week.
 - [[reflection-ai]] — US open-weights lab behind Beam; the Beam report (arXiv 2611.26358) restates 501.3B/23.4B-active, 23.8T tokens, 1M context, and a four-week RL campaign of 100M rollouts on 10.5K GB300 GPUs.
 - [[safe-ai-act]] — Draft US bill that could restrict publishing open-weights models; HN commenters read it as a direct risk to open releases, and Hawley filed a data-center moratorium bill the same day.
-- [[sakana-ai]] — Tokyo lab whose multi-model-orchestration thesis now ships as Fugu Max ($2/$6, NVIDIA Nemotron in the pool) and Ultra v2, which posts first-party Chartography 48.3 versus Opus 5 at 27.3 with Astra and Fable excluded.
+- [[sakana-ai]] — Tokyo lab whose multi-model-orchestration thesis ships as Fugu Max v2 (first-party Terminal-Bench 4.0 72.2% at $1.53 per task) and the Apache 2.0 Sakana Code agent; no third-party replication yet.
 - [[safe-superintelligence]] — Ilya Sutskever's stealth AI-safety lab; NVIDIA reportedly invested ~$5B (2026-07-28) at a $32B post-money valuation alongside a compute partnership.
 - [[salesforce]] — Enterprise-CRM giant betting on agentic AI (Agentforce); buying Listen Labs for about $2B after the $3.6B Fin deal, with Agentforce/Data 360 ARR near $3.9B.
 - [[seedance-2-5]] — ByteDance Seed's video-generation model, live on Dreamina from 2026-07-31 with native 30-second single-shot generation and up to 50 multimodal references; led the Hacker News AI slate for four consecutive runs.
