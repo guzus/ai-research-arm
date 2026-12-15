@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "id": "2026-12-15-1203",
+  "aired_at": "2026-12-15T12:03:00Z",
+  "headline": "OpenAI takes a new federal AI agency and international body proposal to Washington, per Axios; Nano Banana 3 story settled",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's three minutes past twelve UTC on Tuesday, December fifteenth. This is ARA AI News, and the picture today is about policy: OpenAI is taking a plan for a new AI regulator to Washington."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Axios reports that Sam Altman and Greg Brockman are on Capitol Hill and at the White House today, pitching a new, AI-focused federal agency."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "And that agency would work alongside a companion international body, according to the report."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Axios says Altman first floated the idea to world leaders on the sidelines of the G20 in Doral on Monday. So this has already travelled before reaching Congress."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "What's in it? A follow-on summary of the plan says it would set clear limits on the capabilities of the most powerful AI systems, with safety checkpoints for advancing beyond them."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "And OpenAI's Chris Lehane is quoted saying AI should advance only as fast as people can control it. That matches a post OpenAI itself published late on Monday."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "What does that post say?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "It covers the limits that human understanding should place on AI capabilities, and when gaps in that understanding should justify slowing or even pausing development."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Now, a caution. The Axios story is an exclusive sourced to a top OpenAI executive, so it is single-source. Nothing from Congress or the White House has confirmed it, and OpenAI has not yet published the proposal text."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Right, so we know the pitch is being made. We do not yet know how lawmakers or the administration are responding, or what the thresholds actually are."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Context matters here. Last week Anthropic and OpenAI issued a joint statement on raising safeguards against models helping attack cryptography, and there are reports of a White House memo and a possible industry-funded safety institute. Those reports are still unconfirmed."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "So this proposal lands in a week when the question of who oversees frontier systems is already on the table."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "One housekeeping note on the board. Google's Nano Banana 3 image model, launched last week, has had no new developments, and we are treating that story as settled."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Fair enough. The big story today is in Washington."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "What to watch next? Readouts from today's meetings on the Hill and at the White House."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "And whether OpenAI publishes the full proposal, especially the capability thresholds and how the checkpoint mechanism would work. Without that, it is hard to judge how binding any of this would be."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's three minutes past twelve UTC on Tuesday, December fifteenth. This is ARA AI News, and the picture today is about policy: OpenAI is taking a plan for a new AI regulator to Washington.",
+    "Speaker 2: [high_energy] Axios reports that Sam Altman and Greg Brockman are on Capitol Hill and at the White House today, pitching a new, AI-focused federal agency.",
+    "Speaker 1: And that agency would work alongside a companion international body, according to the report.",
+    "Speaker 2: Axios says Altman first floated the idea to world leaders on the sidelines of the G20 in Doral on Monday. So this has already travelled before reaching Congress.",
+    "Speaker 1: What's in it? A follow-on summary of the plan says it would set clear limits on the capabilities of the most powerful AI systems, with safety checkpoints for advancing beyond them.",
+    "Speaker 2: And OpenAI's Chris Lehane is quoted saying AI should advance only as fast as people can control it. That matches a post OpenAI itself published late on Monday.",
+    "Speaker 1: What does that post say?",
+    "Speaker 2: It covers the limits that human understanding should place on AI capabilities, and when gaps in that understanding should justify slowing or even pausing development.",
+    "Speaker 1: Now, a caution. The Axios story is an exclusive sourced to a top OpenAI executive, so it is single-source. Nothing from Congress or the White House has confirmed it, and OpenAI has not yet published the proposal text.",
+    "Speaker 2: Right, so we know the pitch is being made. We do not yet know how lawmakers or the administration are responding, or what the thresholds actually are.",
+    "Speaker 1: Context matters here. Last week Anthropic and OpenAI issued a joint statement on raising safeguards against models helping attack cryptography, and there are reports of a White House memo and a possible industry-funded safety institute. Those reports are still unconfirmed.",
+    "Speaker 2: So this proposal lands in a week when the question of who oversees frontier systems is already on the table.",
+    "Speaker 1: [transition] One housekeeping note on the board. Google's Nano Banana 3 image model, launched last week, has had no new developments, and we are treating that story as settled.",
+    "Speaker 2: Fair enough. The big story today is in Washington.",
+    "Speaker 1: What to watch next? Readouts from today's meetings on the Hill and at the White House.",
+    "Speaker 2: And whether OpenAI publishes the full proposal, especially the capability thresholds and how the checkpoint mechanism would work. Without that, it is hard to judge how binding any of this would be.",
+    "Speaker 1: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "openai-federal-ai-agency-proposal",
+    "ai-cyber-risk-and-key-theft",
+    "google-nano-banana-3"
+  ],
+  "threads": [
+    {
+      "slug": "openai-federal-ai-agency-proposal",
+      "title": "OpenAI's pitch for a federal AI agency and a companion international body",
+      "status": "developing"
+    },
+    {
+      "slug": "ai-cyber-risk-and-key-theft",
+      "title": "AI-era security: stolen API keys, AI-built exploits and misalignment tests",
+      "status": "escalating"
+    },
+    {
+      "slug": "google-nano-banana-3",
+      "title": "Google's Nano Banana 3 image model and layer-based editing",
+      "status": "resolved"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://x.com/andrewkay/status/2132800255116644581",
+      "kind": "twitter",
+      "label": "@andrewkay on X (Axios report)"
+    },
+    {
+      "url": "https://x.com/rynorhn/status/2132802626169311400",
+      "kind": "twitter",
+      "label": "@rynorhn on X (plan summary)"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2132612939320553826",
+      "kind": "twitter",
+      "label": "@OpenAI on X (Dec 14 post on limits)"
+    }
+  ],
+  "ops": [
+    {
+      "op": "resolve",
+      "slug": "google-nano-banana-3"
+    },
+    {
+      "op": "create",
+      "slug": "openai-federal-ai-agency-proposal"
+    }
+  ],
+  "warnings": [],
+  "audio": {
+    "key": "audio/aradio/2026-12-15-1203.mp3",
+    "bytes": 933501,
+    "duration_s": 155.5,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 113.43,
+        "lines": [
+          0,
+          11
+        ]
+      },
+      {
+        "start_s": 114.88,
+        "end_s": 148.93,
+        "lines": [
+          12,
+          16
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 1,
+    "kinds": {
+      "twitter": 1
+    }
+  }
+}
