@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T16:20:00Z",
-  "headline": "DeepSeek ships open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips, closing in on frontier agent benchmarks",
+  "updated_at": "2026-12-15T12:03:00Z",
+  "headline": "OpenAI takes a new federal AI agency and international body proposal to Washington, per Axios; Nano Banana 3 story settled",
   "threads": [
     {
       "slug": "ai-cyber-risk-and-key-theft",
@@ -645,6 +645,43 @@
       ]
     },
     {
+      "slug": "openai-federal-ai-agency-proposal",
+      "title": "OpenAI's pitch for a federal AI agency and a companion international body",
+      "status": "developing",
+      "importance": 4,
+      "first_seen": "2026-12-15T12:03:00Z",
+      "updated_at": "2026-12-15T12:03:00Z",
+      "now": "Axios reports Sam Altman and Greg Brockman are in Washington on Dec 15 pitching Congress and the administration on a new federal AI agency working with an international body. It reportedly sets limits on the most powerful systems, with safety checkpoints. Single-source; no official readout yet.",
+      "changed": "Axios, citing a top OpenAI executive, says Altman first floated the plan to world leaders at the G20 in Doral on Monday and is lobbying Washington today.",
+      "watch": "Readouts from today's Hill and White House meetings, and whether OpenAI publishes the proposal text with its capability thresholds and checkpoint mechanism.",
+      "evidence": [
+        {
+          "url": "https://x.com/andrewkay/status/2132800255116644581",
+          "kind": "twitter",
+          "label": "@andrewkay on X (Axios report)",
+          "at": "2026-12-15T11:00:00Z"
+        },
+        {
+          "url": "https://x.com/rynorhn/status/2132802626169311400",
+          "kind": "twitter",
+          "label": "@rynorhn on X (plan summary)",
+          "at": "2026-12-15T11:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2132612939320553826",
+          "kind": "twitter",
+          "label": "@OpenAI on X (Dec 14 post on limits)",
+          "at": "2026-12-15T11:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-15T12:03:00Z",
+          "change": "Created: Axios reports OpenAI pitching a federal AI agency plus international body in Washington; single-source."
+        }
+      ]
+    },
+    {
       "slug": "deepseek-v4-1-flash-open-weights",
       "title": "DeepSeek's open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips",
       "status": "developing",
@@ -772,12 +809,12 @@
     {
       "slug": "google-nano-banana-3",
       "title": "Google's Nano Banana 3 image model and layer-based editing",
-      "status": "developing",
+      "status": "resolved",
       "importance": 3,
       "first_seen": "2026-12-09T03:46:00Z",
-      "updated_at": "2026-12-09T03:46:00Z",
+      "updated_at": "2026-12-15T12:03:00Z",
       "now": "Google released Nano Banana 3 in the Gemini app, AI Studio and Flow. It adds editable layers via SVG, transparent backgrounds, consistent multi-turn edits, HEX color and font control, and exports up to 8K, at the same price as Nano Banana 2.1. Generation is native only at 1K and 2K. Confirmed by multiple Google accounts.",
-      "changed": "Google launched Nano Banana 3 on Dec 8, calling it its most precise image model yet.",
+      "changed": "No new material since the Dec 8 launch; the story is settled.",
       "watch": "Independent editing benchmarks and whether the SVG layers open cleanly in real design tools.",
       "evidence": [
         {
@@ -803,6 +840,10 @@
         {
           "at": "2026-12-09T03:46:00Z",
           "change": "Created: Google ships Nano Banana 3 with SVG layers, multi-turn consistency and 8K export at Nano Banana 2.1 pricing."
+        },
+        {
+          "at": "2026-12-15T12:03:00Z",
+          "change": "Resolved: quiet since Dec 9 launch coverage; making room on the board."
         }
       ]
     },

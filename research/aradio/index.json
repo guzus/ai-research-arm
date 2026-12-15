@@ -1,9 +1,46 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T13:57:00Z",
+  "updated_at": "2026-12-15T12:03:00Z",
   "degraded": false,
-  "latest": "2026-12-14-1357",
+  "latest": "2026-12-15-1203",
   "bulletins": [
+    {
+      "id": "2026-12-15-1203",
+      "aired_at": "2026-12-15T12:03:00Z",
+      "headline": "OpenAI takes a new federal AI agency and international body proposal to Washington, per Axios; Nano Banana 3 story settled",
+      "path": "bulletins/2026-12-15/1203.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-15-1203.mp3",
+        "bytes": 933501,
+        "duration_s": 155.5,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 113.43,
+            "lines": [
+              0,
+              11
+            ]
+          },
+          {
+            "start_s": 114.88,
+            "end_s": 148.93,
+            "lines": [
+              12,
+              16
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "openai-federal-ai-agency-proposal",
+        "ai-cyber-risk-and-key-theft",
+        "google-nano-banana-3"
+      ],
+      "kinds": [
+        "twitter"
+      ]
+    },
     {
       "id": "2026-12-14-1357",
       "aired_at": "2026-12-14T13:57:00Z",
