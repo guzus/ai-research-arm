@@ -1,0 +1,12 @@
+arXiv Papers - 2026-12-15
+
+TOP 5 PAPERS:
+• Qwen-Image-2.1 - open image gen/edit model, 6.7x faster multi-ref editing
+• The Scar of RL - detects RL-training prompt exposure (AUC 0.76)
+• Looking Without Seeing - VLM image grounding is mostly set at the prompt
+• Containing Rogue AI Swarms - defender agents cut attacker control 45% to 4%
+• Multi-Stream Residuals Carry Their Own Bias - small gates hide bias-like streams
+
+CATEGORIES: LM/NLP 7, CV/Multimodal 13, Agents/Reasoning 9, Safety 7, Other 8
+
+Full report on GitHub.
