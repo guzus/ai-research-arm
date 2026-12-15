@@ -1,9 +1,46 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T12:03:00Z",
+  "updated_at": "2026-12-15T13:29:00Z",
   "degraded": false,
-  "latest": "2026-12-15-1203",
+  "latest": "2026-12-15-1329",
   "bulletins": [
+    {
+      "id": "2026-12-15-1329",
+      "aired_at": "2026-12-15T13:29:00Z",
+      "headline": "Oracle beats its revenue guidance by nearly a billion dollars and guides cloud growth of 77 to 83 percent",
+      "path": "bulletins/2026-12-15/1329.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-15-1329.mp3",
+        "bytes": 826653,
+        "duration_s": 137.7,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 68.05,
+            "lines": [
+              0,
+              6
+            ]
+          },
+          {
+            "start_s": 69.5,
+            "end_s": 131.13,
+            "lines": [
+              7,
+              13
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "hyperscaler-capex-and-chip-selloff",
+        "openai-federal-ai-agency-proposal",
+        "deepseek-v4-1-flash-open-weights"
+      ],
+      "kinds": [
+        "earnings"
+      ]
+    },
     {
       "id": "2026-12-15-1203",
       "aired_at": "2026-12-15T12:03:00Z",

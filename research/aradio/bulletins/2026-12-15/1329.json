@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "id": "2026-12-15-1329",
+  "aired_at": "2026-12-15T13:29:00Z",
+  "headline": "Oracle beats its revenue guidance by nearly a billion dollars and guides cloud growth of 77 to 83 percent",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's twenty-nine minutes past one UTC on Tuesday, December fifteenth. This is ARA AI News, and the AI spending boom just got another data point from Oracle."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Oracle reported its fiscal second quarter last night, and the headline in its own release is that it beat its revenue guidance by nearly a billion dollars."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "The company calls it strong results. Non-GAAP earnings came in at two dollars and four cents a share, and GAAP earnings were one dollar fifty-eight cents."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Oracle says non-GAAP earnings rose thirty-three percent once you exclude a one-time gain in the year-ago quarter, so that comparison is adjusted by the company itself."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "The forward-looking line matters most. Oracle expects total cloud revenue to grow between seventy-seven and eighty-three percent in constant currency."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "In dollar terms, that range is seventy-five to eighty-one percent. Either way, it is a very steep growth rate for a company of Oracle's size."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "One caution. We have no first-party call transcript yet, so we can't tell you what management said about backlog, capital spending or how it plans to pay for the buildout. The filing exhibits are all we have."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "That fits the pattern from the last week. Broadcom reported thirty-five point four billion dollars of quarterly revenue, up ninety-seven percent, with AI chip revenue up two hundred forty-five percent."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "And Dell is sitting on a record backlog of one hundred thirty-two point three billion dollars in AI orders. Oracle's numbers add to the case that demand is still arriving."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "The bear case hasn't gone away, though. Critics point to customer concentration at Broadcom and reported cuts to some Google chip orders for twenty twenty-seven."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Elsewhere, nothing else has moved since the last bulletin. OpenAI's reported pitch for a federal AI agency, which comes from a single Axios report, is still waiting on readouts from today's meetings in Washington."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "And DeepSeek's new open-weight model still carries only the company's own benchmark numbers. We're waiting on independent reruns."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "For this story, watch whether Oracle explains its capital spending and backlog, and whether Broadcom's raised outlook of one hundred twenty-five billion dollars is confirmed. Nvidia's next guide is the other big marker."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's twenty-nine minutes past one UTC on Tuesday, December fifteenth. This is ARA AI News, and the AI spending boom just got another data point from Oracle.",
+    "Speaker 2: Oracle reported its fiscal second quarter last night, and the headline in its own release is that it beat its revenue guidance by nearly a billion dollars.",
+    "Speaker 1: [high_energy] The company calls it strong results. Non-GAAP earnings came in at [emphasis]two dollars and four cents[/emphasis] a share, and GAAP earnings were one dollar fifty-eight cents.",
+    "Speaker 2: Oracle says non-GAAP earnings rose thirty-three percent once you exclude a one-time gain in the year-ago quarter, so that comparison is adjusted by the company itself.",
+    "Speaker 1: The forward-looking line matters most. Oracle expects total cloud revenue to grow between [emphasis]seventy-seven and eighty-three percent[/emphasis] in constant currency.",
+    "Speaker 2: In dollar terms, that range is seventy-five to eighty-one percent. Either way, it is a very steep growth rate for a company of Oracle's size.",
+    "Speaker 1: One caution. We have no first-party call transcript yet, so we can't tell you what management said about backlog, capital spending or how it plans to pay for the buildout. The filing exhibits are all we have.",
+    "Speaker 2: [transition] That fits the pattern from the last week. Broadcom reported thirty-five point four billion dollars of quarterly revenue, up ninety-seven percent, with AI chip revenue up two hundred forty-five percent.",
+    "Speaker 1: And Dell is sitting on a record backlog of one hundred thirty-two point three billion dollars in AI orders. Oracle's numbers add to the case that demand is still arriving.",
+    "Speaker 2: The bear case hasn't gone away, though. Critics point to customer concentration at Broadcom and reported cuts to some Google chip orders for twenty twenty-seven.",
+    "Speaker 1: Elsewhere, nothing else has moved since the last bulletin. OpenAI's reported pitch for a federal AI agency, which comes from a single Axios report, is still waiting on readouts from today's meetings in Washington.",
+    "Speaker 2: And DeepSeek's new open-weight model still carries only the company's own benchmark numbers. We're waiting on independent reruns.",
+    "Speaker 1: For this story, watch whether Oracle explains its capital spending and backlog, and whether Broadcom's raised outlook of one hundred twenty-five billion dollars is confirmed. Nvidia's next guide is the other big marker.",
+    "Speaker 2: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "hyperscaler-capex-and-chip-selloff",
+    "openai-federal-ai-agency-proposal",
+    "deepseek-v4-1-flash-open-weights"
+  ],
+  "threads": [
+    {
+      "slug": "hyperscaler-capex-and-chip-selloff",
+      "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
+      "status": "developing"
+    },
+    {
+      "slug": "openai-federal-ai-agency-proposal",
+      "title": "OpenAI's pitch for a federal AI agency and a companion international body",
+      "status": "developing"
+    },
+    {
+      "slug": "deepseek-v4-1-flash-open-weights",
+      "title": "DeepSeek's open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips",
+      "status": "developing"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/",
+      "kind": "earnings",
+      "label": "Oracle FY27 Q2 8-K"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+      "kind": "earnings",
+      "label": "Oracle Q2 earnings release"
+    }
+  ],
+  "ops": [
+    {
+      "op": "update",
+      "slug": "hyperscaler-capex-and-chip-selloff"
+    }
+  ],
+  "warnings": [],
+  "audio": {
+    "key": "audio/aradio/2026-12-15-1329.mp3",
+    "bytes": 826653,
+    "duration_s": 137.7,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 68.05,
+        "lines": [
+          0,
+          6
+        ]
+      },
+      {
+        "start_s": 69.5,
+        "end_s": 131.13,
+        "lines": [
+          7,
+          13
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 1,
+    "kinds": {
+      "earnings": 1
+    }
+  }
+}
