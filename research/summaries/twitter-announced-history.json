@@ -1,33 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "policy",
-    "delivered_at": "2026-06-03 19:00 UTC",
-    "headline": "OPENAI PUBLISHES FRONTIER-AI-SAFETY 'BLUEPRINT' FOR DEMOCRATIC GOVERNANCE, FRAMED AS NEXT STEP AFTER CYBER EO",
-    "source": "@gdb",
-    "source_file": "research/summaries/2026-06-03-twitter-19h-headlines.json",
-    "url": "https://x.com/gdb/status/2062259921664835833"
-  },
-  {
-    "backfilled": true,
-    "category": "research",
-    "delivered_at": "2026-06-03 19:00 UTC",
-    "headline": "SURGE AI LAUNCHES COMPLEXCONSTRAINTS BENCHMARK \u2014 FRONTIER MODELS SCORE ONLY 0-40% ON ENTANGLED INSTRUCTIONS",
-    "source": "@echen",
-    "source_file": "research/summaries/2026-06-03-twitter-19h-headlines.json",
-    "url": "https://x.com/echen/status/2062258181905219813"
-  },
-  {
-    "backfilled": true,
-    "category": "research",
-    "delivered_at": "2026-06-03 19:00 UTC",
-    "headline": "SURGE AI: 4B MODEL FINE-TUNED ON 1K EXAMPLES MATCHES A MODEL 60X ITS SIZE ON INSTRUCTION-FOLLOWING",
-    "source": "@echen",
-    "source_file": "research/summaries/2026-06-03-twitter-19h-headlines.json",
-    "url": "https://x.com/echen/status/2062258181905219813"
-  },
-  {
-    "backfilled": true,
     "category": "opensource",
     "delivered_at": "2026-06-03 19:00 UTC",
     "headline": "GOOGLE RELEASES MAGENTA REALTIME 2 ON HUGGING FACE \u2014 OPEN-WEIGHTS ON-DEVICE MUSIC GEN AT ~200MS LATENCY",
@@ -23052,5 +23025,26 @@
     "headline": "GOOGLE REPORTEDLY DESIGNING OWN COMPUTE DIE FOR TPU V10, WIDENING CUSTOM-CHIP SUPPLIER RACE",
     "source": "@avrumikahan",
     "url": "https://x.com/avrumikahan/status/2132433773073514911"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-15 11:58:04 UTC",
+    "headline": "OPENAI PITCHES CONGRESS, WHITE HOUSE ON NEW FEDERAL AI AGENCY PLUS INTERNATIONAL BODY \u2014 AXIOS",
+    "source": "@andrewkay",
+    "url": "https://x.com/andrewkay/status/2132800255116644581"
+  },
+  {
+    "category": "opensource",
+    "delivered_at": "2026-12-15 11:58:04 UTC",
+    "headline": "SAKANA OPEN-SOURCES SAKANA CODE AGENT; FUGU MAX V2 CLAIMS 72.2% TERMINAL-BENCH 4.0 AT $1.53/TASK",
+    "source": "@SakanaAILabs",
+    "url": "https://x.com/SakanaAILabs/status/2132652765755359386"
+  },
+  {
+    "category": "research",
+    "delivered_at": "2026-12-15 11:58:04 UTC",
+    "headline": "OPENAI PUSHES NEW UPDATE TO OPENAI/MATH RESEARCH REPO, THREE DAYS AFTER ALTMAN'S 'TRANSCENDENT' DROP",
+    "source": "@danintheory",
+    "url": "https://x.com/danintheory/status/2132744117432033454"
   }
 ]
