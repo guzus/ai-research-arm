@@ -1,9 +1,46 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T06:28:00Z",
+  "updated_at": "2026-12-16T17:34:00Z",
   "degraded": false,
-  "latest": "2026-12-16-0628",
+  "latest": "2026-12-16-1734",
   "bulletins": [
+    {
+      "id": "2026-12-16-1734",
+      "aired_at": "2026-12-16T17:34:00Z",
+      "headline": "Google launches Gemini Titanium, a cyber model for vetted defenders only, answering OpenAI's GPT-6 Cyber",
+      "path": "bulletins/2026-12-16/1734.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-16-1734.mp3",
+        "bytes": 1056333,
+        "duration_s": 175.9,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 96.01,
+            "lines": [
+              0,
+              8
+            ]
+          },
+          {
+            "start_s": 97.46,
+            "end_s": 169.4,
+            "lines": [
+              9,
+              16
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "ai-cyber-risk-and-key-theft",
+        "nvidia-jensen-huang-spy-allegations",
+        "openai-federal-ai-agency-proposal"
+      ],
+      "kinds": [
+        "twitter"
+      ]
+    },
     {
       "id": "2026-12-16-0628",
       "aired_at": "2026-12-16T06:28:00Z",
