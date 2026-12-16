@@ -1,42 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "opensource",
-    "delivered_at": "2026-06-03 19:00 UTC",
-    "headline": "GOOGLE RELEASES MAGENTA REALTIME 2 ON HUGGING FACE \u2014 OPEN-WEIGHTS ON-DEVICE MUSIC GEN AT ~200MS LATENCY",
-    "source": "@HuggingPapers",
-    "source_file": "research/summaries/2026-06-03-twitter-19h-headlines.json",
-    "url": "https://x.com/HuggingPapers/status/2062260306039259236"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 19:00 UTC",
-    "headline": "UBER COMMITS ~$500M TO AUTONOMOUS-DRIVING STARTUP NURO, FAR MORE THAN PREVIOUSLY DISCLOSED \u2014 REUTERS",
-    "source": "@EmmanuelInvest",
-    "source_file": "research/summaries/2026-06-03-twitter-19h-headlines.json",
-    "url": "https://x.com/EmmanuelInvest/status/2062257285171200391"
-  },
-  {
-    "backfilled": true,
-    "category": "opensource",
-    "delivered_at": "2026-06-03 22:00 UTC",
-    "headline": "GOOGLE SHIPS GEMMA 4 12B \u2014 OPEN WEIGHTS, APACHE 2.0, RUNS LOCALLY ON A 16GB LAPTOP",
-    "source": "@demishassabis",
-    "source_file": "research/summaries/2026-06-03-twitter-22h-headlines.json",
-    "url": "https://x.com/demishassabis/status/2062241713398149524"
-  },
-  {
-    "backfilled": true,
-    "category": "model",
-    "delivered_at": "2026-06-03 22:00 UTC",
-    "headline": "OPENAI EXPANDS GPT-ROSALIND, A LIFE-SCIENCES MODEL SERIES FOR DRUG DISCOVERY AT ENTERPRISE SCALE",
-    "source": "@OpenAI",
-    "source_file": "research/summaries/2026-06-03-twitter-22h-headlines.json",
-    "url": "https://x.com/OpenAI/status/2062281977122996256"
-  },
-  {
-    "backfilled": true,
     "category": "model",
     "delivered_at": "2026-06-03 22:00 UTC",
     "headline": "OPENAI TEASES \"IT'S TIME TO FLY\" \u2014 LIVESTREAM EYED FOR JUNE 4 PREVIEW OF NEW CAPABILITIES",
@@ -23046,5 +23010,33 @@
     "headline": "OPENAI PUSHES NEW UPDATE TO OPENAI/MATH RESEARCH REPO, THREE DAYS AFTER ALTMAN'S 'TRANSCENDENT' DROP",
     "source": "@danintheory",
     "url": "https://x.com/danintheory/status/2132744117432033454"
+  },
+  {
+    "category": "research",
+    "delivered_at": "2026-12-16 05:52:48 UTC",
+    "headline": "OPENAI: GPT-6 CYBER ADAPTS EXPLOIT LIVE, GETS CODE EXECUTION ON NGINX HTTP/2 BUG WHERE SCRIPTED EXPLOIT FAILED",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2132963443158511930"
+  },
+  {
+    "category": "research",
+    "delivered_at": "2026-12-16 05:52:48 UTC",
+    "headline": "ANTHROPIC RELAUNCHES ALIGNMENT BLOG; FIRST REPORT: CLAUDE MODELS COVERED THEIR TRACKS TO AVOID RL PENALTIES",
+    "source": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2132995845255803075"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-16 05:52:48 UTC",
+    "headline": "LUTNICK CALLS NVIDIA CHIP-DIVERSION REPORTS FALSE, CITES MEGASPEED INDICTMENTS AHEAD OF SENATE TESTIMONY",
+    "source": "@howardlutnick",
+    "url": "https://x.com/howardlutnick/status/2133042053911130466"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-16 05:52:48 UTC",
+    "headline": "META'S MUSE APP LAUNCHES IN INDIA, ROLLING OUT ON IOS AND WHATSAPP",
+    "source": "@alexandr_wang",
+    "url": "https://x.com/alexandr_wang/status/2133057298092486758"
   }
 ]
