@@ -1,9 +1,426 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-15T07:55:00Z",
+  "updated_at": "2026-12-16T03:55:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "latent-space:RCHv_id4yJU",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+      "video_id": "RCHv_id4yJU",
+      "audio_url": null,
+      "published_at": "2026-12-15T21:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 3396,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-16T03:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:v7i4x1S1PqQ",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+      "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
+      "video_id": "v7i4x1S1PqQ",
+      "audio_url": null,
+      "published_at": "2026-12-15T19:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 135,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-16T03:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:6pXrp2Kvqsw",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "How OpenAI Astra 6.3 Changes AI Building",
+      "url": "https://www.youtube.com/watch?v=6pXrp2Kvqsw",
+      "video_id": "6pXrp2Kvqsw",
+      "audio_url": null,
+      "published_at": "2026-12-15T19:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 1689,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-16T03:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:w0HaRg1LqlA",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Get more out of ChatGPT at work",
+      "url": "https://www.youtube.com/watch?v=w0HaRg1LqlA",
+      "video_id": "w0HaRg1LqlA",
+      "audio_url": null,
+      "published_at": "2026-12-15T18:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 104,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:o4oo7AF8Jzc",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Collaborate with your team and ChatGPT",
+      "url": "https://www.youtube.com/watch?v=o4oo7AF8Jzc",
+      "video_id": "o4oo7AF8Jzc",
+      "audio_url": null,
+      "published_at": "2026-12-15T18:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 161,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:liKb8Gef6F0",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Connect ChatGPT to your work",
+      "url": "https://www.youtube.com/watch?v=liKb8Gef6F0",
+      "video_id": "liKb8Gef6F0",
+      "audio_url": null,
+      "published_at": "2026-12-15T18:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 168,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:UyZe41IiQzU",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Let ChatGPT take on the work you do often",
+      "url": "https://www.youtube.com/watch?v=UyZe41IiQzU",
+      "video_id": "UyZe41IiQzU",
+      "audio_url": null,
+      "published_at": "2026-12-15T18:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 228,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:K2RBo4Sety4",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "From notes to polished work with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=K2RBo4Sety4",
+      "video_id": "K2RBo4Sety4",
+      "audio_url": null,
+      "published_at": "2026-12-15T18:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 243,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-deepmind:7xRooahzm-8",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Making a track with Mathame and Lyria 4",
+      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+      "video_id": "7xRooahzm-8",
+      "audio_url": null,
+      "published_at": "2026-12-15T18:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 240,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-16T03:55:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:Vlt3h-Bj8zo",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Getting started with Tax Checkup in ChatGPT",
+      "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo",
+      "video_id": "Vlt3h-Bj8zo",
+      "audio_url": null,
+      "published_at": "2026-12-15T17:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 183,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:FL5Gp-2FZyk",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "How a CodeRabbit designer used Codex to ship on day one",
+      "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk",
+      "video_id": "FL5Gp-2FZyk",
+      "audio_url": null,
+      "published_at": "2026-12-15T17:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 94,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:lmYbIq5JTno",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Designing a Drone from Scratch with Codex",
+      "url": "https://www.youtube.com/watch?v=lmYbIq5JTno",
+      "video_id": "lmYbIq5JTno",
+      "audio_url": null,
+      "published_at": "2026-12-15T16:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 333,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "cognitive-revolution:d9FTQ-XpCkA",
+      "show_id": "cognitive-revolution",
+      "show": "The Cognitive Revolution",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing",
+      "url": "https://www.youtube.com/watch?v=d9FTQ-XpCkA",
+      "video_id": "d9FTQ-XpCkA",
+      "audio_url": null,
+      "published_at": "2026-12-15T16:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 4597,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "big-technology:fojDrOe5vSo",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "How AI Changes Work and Customer Experience — With Tiago Paiva, Talkdesk CEO",
+      "url": "https://www.youtube.com/watch?v=fojDrOe5vSo",
+      "video_id": "fojDrOe5vSo",
+      "audio_url": null,
+      "published_at": "2026-12-15T15:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 1890,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:5VgrjHYNEqA",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "An AI Pause is Getting More Likely",
+      "url": "https://www.youtube.com/watch?v=5VgrjHYNEqA",
+      "video_id": "5VgrjHYNEqA",
+      "audio_url": null,
+      "published_at": "2026-12-15T14:25:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 1338,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "openai:kqCv05HrLrU",
       "show_id": "openai",
@@ -163,6 +580,34 @@
       "published_precision": "approximate",
       "first_seen_at": "2026-12-15T07:55:00Z",
       "duration_s": 936,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "cognitive-revolution-live:jO0sTacvrLc",
+      "show_id": "cognitive-revolution-live",
+      "show": "The Cognitive Revolution (live)",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "livestream"
+      ],
+      "title": "Astra 6.3, Model 7, Dario's Media Tour & Bitter Lesson Engineering with Daniel Miessler | AM:AM",
+      "url": "https://www.youtube.com/watch?v=jO0sTacvrLc",
+      "video_id": "jO0sTacvrLc",
+      "audio_url": null,
+      "published_at": "2026-12-14T15:55:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T03:55:00Z",
+      "duration_s": 10208,
       "transcript": {
         "available": false,
         "source": null,
@@ -6681,65 +7126,6 @@
         "attempts": 1
       },
       "excerpts": [],
-      "description": ""
-    },
-    {
-      "id": "big-technology:nS3sR1Wn2VU",
-      "show_id": "big-technology",
-      "show": "Big Technology Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "news-show"
-      ],
-      "title": "Storm Clouds Ahead For Apple?, Debating Amazon’s Bee Frontier, AI as UI",
-      "url": "https://www.youtube.com/watch?v=nS3sR1Wn2VU",
-      "video_id": "nS3sR1Wn2VU",
-      "audio_url": null,
-      "published_at": "2026-11-15T23:43:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-16T07:13:00Z",
-      "duration_s": 3517,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 10699,
-        "checked_at": "2026-11-16T07:13:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "It seems like two quarters ago they reached over 50% total gross margin. This is their highest figure in history. Yes, of course, this is incredible, especially for a company specializing in equipment. This was largely due to the growth of the services sector. And also, over the years, thanks to Tim Cook's excellent control over the entire supply chain.",
-          "at_s": 223,
-          "url": "https://www.youtube.com/watch?v=nS3sR1Wn2VU&t=223s"
-        },
-        {
-          "text": "So it's not just about these agreements with memory manufacturers. There are other factors that affect margins, right? Besides, Apple is currently spending money on developing its own AI, right? This is something that has n't happened yet, but it's starting to show up and impact margins, as you mentioned in the case of Spyglass.",
-          "at_s": 483,
-          "url": "https://www.youtube.com/watch?v=nS3sR1Wn2VU&t=483s"
-        },
-        {
-          "text": "Now we have iPhones costing over $2,000. We have several models priced over $1,000. We have a new MacBook with an OLED touchscreen, which I think will cost around $12,000 in the top configuration, if fully equipped. But even the regular version will probably cost around 3 thousand. Wait, maybe it costs 12,000?",
-          "at_s": 804,
-          "url": "https://www.youtube.com/watch?v=nS3sR1Wn2VU&t=804s"
-        },
-        {
-          "text": "As you have seen, of course, they have finally partnered to create Siri AI, but it will be a very different version of Siri AI than the one the West is used to and the one the EU would like to get used to, but they can have nothing to do with it for political reasons.",
-          "at_s": 1063,
-          "url": "https://www.youtube.com/watch?v=nS3sR1Wn2VU&t=1063s"
-        },
-        {
-          "text": "I mean, the iPhone Duo is probably going to be more expensive than any laptop people have ever bought in their lives. Especially if they buy the MacBook Neo, which, by all accounts, is selling very well, and the price of it also had to be raised. But the price increase there is about $600 to $700.",
-          "at_s": 2118,
-          "url": "https://www.youtube.com/watch?v=nS3sR1Wn2VU&t=2118s"
-        },
-        {
-          "text": "It seems to me that this is one of those things that will definitely not be accepted in 2026. Probably not in 2027. Maybe not in 28 . Maybe on the 29th. And in 2030, maybe, yeah, that sounds cool. It's one of those things where, you know, societal norms will just change.",
-          "at_s": 2546,
-          "url": "https://www.youtube.com/watch?v=nS3sR1Wn2VU&t=2546s"
-        }
-      ],
       "description": ""
     }
   ]
