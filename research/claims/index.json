@@ -1,5 +1,5 @@
 {
-  "article_count": 140,
+  "article_count": 141,
   "articles": [
     {
       "claim_count": 18,
@@ -1333,6 +1333,14 @@
       "stem": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
       "tags": [],
       "title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS"
+    },
+    {
+      "claim_count": 16,
+      "created_at": "2026-12-16T17:32:46Z",
+      "slug": "gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "stem": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "tags": [],
+      "title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it"
     }
   ],
   "by_host": {
@@ -1375,7 +1383,8 @@
       "2026-06-22T101547--shazeer-google-openai-talent-moat#c2",
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c23",
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c7",
-      "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c14"
+      "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c14",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c1"
     ],
     "9to5mac.com": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c33",
@@ -1529,7 +1538,9 @@
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c21",
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c22",
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c23",
-      "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c25"
+      "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c25",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c12",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c13"
     ],
     "aitoolsbee.com": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c17"
@@ -1804,7 +1815,8 @@
       "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c6",
       "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c7",
       "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c8",
-      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c9"
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c9",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c16"
     ],
     "anthropiccopyrightsettlement.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c7"
@@ -2370,7 +2382,8 @@
       "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4",
       "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c5",
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c19",
-      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c23"
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c23",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c4"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -2616,7 +2629,12 @@
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c7",
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c7",
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c9",
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c31"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c31",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c1",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c10",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c11",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c2",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c5"
     ],
     "blog.janestreet.com": [
       "2026-09-24T044452--expand-research-from-twitter-link-https-x-com-goshawktrades#c17",
@@ -3453,6 +3471,9 @@
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c4",
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c5"
     ],
+    "cwe-bench.com": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c6"
+    ],
     "cybernews.com": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c11"
     ],
@@ -3594,7 +3615,9 @@
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c5",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c6",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c9",
-      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c40"
+      "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c40",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c15",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c9"
     ],
     "deepquarry.substack.com": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c24"
@@ -3686,7 +3709,8 @@
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c4",
       "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c7",
       "2026-10-31T124802--anthropic-s-automated-red-teaming-claude-agents-wrote-benign#c17",
-      "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c11"
+      "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c11",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c14"
     ],
     "developers.tron.network": [
       "2026-09-24T205227--expand-research-from-twitter-link-https-x-com-liobaheimbach#c14"
@@ -4246,6 +4270,10 @@
       "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c2",
       "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c24",
       "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c25"
+    ],
+    "exploitbench.ai": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c2",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c3"
     ],
     "explore.jobs.netflix.net": [
       "2026-08-04T171206--comfyui-company#c18"
@@ -7057,6 +7085,9 @@
     "sd11.senate.ca.gov": [
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c13"
     ],
+    "sec-bench.github.io": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c5"
+    ],
     "sec.gov": [
       "2026-05-25T053654--ai-adoption-in-bio-industry#c15",
       "2026-05-25T053654--ai-adoption-in-bio-industry#c16",
@@ -7640,7 +7671,8 @@
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c24",
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c13",
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c26",
-      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c14"
+      "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c14",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c8"
     ],
     "techflowpost.com": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c20",
@@ -8292,7 +8324,8 @@
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c25"
     ],
     "wiz.io": [
-      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c14"
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c14",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c7"
     ],
     "worldscientific.com": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c14"
@@ -8660,6 +8693,9 @@
     ],
     "https://9to5google.com/2026/11/18/gemini-4-neon-announcement": [
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c7"
+    ],
+    "https://9to5google.com/2026/12/16/gemini-titanium": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c1"
     ],
     "https://9to5mac.com/2026/07/13/apple-lawsuit-reveals-how-many-former-employees-now-work-at-openai": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c33"
@@ -9875,6 +9911,9 @@
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c15",
       "2026-11-29T211822--expand-research-from-twitter-link-https-x-com-guillaumeaiins#c6"
     ],
+    "https://arxiv.org/abs/2605.14153": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c4"
+    ],
     "https://arxiv.org/abs/2605.16626": [
       "2026-10-31T124802--anthropic-s-automated-red-teaming-claude-agents-wrote-benign#c12"
     ],
@@ -10449,6 +10488,12 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber": [
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c19"
     ],
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c1",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c10",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c2",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c5"
+    ],
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash": [
       "2026-06-25T170208--native-computer-use-gemini-3-5-flash#c20"
     ],
@@ -10471,6 +10516,9 @@
     ],
     "https://blog.google/innovation-and-ai/technology/research/google-project-suncatcher": [
       "2026-10-02T182527--google-project-suncatcher-s-tpu-prototype-satellite-reaches#c3"
+    ],
+    "https://blog.google/innovation-and-ai/technology/safety-security/fairwind-program": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c11"
     ],
     "https://blog.google/intl/en-ie/products/sundar-pichai-io-2026": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c7"
@@ -11038,6 +11086,9 @@
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c4",
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c5"
     ],
+    "https://cwe-bench.com": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c6"
+    ],
     "https://cybernews.com/ai-news/us-accuses-china-moonshot-fable-distillation": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c11"
     ],
@@ -11163,8 +11214,17 @@
     "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c40"
     ],
+    "https://deepmind.google/fairwind-program": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c9"
+    ],
+    "https://deepmind.google/frontier-safety": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c15"
+    ],
     "https://deepmind.google/models/model-cards/gemini-3-1-pro": [
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c55"
+    ],
+    "https://deepmind.google/models/model-cards/gemini-4-neon": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c15"
     ],
     "https://deepquarry.substack.com/p/depreciation-of-gpus-between-useful": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c24"
@@ -11302,7 +11362,8 @@
       "2026-06-22T084212--glm-5-2-vs-the-closed-frontier-on-which-axes-zhipu-s-open-we#c6",
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c14",
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c4",
-      "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c11"
+      "2026-11-02T111855--semianalysis-gdpx-opus-5-5-tops-a-206-task-agent-benchmark-a#c11",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c14"
     ],
     "https://developers.tron.network/docs/concensus": [
       "2026-09-24T205227--expand-research-from-twitter-link-https-x-com-liobaheimbach#c14"
@@ -11915,6 +11976,10 @@
       "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c2",
       "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c24",
       "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c25"
+    ],
+    "https://exploitbench.ai/plus": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c2",
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c3"
     ],
     "https://explore.jobs.netflix.net/careers/job/790314754913-technical-director-inkubator-los-angeles-california-united-states-of-america": [
       "2026-08-04T171206--comfyui-company#c18"
@@ -14937,6 +15002,9 @@
     "https://sd11.senate.ca.gov/node/1387": [
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c13"
     ],
+    "https://sec-bench.github.io": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c5"
+    ],
     "https://security-explorations.com/esim-security.html": [
       "2026-12-06T192647--expand-research-from-twitter-link-https-x-com-0xrootre-statu#c8"
     ],
@@ -15428,6 +15496,9 @@
     ],
     "https://techcrunch.com/2026/02/16/how-ricursive-intelligence-raised-335m-at-a-4b-valuation-in-4-months": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c33"
+    ],
+    "https://techcrunch.com/2026/03/11/google-completes-32b-acquisition-of-wiz": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c8"
     ],
     "https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots": [
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c26"
@@ -16074,8 +16145,14 @@
     "https://www.aisi.gov.uk/blog/how-can-safety-cases-be-used-to-help-with-frontier-ai-safety": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c25"
     ],
+    "https://www.aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c13"
+    ],
     "https://www.aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c21"
+    ],
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c12"
     ],
     "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities": [
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c23"
@@ -16358,6 +16435,9 @@
     "https://www.anthropic.com/research/emergent-misalignment-reward-hacking": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c29",
       "2026-10-31T124802--anthropic-s-automated-red-teaming-claude-agents-wrote-benign#c16"
+    ],
+    "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c16"
     ],
     "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source": [
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c2",
@@ -20151,6 +20231,9 @@
     "https://www.wired.com/story/openai-ceo-sam-altman-the-age-of-giant-ai-models-is-already-over": [
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c10"
     ],
+    "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz": [
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c7"
+    ],
     "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities": [
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c14"
     ],
@@ -20767,7 +20850,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3800,
+  "claim_count": 3816,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -110633,9 +110716,388 @@
         "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed"
       ],
       "type": "technical"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-16",
+      "claim": "Google DeepMind announced Gemini Titanium, a dedicated cybersecurity model, on 2026-12-16, priced at $6 per million input tokens and $30 per million output tokens.",
+      "confidence": "high",
+      "hosts": [
+        "9to5google.com",
+        "blog.google"
+      ],
+      "id": "c1",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "https://9to5google.com/2026/12/16/gemini-titanium"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-16",
+      "claim": "In Fairwind Beacon, Titanium's cyber-misuse controls are configurable while CBRN protections and anti-distillation remain active.",
+      "confidence": "high",
+      "hosts": [
+        "blog.google"
+      ],
+      "id": "c10",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c10",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-09-02",
+      "claim": "The Fairwind Program launched on 2026-09-02 with Gemini 3.8 Flash Cyber and more than 650 partners.",
+      "confidence": "high",
+      "hosts": [
+        "blog.google"
+      ],
+      "id": "c11",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/safety-security/fairwind-program"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-08",
+      "claim": "UK AISI found open-weight Kimi K3.1 Pro completed its Doing Life cyber range in 3 of 10 attempts versus 2 of 10 for Claude Mythos 5, without refusals or weight modification.",
+      "confidence": "high",
+      "hosts": [
+        "aisi.gov.uk"
+      ],
+      "id": "c12",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c12",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-07-17",
+      "claim": "UK AISI measured open-weight models lagging closed frontier cyber capability by 4 to 7 months, narrower than 6 to 10 months in 2025.",
+      "confidence": "high",
+      "hosts": [
+        "aisi.gov.uk"
+      ],
+      "id": "c13",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c13",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-17",
+      "claim": "OpenAI lists gpt-6-cyber at $20 input / $100 output per million tokens.",
+      "confidence": "medium",
+      "hosts": [
+        "developers.openai.com"
+      ],
+      "id": "c14",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c14",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://developers.openai.com/api/docs/pricing"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-17",
+      "claim": "Google's Gemini 4 Neon model card states the cyber uplift CCL cannot be ruled out; no Frontier Safety Framework report for Titanium is published.",
+      "confidence": "medium",
+      "hosts": [
+        "deepmind.google"
+      ],
+      "id": "c15",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c15",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://deepmind.google/models/model-cards/gemini-4-neon",
+        "https://deepmind.google/frontier-safety"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-09-29",
+      "claim": "Anthropic found open-weight GLM-5.3 built end-to-end exploits in 50 of 410 ExploitBench attempts versus 56 for Claude Mythos Preview.",
+      "confidence": "high",
+      "hosts": [
+        "anthropic.com"
+      ],
+      "id": "c16",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c16",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-16",
+      "claim": "Titanium scored 63.5% Chrome arbitrary code execution on ExploitBench PLUS (33 of 52 cases) versus 40.4% for GPT-6.2 Astra and 36.5% for Claude Mythos 5.2.",
+      "confidence": "medium",
+      "hosts": [
+        "blog.google",
+        "exploitbench.ai"
+      ],
+      "id": "c2",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c2",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://exploitbench.ai/plus",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-16",
+      "claim": "ExploitBench PLUS private-model results were run by the providers on their own infrastructure, with Chrome's OS sandbox disabled, and are labelled preliminary.",
+      "confidence": "high",
+      "hosts": [
+        "exploitbench.ai"
+      ],
+      "id": "c3",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://exploitbench.ai/plus"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-05-13",
+      "claim": "ExploitBench originated as a Carnegie Mellon benchmark of 41 V8 bugs scored on a 16-flag capability ladder.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c4",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2605.14153"
+      ],
+      "type": "definition"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-16",
+      "claim": "Titanium scored 92.2% pass@1 on SEC-bench Pro, against 90.5% for Gemini 4 Neon on the public leaderboard.",
+      "confidence": "medium",
+      "hosts": [
+        "blog.google",
+        "sec-bench.github.io"
+      ],
+      "id": "c5",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c5",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "https://sec-bench.github.io"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-12",
+      "claim": "Titanium does not appear on the public CWE-Bench v2 leaderboard, where Fable 5.2 leads at 75.0%.",
+      "confidence": "high",
+      "hosts": [
+        "cwe-bench.com"
+      ],
+      "id": "c6",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c6",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cwe-bench.com"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-16",
+      "claim": "Wiz reported Titanium solved 76.19% of 42 pentest environments versus 46.03% for Gemini 4 Neon, and achieved a bypass in 15 minutes where 370+ agent-hours had found nothing critical.",
+      "confidence": "medium",
+      "hosts": [
+        "wiz.io"
+      ],
+      "id": "c7",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c7",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-03-11",
+      "claim": "Google completed its $32B acquisition of Wiz on 2026-03-11.",
+      "confidence": "high",
+      "hosts": [
+        "techcrunch.com"
+      ],
+      "id": "c8",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c8",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://techcrunch.com/2026/03/11/google-completes-32b-acquisition-of-wiz"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+      "article_created_at": "2026-12-16T17:32:46Z",
+      "article_title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it",
+      "as_of": "2026-12-17",
+      "claim": "Fairwind Beacon requires enhanced due diligence and security leadership such as a CISO, and is the only Fairwind tier permitted reverse engineering.",
+      "confidence": "high",
+      "hosts": [
+        "deepmind.google"
+      ],
+      "id": "c9",
+      "key": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://deepmind.google/fairwind-program"
+      ],
+      "type": "regulatory"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1790,
+  "reusable_count": 1799,
   "schema_version": 1
 }
