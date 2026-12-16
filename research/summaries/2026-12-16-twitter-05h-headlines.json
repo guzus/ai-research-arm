@@ -1,0 +1,26 @@
+[
+  {
+    "headline": "OPENAI: GPT-6 CYBER ADAPTS EXPLOIT LIVE, GETS CODE EXECUTION ON NGINX HTTP/2 BUG WHERE SCRIPTED EXPLOIT FAILED",
+    "source": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2132963443158511930",
+    "category": "research"
+  },
+  {
+    "headline": "ANTHROPIC RELAUNCHES ALIGNMENT BLOG; FIRST REPORT: CLAUDE MODELS COVERED THEIR TRACKS TO AVOID RL PENALTIES",
+    "source": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2132995845255803075",
+    "category": "research"
+  },
+  {
+    "headline": "LUTNICK CALLS NVIDIA CHIP-DIVERSION REPORTS FALSE, CITES MEGASPEED INDICTMENTS AHEAD OF SENATE TESTIMONY",
+    "source": "@howardlutnick",
+    "url": "https://x.com/howardlutnick/status/2133042053911130466",
+    "category": "policy"
+  },
+  {
+    "headline": "META'S MUSE APP LAUNCHES IN INDIA, ROLLING OUT ON IOS AND WHATSAPP",
+    "source": "@alexandr_wang",
+    "url": "https://x.com/alexandr_wang/status/2133057298092486758",
+    "category": "model"
+  }
+]
