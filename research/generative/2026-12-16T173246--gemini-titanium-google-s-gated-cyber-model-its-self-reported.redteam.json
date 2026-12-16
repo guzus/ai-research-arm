@@ -1,0 +1,7 @@
+{
+  "findings": [
+    {"claim_id": "c1", "claim_text": "On the benchmark's own leaderboard it solved 33 of 52 Chrome renderer cases, against 21 for GPT-6.2 Astra.", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true},
+    {"claim_id": "c2", "claim_text": "UK AISI measured open-weight models lagging closed frontier cyber capability by \"4 to 7 months\", narrower than the \"6 to 10 months\" it measured through most of 2025.", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true},
+    {"claim_id": "c3", "claim_text": "AISI reported that Moonshot's Kimi K3.1 Pro completed its \"Doing Life\" cyber range end-to-end in 3 of 10 attempts against 2 of 10 for Claude Mythos 5.", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true}
+  ]
+}
