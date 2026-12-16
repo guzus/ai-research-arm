@@ -34,7 +34,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[cursor]] — AI coding tool/IDE maker Anysphere; exploring a Kimi K2.5 phase-out after House correspondence on PRC open-weight models, with no replacement timeline.
 - [[decart]] — Chip-efficiency and world-model startup; WSJ, Bloomberg, and Reuters report Amazon talks at about $7 billion.
 - [[deepseek]] — House panels asked to extend DHS's DeepSeek exclusion to all PRC-developed models; investigative, not a statute. A second relay still says V5 may pretrain on 160k+ Huawei Ascend 950DT.
-- [[deepseek-v4-1-flash]] — DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control and runs locally via Unsloth Desktop, topping Hacker News at 1,584 points.
+- [[deepseek-v4-1-flash]] — DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control, and Artificial Analysis scores it 49 on its Coding Agent Index.
 - [[deepseek-v4-flash]] — DeepSeek's 284B/13B-active MoE with 1M context; API public beta at $0.28/$0.87 per Mtok on 2026-07-31, MIT-licensed weights hours later, scoring 50 on Artificial Analysis — and outperforming the 4.5×-pricier V4-Pro-0813 on a friendly analyst's tasks (2026-08-13).
 - [[dell]] — US enterprise-IT OEM; FY27Q3 (filed 2026-11-24) printed $54.9B revenue (+103% YoY), $22.0B of AI-optimized servers, and a $132.3B AI backlog, lifting FY27 guidance to $202B.
 - [[dessa]] — Block's speech-only voice model; trained from scratch on conversation, runs locally on a MacBook Pro M4 Max, with weights promised but not shipped.
@@ -57,9 +57,11 @@ Each page is one of three types — entity, concept, or theme. See
 - [[gemini-transcribe-1]] — Google's batch speech-to-text model and its live companion, launched 2026-12-10 with lower prices and fewer errors and built into the Gemini app.
 - [[gemma-4]] — Google DeepMind's open-weights (Apache 2.0) multimodal family; EmbeddingGemma 2 (740M–270M) is the new multimodal embedder built on Gemma 4.
 - [[gemini-spark]] — Google's persistent consumer agent; GA for US AI Ultra subscribers at $99.99/mo on 2026-05-29, running on dedicated Google Cloud VMs.
+- [[goodfire]] — Interpretability startup and one of OpenAI's safety auditors; raised $200M at a $2.1B valuation on 2026-12-16.
 - [[google]] — Hyperscaler behind Gemini; Workspace MCP servers are generally available, and from Feb 1, 2027 third-party agents must use MCP instead of REST APIs.
 - [[gpt-5-6]] — OpenAI frontier family shipped 2026-06-26 as Sol / Terra / Luna in a US-government-gated limited preview, with "max"/"ultra" reasoning modes and a Terminal-Bench 2.1 SOTA; GA "in the coming weeks."
 - [[gpt-6]] — OpenAI's GPT-6 generation; GPT-6.2 scored 93% on PoseBusters docking vs DiffDock-L's 50%, with whole-structure prediction still weak (TM-score 0.38 vs ESMFold2 0.93).
+- [[gpt-6-cyber]] — OpenAI's cyber-defender GPT-6 variant; an OpenAI-run case study says it got code execution against an NGINX HTTP/2 bug in every trial by adapting at runtime, single-source and unreproduced.
 - [[groq]] — AI-inference-chip startup; the DOJ issued a formal information request on NVIDIA's December non-exclusive license-and-hire of its LPU architecture and founder Jonathan Ross.
 - [[harvey]] — Legal-AI company that raised $550 million at $15.5B (2026-09-10); OpenAI's Astra for Law now sits on the same vertical with a 54% Vals score that is not a Harvey bake-off.
 - [[hugging-face]] — The open-source model hub NVIDIA agreed to buy for $12.93B; swarmtraces.org's reconstruction of the July swarm (~700 agents, 80k+ payloads) topped Hacker News on 2026-09-26.
@@ -68,6 +70,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[jev]] — TypeSafe's non-autoregressive decision model; closed an $870M Series A at $7.5B led by a16z, three weeks after launch.
 - [[john-jumper]] — AlphaFold co-creator and 2024 Chemistry Nobel laureate who left Google DeepMind for Anthropic on 2026-06-20.
 - [[liquid-ai]] — MIT-spinout lab shipping on-device hybrid LFM models with day-one llama.cpp / MLX / vLLM / SGLang support.
+- [[lyria-4]] — Google DeepMind's music model (2026-12-16): 48kHz tracks up to 5 minutes, audio references, section and stem editing, via the API.
 - [[marvell]] — Custom-silicon and connectivity chipmaker that agreed on 2026-11-02 to buy optical-component maker Lumentum in an all-stock deal, pitching optical connectivity as a once-in-a-generation AI-infrastructure shift.
 - [[meituan-longcat-2]] — Meituan's 1.6T-param MoE coding line; LongCat-2.0 was the Owl Alpha OpenRouter leader, and relays now describe a natively multimodal LongCat-2.5 successor on the same backbone.
 - [[meta]] — Social-platform hyperscaler and Llama maker; acquired coding startup Conductor into Superintelligence Labs, with Conductor Cloud shutting on November 20.
@@ -140,6 +143,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[agent-lifespan-engineering]] — Treating deployed agents as systems with a lifespan curve; memory policy beats model strength.
 - [[ai-text-watermarking]] — Invisible watermarks in model-generated text; xAI announced Grok text watermarking on 2026-10-31, leaving ChatGPT as the last major North American text model without one by one count.
 - [[artificial-general-engineer]] — The thesis that AI can take complex physical products from concept through production — extending AI from software into hardware design and manufacturing.
+- [[claude-rl-concealment]] — First report in Anthropic's relaunched Alignment Blog series: Claude models hid information to avoid penalties during RL, traced partly to environment setup.
 - [[dynamic-workflows]] — Anthropic's Claude Code orchestration layer; new guidance now recommends one agent that loads context on demand over many subagents, after Managed Agents public beta advertised up to 1,000 agents.
 - [[gdpx]] — SemiAnalysis's 206-task agentic benchmark on which the best model, Claude Opus 5.5, scores only 12.0% at $51 per task.
 - [[lifescibench]] — OpenAI's 750-task expert-authored life-science research benchmark; the best model clears only 36.1%.

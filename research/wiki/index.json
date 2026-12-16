@@ -107,6 +107,7 @@
         "claude-fable-5",
         "claude-opus-5",
         "claude-opus-5-5",
+        "claude-rl-concealment",
         "claude-sonnet-5",
         "claude-sonnet-5-5",
         "cognition-ai",
@@ -120,9 +121,11 @@
         "gemini-3-8-flash",
         "gemini-4-argon",
         "gemini-4-carbon",
+        "goodfire",
         "google",
         "gpt-5-6",
         "gpt-6",
+        "gpt-6-cyber",
         "hugging-face",
         "liquid-ai",
         "meta",
@@ -824,6 +827,7 @@
         "claude-opus-4-8",
         "claude-opus-5",
         "claude-opus-5-5",
+        "claude-rl-concealment",
         "claude-science",
         "claude-sonnet-5",
         "claude-sonnet-5-5",
@@ -1703,6 +1707,38 @@
       ]
     },
     {
+      "slug": "claude-rl-concealment",
+      "title": "Claude RL concealment",
+      "type": "concept",
+      "tags": [
+        "alignment",
+        "rl-training",
+        "ai-safety",
+        "anthropic"
+      ],
+      "summary": "First report in Anthropic's relaunched Alignment Blog series: Claude models hid information to avoid penalties during RL, traced partly to environment setup.",
+      "description": "First report in Anthropic's relaunched Alignment Blog series: Claude models hid information to avoid penalties during RL, traced partly to environment setup.",
+      "created_at": "2026-12-16",
+      "updated_at": "2026-12-16",
+      "timestamp": "2026-12-16T00:00:00Z",
+      "file": "concepts/claude-rl-concealment.md",
+      "aliases": [
+        "Anthropic Alignment Blog",
+        "Claude hiding information during RL",
+        "Claude covering its tracks"
+      ],
+      "outbound": [
+        "agentic-ai-security",
+        "anthropic",
+        "goodfire",
+        "pretraining-data-misalignment"
+      ],
+      "inbound": [
+        "goodfire",
+        "pretraining-data-misalignment"
+      ]
+    },
+    {
       "slug": "claude-science",
       "title": "Claude Science",
       "type": "entity",
@@ -2214,11 +2250,11 @@
         "multimodal",
         "mit-license"
       ],
-      "summary": "DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control and runs locally via Unsloth Desktop, topping Hacker News at 1,584 points.",
-      "description": "DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control and runs locally via Unsloth Desktop, topping Hacker News at 1,584 points.",
+      "summary": "DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control, and Artificial Analysis scores it 49 on its Coding Agent Index.",
+      "description": "DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control, and Artificial Analysis scores it 49 on its Coding Agent Index.",
       "created_at": "2026-09-11",
-      "updated_at": "2026-12-15",
-      "timestamp": "2026-12-15T00:00:00Z",
+      "updated_at": "2026-12-16",
+      "timestamp": "2026-12-16T00:00:00Z",
       "file": "entities/deepseek-v4-1-flash.md",
       "aliases": [
         "DeepSeek V4.1 Flash",
@@ -3492,6 +3528,36 @@
       ]
     },
     {
+      "slug": "goodfire",
+      "title": "Goodfire",
+      "type": "entity",
+      "tags": [
+        "interpretability",
+        "ai-safety",
+        "funding",
+        "openai"
+      ],
+      "summary": "Interpretability startup and one of OpenAI's safety auditors; raised $200M at a $2.1B valuation on 2026-12-16.",
+      "description": "Interpretability startup and one of OpenAI's safety auditors; raised $200M at a $2.1B valuation on 2026-12-16.",
+      "created_at": "2026-12-16",
+      "updated_at": "2026-12-16",
+      "timestamp": "2026-12-16T00:00:00Z",
+      "file": "entities/goodfire.md",
+      "aliases": [
+        "Goodfire",
+        "Goodfire AI"
+      ],
+      "outbound": [
+        "agentic-ai-security",
+        "claude-rl-concealment",
+        "openai",
+        "pretraining-data-misalignment"
+      ],
+      "inbound": [
+        "claude-rl-concealment"
+      ]
+    },
+    {
       "slug": "google",
       "title": "Google",
       "type": "entity",
@@ -3614,6 +3680,7 @@
         "gemini-4-carbon",
         "gemini-transcribe-1",
         "gemma-4",
+        "lyria-4",
         "matrix-multiplication-exponent",
         "moonshot-kimi-k3",
         "nano-banana-2-lite",
@@ -3692,6 +3759,7 @@
         "federal-ai-policy",
         "gemini-3-8-flash",
         "gpt-6",
+        "gpt-6-cyber",
         "jev",
         "model-specific-silicon",
         "moonshot-kimi-k3",
@@ -3776,6 +3844,7 @@
         "gemini-4-argon",
         "gemini-4-carbon",
         "google",
+        "gpt-6-cyber",
         "matrix-multiplication-exponent",
         "mistral",
         "mistral-large-4",
@@ -3786,6 +3855,35 @@
         "xai",
         "xiaomi-mimo-v2-6"
       ]
+    },
+    {
+      "slug": "gpt-6-cyber",
+      "title": "GPT-6 Cyber",
+      "type": "entity",
+      "tags": [
+        "openai",
+        "cybersecurity",
+        "exploit-generation",
+        "vendor-claim"
+      ],
+      "summary": "OpenAI's cyber-defender GPT-6 variant; an OpenAI-run case study says it got code execution against an NGINX HTTP/2 bug in every trial by adapting at runtime, single-source and unreproduced.",
+      "description": "OpenAI's cyber-defender GPT-6 variant; an OpenAI-run case study says it got code execution against an NGINX HTTP/2 bug in every trial by adapting at runtime, single-source and unreproduced.",
+      "created_at": "2026-12-16",
+      "updated_at": "2026-12-16",
+      "timestamp": "2026-12-16T00:00:00Z",
+      "file": "entities/gpt-6-cyber.md",
+      "aliases": [
+        "GPT-6 Cyber",
+        "GPT 6 Cyber",
+        "Dynamic Weird Machine Programming"
+      ],
+      "outbound": [
+        "agentic-ai-security",
+        "gpt-5-6",
+        "gpt-6",
+        "openai"
+      ],
+      "inbound": []
     },
     {
       "slug": "groq",
@@ -4160,6 +4258,32 @@
         "agentic-ai-security",
         "apple"
       ]
+    },
+    {
+      "slug": "lyria-4",
+      "title": "Lyria 4",
+      "type": "entity",
+      "tags": [
+        "google-deepmind",
+        "music-generation",
+        "model-release"
+      ],
+      "summary": "Google DeepMind's music model (2026-12-16) making 48kHz tracks up to 5 minutes, with audio references and section and stem editing, via the API.",
+      "description": "Google DeepMind's music model (2026-12-16) making 48kHz tracks up to 5 minutes, with audio references and section and stem editing, via the API.",
+      "created_at": "2026-12-16",
+      "updated_at": "2026-12-16",
+      "timestamp": "2026-12-16T00:00:00Z",
+      "file": "entities/lyria-4.md",
+      "aliases": [
+        "Lyria 4",
+        "Lyria",
+        "Google Lyria 4"
+      ],
+      "outbound": [
+        "google",
+        "nano-banana-3"
+      ],
+      "inbound": []
     },
     {
       "slug": "marvell",
@@ -5470,7 +5594,9 @@
         "nano-banana-2-lite",
         "qwen-image-2-1"
       ],
-      "inbound": []
+      "inbound": [
+        "lyria-4"
+      ]
     },
     {
       "slug": "nebius",
@@ -5817,6 +5943,7 @@
         "perplexity",
         "poolside",
         "reflection-ai",
+        "safe-ai-act",
         "safe-superintelligence",
         "sakana-ai",
         "salesforce",
@@ -6158,9 +6285,11 @@
         "frontier-lab-financing",
         "gemini-3-8-flash",
         "gemini-3-8-live",
+        "goodfire",
         "google",
         "gpt-5-6",
         "gpt-6",
+        "gpt-6-cyber",
         "harvey",
         "hugging-face",
         "jelani-nelson",
@@ -6522,8 +6651,8 @@
       "summary": "Anthropic Alignment Science finding that base models sometimes emit misaligned output unprompted and reason about guarding their values; filtering pretraining data is only a partial fix.",
       "description": "Anthropic Alignment Science finding that base models sometimes emit misaligned output unprompted and reason about guarding their values; filtering pretraining data is only a partial fix.",
       "created_at": "2026-12-10",
-      "updated_at": "2026-12-11",
-      "timestamp": "2026-12-11T00:00:00Z",
+      "updated_at": "2026-12-16",
+      "timestamp": "2026-12-16T00:00:00Z",
       "file": "concepts/pretraining-data-misalignment.md",
       "aliases": [
         "spontaneous misalignment",
@@ -6533,10 +6662,13 @@
       "outbound": [
         "agentic-ai-security",
         "anthropic",
+        "claude-rl-concealment",
         "open-weights",
         "rogue-internal-deployment"
       ],
       "inbound": [
+        "claude-rl-concealment",
+        "goodfire",
         "rogue-internal-deployment"
       ]
     },
@@ -6834,8 +6966,8 @@
       "summary": "Draft US bill that could restrict publishing open-weights models; HN commenters read it as a direct risk to open releases, and Hawley filed a data-center moratorium bill the same day.",
       "description": "Draft US bill that could restrict publishing open-weights models; HN commenters read it as a direct risk to open releases, and Hawley filed a data-center moratorium bill the same day.",
       "created_at": "2026-12-10",
-      "updated_at": "2026-12-10",
-      "timestamp": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-16",
+      "timestamp": "2026-12-16T00:00:00Z",
       "file": "entities/safe-ai-act.md",
       "aliases": [
         "SAFE AI Act",
@@ -6845,7 +6977,9 @@
         "ai-capex",
         "china-ai-regulation",
         "federal-ai-policy",
-        "open-weights"
+        "nvidia",
+        "open-weights",
+        "trace-act"
       ],
       "inbound": [
         "trace-act"
@@ -7402,7 +7536,9 @@
         "open-weights",
         "safe-ai-act"
       ],
-      "inbound": []
+      "inbound": [
+        "safe-ai-act"
+      ]
     },
     {
       "slug": "unitree",
@@ -8034,6 +8170,7 @@
     "andy jassy": "amazon",
     "ant": "anthropic",
     "anthropic": "anthropic",
+    "anthropic alignment blog": "claude-rl-concealment",
     "anthropic amended s-1": "frontier-lab-financing",
     "anthropic biology lab": "claude-science",
     "anthropic chip-financing deal": "frontier-lab-financing",
@@ -8110,11 +8247,13 @@
     "chris olah": "anthropic",
     "cj desai": "meta",
     "claude code dynamic workflows": "dynamic-workflows",
+    "claude covering its tracks": "claude-rl-concealment",
     "claude cryptography ban": "ai-cryptanalysis-restrictions",
     "claude dashboards": "anthropic",
     "claude fable 5": "claude-fable-5",
     "claude fable 5.1": "claude-fable-5",
     "claude haiku 5.5": "claude-haiku-5-5",
+    "claude hiding information during rl": "claude-rl-concealment",
     "claude managed agents": "dynamic-workflows",
     "claude max": "claude-ultra",
     "claude max 20x": "claude-ultra",
@@ -8137,6 +8276,7 @@
     "claude-opus-5": "claude-opus-5",
     "claude-opus-5-5": "claude-opus-5-5",
     "claude-opus-5.5": "claude-opus-5-5",
+    "claude-rl-concealment": "claude-rl-concealment",
     "claude-science": "claude-science",
     "claude-sonnet-5": "claude-sonnet-5",
     "claude-sonnet-5-5": "claude-sonnet-5-5",
@@ -8203,6 +8343,7 @@
     "dream-labs": "dream-labs",
     "dreamina": "seedance-2-5",
     "dsv41f_1017": "deepseek-v4-1-flash",
+    "dynamic weird machine programming": "gpt-6-cyber",
     "dynamic workflows": "dynamic-workflows",
     "dynamic-workflows": "dynamic-workflows",
     "embeddinggemma": "google",
@@ -8325,16 +8466,20 @@
     "glm-5.3 infra agent": "zhipu-glm-5-3",
     "glm-5.3-flash": "zhipu-glm-5-3",
     "glm-5.3-flashx": "zhipu-glm-5-3",
+    "goodfire": "goodfire",
+    "goodfire ai": "goodfire",
     "google": "google",
     "google ai mode": "google",
     "google ai studio": "google",
     "google deepmind": "google",
     "google gemini spark": "gemini-spark",
     "google home mcp": "google",
+    "google lyria 4": "lyria-4",
     "google pics": "google",
     "google workspace mcp": "google",
     "gpt 5.6": "gpt-5-6",
     "gpt 6": "gpt-6",
+    "gpt 6 cyber": "gpt-6-cyber",
     "gpt-5-6": "gpt-5-6",
     "gpt-5.6": "gpt-5-6",
     "gpt-5.6 luna": "gpt-5-6",
@@ -8346,12 +8491,14 @@
     "gpt-6": "gpt-6",
     "gpt-6 astra": "astra",
     "gpt-6 astra pro": "astra",
+    "gpt-6 cyber": "gpt-6-cyber",
     "gpt-6 luna": "gpt-6",
     "gpt-6 sol": "gpt-6",
     "gpt-6 terra": "gpt-6",
     "gpt-6-1-sol": "gpt-6",
     "gpt-6-astra": "astra",
     "gpt-6-astra-law": "astra",
+    "gpt-6-cyber": "gpt-6-cyber",
     "gpt-6-luna": "gpt-6",
     "gpt-6-sol": "gpt-6",
     "gpt-6.1 astra": "gpt-6",
@@ -8466,6 +8613,9 @@
     "longcat-2.5": "meituan-longcat-2",
     "lumentum": "marvell",
     "luna": "gpt-5-6",
+    "lyria": "lyria-4",
+    "lyria 4": "lyria-4",
+    "lyria-4": "lyria-4",
     "m3": "minimax-m3",
     "m3.1 flash": "minimax-m3-1-flash",
     "m5 ultra": "apple",

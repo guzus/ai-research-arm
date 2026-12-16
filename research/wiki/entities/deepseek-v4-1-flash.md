@@ -4,10 +4,11 @@ title: DeepSeek V4.1 Flash
 type: entity
 aliases: ["DeepSeek V4.1 Flash", "V4.1 Flash", "DeepSeek-V4.1-Flash", "deepseek-flash", "DeepSeek-V4.1-Flash-1017", "V4.1-Flash-1017", "dsv41f_1017", "DeepSeek-V4.1-Flash-1214", "V4.1-Flash-1214", "Unsloth Desktop"]
 tags: [frontier-model, open-weights, chinese-llm, moe, multimodal, mit-license]
-description: DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control and runs locally via Unsloth Desktop, topping Hacker News at 1,584 points.
+description: DeepSeek's MIT-licensed multimodal MoE; the 2026-12-14 Flash-1214 checkpoint adds parallel tool calls and computer control, and Artificial Analysis scores it 49 on its Coding Agent Index.
 created_at: 2026-09-11
-timestamp: 2026-12-15T00:00:00Z
+timestamp: 2026-12-16T00:00:00Z
 sources:
+  - {title: "ARA daily digest 2026-12-16", path: research/digest/2026-12-16-digest.md}
   - {title: "ARA daily digest 2026-12-15", path: research/digest/2026-12-15-digest.md}
   - {title: "ARA daily digest 2026-10-20", path: research/digest/2026-10-20-digest.md}
   - {title: "ARA daily digest 2026-10-18", path: research/digest/2026-10-18-digest.md}
@@ -168,11 +169,25 @@ daily digest 2026-10-20).
 - **It was the day's biggest Hacker News thread at 1,584 points / 697
   comments**, with a second thread of hands-on impressions after an
   hour of use. That is well above the 836 and 620 points of the
-  September and October drops. No independent evals of 1214 are in
-  the digest (Hacker News; ARA daily digest 2026-12-15).
+  September and October drops (Hacker News; ARA daily digest
+  2026-12-15).
 - **Policy backdrop:** the same digest carries open-model pushback on
   the TRACE and SAFE AI Acts, which could restrict access to
   open-weight releases like this one. See [[federal-ai-policy]].
+
+## Independent scoring of Flash-1214 (2026-12-16)
+
+- **Artificial Analysis scores Flash-1214 at 49 on its Coding Agent
+  Index**, tying [[moonshot-kimi-k3|Kimi K3.1 Pro]] as the top
+  open-weights model there, at **$0.43 per task vs $2.94**. The model
+  averages **15.7M tokens per task**.
+- **AA measured 54% on Terminal-Bench 4.1** against DeepSeek's
+  self-reported **61.1%**. The Decoder says it also beat rivals on
+  hacking performance and price (@TheAhmadOsman, The Decoder; ARA daily
+  digest 2026-12-16). This partly answers the open question below on
+  independent composites for 1214.
+- The gap between vendor and independent Terminal-Bench numbers repeats
+  the pattern noted for Flash-1017.
 
 ## Open questions
 
@@ -182,8 +197,9 @@ daily digest 2026-10-20).
   leftover, not a durable tier.
 - **Does AA 40 survive a non-estimate evaluation?** The
   composite is already independent; the provider row is
-  still labelled forthcoming. Flash-1017 and Flash-1214 have no
-  independent composite at all yet.
+  still labelled forthcoming. Flash-1017 has no independent
+  composite; Flash-1214 now has the AA Coding Agent Index score
+  above but no general Intelligence Index figure in the digest.
 - **Why did the HF card jump from 552B to ~763B?** A
   post-training refresh should not change total parameters
   this much unless the original figure or the new card is
