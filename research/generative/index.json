@@ -4187,6 +4187,22 @@
     "created_at": "2026-12-16T17:32:46Z",
     "source": "workflow_dispatch",
     "prompt": "Gemini Titanium: Google's gated cyber model, its self-reported ExploitBench lead, and what the Fairwind Beacon vetting tier secures",
-    "tags": []
+    "tags": [],
+    "translations": {
+      "ko": {
+        "file": "2026-12-16T174438--gemini-titanium-google-s-gated-cyber-model-its-self-reported.ko.html",
+        "kind": "fragment",
+        "language": "ko",
+        "title": "Gemini Titanium: 실제로 존재하지만 좁은 ExploitBench 우위, 그리고 접근을 보호하기보다 늦추는 데 그치는 심사 등급",
+        "model": "claude-sonnet-5-5",
+        "created_at": "2026-12-16T17:44:38Z",
+        "source": "workflow_dispatch-ko-backfill",
+        "prompt": "Korean translation backfill for gemini-titanium-google-s-gated-cyber-model-its-self-reported",
+        "tags": [],
+        "translated_at": "2026-12-16T17:44:38Z",
+        "source_file": "research/generative/2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported.ara.md",
+        "source_sha256": "3431b29c6ba20dbb0fa94b89860d6e2d4d085263d9de099f63c0e3a2508c20d1"
+      }
+    }
   }
 ]
