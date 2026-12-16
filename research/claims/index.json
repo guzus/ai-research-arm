@@ -1,5 +1,5 @@
 {
-  "article_count": 139,
+  "article_count": 140,
   "articles": [
     {
       "claim_count": 18,
@@ -1325,6 +1325,14 @@
         "twitter-seed"
       ],
       "title": "10 humans, 2,000 agents, $3M a month: what Spawn's numbers show, and what only its founder can see"
+    },
+    {
+      "claim_count": 30,
+      "created_at": "2026-12-16T06:18:31Z",
+      "slug": "gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "stem": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "tags": [],
+      "title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS"
     }
   ],
   "by_host": {
@@ -1415,6 +1423,9 @@
     ],
     "academy.extropy.io": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c22"
+    ],
+    "access.redhat.com": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c26"
     ],
     "accessnewswire.com": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c7"
@@ -1821,6 +1832,9 @@
     ],
     "api.comfy.org": [
       "2026-08-04T171206--comfyui-company#c13"
+    ],
+    "api.first.org": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c11"
     ],
     "api.fxtwitter.com": [
       "2026-08-20T161810--expand-research-from-twitter-link-https-x-com-crypto-mckenna#c16",
@@ -2354,7 +2368,9 @@
       "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c15",
       "2026-12-09T210604--anthropic-pretraining-data-drives-spontaneous-misalignment-a#c9",
       "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c4",
-      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c5"
+      "2026-12-14T001341--expand-research-from-twitter-link-https-x-com-obhisheksaha-s#c5",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c19",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c23"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -2863,6 +2879,9 @@
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c2",
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c3"
     ],
+    "certcc.github.io": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c24"
+    ],
     "cfr.org": [
       "2026-07-04T101050--anthropic-vs-the-pentagon-the-unprecedented-supply-chain-ris#c23"
     ],
@@ -2999,7 +3018,9 @@
       "2026-05-27T035557--800-vdc-architecture#c9",
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c23",
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c36",
-      "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c16"
+      "2026-10-14T173427--xbow-s-250k-chrome-full-chain-bounty-with-gpt-5-6-sol-what-4#c16",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c21",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c30"
     ],
     "cls.cn": [
       "2026-07-13T181948--cxmt#c5"
@@ -3374,6 +3395,9 @@
     "cs.stanford.edu": [
       "2026-07-18T182528--expand-research-from-twitter-link-https-x-com-cerebras-statu#c12"
     ],
+    "csa.gov.sg": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c12"
+    ],
     "cset.georgetown.edu": [
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c10",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c11",
@@ -3424,6 +3448,10 @@
       "2026-09-23T054549--anthropic-s-opus-5-5-cost-claim-cursor-measured-40-less-per#c9",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c11",
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c18"
+    ],
+    "cveawg.mitre.org": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c4",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c5"
     ],
     "cybernews.com": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c11"
@@ -4144,7 +4172,8 @@
       "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c17"
     ],
     "esecurityplanet.com": [
-      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7"
+      "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c27"
     ],
     "esma.europa.eu": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c4"
@@ -4403,6 +4432,11 @@
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c29",
       "2026-07-31T051841--situational-awareness-lp-collapse#c7",
       "2026-07-31T051841--situational-awareness-lp-collapse#c8"
+    ],
+    "first.org": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c6",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c7",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c8"
     ],
     "fitchratings.com": [
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c12",
@@ -5104,6 +5138,9 @@
     "ig.com": [
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c33",
       "2026-07-17T184427--expand-research-from-twitter-link-https-x-com-thestalwart-st#c34"
+    ],
+    "ikotaslabs.com": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c13"
     ],
     "imapsjmep.org": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c15"
@@ -5916,6 +5953,9 @@
     "neowin.net": [
       "2026-07-28T152656--nvidia-s-5b-cash-bet-on-ilya-sutskever-s-safe-superintellige#c9"
     ],
+    "netcraft.com": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c18"
+    ],
     "networkworld.com": [
       "2026-05-27T035557--800-vdc-architecture#c40",
       "2026-07-02T105627--meta-compute-meta-selling-surplus-ai-capacity-and-the-neoclo#c15"
@@ -6075,7 +6115,8 @@
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c10",
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c20",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c9",
-      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c9"
+      "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c9",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c27"
     ],
     "nngroup.com": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c36"
@@ -6219,7 +6260,13 @@
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c18",
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c19",
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c3",
-      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c28"
+      "2026-11-28T034429--semianalysis-inferencex-adds-tpu-and-trainium-does-the-1-5-2#c28",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c1",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c15",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c16",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c2",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c25",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c3"
     ],
     "opencompute.org": [
       "2026-05-27T035557--800-vdc-architecture#c9"
@@ -6390,6 +6437,9 @@
     ],
     "phone.cnmo.com": [
       "2026-07-13T181948--cxmt#c16"
+    ],
+    "phrack.org": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c28"
     ],
     "pineanalytics.substack.com": [
       "2026-08-20T161810--expand-research-from-twitter-link-https-x-com-crypto-mckenna#c18"
@@ -6666,6 +6716,9 @@
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c36",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c17",
       "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c13"
+    ],
+    "rapid7.com": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c9"
     ],
     "raport.valisluureamet.ee": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c43"
@@ -6994,6 +7047,9 @@
       "2026-11-29T115338--expand-research-from-twitter-link-https-x-com-sweis-status-2#c3",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c4",
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c5"
+    ],
+    "scs.stanford.edu": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c22"
     ],
     "scworld.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c27"
@@ -7328,6 +7384,10 @@
       "2026-07-13T181948--cxmt#c24",
       "2026-07-13T181948--cxmt#c3",
       "2026-08-03T212425--qwen3-8-max-alibaba-s-2-4t-95b-flagship-at-2-6-the-first-max#c29"
+    ],
+    "stepsecurity.io": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c10",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c17"
     ],
     "stock.10jqka.com.cn": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c6"
@@ -7680,6 +7740,11 @@
       "2026-10-30T161254--expand-research-from-twitter-link-https-x-com-khushjammu-sta#c6",
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c35"
     ],
+    "tenable.com": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c12",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c13",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c17"
+    ],
     "term.finance": [
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c14"
     ],
@@ -8026,6 +8091,9 @@
     "ubs.com": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c9"
     ],
+    "ubuntu.com": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c26"
+    ],
     "udn.com": [
       "2026-08-03T212425--qwen3-8-max-alibaba-s-2-4t-95b-flagship-at-2-6-the-first-max#c29"
     ],
@@ -8155,7 +8223,8 @@
       "2026-08-04T171206--comfyui-company#c6"
     ],
     "vulncheck.com": [
-      "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c9"
+      "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c9",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c20"
     ],
     "wafer.ai": [
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c14"
@@ -8221,6 +8290,9 @@
     ],
     "wisetoast.com": [
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c25"
+    ],
+    "wiz.io": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c14"
     ],
     "worldscientific.com": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c14"
@@ -8469,6 +8541,9 @@
       "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c1",
       "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c21"
     ],
+    "x41-dsec.de": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c29"
+    ],
     "xbow.com": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c34",
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c38",
@@ -8536,6 +8611,9 @@
     ],
     "http://pdf.dfcfw.com/pdf/H2_AN202509241749809284_1.pdf": [
       "2026-08-06T125446--globalwafers-flags-a-300mm-silicon-shortage-spot-prices-turn#c35"
+    ],
+    "http://phrack.org/issues/61/advanced-doug-leas-malloc-exploits.html": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c28"
     ],
     "http://star.sse.com.cn/star/en/infodisclosure/newsrelease/c/c_20190723_4867909.shtml": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c5"
@@ -8631,6 +8709,9 @@
     ],
     "https://academy.extropy.io/pages/articles/mev-crosschain-analysis-2025.html": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c22"
+    ],
+    "https://access.redhat.com/security/cve/cve-2026-123007": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c26"
     ],
     "https://accountable.tori.finance": [
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c15"
@@ -8916,6 +8997,9 @@
     ],
     "https://api.comfy.org/nodes": [
       "2026-08-04T171206--comfyui-company#c13"
+    ],
+    "https://api.first.org/data/v1/epss?cve=CVE-2026-123007&scope=time-series": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c11"
     ],
     "https://api.fxtwitter.com/ArtificialAnlys/status/2072022576394821859": [
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c33"
@@ -9352,6 +9436,9 @@
     "https://arxiv.org/abs/2302.11240": [
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c17"
     ],
+    "https://arxiv.org/abs/2302.14172": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c19"
+    ],
     "https://arxiv.org/abs/2303.13408": [
       "2026-08-11T084945--eu-ai-act-article-50-2-claude-s-text-watermark-the-six-signa#c17"
     ],
@@ -9781,7 +9868,8 @@
       "2026-10-31T124802--anthropic-s-automated-red-teaming-claude-agents-wrote-benign#c13"
     ],
     "https://arxiv.org/abs/2605.11086": [
-      "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c5"
+      "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c5",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c23"
     ],
     "https://arxiv.org/abs/2605.13171": [
       "2026-11-25T193820--vp-vnp-twice-what-anthropic-s-and-openai-s-unsigned-lean-pro#c15",
@@ -10585,6 +10673,9 @@
     "https://cepr.org/publications/dp20634": [
       "2026-09-24T044452--expand-research-from-twitter-link-https-x-com-goshawktrades#c35"
     ],
+    "https://certcc.github.io/SSVC/reference/decision_points": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c24"
+    ],
     "https://chainalysis.com/blog/x402-agentic-payments-adoption": [
       "2026-10-29T052144--expand-research-from-twitter-link-https-x-com-link-status-21#c13"
     ],
@@ -10653,6 +10744,9 @@
     "https://clob.polymarket.com/prices-history?market=57710947326527517142791816702921024824946830323262226496916404734255533257132&interval=1w&fidelity=60": [
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c22"
     ],
+    "https://cloud.google.com/blog/products/identity-security/google-cloud-mitigated-largest-ddos-attack-peaking-above-398-million-rps": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c30"
+    ],
     "https://cloud.google.com/blog/topics/systems/enabling-1-mw-it-racks-and-liquid-cooling-at-ocp-emea-summit": [
       "2026-05-27T035557--800-vdc-architecture#c10",
       "2026-05-27T035557--800-vdc-architecture#c48",
@@ -10664,6 +10758,12 @@
     "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c23",
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c36"
+    ],
+    "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c21"
+    ],
+    "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c21"
     ],
     "https://code.claude.com/docs/en/agent-teams.md": [
       "2026-11-17T002829--expand-research-from-twitter-link-https-x-com-illscience-sta#c16"
@@ -10933,6 +11033,10 @@
     ],
     "https://cursor.com/docs/models/claude-opus-5-5": [
       "2026-09-23T054549--anthropic-s-opus-5-5-cost-claim-cursor-measured-40-less-per#c12"
+    ],
+    "https://cveawg.mitre.org/api/cve/CVE-2026-123007": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c4",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c5"
     ],
     "https://cybernews.com/ai-news/us-accuses-china-moonshot-fable-distillation": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c11"
@@ -12986,6 +13090,9 @@
     "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/gtd2.12241": [
       "2026-05-27T035557--800-vdc-architecture#c37"
     ],
+    "https://ikotaslabs.com/news/2026-11-20": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c13"
+    ],
     "https://imapsjmep.org/article/144212-flip-chip-on-glass-core-substrates-with-microbump-and-cu-cu-hybrid-bonding": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c15"
     ],
@@ -13848,6 +13955,9 @@
     "https://openadapt.ai/security": [
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c26"
     ],
+    "https://openai.com/index/a-thousand-fewer-paths-to-root": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c16"
+    ],
     "https://openai.com/index/accelerating-the-next-phase-ai": [
       "2026-07-28T152656--nvidia-s-5b-cash-bet-on-ilya-sutskever-s-safe-superintellige#c11"
     ],
@@ -13868,6 +13978,11 @@
     ],
     "https://openai.com/index/building-abundant-intelligence": [
       "2026-08-18T085549--openai-s-50-gpt-5-6-sol-cut-on-openrouter-and-vercel-only-pr#c18"
+    ],
+    "https://openai.com/index/dynamic-weird-machine-programming": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c1",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c2",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c3"
     ],
     "https://openai.com/index/five-new-stargate-sites": [
       "2026-05-27T035557--800-vdc-architecture#c28"
@@ -13890,6 +14005,10 @@
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c2",
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c32",
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c6"
+    ],
+    "https://openai.com/index/introducing-gpt-6-cyber": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c15",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c25"
     ],
     "https://openai.com/index/introducing-gpt-oss": [
       "2026-07-26T143408--nvidia-s-open-weights-letter-google-and-amd-sign-on-leaving#c17"
@@ -15726,6 +15845,9 @@
     "https://typesafe.ai": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c1"
     ],
+    "https://ubuntu.com/security/CVE-2026-123007": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c26"
+    ],
     "https://udn.com/news/story/7333/9667541": [
       "2026-08-03T212425--qwen3-8-max-alibaba-s-2-4t-95b-flagship-at-2-6-the-first-max#c29"
     ],
@@ -17183,6 +17305,9 @@
     "https://www.cryptotimes.io/2026/08/23/term-finance-loses-8-5m-after-attacker-hijacks-dao-governance-vote": [
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c4"
     ],
+    "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-168": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c12"
+    ],
     "https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race": [
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c2",
       "2026-07-23T122834--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a#c4"
@@ -17475,6 +17600,9 @@
     "https://www.esecurityplanet.com/artificial-intelligence/news-claude-mythos-hawk-reduced-round-aes-attacks": [
       "2026-11-29T210914--expand-research-from-twitter-link-https-x-com-andrewcurran-s#c7"
     ],
+    "https://www.esecurityplanet.com/vulnerabilities/news-2026-cves-100000-severity-scores-patch-priorities": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c27"
+    ],
     "https://www.esma.europa.eu/sites/default/files/2025-07/ESMA50-481369926-29744_Maximal_Extractable_Value_Implications_for_crypto_markets.pdf": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c4"
     ],
@@ -17592,6 +17720,16 @@
     "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c7",
       "2026-07-31T051841--situational-awareness-lp-collapse#c8"
+    ],
+    "https://www.first.org/cvss/v3.1/specification-document": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c6"
+    ],
+    "https://www.first.org/cvss/v4.0/faq": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c7"
+    ],
+    "https://www.first.org/cvss/v4.0/specification-document": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c7",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c8"
     ],
     "https://www.fitchratings.com/research/infrastructure-project-finance/fitch-rates-apld-computeco-llc-subsidiary-of-applied-digital-senior-secured-notes-bb-rr3-05-12-2025": [
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c14"
@@ -18557,6 +18695,9 @@
     "https://www.neowin.net/news/ilya-sutskevers-ssi-chooses-nvidia-vera-rubin-systems-after-earlier-google-tpu-partnership": [
       "2026-07-28T152656--nvidia-s-5b-cash-bet-on-ilya-sutskever-s-safe-superintellige#c9"
     ],
+    "https://www.netcraft.com/blog/july-2026-web-server-survey": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c18"
+    ],
     "https://www.networkworld.com/article/4149069/why-ai-rack-densities-make-liquid-cooling-nonnegotiable.html": [
       "2026-05-27T035557--800-vdc-architecture#c40"
     ],
@@ -18602,7 +18743,8 @@
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c10"
     ],
     "https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth": [
-      "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c20"
+      "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c20",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c27"
     ],
     "https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc": [
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c4",
@@ -18830,6 +18972,9 @@
     "https://www.rand.org/pubs/research_reports/RRA2977-2.html": [
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c17"
     ],
+    "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c9"
+    ],
     "https://www.raspberrypi.com/news/raspberry-pi-ai-camera-on-sale-now": [
       "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c12"
     ],
@@ -18970,6 +19115,9 @@
     ],
     "https://www.scmp.com/tech/tech-trends/article/3364499/unitree-robotics-surges-629-us66-billion-valuation-shanghai-share-debut": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c4"
+    ],
+    "https://www.scs.stanford.edu/brop": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c22"
     ],
     "https://www.scworld.com/news/ai-related-job-cuts-mostly-hit-entry-level-roles-as-ai-skills-become-essential": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c27"
@@ -19362,6 +19510,10 @@
     "https://www.stcn.com/article/detail/4010092.html": [
       "2026-07-13T181948--cxmt#c3"
     ],
+    "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c10",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c17"
+    ],
     "https://www.stocktitan.net/news/INOD/innodata-reports-third-quarter-2025-mv9ywlam30wi.html": [
       "2026-06-22T061332--frontier-ai-data-supply-chain#c9"
     ],
@@ -19533,6 +19685,11 @@
     ],
     "https://www.tekedia.com/anthropic-acquires-coefficient-bio-for-400m-in-an-all-stock-deal": [
       "2026-06-22T094856--john-jumper-deepmind-anthropic-science-bet#c27"
+    ],
+    "https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c12",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c13",
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c17"
     ],
     "https://www.term.finance/post/vaults": [
       "2026-08-24T085649--expand-research-from-twitter-link-https-x-com-d2-finance-sta#c14"
@@ -19912,6 +20069,9 @@
     "https://www.vulncheck.com/blog/anthropic-glasswing-receipts": [
       "2026-10-20T090416--anthropic-oss-scanner-s-first-week-what-77-critical-and-803#c9"
     ],
+    "https://www.vulncheck.com/blog/state-of-exploitation-1h-2026": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c20"
+    ],
     "https://www.wafer.ai": [
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c14"
     ],
@@ -19991,6 +20151,9 @@
     "https://www.wired.com/story/openai-ceo-sam-altman-the-age-of-giant-ai-models-is-already-over": [
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c10"
     ],
+    "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c14"
+    ],
     "https://www.worldscientific.com/doi/abs/10.1142/9789812792815_0045": [
       "2026-07-21T203735--claude-fable-5-and-the-jacobian-conjecture-what-an-llm-credi#c14"
     ],
@@ -20002,6 +20165,9 @@
     ],
     "https://www.wsj.com/tech/ai/meta-ai-recruiting-mark-zuckerberg-5c231f75": [
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c13"
+    ],
+    "https://www.x41-dsec.de/lab/advisories/x41-2021-002-nginx-resolver-copy": [
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c29"
     ],
     "https://www.xbox.com/en-US/consoles/xbox-series-s": [
       "2026-11-29T120810--expand-research-from-twitter-link-https-x-com-banteg-status-2#c7"
@@ -20601,7 +20767,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3770,
+  "claim_count": 3800,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -109758,9 +109924,718 @@
       "source_tiers": [],
       "source_urls": [],
       "type": "derived"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-12-15",
+      "claim": "OpenAI (Dave Aitel, 2026-12-15) says GPT-6 Cyber achieved code execution against NGINX CVE-2026-123007 in every trial on a heavily loaded Rocky Linux test server where the hardcoded exploit stopped in every run observed; no trial count is given.",
+      "confidence": "medium",
+      "hosts": [
+        "openai.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c1",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/dynamic-weird-machine-programming"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-19",
+      "claim": "StepSecurity reproduced RCE in 3 of 3 runs on an idle nginx 1.31.8 but the exploit stopped when 4 or 16 clients fetched a static page in the background, and gave up within half a second behind an HTTP/2-terminating proxy.",
+      "confidence": "medium",
+      "hosts": [
+        "stepsecurity.io"
+      ],
+      "id": "c10",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c10",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-12-15",
+      "claim": "EPSS for CVE-2026-123007 rose from 0.064 on 2026-11-19 to 0.488 (98.9th percentile) on 2026-12-15.",
+      "confidence": "high",
+      "hosts": [
+        "api.first.org"
+      ],
+      "id": "c11",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c11",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "market-data"
+      ],
+      "source_urls": [
+        "https://api.first.org/data/v1/epss?cve=CVE-2026-123007&scope=time-series"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-12-11",
+      "claim": "CVE-2026-123007 was not in CISA's KEV catalog as of 2026-12-11; Singapore's CSA said on 2026-11-26 it is 'reportedly being actively exploited' without naming a source.",
+      "confidence": "medium",
+      "hosts": [
+        "csa.gov.sg",
+        "tenable.com"
+      ],
+      "id": "c12",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c12",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx",
+        "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-168"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-20",
+      "claim": "Ikotas Labs says it discovered the NGINX HTTP/2 flaw in joint research with OpenAI's security team; Wiz, Rapid7 and Xint reported CVE-2026-123007 independently.",
+      "confidence": "high",
+      "hosts": [
+        "ikotaslabs.com",
+        "tenable.com"
+      ],
+      "id": "c13",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c13",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://ikotaslabs.com/news/2026-11-20",
+        "https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-18",
+      "claim": "Wiz confirmed RCE with an ASLR bypass on official NGINX 1.31.7 and 1.31.8 builds and says ASLR does not protect against these issues because the bugs give memory read access first.",
+      "confidence": "high",
+      "hosts": [
+        "wiz.io"
+      ],
+      "id": "c14",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c14",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-05",
+      "claim": "GPT-6 Cyber launched 2026-11-05 to approved Daybreak Red customers, classified Critical in cybersecurity under OpenAI's Preparedness Framework, scoring 48.5% on ExploitGym vs 32.1% for GPT-5.6 Cyber.",
+      "confidence": "medium",
+      "hosts": [
+        "openai.com"
+      ],
+      "id": "c15",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c15",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-cyber"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-04",
+      "claim": "OpenAI's kernel run produced 948 local privilege escalation exploits from 1,724 reproduced bugs at $1,213,430 in API credits, about $1,279 per exploit.",
+      "confidence": "medium",
+      "hosts": [
+        "openai.com"
+      ],
+      "id": "c16",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c16",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/a-thousand-fewer-paths-to-root"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-24",
+      "claim": "Censys reported about nine million NGINX services running an affected version with HTTP/2 enabled as of 2026-11-18; Shodan showed 722,784 nginx services offering HTTP/2 on 2026-11-24.",
+      "confidence": "medium",
+      "hosts": [
+        "stepsecurity.io",
+        "tenable.com"
+      ],
+      "id": "c17",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c17",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx",
+        "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-07-31",
+      "claim": "Netcraft's July 2026 survey counted 6,487,845 web-facing computers running nginx, 43.92% of the total.",
+      "confidence": "high",
+      "hosts": [
+        "netcraft.com"
+      ],
+      "id": "c18",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c18",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.netcraft.com/blog/july-2026-web-server-survey"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2023-06-01",
+      "claim": "EPSS v3 covered 90.4% of exploited CVEs at about 15% remediation effort versus 33.5% for a CVSS ≥9.1 threshold.",
+      "confidence": "high",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c19",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c19",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2302.14172"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-12-15",
+      "claim": "OpenAI gave the model the bug's live memory reader and NGINX source code, and frames the method as a model 'with an experienced researcher guiding it'.",
+      "confidence": "high",
+      "hosts": [
+        "openai.com"
+      ],
+      "id": "c2",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c2",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/dynamic-weird-machine-programming"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-07-28",
+      "claim": "VulnCheck says the ratio of newly exploited CVEs to new CVEs fell from 2.7% in 2H 2023 to 1.4% in 1H 2026, and only 14 of 1,061 AI-discovered vulnerabilities (1.3%) are confirmed exploited.",
+      "confidence": "medium",
+      "hosts": [
+        "vulncheck.com"
+      ],
+      "id": "c20",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c20",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.vulncheck.com/blog/state-of-exploitation-1h-2026"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-03-24",
+      "claim": "Mandiant's mean time-to-exploit fell from 63 days (2018-19) to 32 days (2021-22) to 5 days (2023), and M-Trends 2026 estimates -7 days.",
+      "confidence": "medium",
+      "hosts": [
+        "cloud.google.com"
+      ],
+      "id": "c21",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c21",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023",
+        "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "",
+      "claim": "The 2014 Blind ROP attack built a generic 64-bit exploit for nginx 1.4.0 within 4,000 requests by exploiting worker re-forking without re-randomization.",
+      "confidence": "high",
+      "hosts": [
+        "scs.stanford.edu"
+      ],
+      "id": "c22",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c22",
+      "reusable": false,
+      "reuse_block": "no-as-of",
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://www.scs.stanford.edu/brop"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-05-11",
+      "claim": "On the independent ExploitGym benchmark (May 2026), Mythos Preview exploited about 17.5% and GPT-5.5 about 13.4% of 898 instances.",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c23",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c23",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2605.11086"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "",
+      "claim": "SSVC's Automatable decision point is Yes when attackers 'can reliably automate steps 1-4 of the kill chain'.",
+      "confidence": "high",
+      "hosts": [
+        "certcc.github.io"
+      ],
+      "id": "c24",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c24",
+      "reusable": false,
+      "reuse_block": "no-as-of",
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://certcc.github.io/SSVC/reference/decision_points"
+      ],
+      "type": "definition"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-05",
+      "claim": "GPT-6 Cyber's launch post says it showed 30 known Firefox issues were more severe than previously reported.",
+      "confidence": "medium",
+      "hosts": [
+        "openai.com"
+      ],
+      "id": "c25",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c25",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-cyber"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-20",
+      "claim": "Red Hat rates CVE-2026-123007 Critical and Ubuntu rates it High, both on the 8.1 vector.",
+      "confidence": "high",
+      "hosts": [
+        "access.redhat.com",
+        "ubuntu.com"
+      ],
+      "id": "c26",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c26",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://access.redhat.com/security/cve/cve-2026-123007",
+        "https://ubuntu.com/security/CVE-2026-123007"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-13",
+      "claim": "VulnCheck counted 100,222 CVEs published in 2026 as of 13 November, more than double 2025's total, and NIST stopped routinely adding its own CVSS scores in April 2026.",
+      "confidence": "medium",
+      "hosts": [
+        "esecurityplanet.com",
+        "nist.gov"
+      ],
+      "id": "c27",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c27",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "secondary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.esecurityplanet.com/vulnerabilities/news-2026-cves-100000-severity-scores-patch-priorities",
+        "https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "",
+      "claim": "In Phrack 61 (2003) jp described a heap exploit that uses leaked information 'without any prior knowledge or hardcoded values' and works in a randomized address space.",
+      "confidence": "high",
+      "hosts": [
+        "phrack.org"
+      ],
+      "id": "c28",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c28",
+      "reusable": false,
+      "reuse_block": "no-as-of",
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "http://phrack.org/issues/61/advanced-doug-leas-malloc-exploits.html"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2021-05-25",
+      "claim": "X41 scored nginx resolver bug CVE-2021-23017 at 8.1 with exploit maturity Unproven; its proof of concept only crashed the worker.",
+      "confidence": "high",
+      "hosts": [
+        "x41-dsec.de"
+      ],
+      "id": "c29",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c29",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.x41-dsec.de/lab/advisories/x41-2021-002-nginx-resolver-copy"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-12-15",
+      "claim": "OpenAI proposes impact ≈ reliability of exploitation × number of vulnerable systems × importance, and tells defenders to revise CVSS scores where evidence indicates higher exploitability.",
+      "confidence": "high",
+      "hosts": [
+        "openai.com"
+      ],
+      "id": "c3",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/dynamic-weird-machine-programming"
+      ],
+      "type": "other"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2023-10-10",
+      "claim": "HTTP/2 Rapid Reset (CVE-2023-44487) peaked at 398 million requests per second against Google in 2023.",
+      "confidence": "high",
+      "hosts": [
+        "cloud.google.com"
+      ],
+      "id": "c30",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c30",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cloud.google.com/blog/products/identity-security/google-cloud-mitigated-largest-ddos-attack-peaking-above-398-million-rps"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-18",
+      "claim": "F5 (CNA) scored CVE-2026-123007 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H = 8.1 High and CVSS:4.0 AV:N/AC:H/AT:N/... = 9.2 Critical, and conditions RCE on ASLR being disabled or bypassed.",
+      "confidence": "high",
+      "hosts": [
+        "cveawg.mitre.org"
+      ],
+      "id": "c4",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cveawg.mitre.org/api/cve/CVE-2026-123007"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-12-16",
+      "claim": "CISA's ADP SSVC enrichment for CVE-2026-123007 records Exploitation: none, Automatable: no, Technical Impact: total, timestamped 2026-11-18.",
+      "confidence": "high",
+      "hosts": [
+        "cveawg.mitre.org"
+      ],
+      "id": "c5",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c5",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://cveawg.mitre.org/api/cve/CVE-2026-123007"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2019-06-01",
+      "claim": "Under CVSS v3.1 the same network RCE vector scores 9.8 with AC:L and 8.1 with AC:H (AC weights 0.77 vs 0.44).",
+      "confidence": "high",
+      "hosts": [
+        "first.org"
+      ],
+      "id": "c6",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.first.org/cvss/v3.1/specification-document"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2023-11-01",
+      "claim": "Under CVSS v4.0 the network RCE vector scores 9.3 with AC:L/AT:N and 9.2 with AC:H or AT:P, while Exploit Maturity Unreported lowers the AC:H vector to 7.2.",
+      "confidence": "medium",
+      "hosts": [
+        "first.org"
+      ],
+      "id": "c7",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.first.org/cvss/v4.0/specification-document",
+        "https://www.first.org/cvss/v4.0/faq"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "",
+      "claim": "CVSS v4.0 defines AC:H as requiring circumvention of ASLR or DEP and states AC does not relate to the time or attempts needed; base scoring assumes an attacker with advanced knowledge of the target.",
+      "confidence": "high",
+      "hosts": [
+        "first.org"
+      ],
+      "id": "c8",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c8",
+      "reusable": false,
+      "reuse_block": "no-as-of",
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.first.org/cvss/v4.0/specification-document"
+      ],
+      "type": "definition"
+    },
+    {
+      "article": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+      "article_created_at": "2026-12-16T06:18:31Z",
+      "article_title": "The exploit with no final version: GPT-6 Cyber, nginx2root, and what adaptive exploitation actually breaks in CVSS",
+      "as_of": "2026-11-18",
+      "claim": "Rapid7's public exploit needs roughly 128 GB of HTTP/2 traffic, takes about 2.5 minutes in its demo (about 17 minutes at 1 Gbit/s), and depends on an AVX-512-selected glibc memcpy.",
+      "confidence": "high",
+      "hosts": [
+        "rapid7.com"
+      ],
+      "id": "c9",
+      "key": "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed"
+      ],
+      "type": "technical"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1777,
+  "reusable_count": 1790,
   "schema_version": 1
 }
