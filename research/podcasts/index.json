@@ -1,9 +1,288 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-16T03:55:00Z",
+  "updated_at": "2026-12-16T15:37:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "big-technology:PjyGHGMQ4qw",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "We Built Our Own AI Model, And It Let Us See The Future — With Ilan Twig, Navan Co-Founder & CTO",
+      "url": "https://www.youtube.com/watch?v=PjyGHGMQ4qw",
+      "video_id": "PjyGHGMQ4qw",
+      "audio_url": null,
+      "published_at": "2026-12-16T14:58:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 2682,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-16T15:37:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:GYrXuzZLoP4",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Where AI Startups Can Still Build a Moat | a16z Big Ideas",
+      "url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
+      "video_id": "GYrXuzZLoP4",
+      "audio_url": null,
+      "published_at": "2026-12-16T14:53:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 1450,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-16T15:37:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:nTwsphzog1I",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "A Potentially Massive Shift in How We Use AI",
+      "url": "https://www.youtube.com/watch?v=nTwsphzog1I",
+      "video_id": "nTwsphzog1I",
+      "audio_url": null,
+      "published_at": "2026-12-16T14:07:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 1670,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-16T15:37:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-deepmind:kqsnjxIbCTg",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "video_id": "kqsnjxIbCTg",
+      "audio_url": null,
+      "published_at": "2026-12-16T12:07:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 182,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-16T15:37:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-deepmind:gDcIGyv1BKI",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+      "video_id": "gDcIGyv1BKI",
+      "audio_url": null,
+      "published_at": "2026-12-16T10:07:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 153,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:dh-zHx-YEYU",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
+      "video_id": "dh-zHx-YEYU",
+      "audio_url": null,
+      "published_at": "2026-12-16T09:07:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 125,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:M3dDhUOHmF4",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
+      "video_id": "M3dDhUOHmF4",
+      "audio_url": null,
+      "published_at": "2026-12-16T09:07:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 169,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:JGBJpRMZ7iQ",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "video_id": "JGBJpRMZ7iQ",
+      "audio_url": null,
+      "published_at": "2026-12-16T09:07:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 173,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:AcJdHN6pkE8",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
+      "video_id": "AcJdHN6pkE8",
+      "audio_url": null,
+      "published_at": "2026-12-16T09:07:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 187,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:8wvDmeVVdVY",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
+      "video_id": "8wvDmeVVdVY",
+      "audio_url": null,
+      "published_at": "2026-12-16T09:07:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 111,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "latent-space:RCHv_id4yJU",
       "show_id": "latent-space",
@@ -28,6 +307,34 @@
         "words": 0,
         "checked_at": "2026-12-16T03:55:00Z",
         "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "cognitive-revolution-live:i8eKA2al4zI",
+      "show_id": "cognitive-revolution-live",
+      "show": "The Cognitive Revolution (live)",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "livestream"
+      ],
+      "title": "Software Factories and AI Molecular Simulation | Zach Lloyd & Tim Duignan | AM:AM",
+      "url": "https://www.youtube.com/watch?v=i8eKA2al4zI",
+      "video_id": "i8eKA2al4zI",
+      "audio_url": null,
+      "published_at": "2026-12-15T20:07:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-16T15:37:00Z",
+      "duration_s": 10668,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
       },
       "excerpts": [],
       "description": ""
@@ -6982,151 +7289,6 @@
         }
       ],
       "description": "Mike Cannon-Brookes is the CEO of Atlassian, the company behind Jira, Confluence, and Loom. Mike joins Big Technology to discuss how AI is changing work and the software businesses use to get it done, recorded live at Web Summit. Tune in to hear how AI agents will work alongside people, why better models haven’t always translated into productivity gains, and whether AI will eliminate jobs or change them. We also cover model commoditization, competition from OpenAI and Anthropic, and why"
-    },
-    {
-      "id": "a16z:g_67TmQ8lGY",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "What History Tells Us About the AI Revolution | Tyler Cowen & Alex Imas",
-      "url": "https://www.youtube.com/watch?v=g_67TmQ8lGY",
-      "video_id": "g_67TmQ8lGY",
-      "audio_url": null,
-      "published_at": "2026-11-16T15:21:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-16T18:51:00Z",
-      "duration_s": 3798,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 11716,
-        "checked_at": "2026-11-16T18:51:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "If you look at prediction markets for what the anthropic IPO will go for, they bounce up and down, but it's not flying above two trillion. You look at Anthropic's own projected revenue numbers. I forget the exact numbers. I wouldn't say I was underwhelmed, but they're not numbers that you would expect under the super fast takeoff scenarios.",
-          "at_s": 352,
-          "url": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=352s"
-        },
-        {
-          "text": "And so you're seeing token prices come down a lot. And so, you know, RAMP has a really nice data set of to track these things. And you saw exponential increases in token usage and flat revenue numbers, right? Where's that coming from? It's because of price price competition.",
-          "at_s": 570,
-          "url": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=570s"
-        },
-        {
-          "text": "Hard to estimate, but you don't just see them popping into trillion dollar companies. I mean, you could count Tesla as a kind of robotics company, but the market data suggests, you know, it will happen. and it's making good progress but not going to give us 20% growth like three or four years from now. No. Right. Right.",
-          "at_s": 882,
-          "url": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=882s"
-        },
-        {
-          "text": "If you ask me the question when will agents be 10% of GDP? I don't think it's soon. Now if they rose from basically 0ero to 6% you could call that an explosion. 6% of GDP is enormous. Even that doesn't seem that soon.",
-          "at_s": 2234,
-          "url": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=2234s"
-        },
-        {
-          "text": "And if scarcity is is energy, that's where the rents will go. Now, maybe AI itself makes energy less scarce. So that's why I'm reluctant to predict, but I at least see the case to think, well, the the Gulf countries will make out like bandits and so on or the land owners, but AI will change enough things.",
-          "at_s": 3173,
-          "url": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=3173s"
-        },
-        {
-          "text": "But again, Eric, I think you'll live to 120 and I think I will not. That's a simple way to put it. I I think we're going to get better models of a to the extent that AI will create better models of micro and macro phenomenon like better structural models.",
-          "at_s": 3513,
-          "url": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=3513s"
-        }
-      ],
-      "description": "AI capabilities are improving fast. But will the economy move just as quickly? a16z General Partner Erik Torenberg sits down with Google DeepMind economist Alex Imas and economist Tyler Cowen to examine how advances in AI translate into growth, jobs, wages, and productivity. They debate what it would take to reach double-digit economic growth, why bottlenecks and falling AI costs could slow the impact, and whether frontier lab valuations require much larger productivity gains. They also explore the “economics of"
-    },
-    {
-      "id": "20vc:BE2JqjsN4aY",
-      "show_id": "20vc",
-      "show": "20VC",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Jev Creator: Why Data Matters More Than Compute | The Cost of Intelligence & Tokens | Diogo Almeida",
-      "url": "https://www.youtube.com/watch?v=BE2JqjsN4aY",
-      "video_id": "BE2JqjsN4aY",
-      "audio_url": null,
-      "published_at": "2026-11-16T15:21:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-16T18:51:00Z",
-      "duration_s": 4410,
-      "transcript": {
-        "available": true,
-        "source": "asr",
-        "words": 13693,
-        "checked_at": "2026-11-16T18:51:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "It's that you get, people love this, this saying that I've coined, so, but it's like, you get Einstein, like maybe 95% of the time, and Mr. Bean the other 5%, and the problem is that in expected value, it just doesn't work out, therefore companies quite wisely learn that you can't actually automate stuff.",
-          "at_s": 207,
-          "url": "https://www.youtube.com/watch?v=BE2JqjsN4aY&t=207s"
-        },
-        {
-          "text": "And GPT 4.5 is what broke that narrative. I obviously don't know what's going on behind the labs. But if we believe that the labs were pricing roughly based on, you know, inference compute, then GPT 4.5 is still the largest model ever by token cost. And it was not, you know, commercially successful, right?",
-          "at_s": 468,
-          "url": "https://www.youtube.com/watch?v=BE2JqjsN4aY&t=468s"
-        },
-        {
-          "text": "I would 100% believe narrow models would, the number one benchmarks are incredibly misleading. And the people who are making these have like a lot of perverse incentive to look like their models are better at if internally and also from an external narrative perspective to not seem like there will be completely bound by the large models.",
-          "at_s": 2040,
-          "url": "https://www.youtube.com/watch?v=BE2JqjsN4aY&t=2040s"
-        },
-        {
-          "text": "I actually think even the 180 to a 90 IQ person is an extremely generous analogy to what LM's are doing right now because I wouldn't call them 180 IQ people or 190, you know, like I would call them like occasionally, maybe it's 180, I don't really know, but like then sometimes you get like an 80 or even",
-          "at_s": 2408,
-          "url": "https://www.youtube.com/watch?v=BE2JqjsN4aY&t=2408s"
-        },
-        {
-          "text": "Because to me, it's not going to be a supply side, it's just going to be a demand side. And we're seeing no demand side shock. And so what will cause a bubble burst? OK, we can get into that. That's a spicy one. Coding agents have definitely changed the game for AI.",
-          "at_s": 3015,
-          "url": "https://www.youtube.com/watch?v=BE2JqjsN4aY&t=3015s"
-        },
-        {
-          "text": "Is that a bigger than larger, thicker than coding agent assisting software engineers, ala making software like 20% more efficient to write or something like that. How do you analyze the coding agent market today? I mean, you know, you see cognition, fourth place so far, be a 1.6 billion dollar revenue business. The depth this market is so large.",
-          "at_s": 3286,
-          "url": "https://www.youtube.com/watch?v=BE2JqjsN4aY&t=3286s"
-        }
-      ],
-      "description": "Diogo Almeida is the Co-Founder and CEO of TypeSafe AI, the company behind Jev. Jev is an AI model that lets software make decisions automatically and tells developers how confident it is in each call. According to Sequoia's Pat Grady, it went from zero to $100M in revenue in seven days. TypeSafe's latest round valued the company at $7.5BN, with Martin Casado at Andreessen Horowitz leading and Sequoia also investing. Before TypeSafe, Diogo was a researcher at OpenAI, where he"
-    },
-    {
-      "id": "decoder:VjyW8eOl4vM",
-      "show_id": "decoder",
-      "show": "Decoder with Nilay Patel",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "New Jersey’s governor on AI, Elon Musk, and the future of privacy",
-      "url": "https://www.youtube.com/watch?v=VjyW8eOl4vM",
-      "video_id": "VjyW8eOl4vM",
-      "audio_url": null,
-      "published_at": "2026-11-16T10:17:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-18T22:17:00Z",
-      "duration_s": 3923,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T04:30:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": ""
     }
   ]
 }
