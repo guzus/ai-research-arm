@@ -1,42 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "model",
-    "delivered_at": "2026-06-03 22:00 UTC",
-    "headline": "OPENAI TEASES \"IT'S TIME TO FLY\" \u2014 LIVESTREAM EYED FOR JUNE 4 PREVIEW OF NEW CAPABILITIES",
-    "source": "@OpenAI",
-    "source_file": "research/summaries/2026-06-03-twitter-22h-headlines.json",
-    "url": "https://x.com/OpenAI/status/2062249312839434452"
-  },
-  {
-    "backfilled": true,
-    "category": "opensource",
-    "delivered_at": "2026-06-03 22:00 UTC",
-    "headline": "IDEOGRAM 4.0 CLAIMS #1 OPEN-WEIGHT SLOT ON IMAGE ARENA AT 1285 ELO",
-    "source": "@Designarena",
-    "source_file": "research/summaries/2026-06-03-twitter-22h-headlines.json",
-    "url": "https://x.com/Designarena/status/2062202740311560651"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 22:00 UTC",
-    "headline": "ANTHROPIC EXPANDS PROJECT GLASSWING / CLAUDE MYTHOS TO ~150 MORE ORGS ACROSS 15+ COUNTRIES",
-    "source": "@WesRoth",
-    "source_file": "research/summaries/2026-06-03-twitter-22h-headlines.json",
-    "url": "https://x.com/WesRoth/status/2062293246987096307"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-03 22:00 UTC",
-    "headline": "MARVELL EXTENDS GAINS TO OVER +45% IN TWO DAYS AFTER JENSEN HUANG'S \"NEXT TRILLION-DOLLAR\" CALL",
-    "source": "@KobeissiLetter",
-    "source_file": "research/summaries/2026-06-03-twitter-22h-headlines.json",
-    "url": "https://x.com/KobeissiLetter/status/2062171259983565138"
-  },
-  {
-    "backfilled": true,
     "category": "business",
     "delivered_at": "2026-06-04 01:00 UTC",
     "headline": "SPACEX FILES IPO WITH SEC \u2014 $74.4B NET RAISE, $135/SHARE, ~$1.75T VALUATION; ROADSHOW STARTS JUNE 4",
@@ -23038,5 +23002,33 @@
     "headline": "META'S MUSE APP LAUNCHES IN INDIA, ROLLING OUT ON IOS AND WHATSAPP",
     "source": "@alexandr_wang",
     "url": "https://x.com/alexandr_wang/status/2133057298092486758"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-16 17:03:11 UTC",
+    "headline": "GOOGLE DEEPMIND LAUNCHES GEMINI TITANIUM CYBER MODEL \u2014 ACCESS LIMITED TO VETTED DEFENDERS VIA NEW FAIRWIND BEACON TIER",
+    "source": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2133231054593167371"
+  },
+  {
+    "category": "business",
+    "delivered_at": "2026-12-16 17:03:11 UTC",
+    "headline": "REUTERS: OPENAI ASKED BANKS TO EXPAND REVOLVING CREDIT FACILITY AHEAD OF IPO; SOME BANKS RAISE CONCERNS",
+    "source": "@AndrewCurran_",
+    "url": "https://x.com/AndrewCurran_/status/2133223160237654037"
+  },
+  {
+    "category": "business",
+    "delivered_at": "2026-12-16 17:03:11 UTC",
+    "headline": "ANTHROPIC LETS THIRD-PARTY PLUGINS OFFER CLAUDE SIGN-UP IN-CHAT, BETA ACROSS FREE TO TEAM PLANS",
+    "source": "@ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2133242571098869865"
+  },
+  {
+    "category": "opensource",
+    "delivered_at": "2026-12-16 17:03:11 UTC",
+    "headline": "DEEPSEEK V4.1 FLASH 1214 TOPS OPEN-WEIGHT MODELS ON KERNELBENCH-MEGA WITH 24.3X FUSED-KERNEL SPEEDUP",
+    "source": "@elliotarledge",
+    "url": "https://x.com/elliotarledge/status/2133210539803201998"
   }
 ]
