@@ -4159,6 +4159,22 @@
     "created_at": "2026-12-16T06:18:31Z",
     "source": "workflow_dispatch",
     "prompt": "GPT-6 Cyber vs a live NGINX HTTP/2 bug: does adaptive runtime exploitation break CVSS-style exploitability scoring?",
-    "tags": []
+    "tags": [],
+    "translations": {
+      "ko": {
+        "file": "2026-12-16T062742--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime.ko.html",
+        "kind": "fragment",
+        "language": "ko",
+        "title": "최종 버전이 없는 익스플로잇: GPT-6 Cyber, nginx2root, 그리고 적응형 익스플로잇이 CVSS에서 실제로 무너뜨리는 것",
+        "model": "claude-sonnet-5-5",
+        "created_at": "2026-12-16T06:27:42Z",
+        "source": "workflow_dispatch-ko-backfill",
+        "prompt": "Korean translation backfill for gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime",
+        "tags": [],
+        "translated_at": "2026-12-16T06:27:42Z",
+        "source_file": "research/generative/2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime.ara.md",
+        "source_sha256": "49f8fd0b6b017f520dd713991ddc22c6b39b45096e5ff407455b4e7ce08111b6"
+      }
+    }
   }
 ]
