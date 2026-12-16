@@ -1,0 +1,12 @@
+arXiv Papers - 2026-12-16
+
+TOP 5 PAPERS:
+• Automated Auditing - AI agents help independent auditors oversee frontier labs
+• RSI-Index - 104-task benchmark for long-horizon self-improvement agents
+• FalseLead - best model finds only 39% of errors in research logs
+• Gated MLP = Mixture of Rank-1 Experts - dense/MoE equivalence
+• SCoRe - pre-training defense against data poisoning (Bengio)
+
+CATEGORIES: LM/NLP 8, Vision/Multimodal 8, Agents/Reasoning 9, Safety 7, Other 8
+
+Full report on GitHub.
