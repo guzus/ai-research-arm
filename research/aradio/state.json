@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T12:54:00Z",
-  "headline": "OpenAI's Astra 6.3 persistent mode, Anthropic's alignment findings and GPT-6 Cyber lead the board; no new facts since the last bulletin",
+  "updated_at": "2026-12-16T17:34:00Z",
+  "headline": "Google launches Gemini Titanium, a cyber model for vetted defenders only, answering OpenAI's GPT-6 Cyber",
   "threads": [
     {
       "slug": "ai-cyber-risk-and-key-theft",
@@ -9,11 +9,35 @@
       "status": "escalating",
       "importance": 5,
       "first_seen": "2026-10-31T08:53:00Z",
-      "updated_at": "2026-12-16T06:28:00Z",
-      "now": "Anthropic and OpenAI said in a Dec 5 joint statement they are raising safeguards against models helping attack cryptography. OpenAI now says GPT-6 Cyber reliably exploited an NGINX flaw where a scripted exploit failed. NSPM-19 on agency hardening is reported by one source and unconfirmed.",
-      "changed": "OpenAI published a case study saying GPT-6 Cyber got code execution against an NGINX HTTP/2 flaw on a loaded server in every trial, where a hardcoded exploit failed. Single-source, not reproduced.",
-      "watch": "Whether F5 or outside researchers confirm the reliability gap; whether NSPM-19 is published; who would fund the proposed safety institute.",
+      "updated_at": "2026-12-16T17:34:00Z",
+      "now": "Google DeepMind released Gemini Titanium for vulnerability discovery, patching and red teaming, with API access only for vetted Fairwind Beacon partners. It follows OpenAI's GPT-6 Cyber case study. Anthropic and OpenAI pledged tighter crypto safeguards Dec 5. NSPM-19 remains single-source.",
+      "changed": "Google DeepMind released Gemini Titanium, a security-specialist model limited to a vetted Fairwind Beacon tier. Google says partners found 100+ zero-days with it. All figures are self-reported.",
+      "watch": "Independent cyber scores, head-to-heads with GPT-6 Cyber, first CVEs credited to Titanium, CodeMender access in coming weeks; whether NSPM-19 is published.",
       "evidence": [
+        {
+          "url": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+          "kind": "twitter",
+          "label": "@GoogleDeepMind on X (Gemini Titanium)",
+          "at": "2026-12-16T17:00:00Z"
+        },
+        {
+          "url": "https://x.com/GoogleAI/status/2133231270108762545",
+          "kind": "twitter",
+          "label": "@GoogleAI on X (Titanium)",
+          "at": "2026-12-16T17:00:00Z"
+        },
+        {
+          "url": "https://x.com/koraykv/status/2133245949057306776",
+          "kind": "twitter",
+          "label": "@koraykv on X (zero-days)",
+          "at": "2026-12-16T17:00:00Z"
+        },
+        {
+          "url": "https://x.com/OfficialLoganK/status/2133236655821869218",
+          "kind": "twitter",
+          "label": "@OfficialLoganK on X (Titanium)",
+          "at": "2026-12-16T17:00:00Z"
+        },
         {
           "url": "https://x.com/OpenAI/status/2132963443158511930",
           "kind": "twitter",
@@ -37,37 +61,9 @@
           "kind": "twitter",
           "label": "@AndrewCurran_ on X (NSPM-19)",
           "at": "2026-12-11T23:00:00Z"
-        },
-        {
-          "url": "https://x.com/AndrewCurran_/status/2131519327862157326",
-          "kind": "twitter",
-          "label": "@AndrewCurran_ on X (safety institute)",
-          "at": "2026-12-11T23:00:00Z"
-        },
-        {
-          "url": "https://x.com/ArthurConmy/status/2130754593768488964",
-          "kind": "twitter",
-          "label": "@ArthurConmy on X (pretraining misalignment)",
-          "at": "2026-12-09T20:00:00Z"
-        },
-        {
-          "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
-          "kind": "twitter",
-          "label": "@ClaudeDevs on X (Managed Agents risk detection)",
-          "at": "2026-12-09T20:00:00Z"
-        },
-        {
-          "url": "https://x.com/Vikramaditya_V1/status/2130507034214965704",
-          "kind": "twitter",
-          "label": "@Vikramaditya_V1 on X (Anthropic policy)",
-          "at": "2026-12-09T03:00:00Z"
         }
       ],
       "history": [
-        {
-          "at": "2026-11-12T23:57:00Z",
-          "change": "20VC: nine labs disclosed an October API-key swarming; Unit 42 cites $1M bills before detection; $100k default Claude Ultra cap; syndicates steal Anthropic/OpenAI tokens."
-        },
         {
           "at": "2026-11-13T07:16:00Z",
           "change": "OpenAI Cyber at the Frontier: Daybreak Red Team and Defense Factory; GPT-6 Cyber ~1,000 Linux LPE patches, 5x 5.6 Cyber; 52% exploit gym vs Mythos ~38%; Sofos 52% MDR, 38 min to 89 sec."
@@ -111,6 +107,10 @@
         {
           "at": "2026-12-16T06:28:00Z",
           "change": "Dec 15-16: OpenAI case study says GPT-6 Cyber adapts exploits at runtime; urges defenders to rethink exploitability ratings. Unreplicated."
+        },
+        {
+          "at": "2026-12-16T17:34:00Z",
+          "change": "Dec 16: Google launches Gemini Titanium for vetted defenders; claims 5x more verified Chrome bugs and 100+ zero-days. Self-reported."
         }
       ]
     },

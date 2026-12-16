@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "id": "2026-12-16-1734",
+  "aired_at": "2026-12-16T17:34:00Z",
+  "headline": "Google launches Gemini Titanium, a cyber model for vetted defenders only, answering OpenAI's GPT-6 Cyber",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's twenty-six minutes to six UTC on Wednesday, December sixteenth. This is ARA AI News, and the cyber race among the frontier labs just got a second entrant."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Google DeepMind has released Gemini Titanium, a separately trained security model, and it is not available to the general public."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Right. Google says it covers vulnerability discovery, exploit validation, patching, malware reverse engineering, security operations and AI red teaming."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Access is the story. The API goes only to a new, more tightly vetted tier called Fairwind Beacon, meant for critical-infrastructure operators, allied governments and authorized security testers."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "The older Fairwind tier still serves vetted enterprises and security vendors. Google also says access will come through its CodeMender tool in the coming weeks, and through Wiz, including a no-cost program for critical infrastructure."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Now the claims. Google says Titanium reaches state-of-the-art results on two benchmarks, one for patching and one for penetration testing."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "It also says that in Chrome testing the model found five times more verified vulnerabilities than competing models in its class. And with Wiz, it says, it found a critical cloud flaw in fifteen minutes."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Google's head of research says five security researchers and research groups used it to find more than one hundred zero-days across critical systems."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "The launch and the access model are confirmed by several Google accounts. But every benchmark and every zero-day figure comes from Google itself, and nobody outside has reproduced them."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "That matters because this lands right after OpenAI's case study on GPT-six Cyber. OpenAI said the model got code execution against an NGINX flaw on a loaded server in every trial, where a scripted exploit failed."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That was also a single-source claim, so we now have two labs making strong, unverified cyber claims within a day of each other. Both are gating access instead of releasing broadly."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "And that follows the December fifth joint statement, where Anthropic and OpenAI said they were raising safeguards against models helping attack cryptography. The story is escalating."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "What should listeners watch? First, independent scores, such as a cyber index from Artificial Analysis, and head-to-head tests against GPT-six Cyber."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Second, the first vulnerability disclosures that credit Titanium by name. Real CVEs would be the test of the zero-day claim."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Also tomorrow, Thursday, Commerce Secretary Lutnick testifies before Senate Banking. He has called reports of Nvidia chip diversion to China false, and senators may press him on it."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "And OpenAI's pitch for a federal AI agency is still waiting on readouts from its Washington meetings."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's twenty-six minutes to six UTC on Wednesday, December sixteenth. This is ARA AI News, and the cyber race among the frontier labs just got a second entrant.",
+    "Speaker 2: [high_energy] Google DeepMind has released Gemini Titanium, a separately trained security model, and it is not available to the general public.",
+    "Speaker 1: Right. Google says it covers vulnerability discovery, exploit validation, patching, malware reverse engineering, security operations and AI red teaming.",
+    "Speaker 2: Access is the story. The API goes only to a new, more tightly vetted tier called Fairwind Beacon, meant for critical-infrastructure operators, allied governments and authorized security testers.",
+    "Speaker 1: The older Fairwind tier still serves vetted enterprises and security vendors. Google also says access will come through its CodeMender tool in the coming weeks, and through Wiz, including a no-cost program for critical infrastructure.",
+    "Speaker 2: Now the claims. Google says Titanium reaches state-of-the-art results on two benchmarks, one for patching and one for penetration testing.",
+    "Speaker 1: It also says that in Chrome testing the model found [emphasis]five times[/emphasis] more verified vulnerabilities than competing models in its class. And with Wiz, it says, it found a critical cloud flaw in fifteen minutes.",
+    "Speaker 2: Google's head of research says five security researchers and research groups used it to find more than [emphasis]one hundred[/emphasis] zero-days across critical systems.",
+    "Speaker 1: The launch and the access model are confirmed by several Google accounts. But every benchmark and every zero-day figure comes from Google itself, and nobody outside has reproduced them.",
+    "Speaker 2: [transition] That matters because this lands right after OpenAI's case study on GPT-six Cyber. OpenAI said the model got code execution against an NGINX flaw on a loaded server in every trial, where a scripted exploit failed.",
+    "Speaker 1: That was also a single-source claim, so we now have two labs making strong, unverified cyber claims within a day of each other. Both are gating access instead of releasing broadly.",
+    "Speaker 2: And that follows the December fifth joint statement, where Anthropic and OpenAI said they were raising safeguards against models helping attack cryptography. The story is escalating.",
+    "Speaker 1: What should listeners watch? First, independent scores, such as a cyber index from Artificial Analysis, and head-to-head tests against GPT-six Cyber.",
+    "Speaker 2: Second, the first vulnerability disclosures that credit Titanium by name. Real CVEs would be the test of the zero-day claim.",
+    "Speaker 1: Also tomorrow, Thursday, Commerce Secretary Lutnick testifies before Senate Banking. He has called reports of Nvidia chip diversion to China false, and senators may press him on it.",
+    "Speaker 2: And OpenAI's pitch for a federal AI agency is still waiting on readouts from its Washington meetings.",
+    "Speaker 1: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "ai-cyber-risk-and-key-theft",
+    "nvidia-jensen-huang-spy-allegations",
+    "openai-federal-ai-agency-proposal"
+  ],
+  "threads": [
+    {
+      "slug": "ai-cyber-risk-and-key-theft",
+      "title": "AI-era security: stolen API keys, AI-built exploits and misalignment tests",
+      "status": "escalating"
+    },
+    {
+      "slug": "nvidia-jensen-huang-spy-allegations",
+      "title": "Nvidia's CEO and the alleged Megaspeed spy case",
+      "status": "developing"
+    },
+    {
+      "slug": "openai-federal-ai-agency-proposal",
+      "title": "OpenAI's pitch for a federal AI agency and a companion international body",
+      "status": "developing"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+      "kind": "twitter",
+      "label": "@GoogleDeepMind on X (Gemini Titanium)"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2133231270108762545",
+      "kind": "twitter",
+      "label": "@GoogleAI on X (Titanium)"
+    },
+    {
+      "url": "https://x.com/koraykv/status/2133245949057306776",
+      "kind": "twitter",
+      "label": "@koraykv on X (zero-days)"
+    },
+    {
+      "url": "https://x.com/OfficialLoganK/status/2133236655821869218",
+      "kind": "twitter",
+      "label": "@OfficialLoganK on X (Titanium)"
+    }
+  ],
+  "ops": [
+    {
+      "op": "update",
+      "slug": "ai-cyber-risk-and-key-theft"
+    }
+  ],
+  "warnings": [],
+  "audio": {
+    "key": "audio/aradio/2026-12-16-1734.mp3",
+    "bytes": 1056333,
+    "duration_s": 175.9,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 96.01,
+        "lines": [
+          0,
+          8
+        ]
+      },
+      {
+        "start_s": 97.46,
+        "end_s": 169.4,
+        "lines": [
+          9,
+          16
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 1,
+    "kinds": {
+      "twitter": 1
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-16T06:28:00Z",
+  "updated_at": "2026-12-16T17:34:00Z",
   "threads": [
     {
       "slug": "labs-automating-ai-research",
@@ -622,6 +622,13 @@
       "at": "2026-11-13T03:38:00Z",
       "change": "Decoder show notes claim Huang resigned as Nvidia CEO; intro updated minutes before publish; more as the story develops.",
       "archived_at": "2026-12-16T06:28:00Z"
+    },
+    {
+      "slug": "ai-cyber-risk-and-key-theft",
+      "first_seen": "2026-10-31T08:53:00Z",
+      "at": "2026-11-12T23:57:00Z",
+      "change": "20VC: nine labs disclosed an October API-key swarming; Unit 42 cites $1M bills before detection; $100k default Claude Ultra cap; syndicates steal Anthropic/OpenAI tokens.",
+      "archived_at": "2026-12-16T17:34:00Z"
     }
   ]
 }
