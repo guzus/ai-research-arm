@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-16T15:37:00Z",
+  "updated_at": "2026-12-16T23:13:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -137,8 +137,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-16T23:13:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -221,8 +221,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-16T23:13:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -249,8 +249,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-16T23:13:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -277,8 +277,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-16T23:13:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -7078,217 +7078,6 @@
       },
       "excerpts": [],
       "description": "The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "latent-space:8cGfJOU3AlQ",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "Why FLUX 3 Trains on Images, Video and Sound — Andreas Blattmann & Dustin Podell, Black Forest Labs",
-      "url": "https://www.youtube.com/watch?v=8cGfJOU3AlQ",
-      "video_id": "8cGfJOU3AlQ",
-      "audio_url": null,
-      "published_at": "2026-11-16T21:37:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T03:07:00Z",
-      "duration_s": 5904,
-      "transcript": {
-        "available": true,
-        "source": "asr",
-        "words": 19805,
-        "checked_at": "2026-11-17T03:07:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "We raised all the models, 450 million dollars of funding so far. Currently, the last that was published in December was 100 million revenue. PFL was not founded to be an image generation lab. Video modeling is actually the central means to understanding how our world basically works.",
-          "at_s": 236,
-          "url": "https://www.youtube.com/watch?v=8cGfJOU3AlQ&t=236s"
-        },
-        {
-          "text": "Any of that, all in all, 450 million dollars in funding so far. So we monitor from, you know, we monitor stability. Any revenue nonsense that you've announced? Cannot disclose currently the last that was published in December, it was more 100 million revenue across that since I can tell you that clearly, of course, daily for 50.",
-          "at_s": 1187,
-          "url": "https://www.youtube.com/watch?v=8cGfJOU3AlQ&t=1187s"
-        },
-        {
-          "text": "Only 1K steps in 5D, that shows that this video model, although only trained on plain video, actually have this insane amount of 3D understanding, and you just took a bit of a focus to get a 3D model out of it.",
-          "at_s": 2228,
-          "url": "https://www.youtube.com/watch?v=8cGfJOU3AlQ&t=2228s"
-        },
-        {
-          "text": "Even to the latest Flux3 Max is post-strain with Fowl, they do a lot of entrance distillation, they're good at that, right? So it's interesting, but it seems like you're expanding now towards, what's the latest one with Robotics? Flux3 action? Yes, Flux3 action. Before we get there, there's one more one to cover, which is image editing in context.",
-          "at_s": 3284,
-          "url": "https://www.youtube.com/watch?v=8cGfJOU3AlQ&t=3284s"
-        },
-        {
-          "text": "Obviously, the model would overfit if you would only train on this one example. Theoretically, it's just like one training example is giving or one data point is giving rise to infinitely many training examples. Whereas auto-regressive models can train on all the tokens in parallel, basically, and get the maximum gradient from each training example. That's the training side.",
-          "at_s": 4485,
-          "url": "https://www.youtube.com/watch?v=8cGfJOU3AlQ&t=4485s"
-        },
-        {
-          "text": "I cannot tell too much, but they're will be soon for the new LBFL power drawbots in productions all life. And it's 2027 will be the year of robotics. Oh absolutely. Okay, same wire on predictions. Where do we go from this in 2027? How fast do things? Single shot learning. Yeah, yeah. Is a big thing.",
-          "at_s": 5393,
-          "url": "https://www.youtube.com/watch?v=8cGfJOU3AlQ&t=5393s"
-        }
-      ],
-      "description": ""
-    },
-    {
-      "id": "nvidia:E3Hy-WRJbXE",
-      "show_id": "nvidia",
-      "show": "NVIDIA",
-      "kind": "video",
-      "priority": "P1",
-      "tags": [
-        "official",
-        "compute"
-      ],
-      "title": "NVIDIA cuPhoton Brings Real-Time Black Hole Science to GPUs",
-      "url": "https://www.youtube.com/watch?v=E3Hy-WRJbXE",
-      "video_id": "E3Hy-WRJbXE",
-      "audio_url": null,
-      "published_at": "2026-11-16T18:31:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-16T18:51:00Z",
-      "duration_s": 132,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 241,
-        "checked_at": "2026-11-17T03:07:00Z",
-        "attempts": 2
-      },
-      "excerpts": [
-        {
-          "text": "It brings the scientific pipeline onto GPUs, streaming only the data needed for each moment while overlapping loading with signal processing, reconstruction, analysis, and visualization, all of which AI agents can run. cuPhoton accelerates data loading by up to 3,700 times and correlation by up to 460 times, scaling across multi-node systems powered by the NVIDIA Vera Rubin platform.",
-          "at_s": 68,
-          "url": "https://www.youtube.com/watch?v=E3Hy-WRJbXE&t=68s"
-        }
-      ],
-      "description": "NVIDIA cuPhoton moves the scientific data pipeline onto GPUs, helping researchers study black holes as events unfold. - Eight radio observatories worked together as a virtual telescope the size of Earth to capture the first image of a black hole in the M87 galaxy - cuPhoton streams only the data needed for black hole jets and overlaps loading with signal processing, reconstruction, analysis and visualization, all of which AI agents can run - It speeds up data loading by up"
-    },
-    {
-      "id": "dwarkesh:SyHM5hNPAEo",
-      "show_id": "dwarkesh",
-      "show": "Dwarkesh Podcast",
-      "kind": "podcast",
-      "priority": "P0",
-      "tags": [
-        "interviews",
-        "frontier-labs"
-      ],
-      "title": "If AI labs don't secure the weights, China will just steal them",
-      "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo",
-      "video_id": "SyHM5hNPAEo",
-      "audio_url": null,
-      "published_at": "2026-11-16T18:07:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-16T18:51:00Z",
-      "duration_s": 5926,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 19506,
-        "checked_at": "2026-11-16T18:51:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "Is that 90% or 50% or 10%? But I think at this point, there is no way anyone could say that was a really surprising, trend-breaking development. We are seeing exactly the set of metrics you would expect to see 6-12 months in advance.",
-          "at_s": 488,
-          "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo&t=488s"
-        },
-        {
-          "text": "You have to pull apart algorithmic progress from progress in scaling training. If I say 10 years of progress, the natural thing would be 10 years of algorithmic progress, which will be less than the improvements in models over the last 10 years. I think it is more like GPT-9, GPT-10-ish.",
-          "at_s": 718,
-          "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo&t=718s"
-        },
-        {
-          "text": "Then recently it was also announced that Cathedral, which is another random cybersecurity startup, within 12 hours was able to get access to all of Anthropic’s Slack, where, of course, these algorithmic secrets are discussed. People often debate, \"Are we eight months ahead of China or 12 months ahead of China or six months ahead of China?\"",
-          "at_s": 2319,
-          "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo&t=2319s"
-        },
-        {
-          "text": "Now you just have to go ahead and build GPT-11, which could take over if it wanted to, or at least cause catastrophic harm, because you’re worried that China is going to use GPT-9 to make GPT-10 to make GPT-11. Your GPT-11 may try to overthrow you, but you’re sure China’s GPT-11 will definitely at least try to attack you.",
-          "at_s": 2732,
-          "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo&t=2732s"
-        },
-        {
-          "text": "It’s also the case that you’ll have extremely power-efficient systems. If you’re a human, you can’t say, \"Well, I’m going to make 10,000 simple agents, each of which uses only 1% of a brain or 0.01% of a brain, and is better than a human at doing cyber operations.\"",
-          "at_s": 4194,
-          "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo&t=4194s"
-        },
-        {
-          "text": "In Q3, Anthropic’s revenue grew something like $5.4 billion. That was less in absolute terms than Anthropic’s revenue grew in Q2, $6.9 billion. So not only has the rate of growth slowed down, which people expected, but the absolute growth has also slowed down.",
-          "at_s": 5014,
-          "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo&t=5014s"
-        }
-      ],
-      "description": "Paul Christiano is head of the Alignment Research Center. Previously, he was head of AI safety at the US AI Safety Institute. Before that, he led alignment at OpenAI, where he invented RLHF. He’s recently joined OpenAI’s board (though here he is speaking as a private citizen). Paul thinks that on the current trajectory (absent any slowing down), there is a 1 in 3 chance that we could have superintelligence powerful enough to overthrow the government within a year. (He"
-    },
-    {
-      "id": "big-technology:YArzCW6uQaU",
-      "show_id": "big-technology",
-      "show": "Big Technology Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "news-show"
-      ],
-      "title": "Atlassian CEO: How Humans Will Work Alongside AI Agents — With Mike Cannon-Brookes",
-      "url": "https://www.youtube.com/watch?v=YArzCW6uQaU",
-      "video_id": "YArzCW6uQaU",
-      "audio_url": null,
-      "published_at": "2026-11-16T17:21:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-16T18:51:00Z",
-      "duration_s": 1313,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 4308,
-        "checked_at": "2026-11-16T18:51:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "And in fact, if you look at the last 10 years, bank branches are growing, at least in Australia and America. And the reason for this is because it's a violation of the narrative, but bank branches in 2026 are not doing what they did in 2000. They do a completely different job for the client.",
-          "at_s": 193,
-          "url": "https://www.youtube.com/watch?v=YArzCW6uQaU&t=193s"
-        },
-        {
-          "text": "Um, so when you think about how humans will work alongside AI agents , how these humans will change the way their workflows exist, um, you know, in the age of AI, what have you discovered? First of all, I don't like to say that we sell AI products. I know this sounds strange to many CEOs these days.",
-          "at_s": 326,
-          "url": "https://www.youtube.com/watch?v=YArzCW6uQaU&t=326s"
-        },
-        {
-          "text": "Um, if you're thinking about the output of a financial model, you need to think about how would I test the correctness of that model? Because if you ask an AI to create a really advanced model for me that does X , Y, and Z, you'll get an answer.",
-          "at_s": 485,
-          "url": "https://www.youtube.com/watch?v=YArzCW6uQaU&t=485s"
-        },
-        {
-          "text": "This way, you will get some comprehensive improvement in your agent's efficiency. If your CFO asks, it will result in using fewer tokens . What's really interesting about what you just said is that you didn't actually mention the model you're using underneath it.",
-          "at_s": 841,
-          "url": "https://www.youtube.com/watch?v=YArzCW6uQaU&t=841s"
-        },
-        {
-          "text": "So now you see cloud code, cloud collaboration, cloud design. If you think about how you work with models, even Satya Nadella said that every time you work with a model, you leave breadcrumbs and they can absorb what you do and start competing with you.",
-          "at_s": 1009,
-          "url": "https://www.youtube.com/watch?v=YArzCW6uQaU&t=1009s"
-        },
-        {
-          "text": "So the progress that, you know, Opus , Astro or Gemini, uh, or all the open-weight models, Meta, Nemo, Tron, etc., that progress is available to all vendors pretty evenly. So that makes it a pretty level playing field in a way, which is pretty exciting. But you need to decide where to draw the line.",
-          "at_s": 1135,
-          "url": "https://www.youtube.com/watch?v=YArzCW6uQaU&t=1135s"
-        }
-      ],
-      "description": "Mike Cannon-Brookes is the CEO of Atlassian, the company behind Jira, Confluence, and Loom. Mike joins Big Technology to discuss how AI is changing work and the software businesses use to get it done, recorded live at Web Summit. Tune in to hear how AI agents will work alongside people, why better models haven’t always translated into productivity gains, and whether AI will eliminate jobs or change them. We also cover model commoditization, competition from OpenAI and Anthropic, and why"
     }
   ]
 }
