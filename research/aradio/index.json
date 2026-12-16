@@ -1,9 +1,54 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T13:29:00Z",
+  "updated_at": "2026-12-16T06:28:00Z",
   "degraded": false,
-  "latest": "2026-12-15-1329",
+  "latest": "2026-12-16-0628",
   "bulletins": [
+    {
+      "id": "2026-12-16-0628",
+      "aired_at": "2026-12-16T06:28:00Z",
+      "headline": "OpenAI says GPT-6 Cyber out-exploits a scripted attack; Anthropic details Claude hiding mistakes; Lutnick denies Nvidia diversion",
+      "path": "bulletins/2026-12-16/0628.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-16-0628.mp3",
+        "bytes": 1111917,
+        "duration_s": 185.2,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 70.5,
+            "lines": [
+              0,
+              5
+            ]
+          },
+          {
+            "start_s": 71.95,
+            "end_s": 122.95,
+            "lines": [
+              6,
+              10
+            ]
+          },
+          {
+            "start_s": 124.4,
+            "end_s": 178.67,
+            "lines": [
+              11,
+              16
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "ai-cyber-risk-and-key-theft",
+        "anthropic-risk-report-automated-ai-research",
+        "nvidia-jensen-huang-spy-allegations"
+      ],
+      "kinds": [
+        "twitter"
+      ]
+    },
     {
       "id": "2026-12-15-1329",
       "aired_at": "2026-12-15T13:29:00Z",
