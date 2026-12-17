@@ -1,9 +1,205 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-16T23:13:00Z",
+  "updated_at": "2026-12-17T06:33:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "openai:UOM938uBhm0",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "How MIXI uses Codex to test games and help employees build software",
+      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
+      "video_id": "UOM938uBhm0",
+      "audio_url": null,
+      "published_at": "2026-12-17T05:03:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T06:33:00Z",
+      "duration_s": 134,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-17T06:33:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "latent-space:2AP6Cdi0Csk",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "🔬 Genetic Agency: Who Gets to Decide What We Can Change? — Dyno Therapeutics",
+      "url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
+      "video_id": "2AP6Cdi0Csk",
+      "audio_url": null,
+      "published_at": "2026-12-17T02:03:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T06:33:00Z",
+      "duration_s": 6945,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-17T06:33:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "practical-ai:9c4Y_VfXjIg",
+      "show_id": "practical-ai",
+      "show": "Practical AI",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "Banking Intelligence, Fraud Detection, Agentic Commerce, Financial Data Intelligence [Episode #385]",
+      "url": "https://www.youtube.com/watch?v=9c4Y_VfXjIg",
+      "video_id": "9c4Y_VfXjIg",
+      "audio_url": null,
+      "published_at": "2026-12-16T22:03:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T06:33:00Z",
+      "duration_s": 2876,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-17T06:33:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-deepmind:a22ukUDFHgY",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "video_id": "a22ukUDFHgY",
+      "audio_url": null,
+      "published_at": "2026-12-16T18:03:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T06:33:00Z",
+      "duration_s": 145,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-17T06:33:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "big-technology:2zjsNsweoH4",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "The Case For Open Source AI — With Clem Delangue",
+      "url": "https://www.youtube.com/watch?v=2zjsNsweoH4",
+      "video_id": "2zjsNsweoH4",
+      "audio_url": null,
+      "published_at": "2026-12-16T17:03:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T06:33:00Z",
+      "duration_s": 2523,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "all-in:cvQpGNXe4kw",
+      "show_id": "all-in",
+      "show": "All-In Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
+      "video_id": "cvQpGNXe4kw",
+      "audio_url": null,
+      "published_at": "2026-12-16T17:03:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T06:33:00Z",
+      "duration_s": 3991,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "twiml:MDt55IioqXA",
+      "show_id": "twiml",
+      "show": "The TWIML AI Podcast",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "research"
+      ],
+      "title": "Why Frozen Models Cost You More",
+      "url": "https://www.youtube.com/watch?v=MDt55IioqXA",
+      "video_id": "MDt55IioqXA",
+      "audio_url": null,
+      "published_at": "2026-12-16T16:03:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T06:33:00Z",
+      "duration_s": 4367,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "big-technology:PjyGHGMQ4qw",
       "show_id": "big-technology",
@@ -7051,33 +7247,6 @@
       },
       "excerpts": [],
       "description": "OpenAI helps Revolut’s financial crime team investigate flagged payments and respond faster to make shopping safer. David Abitbol, AI Lead at Revolut, explains how his team tests AI systems before putting them to work. He also shares how Codex gives engineers more time to weigh up different designs and decide what to build."
-    },
-    {
-      "id": "ai-daily-brief:zXrty-ZAIUo",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "Why Agents as Teammates Is the Wrong Mental Model",
-      "url": "https://www.youtube.com/watch?v=zXrty-ZAIUo",
-      "video_id": "zXrty-ZAIUo",
-      "audio_url": null,
-      "published_at": "2026-11-17T01:37:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T03:07:00Z",
-      "duration_s": 1329,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-17T03:07:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "The AI Daily Brief helps you understand the most important news and discussions in AI."
     }
   ]
 }
