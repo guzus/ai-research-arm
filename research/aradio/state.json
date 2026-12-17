@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T21:56:00Z",
-  "headline": "Google launches Gemini Titanium, a cyber model for vetted defenders only, answering OpenAI's GPT-6 Cyber",
+  "updated_at": "2026-12-17T00:04:00Z",
+  "headline": "Google and Meta ship new voice and video models; no change to the main storylines",
   "threads": [
     {
       "slug": "ai-cyber-risk-and-key-theft",
@@ -733,14 +733,57 @@
       ]
     },
     {
-      "slug": "ai-drug-discovery",
-      "title": "AI drug discovery and structural biology: OpenAI, Isomorphic, cryo-EM",
+      "slug": "voice-and-video-model-launches",
+      "title": "Realtime voice and video model launches: Google Gemini Live Duplex, Meta Muse Video 2",
       "status": "developing",
       "importance": 3,
+      "first_seen": "2026-12-17T00:04:00Z",
+      "updated_at": "2026-12-17T00:04:00Z",
+      "now": "Google released Gemini Live Duplex 1, a full-duplex model that listens, watches a camera or screen and talks at once, plus Gemini Live 1 with 70+ languages. Meta released Muse Video 2 and Muse Image 2 in the Muse app and API. Ranking claims for both are unverified.",
+      "changed": "Dec 16: Google launched Gemini Live Duplex 1 and Gemini Live 1; Meta's Alexandr Wang launched Muse Video 2 and Muse Image 2. Releases are multi-source confirmed; rankings are not.",
+      "watch": "Third-party latency and interruption tests of Duplex 1, its move to general availability, independent video-arena scores and API pricing for Muse Video 2.",
+      "evidence": [
+        {
+          "url": "https://x.com/GoogleDeepMind/status/2133291643482599751",
+          "kind": "twitter",
+          "label": "@GoogleDeepMind on X (Gemini Live Duplex 1)",
+          "at": "2026-12-16T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/OfficialLoganK/status/2133291819282886742",
+          "kind": "twitter",
+          "label": "@OfficialLoganK on X (Duplex 1)",
+          "at": "2026-12-16T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/alexandr_wang/status/2133321672648524212",
+          "kind": "twitter",
+          "label": "@alexandr_wang on X (Muse Video 2)",
+          "at": "2026-12-16T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/alexandr_wang/status/2133325072886898842",
+          "kind": "twitter",
+          "label": "@alexandr_wang on X (rollout)",
+          "at": "2026-12-16T23:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-17T00:04:00Z",
+          "change": "Created: Google ships Gemini Live Duplex 1 and Meta ships Muse Video 2 and Muse Image 2 on Dec 16."
+        }
+      ]
+    },
+    {
+      "slug": "ai-drug-discovery",
+      "title": "AI drug discovery and structural biology: OpenAI, Isomorphic, cryo-EM",
+      "status": "resolved",
+      "importance": 3,
       "first_seen": "2026-11-12T18:39:00Z",
-      "updated_at": "2026-12-11T21:30:00Z",
+      "updated_at": "2026-12-17T00:04:00Z",
       "now": "OpenAI and Ligo Biosciences released CryoAnalysisBench, 100 cryo-EM tasks. OpenAI says GPT-6.2 Astra wrote its own pipeline and rebuilt the 20S proteasome at 2.03 angstroms in about 3.5 hours, versus 2.10 for experts. Single-source; successes sit alongside substantial failures.",
-      "changed": "a16z titled a Dec 10 episode asking whether AI labs could become drug companies. Title only; no transcript.",
+      "changed": "No new facts since the Dec 11 CryoAnalysisBench release and a title-only a16z episode.",
       "watch": "Whether outside structural biologists rerun the benchmark and how failure rates compare with tools such as RELION.",
       "evidence": [
         {
@@ -817,6 +860,10 @@
         {
           "at": "2026-12-11T21:30:00Z",
           "change": "Dec 10: a16z episode 'Why AI Labs Could Become Drug Companies' titled. No transcript."
+        },
+        {
+          "at": "2026-12-17T00:04:00Z",
+          "change": "Resolved: quiet since Dec 11; making room on the board."
         }
       ]
     },
