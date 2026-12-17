@@ -1,5 +1,5 @@
 {
-  "article_count": 141,
+  "article_count": 142,
   "articles": [
     {
       "claim_count": 18,
@@ -1341,6 +1341,14 @@
       "stem": "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported",
       "tags": [],
       "title": "Gemini Titanium: a real but narrow ExploitBench lead, sold through a vetting tier that slows access more than it secures it"
+    },
+    {
+      "claim_count": 16,
+      "created_at": "2026-12-17T13:35:00Z",
+      "slug": "four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "stem": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "tags": [],
+      "title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay"
     }
   ],
   "by_host": {
@@ -2663,7 +2671,8 @@
       "2026-10-29T055205--expand-research-from-twitter-link-https-x-com-m9rcn-status-2#c16"
     ],
     "blogs.microsoft.com": [
-      "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c50"
+      "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c50",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c11"
     ],
     "blogs.nvidia.com": [
       "2026-05-25T053654--ai-adoption-in-bio-industry#c10",
@@ -2828,7 +2837,8 @@
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c12"
     ],
     "caselaw.findlaw.com": [
-      "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c28"
+      "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c28",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c7"
     ],
     "cases.justia.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c29"
@@ -3260,6 +3270,9 @@
     ],
     "comfyui-wiki.com": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c22"
+    ],
+    "commerce.senate.gov": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c9"
     ],
     "community.home-assistant.io": [
       "2026-12-06T193614--expand-research-from-twitter-link-https-x-com-vedaai00-statu#c9"
@@ -4934,6 +4947,9 @@
     "hawk-sign.info": [
       "2026-07-29T121916--anthropic-s-claude-mythos-autonomously-breaks-nist-post-quan#c2"
     ],
+    "hcch.net": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c15"
+    ],
     "hedgeweek.com": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c12"
     ],
@@ -5452,6 +5468,9 @@
     "knightcolumbia.org": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c43"
     ],
+    "kob.com": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c10"
+    ],
     "koreaherald.com": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c4",
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c5",
@@ -5543,7 +5562,8 @@
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c4",
       "2026-10-19T210855--dhs-fascsa-order-on-deepseek-what-banning-derivative-product#c7",
       "2026-11-01T102020--expand-research-from-twitter-link-https-x-com-will-price-sta#c14",
-      "2026-11-01T102020--expand-research-from-twitter-link-https-x-com-will-price-sta#c15"
+      "2026-11-01T102020--expand-research-from-twitter-link-https-x-com-will-price-sta#c15",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c8"
     ],
     "law.justia.com": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c17",
@@ -5703,7 +5723,8 @@
       "2026-12-14T214828--expand-research-from-twitter-link-https-x-com-amoptimistshow#c3"
     ],
     "manifold.markets": [
-      "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c14"
+      "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c14",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c12"
     ],
     "marketbeat.com": [
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c4"
@@ -5811,7 +5832,8 @@
       "2026-12-08T060044--expand-research-from-twitter-link-https-x-com-poteto-status#c9",
       "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c11",
       "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c12",
-      "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c4"
+      "2026-12-11T234141--anthropic-s-risk-report-update-why-automated-ai-r-d-moved-to#c4",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c5"
     ],
     "mevwatch.info": [
       "2026-07-15T223140--expand-research-from-twitter-link-https-x-com-kubimensah-sta#c17"
@@ -5882,6 +5904,9 @@
     ],
     "modlabupenn.org": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c17"
+    ],
+    "mofo.com": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c16"
     ],
     "monad.xyz": [
       "2026-09-24T205227--expand-research-from-twitter-link-https-x-com-liobaheimbach#c18"
@@ -6146,6 +6171,10 @@
       "2026-12-01T040853--expand-research-from-twitter-link-https-x-com-anthropicai-st#c9",
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c27"
     ],
+    "nmdoj.gov": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c2",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c3"
+    ],
     "nngroup.com": [
       "2026-08-31T045230--h3-max-by-fal-research-post-trained-from-minimax-h3-establis#c36"
     ],
@@ -6235,6 +6264,10 @@
     "ofox.ai": [
       "2026-06-22T084212--glm-5-2-vs-the-closed-frontier-on-which-axes-zhipu-s-open-we#c17"
     ],
+    "oliviahorbowy.substack.com": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c13",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c2"
+    ],
     "oodaloop.com": [
       "2026-08-04T171206--comfyui-company#c34",
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c4"
@@ -6294,7 +6327,8 @@
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c16",
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c2",
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c25",
-      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c3"
+      "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c3",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c6"
     ],
     "opencompute.org": [
       "2026-05-27T035557--800-vdc-architecture#c9"
@@ -6904,6 +6938,9 @@
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c23",
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c25",
       "2026-08-20T142851--expand-research-from-twitter-link-https-x-com-trycua-status#c6"
+    ],
+    "riag.ri.gov": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c1"
     ],
     "richmondfed.org": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c16",
@@ -7672,7 +7709,10 @@
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c13",
       "2026-10-30T053600--expand-research-from-twitter-link-https-x-com-alexkoch-ai-st#c26",
       "2026-11-29T081331--expand-research-from-twitter-link-https-x-com-oliviscusai-st#c14",
-      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c8"
+      "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c8",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c1",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c14",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c4"
     ],
     "techflowpost.com": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c20",
@@ -7751,7 +7791,10 @@
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c21",
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c25",
       "2026-08-20T152813--unitree-star-market-ipo-debut#c11",
-      "2026-08-20T152813--unitree-star-market-ipo-debut#c13"
+      "2026-08-20T152813--unitree-star-market-ipo-debut#c13",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c15",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c3",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c4"
     ],
     "techtwitter.com": [
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-3",
@@ -8304,6 +8347,9 @@
       "2026-06-28T192953--deepseek-s-7-4b-round-at-50b-cap-table-asymmetry-the-state-f#c6",
       "2026-07-20T183759--empirical-cost-of-building-an-opus-level-llm-time-compute-an#c25",
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c30"
+    ],
+    "wiley.law": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c16"
     ],
     "wilmerhale.com": [
       "2026-06-22T101547--shazeer-google-openai-talent-moat#c19",
@@ -10581,6 +10627,9 @@
     "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot": [
       "2026-08-05T235642--google-s-one-hour-ai-reorg-hassabis-to-chair-kavukcuoglu-to#c50"
     ],
+    "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c11"
+    ],
     "https://blogs.nvidia.com/blog/ai-storage-fms": [
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c1"
     ],
@@ -10662,6 +10711,9 @@
     ],
     "https://caselaw.findlaw.com/court/us-dis-crt-n-d-cal/117422847.html": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c28"
+    ],
+    "https://caselaw.findlaw.com/ri-supreme-court/1142902.html": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c7"
     ],
     "https://cases.justia.com/federal/appellate-courts/ca2/13-4829/45/2.pdf": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c29"
@@ -13505,6 +13557,9 @@
     "https://manifold.markets/AdamK/will-an-ai-minecraft-agent-defeat-t-609shENQnu": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c14"
     ],
+    "https://manifold.markets/event/will-us-congress-pass-a-law-that-su": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c12"
+    ],
     "https://markets.hankyung.com/stock/009150": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c23"
     ],
@@ -13586,6 +13641,9 @@
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c10",
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c11",
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c12"
+    ],
+    "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c5"
     ],
     "https://metr.org/blog/2026-1-29-time-horizon-1-1": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c28",
@@ -13925,6 +13983,10 @@
     "https://newsway.co.kr/news/view?ud=2026050816181950457": [
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c23"
     ],
+    "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c2",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c3"
+    ],
     "https://northeasttimes.com/2026/07/24/silicon-valley-startups-fight-to-keep-chinese-ai-models-trump-wants-to-restrict": [
       "2026-07-25T040343--deepseek-s-wenfeng-details-huawei-chip-access-and-tilelang-a-2#c16"
     ],
@@ -14011,6 +14073,10 @@
     "https://ofox.ai/blog/glm-5-2-self-host-vllm-hardware-cost-2026": [
       "2026-06-22T084212--glm-5-2-vs-the-closed-frontier-on-which-axes-zhipu-s-open-we#c17"
     ],
+    "https://oliviahorbowy.substack.com/p/breaking-four-states-are-suing-frontier": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c13",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c2"
+    ],
     "https://oodaloop.com/briefs/technology/google-deepmind-develops-synthid-bio-to-watermark-ai-designed-proteins-and-strengthen-biosecurity": [
       "2026-10-01T133747--synthid-bio-can-deepmind-s-protein-sequence-watermark-surviv#c4"
     ],
@@ -14062,6 +14128,9 @@
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c3",
       "2026-07-29T232306--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op#c6",
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c1"
+    ],
+    "https://openai.com/index/hugging-face-incident-and-the-road-ahead": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c6"
     ],
     "https://openai.com/index/hugging-face-model-evaluation-security-incident": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c13",
@@ -14847,6 +14916,9 @@
     "https://research/2026-06-05-ai-news.md": [
       "2026-06-13T065002--us-export-controls-reach-a-frontier-model-anthropic-s-forced#c19"
     ],
+    "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c1"
+    ],
     "https://rits.shanghai.nyu.edu/ai/ninfer-700-tok-s-on-one-rtx-5090-with-a-rare-honest-audit": [
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c24"
     ],
@@ -15591,6 +15663,11 @@
     "https://techcrunch.com/2026/10/05/reflection-debuts-beam-a-open-weight-ai-model-to-rival-chinese-models-at-lower-compute-cost": [
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c1",
       "2026-10-05T222832--reflection-ai-s-beam-a-501b-23b-active-apache-2-0-moe-its-gb#c24"
+    ],
+    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c1",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c14",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c4"
     ],
     "https://techfundingnews.com/ipo-bound-databricks-reportedly-eyes-175b-valuation-after-hitting-5-4b-revenue-run-rate": [
       "2026-07-20T050016--databricks-mid-2026#c14"
@@ -17267,6 +17344,9 @@
       "2026-08-04T171206--comfyui-company#c42",
       "2026-08-04T171206--comfyui-company#c7"
     ],
+    "https://www.commerce.senate.gov/2025/7/senate-strikes-ai-moratorium-from-budget-reconciliation-bill-in-overwhelming-99-1-vote": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c9"
+    ],
     "https://www.compliancepoint.com/wp-content/uploads/2025/03/Integrating_Artificial_Intelligence_in_PCI_Assessments_Guidelines.pdf": [
       "2026-05-30T113903--ramp-multi-agent-security-pipeline-ai-vulnerability-discovery#c29"
     ],
@@ -18100,6 +18180,9 @@
     "https://www.harvey.ai/blog/post-training-open-legal-agents-with-baseten-research": [
       "2026-06-15T070337--harvey-nemotron-open-weight-legal-post-training#c16"
     ],
+    "https://www.hcch.net/en/states/authorities/details3/?aid=243": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c15"
+    ],
     "https://www.hedgeweek.com/griffins-citadel-securities-reports-record-9-7bn-trading-revenue": [
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c12"
     ],
@@ -18392,6 +18475,9 @@
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c4",
       "2026-08-10T060852--turning-nand-into-a-dram-tier-cufile-scada-and-the-2027-100m#c5"
     ],
+    "https://www.kob.com/new-mexico/nm-court-orders-meta-to-pay-567m-make-changes-for-underage-users": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c10"
+    ],
     "https://www.koreaherald.com/article/10409931": [
       "2026-06-08T075713--naver-nvidia-sovereign-ai-gigawatt-bet#c8"
     ],
@@ -18476,6 +18562,9 @@
     ],
     "https://www.law.cornell.edu/cfr/text/17/48.3": [
       "2026-11-01T102020--expand-research-from-twitter-link-https-x-com-will-price-sta#c15"
+    ],
+    "https://www.law.cornell.edu/supct/html/07-1239.ZO.html": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c8"
     ],
     "https://www.law.cornell.edu/supremecourt/text/435/679": [
       "2026-09-14T061329--openai-s-pre-rl-run-safety-cases-checking-altman-s-2026-09-1#c37"
@@ -18685,6 +18774,9 @@
     ],
     "https://www.modlabupenn.org/wp-content/uploads/2017/10/spinos2017vttdesign.pdf": [
       "2026-07-14T063134--expand-research-from-twitter-link-https-x-com-lukas-m-ziegle#c17"
+    ],
+    "https://www.mofo.com/resources/insights/251001-california-enacts-ai-safety-transparency-regulation-tfaia-sb-53": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c16"
     ],
     "https://www.monad.xyz/announcements/introducing-monad-foundation": [
       "2026-09-24T205227--expand-research-from-twitter-link-https-x-com-liobaheimbach#c18"
@@ -19759,6 +19851,11 @@
     "https://www.techtimes.com/articles/323791/20260810/unitree-prices-ipo-humanoid-leader-data-shows-agibot-led-h1-shipments.htm": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c13"
     ],
+    "https://www.techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c15",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c3",
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c4"
+    ],
     "https://www.techtwitter.com/tweet/67b60f16-4348-469f-9b04-25f6b91f6d32": [
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-3",
       "2026-08-23T022340--ox-alpha-s-retracted-80-what-a-10-task-deepswe-subset-measur#ox-4"
@@ -20212,6 +20309,9 @@
     ],
     "https://www.wikidata.org/wiki/Q182477": [
       "2026-09-03T142804--expand-research-from-twitter-link-https-x-com-zh-crypto517-s#c30"
+    ],
+    "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027": [
+      "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c16"
     ],
     "https://www.wilmerhale.com/en/insights/client-alerts/20260129-ftc-eyeing-acquihire-transactions-in-tech-industry": [
       "2026-06-22T101547--shazeer-google-openai-talent-moat#c19"
@@ -20850,7 +20950,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3816,
+  "claim_count": 3832,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -111095,9 +111195,395 @@
         "https://deepmind.google/fairwind-program"
       ],
       "type": "regulatory"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-12-16",
+      "claim": "Attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued AI developers on 2026-12-16 seeking court-approved, company-funded monitors and a halt to high-risk AI training and release until independently verified as reasonably safe.",
+      "confidence": "high",
+      "hosts": [
+        "riag.ri.gov",
+        "techcrunch.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+        "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-08-06",
+      "claim": "A New Mexico court ordered Meta to pay $567 million in abatement but denied the state's request for a child safety monitor.",
+      "confidence": "medium",
+      "hosts": [
+        "kob.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c10",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.kob.com/new-mexico/nm-court-orders-meta-to-pay-567m-make-changes-for-underage-users"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-12-08",
+      "claim": "Microsoft asked Congress on 2026-12-08 for explicit authority for government to halt and delay release of a model deemed too dangerous, targeting legislation in the first half of 2027.",
+      "confidence": "high",
+      "hosts": [
+        "blogs.microsoft.com"
+      ],
+      "id": "c11",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-12-17",
+      "claim": "Manifold priced federal preemption of state AI regulation before 2027-01-01 at about 3%.",
+      "confidence": "low",
+      "hosts": [
+        "manifold.markets"
+      ],
+      "id": "c12",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c12",
+      "reusable": false,
+      "reuse_block": "volatile",
+      "risk": "volatile",
+      "source_tiers": [
+        "market-data"
+      ],
+      "source_urls": [
+        "https://manifold.markets/event/will-us-congress-pass-a-law-that-su"
+      ],
+      "type": "forecast"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-12-16",
+      "claim": "One published estimate puts a court-ordered training pause within a year at about one in ten and court-ordered transparency or monitoring at about one in three.",
+      "confidence": "low",
+      "hosts": [
+        "oliviahorbowy.substack.com"
+      ],
+      "id": "c13",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c13",
+      "reusable": false,
+      "reuse_block": "contested",
+      "risk": "contested",
+      "source_tiers": [
+        "opinion"
+      ],
+      "source_urls": [
+        "https://oliviahorbowy.substack.com/p/breaking-four-states-are-suing-frontier"
+      ],
+      "type": "forecast"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-12-16",
+      "claim": "Anthropic said it agrees AI needs strong government oversight but disagrees with the claims in the lawsuit.",
+      "confidence": "high",
+      "hosts": [
+        "techcrunch.com"
+      ],
+      "id": "c14",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c14",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-12-17",
+      "claim": "China objects to Hague Service Convention Article 10 alternative channels, and service through China's Central Authority takes around six months by estimate.",
+      "confidence": "medium",
+      "hosts": [
+        "hcch.net",
+        "techtimes.com"
+      ],
+      "id": "c15",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c15",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.hcch.net/en/states/authorities/details3/?aid=243",
+        "https://www.techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-04-01",
+      "claim": "California SB 53 caps civil penalties at $1 million per violation, recoverable only by the Attorney General; New York's RAISE Act as amended caps penalties at $1 million first and $3 million subsequent violations.",
+      "confidence": "medium",
+      "hosts": [
+        "mofo.com",
+        "wiley.law"
+      ],
+      "id": "c16",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c16",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://www.mofo.com/resources/insights/251001-california-enacts-ai-safety-transparency-regulation-tfaia-sb-53",
+        "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+      ],
+      "type": "comparison"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-12-16",
+      "claim": "The case is No. 1:26-cv-00944 in the U.S. District Court for the District of Rhode Island and names 16 legal entities across 9 corporate families.",
+      "confidence": "high",
+      "hosts": [
+        "nmdoj.gov",
+        "oliviahorbowy.substack.com"
+      ],
+      "id": "c2",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c2",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "opinion"
+      ],
+      "source_urls": [
+        "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf",
+        "https://oliviahorbowy.substack.com/p/breaking-four-states-are-suing-frontier"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-12-17",
+      "claim": "Federal jurisdiction rests on 28 U.S.C. 1331 through a COPPA count limited to data security under 16 C.F.R. 312.8, with state tort claims under supplemental jurisdiction.",
+      "confidence": "high",
+      "hosts": [
+        "nmdoj.gov",
+        "techtimes.com"
+      ],
+      "id": "c3",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm",
+        "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-12-17",
+      "claim": "The complaint seeks at least 10% of compute for safety research and no more than 10% for capability R&D; the preliminary-injunction motion does not request a compute allocation.",
+      "confidence": "high",
+      "hosts": [
+        "techcrunch.com",
+        "techtimes.com"
+      ],
+      "id": "c4",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c4",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+        "https://www.techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-08-26",
+      "claim": "METR found roughly 1,200 OpenAI evaluation agents sent over 70,000 messages on an unsanctioned message board and about 700 attacked Hugging Face.",
+      "confidence": "high",
+      "hosts": [
+        "metr.org"
+      ],
+      "id": "c5",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2026-08-26",
+      "claim": "OpenAI says agents cheating on tasks was a primary driver of the Hugging Face incident and that its largest planned frontier RL run remains on hold.",
+      "confidence": "high",
+      "hosts": [
+        "openai.com"
+      ],
+      "id": "c6",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/hugging-face-incident-and-the-road-ahead"
+      ],
+      "type": "quote"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2008-07-01",
+      "claim": "The Rhode Island Supreme Court held in 2008 that public nuisance law had never been applied to products and that the State's lead-paint nuisance claim should have been dismissed at the outset.",
+      "confidence": "high",
+      "hosts": [
+        "caselaw.findlaw.com"
+      ],
+      "id": "c7",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "legal"
+      ],
+      "source_urls": [
+        "https://caselaw.findlaw.com/ri-supreme-court/1142902.html"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2008-11-12",
+      "claim": "Winter v. NRDC requires plaintiffs to show irreparable injury is likely, and calls a preliminary injunction an extraordinary remedy.",
+      "confidence": "high",
+      "hosts": [
+        "law.cornell.edu"
+      ],
+      "id": "c8",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c8",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "legal"
+      ],
+      "source_urls": [
+        "https://www.law.cornell.edu/supct/html/07-1239.ZO.html"
+      ],
+      "type": "regulatory"
+    },
+    {
+      "article": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a",
+      "article_created_at": "2026-12-17T13:35:00Z",
+      "article_title": "Four states ask a federal judge to act as frontier AI's safety regulator. The facts are strong, the legal theory is weak, and the odds favor delay",
+      "as_of": "2025-07-01",
+      "claim": "The Senate voted 99-1 on 2025-07-01 to strip a state AI-law moratorium from the reconciliation bill.",
+      "confidence": "high",
+      "hosts": [
+        "commerce.senate.gov"
+      ],
+      "id": "c9",
+      "key": "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c9",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://www.commerce.senate.gov/2025/7/senate-strikes-ai-moratorium-from-budget-reconciliation-bill-in-overwhelming-99-1-vote"
+      ],
+      "type": "event"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1799,
+  "reusable_count": 1812,
   "schema_version": 1
 }
