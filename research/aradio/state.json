@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T12:59:00Z",
-  "headline": "Four US states sue to block high-risk AI model releases until outside monitors approve them",
+  "updated_at": "2026-12-17T19:47:00Z",
+  "headline": "Anthropic publishes 270 agent-found biology conjectures with up to $100M for testing; Mistral returns to open weights; Meta opens voice API",
   "threads": [
     {
       "slug": "hyperscaler-capex-and-chip-selloff",
@@ -281,49 +281,6 @@
       ]
     },
     {
-      "slug": "openai-gpt-6-3-astra-launch",
-      "title": "OpenAI's GPT-6.3 Astra and its day-long persistent mode",
-      "status": "developing",
-      "importance": 5,
-      "first_seen": "2026-12-11T23:53:00Z",
-      "updated_at": "2026-12-11T23:53:00Z",
-      "now": "OpenAI released GPT-6.3 Astra in ChatGPT Work, Codex and the API at unchanged prices. A persistent mode lets it work on one request for hours, up to 24 hours in a Responses API beta. Plus, Pro and Business get 3x the usage of GPT-6.2 Astra. Benchmarks are OpenAI's own and unreproduced.",
-      "changed": "OpenAI launched GPT-6.3 Astra on Dec 11, confirmed by OpenAI, Sam Altman and Bloomberg, with a system card.",
-      "watch": "Independent Terminal-Bench, Arena and KernelBench results, and whether persistent-mode cost per task matches OpenAI's figures.",
-      "evidence": [
-        {
-          "url": "https://x.com/OpenAI/status/2131466959531442389",
-          "kind": "twitter",
-          "label": "@OpenAI on X (GPT-6.3 Astra launch)",
-          "at": "2026-12-11T23:00:00Z"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2131479599213351401",
-          "kind": "twitter",
-          "label": "@OpenAI on X (availability)",
-          "at": "2026-12-11T23:00:00Z"
-        },
-        {
-          "url": "https://x.com/btibor91/status/2131518975804948655",
-          "kind": "twitter",
-          "label": "@btibor91 on X (launch summary)",
-          "at": "2026-12-11T23:00:00Z"
-        },
-        {
-          "url": "https://x.com/business/status/2131509361612615942",
-          "kind": "twitter",
-          "label": "Bloomberg on X",
-          "at": "2026-12-11T23:00:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T23:53:00Z",
-          "change": "Created: OpenAI ships GPT-6.3 Astra with persistent mode, native audio/video input, 3x usage and unchanged API prices."
-        }
-      ]
-    },
-    {
       "slug": "anthropic-ipo-and-ai-funding",
       "title": "Anthropic's IPO filing and the race to fund the frontier labs",
       "status": "escalating",
@@ -431,6 +388,160 @@
         {
           "at": "2026-12-11T21:30:00Z",
           "change": "Dec 10: Decoder (Anthropic's corporate structure) and 20VC (OpenAI burn, Cognition $3B raise) episodes titled. No transcripts; still no S1 or listing."
+        }
+      ]
+    },
+    {
+      "slug": "ai-drug-discovery",
+      "title": "AI-driven biology: Claude Conjectures, OpenAI cryo-EM, Isomorphic",
+      "status": "developing",
+      "importance": 4,
+      "first_seen": "2026-11-12T18:39:00Z",
+      "updated_at": "2026-12-17T19:47:00Z",
+      "now": "Anthropic says swarms of Claude agents scanned public genomics data for two months and cut tens of thousands of candidates to 270 conjectures, with up to $100M in grants for experimental tests. Only four are validated. Earlier, OpenAI's CryoAnalysisBench claim was single-source.",
+      "changed": "Anthropic released the first several hundred Claude Conjectures, found by agent swarms in public genomics data, and offers up to $100M in grants to test them. Only four are experimentally validated.",
+      "watch": "Outside replications or refutations of the six highlighted untested conjectures, and the grant terms and first awards.",
+      "evidence": [
+        {
+          "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+          "kind": "twitter",
+          "label": "@AnthropicAI on X (Claude Conjectures)",
+          "at": "2026-12-17T19:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2133621909782986975",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X (paper summary)",
+          "at": "2026-12-17T19:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2133637559091912753",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X (paper excerpts)",
+          "at": "2026-12-17T19:00:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=MlasZDbo5YQ",
+          "kind": "podcast",
+          "label": "a16z (AI labs as drug companies)",
+          "at": "2026-12-10T15:37:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2131129311134650805",
+          "kind": "twitter",
+          "label": "@OpenAI on X (CryoAnalysisBench)",
+          "at": "2026-12-11T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/BioAIFrontier/status/2131237564749160787",
+          "kind": "twitter",
+          "label": "@BioAIFrontier on X (paper summary)",
+          "at": "2026-12-11T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2125334383490105601",
+          "kind": "twitter",
+          "label": "@OpenAI on X",
+          "at": "2026-11-24T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2125334392814051724",
+          "kind": "twitter",
+          "label": "@OpenAI on X (results)",
+          "at": "2026-11-24T23:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-12T18:39:00Z",
+          "change": "Created from No Priors: Isomorphic builds drugs in-house, no model license; ~$1.5B per drug; rat toxicity ~30% predictive; Anthropic SF wet lab noted."
+        },
+        {
+          "at": "2026-11-16T18:55:00Z",
+          "change": "Resolved after four quiet days; Isomorphic in-house design and the ~$1.5B-per-drug figures remain the last facts."
+        },
+        {
+          "at": "2026-11-25T03:10:00Z",
+          "change": "Reopened: OpenAI claims GPT-6.2 wet-lab protein and antibody binding; numbers are OpenAI's. a16z drug-discovery episode pending."
+        },
+        {
+          "at": "2026-12-08T18:12:00Z",
+          "change": "Went quiet: resolved automatically after 7 days without an update."
+        },
+        {
+          "at": "2026-12-11T05:49:00Z",
+          "change": "Dec 11: OpenAI and Ligo release CryoAnalysisBench; claims Astra built its own cryo-EM pipeline. Single-source."
+        },
+        {
+          "at": "2026-12-11T21:30:00Z",
+          "change": "Dec 10: a16z episode 'Why AI Labs Could Become Drug Companies' titled. No transcript."
+        },
+        {
+          "at": "2026-12-17T00:04:00Z",
+          "change": "Resolved: quiet since Dec 11; making room on the board."
+        },
+        {
+          "at": "2026-12-17T19:47:00Z",
+          "change": "Dec 17: Anthropic publishes 270 curated agent-found biology conjectures and a grant pool of up to $100M; four validated so far."
+        }
+      ]
+    },
+    {
+      "slug": "deepseek-v4-1-flash-open-weights",
+      "title": "DeepSeek's open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips",
+      "status": "developing",
+      "importance": 4,
+      "first_seen": "2026-12-14T13:57:00Z",
+      "updated_at": "2026-12-17T19:47:00Z",
+      "now": "DeepSeek released open-weight V4.1-Flash-1214, co-trained on Nvidia and Ascend chips, with its own benchmark gains. On Dec 17 Mistral followed with open-weight Mistral 5 Nano, 95B total and 7B active, and Flash, 422B and 24B, both with 1M-token context. Benchmarks are self-reported.",
+      "changed": "Mistral returned to open weights on Dec 17 with Mistral 5 Nano and Flash, pretrained with NVIDIA; Mistral's own cards claim Flash beats DeepSeek V4.1 Flash on a cyber index.",
+      "watch": "Independent evaluations of Mistral 5 and DeepSeek V4.1 Flash, the Mistral license terms for commercial resale, and which Nvidia parts DeepSeek used.",
+      "evidence": [
+        {
+          "url": "https://x.com/MistralAI/status/2133629913743663493",
+          "kind": "twitter",
+          "label": "@MistralAI on X (Mistral 5 release)",
+          "at": "2026-12-17T19:00:00Z"
+        },
+        {
+          "url": "https://x.com/MistralAI/status/2133584867233268201",
+          "kind": "twitter",
+          "label": "@MistralAI on X (weights)",
+          "at": "2026-12-17T19:00:00Z"
+        },
+        {
+          "url": "https://x.com/WorldofAINews/status/2133619812513251794",
+          "kind": "twitter",
+          "label": "@WorldofAINews on X (model cards)",
+          "at": "2026-12-17T19:00:00Z"
+        },
+        {
+          "url": "https://x.com/MikeBradleyAI/status/2132464765163405478",
+          "kind": "twitter",
+          "label": "@MikeBradleyAI on X (DeepSeek launch)",
+          "at": "2026-12-14T13:00:00Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2132454351193194836",
+          "kind": "twitter",
+          "label": "@jukan05 on X (Nvidia and Ascend training)",
+          "at": "2026-12-14T13:00:00Z"
+        },
+        {
+          "url": "https://x.com/mervenoyann/status/2132456307190022553",
+          "kind": "twitter",
+          "label": "@mervenoyann on X (Hugging Face)",
+          "at": "2026-12-14T13:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-14T13:57:00Z",
+          "change": "Created: DeepSeek releases open-weight V4.1-Flash-1214, trained on Nvidia and Ascend 950DT, with large agent-benchmark gains."
+        },
+        {
+          "at": "2026-12-17T19:47:00Z",
+          "change": "Dec 17: Mistral releases open-weight Nano (95B) and Flash (422B), jointly pretrained with NVIDIA; benchmarks are Mistral's own."
         }
       ]
     },
@@ -620,53 +731,28 @@
       ]
     },
     {
-      "slug": "deepseek-v4-1-flash-open-weights",
-      "title": "DeepSeek's open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips",
-      "status": "developing",
-      "importance": 4,
-      "first_seen": "2026-12-14T13:57:00Z",
-      "updated_at": "2026-12-14T13:57:00Z",
-      "now": "DeepSeek released V4.1-Flash-1214 on web, app and API, with MIT-licensed weights on Hugging Face. It says it was jointly trained on Nvidia and Ascend 950DT GPUs. DeepSeek's own table has Terminal-Bench 4.1 at 61.1, up from 39.2, and OSWorld V2.1 at 83.3, up from 74.9. API prices are unchanged.",
-      "changed": "DeepSeek launched the checkpoint on Dec 14. Multiple sources confirm the release; every benchmark number is DeepSeek's own. On its table it trails Claude Opus 5.5 and Kimi K3.1 Pro on Terminal-Bench.",
-      "watch": "Independent Terminal-Bench and OSWorld reruns, and whether DeepSeek says which Nvidia parts it used alongside Ascend 950DT.",
-      "evidence": [
-        {
-          "url": "https://x.com/MikeBradleyAI/status/2132464765163405478",
-          "kind": "twitter",
-          "label": "@MikeBradleyAI on X (DeepSeek launch)",
-          "at": "2026-12-14T13:00:00Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2132454351193194836",
-          "kind": "twitter",
-          "label": "@jukan05 on X (Nvidia and Ascend training)",
-          "at": "2026-12-14T13:00:00Z"
-        },
-        {
-          "url": "https://x.com/mervenoyann/status/2132456307190022553",
-          "kind": "twitter",
-          "label": "@mervenoyann on X (Hugging Face)",
-          "at": "2026-12-14T13:00:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-12-14T13:57:00Z",
-          "change": "Created: DeepSeek releases open-weight V4.1-Flash-1214, trained on Nvidia and Ascend 950DT, with large agent-benchmark gains."
-        }
-      ]
-    },
-    {
       "slug": "voice-and-video-model-launches",
       "title": "Realtime voice and video model launches: Google Gemini Live Duplex, Meta Muse Video 2",
       "status": "developing",
       "importance": 3,
       "first_seen": "2026-12-17T00:04:00Z",
-      "updated_at": "2026-12-17T00:04:00Z",
-      "now": "Google released Gemini Live Duplex 1, a full-duplex model that listens, watches a camera or screen and talks at once, plus Gemini Live 1 with 70+ languages. Meta released Muse Video 2 and Muse Image 2 in the Muse app and API. Ranking claims for both are unverified.",
-      "changed": "Dec 16: Google launched Gemini Live Duplex 1 and Gemini Live 1; Meta's Alexandr Wang launched Muse Video 2 and Muse Image 2. Releases are multi-source confirmed; rankings are not.",
-      "watch": "Third-party latency and interruption tests of Duplex 1, its move to general availability, independent video-arena scores and API pricing for Muse Video 2.",
+      "updated_at": "2026-12-17T19:47:00Z",
+      "now": "Google released Gemini Live Duplex 1, which debuted at the top of Artificial Analysis's speech index. Meta released Muse Video 2 and Muse Image 2, then on Dec 17 opened Muse Realtime Voice to developers. It ranks fifth at 86.6; one headline puts price at 2 cents a minute.",
+      "changed": "Meta opened its Muse Realtime Voice model to developers; it hands hard tasks to a reasoning backend while talking. Artificial Analysis ranks it fifth, below Google's Duplex 1.",
+      "watch": "Meta's published per-minute pricing against OpenAI and Google, and whether its delegation pattern holds on third-party agent backends.",
       "evidence": [
+        {
+          "url": "https://x.com/AIatMeta/status/2133626130967965841",
+          "kind": "twitter",
+          "label": "@AIatMeta on X (Muse Realtime Voice)",
+          "at": "2026-12-17T19:00:00Z"
+        },
+        {
+          "url": "https://x.com/alexandr_wang/status/2133624759003001014",
+          "kind": "twitter",
+          "label": "@alexandr_wang on X (Realtime Voice)",
+          "at": "2026-12-17T19:00:00Z"
+        },
         {
           "url": "https://x.com/GoogleDeepMind/status/2133291643482599751",
           "kind": "twitter",
@@ -696,6 +782,57 @@
         {
           "at": "2026-12-17T00:04:00Z",
           "change": "Created: Google ships Gemini Live Duplex 1 and Meta ships Muse Video 2 and Muse Image 2 on Dec 16."
+        },
+        {
+          "at": "2026-12-17T19:47:00Z",
+          "change": "Dec 17: Meta opens Muse Realtime Voice via its Model API; Artificial Analysis ranks it #5 at 86.6, cheaper than rivals."
+        }
+      ]
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-launch",
+      "title": "OpenAI's GPT-6.3 Astra and its day-long persistent mode",
+      "status": "resolved",
+      "importance": 5,
+      "first_seen": "2026-12-11T23:53:00Z",
+      "updated_at": "2026-12-17T19:47:00Z",
+      "now": "OpenAI released GPT-6.3 Astra in ChatGPT Work, Codex and the API at unchanged prices. A persistent mode lets it work on one request for hours, up to 24 hours in a Responses API beta. Plus, Pro and Business get 3x the usage of GPT-6.2 Astra. Benchmarks are OpenAI's own and unreproduced.",
+      "changed": "Launch absorbed; no new facts since Dec 11 and independent benchmark checks have not arrived.",
+      "watch": "Independent Terminal-Bench, Arena and KernelBench results, and whether persistent-mode cost per task matches OpenAI's figures.",
+      "evidence": [
+        {
+          "url": "https://x.com/OpenAI/status/2131466959531442389",
+          "kind": "twitter",
+          "label": "@OpenAI on X (GPT-6.3 Astra launch)",
+          "at": "2026-12-11T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2131479599213351401",
+          "kind": "twitter",
+          "label": "@OpenAI on X (availability)",
+          "at": "2026-12-11T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/btibor91/status/2131518975804948655",
+          "kind": "twitter",
+          "label": "@btibor91 on X (launch summary)",
+          "at": "2026-12-11T23:00:00Z"
+        },
+        {
+          "url": "https://x.com/business/status/2131509361612615942",
+          "kind": "twitter",
+          "label": "Bloomberg on X",
+          "at": "2026-12-11T23:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-11T23:53:00Z",
+          "change": "Created: OpenAI ships GPT-6.3 Astra with persistent mode, native audio/video input, 3x usage and unchanged API prices."
+        },
+        {
+          "at": "2026-12-17T19:47:00Z",
+          "change": "Resolved: GPT-6.3 Astra launch quiet since Dec 11; making room on the board."
         }
       ]
     },
@@ -807,98 +944,6 @@
         {
           "at": "2026-12-17T05:46:00Z",
           "change": "Went quiet: resolved automatically after 7 days without an update."
-        }
-      ]
-    },
-    {
-      "slug": "ai-drug-discovery",
-      "title": "AI drug discovery and structural biology: OpenAI, Isomorphic, cryo-EM",
-      "status": "resolved",
-      "importance": 3,
-      "first_seen": "2026-11-12T18:39:00Z",
-      "updated_at": "2026-12-17T00:04:00Z",
-      "now": "OpenAI and Ligo Biosciences released CryoAnalysisBench, 100 cryo-EM tasks. OpenAI says GPT-6.2 Astra wrote its own pipeline and rebuilt the 20S proteasome at 2.03 angstroms in about 3.5 hours, versus 2.10 for experts. Single-source; successes sit alongside substantial failures.",
-      "changed": "No new facts since the Dec 11 CryoAnalysisBench release and a title-only a16z episode.",
-      "watch": "Whether outside structural biologists rerun the benchmark and how failure rates compare with tools such as RELION.",
-      "evidence": [
-        {
-          "url": "https://www.youtube.com/watch?v=MlasZDbo5YQ",
-          "kind": "podcast",
-          "label": "a16z (AI labs as drug companies)",
-          "at": "2026-12-10T15:37:00Z"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2131129311134650805",
-          "kind": "twitter",
-          "label": "@OpenAI on X (CryoAnalysisBench)",
-          "at": "2026-12-11T05:00:00Z"
-        },
-        {
-          "url": "https://x.com/BioAIFrontier/status/2131237564749160787",
-          "kind": "twitter",
-          "label": "@BioAIFrontier on X (paper summary)",
-          "at": "2026-12-11T05:00:00Z"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2125334383490105601",
-          "kind": "twitter",
-          "label": "@OpenAI on X",
-          "at": "2026-11-24T23:00:00Z"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2125334392814051724",
-          "kind": "twitter",
-          "label": "@OpenAI on X (results)",
-          "at": "2026-11-24T23:00:00Z"
-        },
-        {
-          "url": "https://x.com/AndrewCurran_/status/2125336072389570726",
-          "kind": "twitter",
-          "label": "@AndrewCurran_ on X",
-          "at": "2026-11-24T23:00:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
-          "kind": "podcast",
-          "label": "a16z",
-          "at": "2026-11-23T15:30:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=IiKf3BgBezE",
-          "kind": "podcast",
-          "label": "No Priors",
-          "at": "2026-11-12T11:04:00Z",
-          "quote": "We are developing an AI-based drug design system ourselves and, in fact, we do not sell this model."
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-11-12T18:39:00Z",
-          "change": "Created from No Priors: Isomorphic builds drugs in-house, no model license; ~$1.5B per drug; rat toxicity ~30% predictive; Anthropic SF wet lab noted."
-        },
-        {
-          "at": "2026-11-16T18:55:00Z",
-          "change": "Resolved after four quiet days; Isomorphic in-house design and the ~$1.5B-per-drug figures remain the last facts."
-        },
-        {
-          "at": "2026-11-25T03:10:00Z",
-          "change": "Reopened: OpenAI claims GPT-6.2 wet-lab protein and antibody binding; numbers are OpenAI's. a16z drug-discovery episode pending."
-        },
-        {
-          "at": "2026-12-08T18:12:00Z",
-          "change": "Went quiet: resolved automatically after 7 days without an update."
-        },
-        {
-          "at": "2026-12-11T05:49:00Z",
-          "change": "Dec 11: OpenAI and Ligo release CryoAnalysisBench; claims Astra built its own cryo-EM pipeline. Single-source."
-        },
-        {
-          "at": "2026-12-11T21:30:00Z",
-          "change": "Dec 10: a16z episode 'Why AI Labs Could Become Drug Companies' titled. No transcript."
-        },
-        {
-          "at": "2026-12-17T00:04:00Z",
-          "change": "Resolved: quiet since Dec 11; making room on the board."
         }
       ]
     },
