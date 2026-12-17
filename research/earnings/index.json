@@ -1,8 +1,18 @@
 {
   "lane": "earnings",
   "schema": 1,
-  "count": 35,
+  "count": 36,
   "events": [
+    {
+      "file": "2026-12-17-MU-FY27Q1.md",
+      "date": "2026-12-17",
+      "ticker": "MU",
+      "period": "FY27Q1",
+      "issuer": "Micron Technology, Inc.",
+      "form": "8-K",
+      "accession": "0000723125-26-000042",
+      "transcript": false
+    },
     {
       "file": "2026-12-14-ORCL-FY27Q2.md",
       "date": "2026-12-14",
