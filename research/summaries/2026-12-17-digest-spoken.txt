@@ -1,0 +1,11 @@
+Speaker 1: Thursday, December seventeenth, twenty twenty-six.
+Speaker 2: [high_energy] Google just launched Gemini Titanium, a cyber model built only for vetted defenders, and it's already the most talked-about story among developers today.
+Speaker 1: The headline claim is that Titanium found more than [emphasis] one hundred zero-days [/emphasis], though that figure is self-reported by Google.
+Speaker 2: Worth noting that keeping it to vetted defenders shows Google treating offensive capability as the real risk here.
+Speaker 1: Google also has a legal story today, paying [emphasis] one billion dollars [/emphasis] to settle an FTC case over AI in kids' Search.
+Speaker 2: And on the policy front, four states are suing frontier labs, asking for safety monitors to be in place before models ship.
+Speaker 1: Some quick numbers now, starting with a report that OpenAI is looking to raise up to twenty billion dollars at a valuation of [emphasis] one point two five trillion dollars [/emphasis].
+Speaker 2: Then there's Anthropic, which reportedly runs about forty-three thousand agents next to roughly five thousand three hundred staff, [dramatic_pause] so the agents outnumber the people about eight to one.
+Speaker 1: Also trending today, developers are pointing AI at technical debt and cleaning up old codebases.
+Speaker 2: That could turn out to be one of the most practical uses of agents so far.
+Speaker 1: That is your ARA broadcast, full digest on GitHub.
