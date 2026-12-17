@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-17T06:33:00Z",
+  "updated_at": "2026-12-17T13:54:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -138,8 +138,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-17T13:54:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -166,8 +166,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-17T13:54:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -194,8 +194,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-17T13:54:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -389,8 +389,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-17T13:54:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -7051,202 +7051,6 @@
       },
       "excerpts": [],
       "description": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more."
-    },
-    {
-      "id": "invest-like-the-best:u6pCmQd0Wrg",
-      "show_id": "invest-like-the-best",
-      "show": "Invest Like the Best",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "The Kids’ Account That Could Save American Capitalism",
-      "url": "https://www.youtube.com/watch?v=u6pCmQd0Wrg",
-      "video_id": "u6pCmQd0Wrg",
-      "audio_url": null,
-      "published_at": "2026-11-17T10:24:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 5063,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": null,
-        "attempts": 0
-      },
-      "excerpts": [],
-      "description": "In this episode of Invest Like The Best, Patrick O'Shaughnessy sits down with Brad Gerstner, founder and CEO of Altimeter Capital and the force behind Invest America, and Geoffrey Canada, founder of Harlem Children's Zone, to unpack the children's investment accounts now known as Trump accounts. Geoffrey explains why decades of getting kids to college convinced him education isn't enough without capital, and why he worries about a country where parents sacrifice and their kids still fall behind. Brad walks"
-    },
-    {
-      "id": "google-developers:aRIFzzr_Mi0",
-      "show_id": "google-developers",
-      "show": "Google for Developers",
-      "kind": "video",
-      "priority": "P2",
-      "tags": [
-        "official",
-        "developer"
-      ],
-      "title": "EmbeddingGemma 2: How natively multimodal embeddings work",
-      "url": "https://www.youtube.com/watch?v=aRIFzzr_Mi0",
-      "video_id": "aRIFzzr_Mi0",
-      "audio_url": null,
-      "published_at": "2026-11-17T10:24:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 301,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": null,
-        "attempts": 0
-      },
-      "excerpts": [],
-      "description": "Learn how EmbeddingGemma 2, Google's open, lightweight multimodal embedding model, maps text, code, images, video, and audio into a single, unified embedding space. The video covers: * How modality-specific encoders and a bidirectional transformer turn multimodal data into a single representation. * The two-stage training recipe: initializing from Gemma 4 and distilling from Gemini Embedding 2, then finetuning with contrastive and spread-out losses. * Efficiency techniques for running in resource-constrained environments. Have questions? Drop them in the comments. 🔗Resources: Speakers:"
-    },
-    {
-      "id": "openai:xkeXefmxArU",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Making marketing feel local across 40 markets | Revolut’s Kim Maniovich",
-      "url": "https://www.youtube.com/watch?v=xkeXefmxArU",
-      "video_id": "xkeXefmxArU",
-      "audio_url": null,
-      "published_at": "2026-11-17T09:17:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T13:47:00Z",
-      "duration_s": 129,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-18T03:50:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "A campaign that works in one market can need a different approach in the next. Kim Maniovich, Global Head of Business Marketing at Revolut, shares how her team uses AI to understand local differences and tailor campaigns faster. She also explains why she asks her team to challenge an answer even when it sounds convincing."
-    },
-    {
-      "id": "openai:hAASMPKkaXA",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Making seven years of design documentation AI-readable in a day | Revolut’s Dmytro Pavlov",
-      "url": "https://www.youtube.com/watch?v=hAASMPKkaXA",
-      "video_id": "hAASMPKkaXA",
-      "audio_url": null,
-      "published_at": "2026-11-17T09:17:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T13:47:00Z",
-      "duration_s": 139,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-17T13:47:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Revolut’s designers had spent seven years documenting how their design system works. Senior Designer Dmytro Pavlov shares how his team used Codex to turn that material into a format AI could read in a single day. Along the way, they spotted gaps in their templates and made the guidance clearer for the designers who use it."
-    },
-    {
-      "id": "openai:ZIpm-0RczCk",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "How Revolut’s lean teams take on bigger challenges with OpenAI",
-      "url": "https://www.youtube.com/watch?v=ZIpm-0RczCk",
-      "video_id": "ZIpm-0RczCk",
-      "audio_url": null,
-      "published_at": "2026-11-17T09:17:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T13:47:00Z",
-      "duration_s": 163,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-17T13:47:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "What can one engineer build when a project looks like it needs a whole team? At Revolut, an engineer used Codex to build an internal code review service himself. Its designers used Codex to turn seven years of design documentation into a format AI could read in a single day. OpenAI also helps Revolut’s financial crime team investigate flagged payments and respond faster to make shopping safer."
-    },
-    {
-      "id": "openai:R_sl8zEp9ng",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "How one engineer built a code review service with Codex | Revolut’s Dmitry Pitik",
-      "url": "https://www.youtube.com/watch?v=R_sl8zEp9ng",
-      "video_id": "R_sl8zEp9ng",
-      "audio_url": null,
-      "published_at": "2026-11-17T09:17:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T13:47:00Z",
-      "duration_s": 120,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-17T13:47:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Dmitry Pitik thought he’d need a team of developers to build Revolut’s internal code review service. In this film, the Senior Platform Engineer explains how he broke the design into tasks, assigned them to Codex agents working in parallel and reviewed the code himself. That gave him more time for the engineering decisions he wanted to get right."
-    },
-    {
-      "id": "openai:-O0tMcyH4Wo",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Faster fraud response for safer shopping | Revolut’s David Abitbol",
-      "url": "https://www.youtube.com/watch?v=-O0tMcyH4Wo",
-      "video_id": "-O0tMcyH4Wo",
-      "audio_url": null,
-      "published_at": "2026-11-17T09:17:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T13:47:00Z",
-      "duration_s": 134,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-17T13:47:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "OpenAI helps Revolut’s financial crime team investigate flagged payments and respond faster to make shopping safer. David Abitbol, AI Lead at Revolut, explains how his team tests AI systems before putting them to work. He also shares how Codex gives engineers more time to weigh up different designs and decide what to build."
     }
   ]
 }
