@@ -1,33 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "infra",
-    "delivered_at": "2026-06-04 04:00 UTC",
-    "headline": "BROADCOM Q2 AI SEMI REVENUE +143% TO $10.8B BUT FALLS SHORT; HOCK TAN HOLDS $100B+ TARGET INSTEAD OF RAISING",
-    "source": "@TopStockAlerts1",
-    "source_file": "research/summaries/2026-06-04-twitter-04h-headlines.json",
-    "url": "https://x.com/TopStockAlerts1/status/2062351062074318873"
-  },
-  {
-    "backfilled": true,
-    "category": "infra",
-    "delivered_at": "2026-06-04 04:00 UTC",
-    "headline": "CLOUDFLARE PARTNERS WITH XAI \u2014 GROK LLM, IMAGE, AUDIO AND VIDEO MODELS NOW LIVE ON CLOUDFLARE AI GATEWAY",
-    "source": "@AiToolsRecap",
-    "source_file": "research/summaries/2026-06-04-twitter-04h-headlines.json",
-    "url": "https://x.com/AiToolsRecap/status/2062392993164972480"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-04 04:00 UTC",
-    "headline": "META WEIGHS UP TO $199.99/MO FOR 'HATCH' CONSUMER AI AGENT, RUNNING ON ITS OWN MUSE SPARK MODEL \u2014 THE INFORMATION",
-    "source": "@JGidel4",
-    "source_file": "research/summaries/2026-06-04-twitter-04h-headlines.json",
-    "url": "https://x.com/JGidel4/status/2062360036190376378"
-  },
-  {
-    "backfilled": true,
     "category": "business",
     "delivered_at": "2026-06-04 07:00 UTC",
     "headline": "THE INFORMATION: OPENAI TO FOLD CODEX INTO CHATGPT AS 'SUPER APP,' SHIPPING WITHIN WEEKS",
@@ -23022,5 +22995,26 @@
     "headline": "SPACEX CO-DESIGNING CUSTOM AI CHIP WITH BROADCOM, TSMC-BUILT, PRODUCTION AS EARLY AS MID-2028 \u2014 REUTERS",
     "source": "@MertOnMarkets",
     "url": "https://x.com/MertOnMarkets/status/2133327660994453902"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-17 12:52:08 UTC",
+    "headline": "FOUR STATES SUE 9 AI DEVELOPERS, SEEK COURT MONITORS AND GATE ON HIGH-RISK MODEL RELEASES",
+    "source": "@hualulinyun",
+    "url": "https://x.com/hualulinyun/status/2133539384926294315"
+  },
+  {
+    "category": "business",
+    "delivered_at": "2026-12-17 12:52:08 UTC",
+    "headline": "ALIBABA MODEL-SERVICES ARR TOPS \u00a530B, HITTING FISCAL-YEAR TARGET THREE MONTHS EARLY",
+    "source": "@econographs",
+    "url": "https://x.com/econographs/status/2133532901471854855"
+  },
+  {
+    "category": "policy",
+    "delivered_at": "2026-12-17 12:52:08 UTC",
+    "headline": "HOUSE DEMOCRATS' AI BILL OF RIGHTS BACKS MANDATORY PRE-RELEASE SAFETY REVIEWS FOR FRONTIER MODELS",
+    "source": "@DawnLrps",
+    "url": "https://x.com/DawnLrps/status/2133531353769476534"
   }
 ]
