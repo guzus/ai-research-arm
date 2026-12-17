@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-17T19:16:00Z",
+  "updated_at": "2026-12-17T23:51:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -136,8 +136,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-17T23:51:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -164,8 +164,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-17T23:51:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -192,8 +192,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-17T23:51:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -219,8 +219,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-17T23:51:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -7130,148 +7130,6 @@
       },
       "excerpts": [],
       "description": "Dev Ittycheria ran MongoDB for 11 years, took it from about $35 million in revenue to more than $2.3 billion, and retired. Ten months later his successor left, and within a week Dev was back in the chair. Since we recorded this, I’ve announced that I’m going back to HubSpot as CEO in addition to my work at Sequoia, so I’ve been replaying his advice with a lot more at stake. The center of this conversation is Dev’s definition of"
-    },
-    {
-      "id": "twiml:WFXlWYCXiTk",
-      "show_id": "twiml",
-      "show": "The TWIML AI Podcast",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "research"
-      ],
-      "title": "Which Agent Tasks Actually Need a Frontier Model?",
-      "url": "https://www.youtube.com/watch?v=WFXlWYCXiTk",
-      "video_id": "WFXlWYCXiTk",
-      "audio_url": null,
-      "published_at": "2026-11-17T22:53:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-18T13:23:00Z",
-      "duration_s": 3468,
-      "transcript": {
-        "available": true,
-        "source": "youtube_captions",
-        "words": 10192,
-        "checked_at": "2026-11-18T13:23:00Z",
-        "attempts": 1
-      },
-      "excerpts": [
-        {
-          "text": "I think we we saw the numbers from like 20x to 50x more for agents on the token consumption. So even the uh per token price goes down when you have a 50x increase in the usage the total bill is going to be up. So I think that that is the reality that our customers are facing today.",
-          "at_s": 247,
-          "url": "https://www.youtube.com/watch?v=WFXlWYCXiTk&t=247s"
-        },
-        {
-          "text": "I know that's a kind of a big open-ended question, but so you you first you need to understand at a very granular level what's happening for the token spend. You cannot just say I'm I spend you know $10 million on token spend.",
-          "at_s": 695,
-          "url": "https://www.youtube.com/watch?v=WFXlWYCXiTk&t=695s"
-        },
-        {
-          "text": "GPU optimization like you you know whether you buy private cloud AI or you you know get GPUs from wherever you get GPUs you stand them up you know just doing that doesn't necessarily make your inference cheaper you you have to to kind of optimize this system that you have against your workloads like how should folks think about",
-          "at_s": 1197,
-          "url": "https://www.youtube.com/watch?v=WFXlWYCXiTk&t=1197s"
-        },
-        {
-          "text": "It it we we calculate based on like a 60 70% utilization. uh we we still get the ROI compared to the frontier or the public models. That strikes me as quite a bit lower than like traditional a traditional cloud ROI model where you would need utilization to be a bit higher to get ROI.",
-          "at_s": 1422,
-          "url": "https://www.youtube.com/watch?v=WFXlWYCXiTk&t=1422s"
-        },
-        {
-          "text": "I would say like let's do a cost calculation right to to really see the the ROI between a exact same model or exact GPU on a cloud or on prem and then look at the 5year ROI or a three year ROI on that and you'll see the difference right like that's that's kind of the starting point of",
-          "at_s": 2590,
-          "url": "https://www.youtube.com/watch?v=WFXlWYCXiTk&t=2590s"
-        },
-        {
-          "text": "So uh the the customers buying u HP private cloud AI they the majority I would say the large number is using that for as a shared in shared inferencing capability for the whole organization. So they can so their version of my HPE or Exactly. my customer GPT whatever. Right. Right.",
-          "at_s": 3106,
-          "url": "https://www.youtube.com/watch?v=WFXlWYCXiTk&t=3106s"
-        }
-      ],
-      "description": "An AI agent can make many model calls to finish a single job. Some need frontier reasoning. Others can run on an open-weight model, and some involve data that has to stay in-house. How do you decide which inference to buy and which to run yourself? Sadeepa Wijesekara, who leads engineering for HPE Private Cloud AI, joins Sam Charrington to discuss how enterprises make those decisions. They get into what it takes to see the cost of individual calls, how"
-    },
-    {
-      "id": "ai-daily-brief:X8Nfe1smEYI",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "5 Questions Shaping AI This Week",
-      "url": "https://www.youtube.com/watch?v=X8Nfe1smEYI",
-      "video_id": "X8Nfe1smEYI",
-      "audio_url": null,
-      "published_at": "2026-11-17T22:53:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-18T13:23:00Z",
-      "duration_s": 1709,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-18T13:23:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Anthropic’s IPO could change how Wall Street judges the entire AI industry, while the fight over Jensen Huang’s future could reshape its most important chipmaker. NLW breaks down five questions defining the week: how Anthropic’s debut will land, whether OpenAI will release a new model, whether Huang can return to Nvidia, how far the political fallout will spread, and whether Congress will tighten chip export controls. The AI Daily Brief helps you understand the most important news and discussions in"
-    },
-    {
-      "id": "all-in:1bR0gtecoHU",
-      "show_id": "all-in",
-      "show": "All-In Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Databricks CEO: AGI Is Already Here, Why Companies Are Behind, and the Superintelligence Debate",
-      "url": "https://www.youtube.com/watch?v=1bR0gtecoHU",
-      "video_id": "1bR0gtecoHU",
-      "audio_url": null,
-      "published_at": "2026-11-17T22:18:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T22:36:00Z",
-      "duration_s": 3726,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-18T13:23:00Z",
-        "attempts": 3
-      },
-      "excerpts": [],
-      "description": "Ali Ghodsi joins the show: Databricks’ early bets on cloud, AI, and open source Is AGI Already Here? Why Enterprise AI Is Falling Behind Live Demo: How Databricks Uses Agentic AI For Efficiency Databricks IPO: The Case for Staying Private RSI, Cyber Risk & the Doom Debate Thanks to our partner for making this possible: Airwallex is a leading global payments and financial platform for modern businesses, offering trusted solutions to manage everything from business accounts, payments,"
-    },
-    {
-      "id": "twiml:wHc_AGPsAzk",
-      "show_id": "twiml",
-      "show": "The TWIML AI Podcast",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "research"
-      ],
-      "title": "How HPE Decides When a Smaller AI Model Can Do the Job",
-      "url": "https://www.youtube.com/watch?v=wHc_AGPsAzk",
-      "video_id": "wHc_AGPsAzk",
-      "audio_url": null,
-      "published_at": "2026-11-17T21:06:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T22:36:00Z",
-      "duration_s": 1332,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-18T13:23:00Z",
-        "attempts": 2
-      },
-      "excerpts": [],
-      "description": "How do you keep AI spending under control as agents consume more tokens, while giving teams room to experiment and keeping the quality of the work high? In this TWIML Briefing Room episode, Sam Charrington talks with Dan Waibel, HPE’s Global Chief Data and AI Officer, about how HPE is managing that trade-off across its own business. Waibel explains how HPE uses token usage data and quality evaluations to decide which models handle which jobs, where running inference in-house makes"
     }
   ]
 }
