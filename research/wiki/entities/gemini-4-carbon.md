@@ -6,8 +6,9 @@ aliases: ["Gemini 4 Carbon", "4 Carbon", "gemini-4-carbon"]
 tags: [model-release, google-deepmind, frontier-model, fairwind, cyber-defense, pricing]
 description: Google's Gemini 4 frontier SKU after Argon; Fairwind-gated, AA Intelligence Index v5 59 and #1 Text Arena (1528), $2/$10.
 created_at: 2026-10-29
-timestamp: 2026-10-29T00:00:00Z
+timestamp: 2026-12-17T00:00:00Z
 sources:
+  - {title: "ARA daily digest 2026-12-17", path: research/digest/2026-12-17-digest.md}
   - {title: "ARA daily digest 2026-10-29", path: research/digest/2026-10-29-digest.md}
   - {title: "ARA model ticket — Gemini 4 Argon", path: research/models/tickets/google-gemini-4-2026-09.md}
 ---
@@ -25,6 +26,10 @@ Technica; ARA daily digest 2026-10-29).
 The October 10–13 "Carbon checkpoint" notes on the Argon ticket and
 wiki page are this artifact. Keep Argon on [[gemini-4-argon]]; this
 page is the shipped Carbon SKU.
+
+On 2026-12-16 Google added the dedicated cyber model [[gemini-titanium]]
+behind a new Fairwind Beacon tier, extending the same gating pattern
+(ARA daily digest 2026-12-17).
 
 ## Why it matters
 

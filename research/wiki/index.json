@@ -121,6 +121,7 @@
         "gemini-3-8-flash",
         "gemini-4-argon",
         "gemini-4-carbon",
+        "gemini-titanium",
         "goodfire",
         "google",
         "gpt-5-6",
@@ -525,7 +526,8 @@
         "open-weights",
         "qwen-3-8-max",
         "qwen-image-2-1",
-        "seedance-2-5"
+        "seedance-2-5",
+        "state-ag-frontier-ai-suit"
       ],
       "market": {
         "ticker": "BABA",
@@ -880,6 +882,7 @@
         "salesforce",
         "sk-telecom",
         "spacex",
+        "state-ag-frontier-ai-suit",
         "taalas",
         "thinking-machines",
         "verification-bottleneck",
@@ -1260,7 +1263,8 @@
         "eu-ai-regulation",
         "federal-ai-policy",
         "openai",
-        "seedance-2-5"
+        "seedance-2-5",
+        "state-ag-frontier-ai-suit"
       ]
     },
     {
@@ -1468,6 +1472,7 @@
         "gemini-3-5-flash",
         "gemini-3-8-flash",
         "gemini-4-argon",
+        "gemini-titanium",
         "gpt-5-6",
         "harvey",
         "jev",
@@ -2222,6 +2227,7 @@
         "qwen-3-8-max",
         "soofi-s-30b-a3b",
         "spacex",
+        "state-ag-frontier-ai-suit",
         "tencent-hunyuan-hy3",
         "thinking-machines",
         "zhipu-glm-5-2"
@@ -2649,11 +2655,13 @@
         "california-ai-regulation",
         "federal-ai-policy",
         "google",
+        "google-ftc-kids-search-settlement",
         "minimax-h3",
         "mistral",
         "mistral-shieldstral",
         "openai",
         "seedance-2-5",
+        "state-ag-frontier-ai-suit",
         "xai"
       ],
       "translations": {
@@ -2845,6 +2853,7 @@
         "evo-genome-models",
         "gemini-4-argon",
         "google",
+        "google-ftc-kids-search-settlement",
         "gpt-5-6",
         "groq",
         "hugging-face",
@@ -2865,6 +2874,7 @@
         "safe-ai-act",
         "sk-telecom",
         "soofi-s-30b-a3b",
+        "state-ag-frontier-ai-suit",
         "step-5-preview",
         "trace-act",
         "unitree",
@@ -3279,6 +3289,7 @@
         "gemini-3-8-live",
         "gemini-4-argon",
         "gemini-4-carbon",
+        "gemini-titanium",
         "google",
         "meta",
         "muse-code",
@@ -3393,8 +3404,8 @@
       "summary": "Google's Gemini 4 frontier SKU after Argon; Fairwind-gated, AA Intelligence Index v5 59 and",
       "description": "Google's Gemini 4 frontier SKU after Argon; Fairwind-gated, AA Intelligence Index v5 59 and",
       "created_at": "2026-10-29",
-      "updated_at": "2026-10-29",
-      "timestamp": "2026-10-29T00:00:00Z",
+      "updated_at": "2026-12-17",
+      "timestamp": "2026-12-17T00:00:00Z",
       "file": "entities/gemini-4-carbon.md",
       "aliases": [
         "Gemini 4 Carbon",
@@ -3407,6 +3418,7 @@
         "claude-opus-5-5",
         "gemini-3-8-flash",
         "gemini-4-argon",
+        "gemini-titanium",
         "google",
         "gpt-6",
         "open-weights"
@@ -3415,6 +3427,7 @@
         "claude-opus-5-5",
         "gdpx",
         "gemini-4-argon",
+        "gemini-titanium",
         "google"
       ]
     },
@@ -3450,6 +3463,41 @@
         "google",
         "meta",
         "openai"
+      ]
+    },
+    {
+      "slug": "gemini-titanium",
+      "title": "Gemini Titanium",
+      "type": "entity",
+      "tags": [
+        "model-release",
+        "google-deepmind",
+        "cyber-defense",
+        "fairwind",
+        "gated-access"
+      ],
+      "summary": "Google DeepMind's dedicated security model (2026-12-16), available only to vetted defenders through a new Fairwind Beacon tier; benchmark claims are all self-reported.",
+      "description": "Google DeepMind's dedicated security model (2026-12-16), available only to vetted defenders through a new Fairwind Beacon tier; benchmark claims are all self-reported.",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "timestamp": "2026-12-17T00:00:00Z",
+      "file": "entities/gemini-titanium.md",
+      "aliases": [
+        "Gemini Titanium",
+        "Titanium",
+        "Fairwind Beacon",
+        "Fairwind Beacon tier"
+      ],
+      "outbound": [
+        "agentic-ai-security",
+        "claude-fable-5",
+        "gemini-3-8-flash",
+        "gemini-4-carbon",
+        "google",
+        "gpt-6-cyber"
+      ],
+      "inbound": [
+        "gemini-4-carbon"
       ]
     },
     {
@@ -3678,8 +3726,10 @@
         "gemini-3-8-live",
         "gemini-4-argon",
         "gemini-4-carbon",
+        "gemini-titanium",
         "gemini-transcribe-1",
         "gemma-4",
+        "google-ftc-kids-search-settlement",
         "lyria-4",
         "matrix-multiplication-exponent",
         "moonshot-kimi-k3",
@@ -3692,6 +3742,7 @@
         "openai",
         "reddit",
         "seedance-2-5",
+        "state-ag-frontier-ai-suit",
         "verification-bottleneck",
         "volta-infra",
         "zawinskis-law-of-multiagents"
@@ -3702,6 +3753,39 @@
         "symbol": "NASDAQ:GOOGL",
         "provider": "yahoo"
       }
+    },
+    {
+      "slug": "google-ftc-kids-search-settlement",
+      "title": "Google FTC kids' Search settlement",
+      "type": "theme",
+      "tags": [
+        "policy",
+        "regulation",
+        "ftc",
+        "children",
+        "ai-overviews",
+        "search"
+      ],
+      "summary": "Google pays $1B to settle an FTC complaint (filed 2026-12-16) that it added AI to Search for children without parental opt-out; schools and parents get a Search version without AI Overviews or AI Mode.",
+      "description": "Google pays $1B to settle an FTC complaint (filed 2026-12-16) that it added AI to Search for children without parental opt-out; schools and parents get a Search version without AI Overviews or AI Mode.",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "timestamp": "2026-12-17T00:00:00Z",
+      "file": "themes/google-ftc-kids-search-settlement.md",
+      "aliases": [
+        "Google FTC settlement",
+        "FTC children's AI case",
+        "Google $1B FTC settlement"
+      ],
+      "outbound": [
+        "eu-ai-regulation",
+        "federal-ai-policy",
+        "google",
+        "state-ag-frontier-ai-suit"
+      ],
+      "inbound": [
+        "state-ag-frontier-ai-suit"
+      ]
     },
     {
       "slug": "gpt-5-6",
@@ -3883,7 +3967,9 @@
         "gpt-6",
         "openai"
       ],
-      "inbound": []
+      "inbound": [
+        "gemini-titanium"
+      ]
     },
     {
       "slug": "groq",
@@ -4481,11 +4567,13 @@
         "muse-ember",
         "muse-glimmer",
         "muse-spark-open",
+        "muse-video-2",
         "muse-wonder",
         "nvidia",
         "open-weights",
         "openai",
         "reflection-ai",
+        "state-ag-frontier-ai-suit",
         "verification-bottleneck",
         "volta-infra"
       ],
@@ -4715,6 +4803,7 @@
       "inbound": [
         "minimax-m3",
         "minimax-m3-1-flash",
+        "muse-video-2",
         "open-weights"
       ]
     },
@@ -5298,6 +5387,7 @@
         "muse-ember",
         "muse-glimmer",
         "muse-spark-open",
+        "muse-video-2",
         "muse-wonder",
         "open-weights",
         "verification-bottleneck"
@@ -5327,8 +5417,8 @@
       "summary": "Meta's smallest Muse model; Ember 1.1 arrived a month after 1.0, claiming better agent, coding and multimodal results at about half the cost per task.",
       "description": "Meta's smallest Muse model; Ember 1.1 arrived a month after 1.0, claiming better agent, coding and multimodal results at about half the cost per task.",
       "created_at": "2026-12-09",
-      "updated_at": "2026-12-09",
-      "timestamp": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-17",
+      "timestamp": "2026-12-17T00:00:00Z",
       "file": "entities/muse-ember.md",
       "aliases": [
         "Muse Ember 1.1",
@@ -5340,9 +5430,12 @@
         "muse-code",
         "muse-glimmer",
         "muse-spark-open",
+        "muse-video-2",
         "muse-wonder"
       ],
-      "inbound": []
+      "inbound": [
+        "muse-video-2"
+      ]
     },
     {
       "slug": "muse-glimmer",
@@ -5380,6 +5473,7 @@
         "meta",
         "muse-ember",
         "muse-spark-open",
+        "muse-video-2",
         "muse-wonder",
         "nvidia",
         "open-weights"
@@ -5442,9 +5536,47 @@
         "muse-code",
         "muse-ember",
         "muse-glimmer",
+        "muse-video-2",
         "muse-wonder",
         "open-weights",
         "reflection-ai"
+      ]
+    },
+    {
+      "slug": "muse-video-2",
+      "title": "Muse Video 2 and Image 2",
+      "type": "entity",
+      "tags": [
+        "meta",
+        "muse",
+        "video-generation",
+        "image-generation",
+        "multimodal"
+      ],
+      "summary": "Meta's Muse Video 2 and Muse Image 2 (2026-12-16); Video 2 generates, extends and edits clips with audio made alongside the picture, rolling out across Meta's apps and API.",
+      "description": "Meta's Muse Video 2 and Muse Image 2 (2026-12-16); Video 2 generates, extends and edits clips with audio made alongside the picture, rolling out across Meta's apps and API.",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "timestamp": "2026-12-17T00:00:00Z",
+      "file": "entities/muse-video-2.md",
+      "aliases": [
+        "Muse Video 2",
+        "Muse Image 2",
+        "Meta Muse Video 2",
+        "Meta Muse Image 2"
+      ],
+      "outbound": [
+        "meta",
+        "minimax-h3",
+        "muse-code",
+        "muse-ember",
+        "muse-glimmer",
+        "muse-spark-open",
+        "muse-wonder",
+        "seedance-2-5"
+      ],
+      "inbound": [
+        "muse-ember"
       ]
     },
     {
@@ -5489,6 +5621,7 @@
         "muse-ember",
         "muse-glimmer",
         "muse-spark-open",
+        "muse-video-2",
         "step-5-preview",
         "verification-bottleneck"
       ]
@@ -6317,6 +6450,7 @@
         "sakana-ai",
         "salesforce",
         "spacex",
+        "state-ag-frontier-ai-suit",
         "thinking-machines",
         "verification-bottleneck",
         "weight-space-programming",
@@ -7150,7 +7284,8 @@
       ],
       "inbound": [
         "california-ai-regulation",
-        "eu-ai-regulation"
+        "eu-ai-regulation",
+        "muse-video-2"
       ]
     },
     {
@@ -7307,6 +7442,7 @@
         "neocloud",
         "nvidia",
         "openai",
+        "state-ag-frontier-ai-suit",
         "volta-infra",
         "xai"
       ],
@@ -7325,6 +7461,45 @@
           "credit": "Steve Jurvetson / Wikimedia Commons (CC BY 2.0)",
           "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_ignition_during_IFT-5.jpg"
         }
+      ]
+    },
+    {
+      "slug": "state-ag-frontier-ai-suit",
+      "title": "State suit over \"high-risk AI\"",
+      "type": "theme",
+      "tags": [
+        "policy",
+        "litigation",
+        "state-attorneys-general",
+        "frontier-ai",
+        "safety"
+      ],
+      "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico (2026-12-16) seek a preliminary injunction against the frontier labs over \"high-risk AI\", asking for third-party assessors and 10% of compute on safety, not damages.",
+      "description": "Rhode Island, Kentucky, New Hampshire and New Mexico (2026-12-16) seek a preliminary injunction against the frontier labs over \"high-risk AI\", asking for third-party assessors and 10% of compute on safety, not damages.",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "timestamp": "2026-12-17T00:00:00Z",
+      "file": "themes/state-ag-frontier-ai-suit.md",
+      "aliases": [
+        "four-state frontier AI lawsuit",
+        "ultrahazardous AI suit",
+        "Rhode Island frontier AI suit"
+      ],
+      "outbound": [
+        "alibaba",
+        "anthropic",
+        "california-ai-regulation",
+        "deepseek",
+        "eu-ai-regulation",
+        "federal-ai-policy",
+        "google",
+        "google-ftc-kids-search-settlement",
+        "meta",
+        "openai",
+        "spacex"
+      ],
+      "inbound": [
+        "google-ftc-kids-search-settlement"
       ]
     },
     {
@@ -8370,6 +8545,8 @@
     "fable 5": "claude-fable-5",
     "fable 5.1": "claude-fable-5",
     "facebook": "meta",
+    "fairwind beacon": "gemini-titanium",
+    "fairwind beacon tier": "gemini-titanium",
     "fascsa": "federal-ai-policy",
     "federal acquisition supply chain security act": "federal-ai-policy",
     "federal ai executive order": "federal-ai-policy",
@@ -8392,10 +8569,12 @@
     "flashprove": "anthropic",
     "flung 8b": "black-forest-labs",
     "flux": "black-forest-labs",
+    "four-state frontier ai lawsuit": "state-ag-frontier-ai-suit",
     "fractile": "fractile",
     "fractile systems": "fractile",
     "frontier deployed engineers": "anthropic",
     "frontier-lab-financing": "frontier-lab-financing",
+    "ftc children's ai case": "google-ftc-kids-search-settlement",
     "fugu": "sakana-ai",
     "fugu max": "sakana-ai",
     "fugu max v2": "sakana-ai",
@@ -8432,6 +8611,7 @@
     "gemini robotics 2": "google",
     "gemini robotics er 2": "google",
     "gemini spark": "gemini-spark",
+    "gemini titanium": "gemini-titanium",
     "gemini transcribe": "gemini-transcribe-1",
     "gemini transcribe live 1": "gemini-transcribe-1",
     "gemini-3-1-flash-lite-image": "nano-banana-2-lite",
@@ -8447,6 +8627,7 @@
     "gemini-4-carbon": "gemini-4-carbon",
     "gemini-nano-banana-2.1": "google",
     "gemini-spark": "gemini-spark",
+    "gemini-titanium": "gemini-titanium",
     "gemini-transcribe-1": "gemini-transcribe-1",
     "gemma": "gemma-4",
     "gemma 4": "gemma-4",
@@ -8469,14 +8650,17 @@
     "goodfire": "goodfire",
     "goodfire ai": "goodfire",
     "google": "google",
+    "google $1b ftc settlement": "google-ftc-kids-search-settlement",
     "google ai mode": "google",
     "google ai studio": "google",
     "google deepmind": "google",
+    "google ftc settlement": "google-ftc-kids-search-settlement",
     "google gemini spark": "gemini-spark",
     "google home mcp": "google",
     "google lyria 4": "lyria-4",
     "google pics": "google",
     "google workspace mcp": "google",
+    "google-ftc-kids-search-settlement": "google-ftc-kids-search-settlement",
     "gpt 5.6": "gpt-5-6",
     "gpt 6": "gpt-6",
     "gpt 6 cyber": "gpt-6-cyber",
@@ -8647,7 +8831,9 @@
     "meta muse code": "muse-code",
     "meta muse ember": "muse-ember",
     "meta muse glimmer": "muse-glimmer",
+    "meta muse image 2": "muse-video-2",
     "meta muse spark open": "muse-spark-open",
+    "meta muse video 2": "muse-video-2",
     "meta muse wonder": "muse-wonder",
     "meta one": "meta",
     "meta platforms": "meta",
@@ -8713,18 +8899,21 @@
     "muse ember 1.1": "muse-ember",
     "muse gadgets": "meta",
     "muse glimmer": "muse-glimmer",
+    "muse image 2": "muse-video-2",
     "muse model license": "muse-spark-open",
     "muse spark 1.2": "muse-code",
     "muse spark 1.3": "muse-code",
     "muse spark 1.3 max": "muse-code",
     "muse spark max": "muse-code",
     "muse spark open": "muse-spark-open",
+    "muse video 2": "muse-video-2",
     "muse wonder": "muse-wonder",
     "muse wonder full": "muse-wonder",
     "muse-code": "muse-code",
     "muse-ember": "muse-ember",
     "muse-glimmer": "muse-glimmer",
     "muse-spark-open": "muse-spark-open",
+    "muse-video-2": "muse-video-2",
     "muse-wonder": "muse-wonder",
     "mythos 5": "claude-fable-5",
     "mythos 5.1": "claude-fable-5",
@@ -8858,6 +9047,7 @@
     "remote labor index": "remote-labor-index",
     "remote-access chip rule": "federal-ai-policy",
     "remote-labor-index": "remote-labor-index",
+    "rhode island frontier ai suit": "state-ag-frontier-ai-suit",
     "rin 0694-aj90": "federal-ai-policy",
     "rlcd": "jev",
     "rli": "remote-labor-index",
@@ -8926,6 +9116,7 @@
     "ssi": "safe-superintelligence",
     "standards authority for frontier ai": "federal-ai-policy",
     "starlink": "spacex",
+    "state-ag-frontier-ai-suit": "state-ag-frontier-ai-suit",
     "step 5": "step-5-preview",
     "step 5 preview": "step-5-preview",
     "step-5-preview": "step-5-preview",
@@ -8952,6 +9143,7 @@
     "thinking machines lab": "thinking-machines",
     "thinking-machines": "thinking-machines",
     "tinker": "thinking-machines",
+    "titanium": "gemini-titanium",
     "tomek korbak": "openai",
     "tpu v7": "google",
     "tpuv7": "google",
@@ -8964,6 +9156,7 @@
     "typesafe jev": "jev",
     "uday ruddarraju": "openai",
     "uk ai biosecurity lab": "google",
+    "ultrahazardous ai suit": "state-ag-frontier-ai-suit",
     "unintended claude actions": "anthropic",
     "unitree": "unitree",
     "unitree robotics": "unitree",
