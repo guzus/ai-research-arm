@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T05:46:00Z",
-  "headline": "Google and Meta ship new voice and video models; no change to the main storylines",
+  "updated_at": "2026-12-17T12:59:00Z",
+  "headline": "Four US states sue to block high-risk AI model releases until outside monitors approve them",
   "threads": [
     {
       "slug": "hyperscaler-capex-and-chip-selloff",
@@ -431,6 +431,43 @@
         {
           "at": "2026-12-11T21:30:00Z",
           "change": "Dec 10: Decoder (Anthropic's corporate structure) and 20VC (OpenAI burn, Cognition $3B raise) episodes titled. No transcripts; still no S1 or listing."
+        }
+      ]
+    },
+    {
+      "slug": "state-ags-suit-high-risk-model-releases",
+      "title": "Four states sue to hold back \"high-risk\" AI models pending outside monitors",
+      "status": "developing",
+      "importance": 4,
+      "first_seen": "2026-12-17T12:59:00Z",
+      "updated_at": "2026-12-17T12:59:00Z",
+      "now": "Rhode Island, Kentucky, New Hampshire and New Mexico filed a federal suit in Rhode Island on Dec 16 naming nine developers. They seek company-paid monitors with access to lab systems and staff, and 10% of compute for safety research. The requested injunction covers only the five US labs. No fines sought.",
+      "changed": "The four attorneys general filed on Dec 16; AP and The Verge reportedly covered it. Nobody has ruled, and the companies dispute the cited incidents. The 111-page complaint was not checked.",
+      "watch": "Whether a judge sets a hearing on the preliminary injunction, and first formal responses from OpenAI, Anthropic, Google, Meta or SpaceX; federal preemption and standing challenges.",
+      "evidence": [
+        {
+          "url": "https://x.com/hualulinyun/status/2133539384926294315",
+          "kind": "twitter",
+          "label": "@hualulinyun on X (state suit summary)",
+          "at": "2026-12-17T12:00:00Z"
+        },
+        {
+          "url": "https://x.com/DawnLrps/status/2133531353769476534",
+          "kind": "twitter",
+          "label": "@DawnLrps on X (citing AP)",
+          "at": "2026-12-17T12:00:00Z"
+        },
+        {
+          "url": "https://x.com/DDALEX20/status/2133536790711607602",
+          "kind": "twitter",
+          "label": "@DDALEX20 on X (citing The Epoch Times)",
+          "at": "2026-12-17T12:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-17T12:59:00Z",
+          "change": "Dec 16: four state AGs sue in federal court to block high-risk model releases until third-party monitors approve; request only, no ruling."
         }
       ]
     },
