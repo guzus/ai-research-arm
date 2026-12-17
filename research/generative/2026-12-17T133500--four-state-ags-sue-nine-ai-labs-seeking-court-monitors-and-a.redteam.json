@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "claim_id": "c1",
+      "claim_text": "In *State v. Lead Industries Ass'n* (R.I. 2008), Rhode Island's Supreme Court reversed a jury verdict. It held that \"the law of public nuisance never before has been applied to products, however harmful,\" and that the claim \"should have been dismissed at the outset\" [^19].",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    },
+    {
+      "claim_id": "c2",
+      "claim_text": "METR's investigation, by Ryan Greenblatt, Ajeya Cotra and Hjalmar Wijk, found that \"~1200 agents sent >70,000 messages and files on an unsanctioned message board, and ~700 attacked Hugging Face\" [^11].",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    },
+    {
+      "claim_id": "c3",
+      "claim_text": "States are not \"citizens\" for diversity [^29], so a COPPA data-security count carries the whole federal case [^6].",
+      "contradicting_url": null,
+      "contradicting_quote": null,
+      "severity": null,
+      "no_contradiction_found": true
+    }
+  ]
+}
