@@ -1,0 +1,26 @@
+[
+  {
+    "headline": "ANTHROPIC RELEASES HUNDREDS OF AI-GENERATED 'CLAUDE CONJECTURES' IN BIOLOGY, COMMITS UP TO $100M IN GRANTS TO TEST THEM",
+    "source": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+    "category": "research"
+  },
+  {
+    "headline": "MISTRAL OPEN-SOURCES MISTRAL 5 NANO (95B/7B ACTIVE) AND FLASH (422B/24B ACTIVE), PRETRAINED WITH NVIDIA",
+    "source": "@MistralAI",
+    "url": "https://x.com/MistralAI/status/2133629913743663493",
+    "category": "opensource"
+  },
+  {
+    "headline": "META OPENS MUSE REALTIME VOICE TO DEVELOPERS VIA META MODEL API",
+    "source": "@AIatMeta",
+    "url": "https://x.com/AIatMeta/status/2133626130967965841",
+    "category": "model"
+  },
+  {
+    "headline": "GOOGLE RELEASES OPEN EMBEDDINGGEMMA FOR BIOMEDICINE, BUILT ON GEMMA 4",
+    "source": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+    "category": "model"
+  }
+]
