@@ -1,9 +1,55 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T17:34:00Z",
+  "updated_at": "2026-12-17T12:59:00Z",
   "degraded": false,
-  "latest": "2026-12-16-1734",
+  "latest": "2026-12-17-1259",
   "bulletins": [
+    {
+      "id": "2026-12-17-1259",
+      "aired_at": "2026-12-17T12:59:00Z",
+      "headline": "Four US states sue to block high-risk AI model releases until outside monitors approve them",
+      "path": "bulletins/2026-12-17/1259.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-17-1259.mp3",
+        "bytes": 899085,
+        "duration_s": 149.8,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 84.31,
+            "lines": [
+              0,
+              9
+            ]
+          },
+          {
+            "start_s": 85.76,
+            "end_s": 109.83,
+            "lines": [
+              10,
+              11
+            ]
+          },
+          {
+            "start_s": 111.28,
+            "end_s": 143.2,
+            "lines": [
+              12,
+              16
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "state-ags-suit-high-risk-model-releases",
+        "openai-federal-ai-agency-proposal",
+        "anthropic-risk-report-automated-ai-research",
+        "nvidia-jensen-huang-spy-allegations"
+      ],
+      "kinds": [
+        "twitter"
+      ]
+    },
     {
       "id": "2026-12-16-1734",
       "aired_at": "2026-12-16T17:34:00Z",
