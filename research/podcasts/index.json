@@ -1,9 +1,342 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-17T13:54:00Z",
+  "updated_at": "2026-12-17T19:16:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "ai-explained:7GZkLqD6qJg",
+      "show_id": "ai-explained",
+      "show": "AI Explained",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "commentary"
+      ],
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "video_id": "7GZkLqD6qJg",
+      "audio_url": null,
+      "published_at": "2026-12-17T18:37:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 2536,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-17T19:16:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-deepmind:l3FJZzTTXl0",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "video_id": "l3FJZzTTXl0",
+      "audio_url": null,
+      "published_at": "2026-12-17T17:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 1785,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-17T19:16:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "anthropic:mY9lemOtqmU",
+      "show_id": "anthropic",
+      "show": "Anthropic",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "The latest from our biology team",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "video_id": "mY9lemOtqmU",
+      "audio_url": null,
+      "published_at": "2026-12-17T17:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 580,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-17T19:16:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:3lLpaKWWtYQ",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "How SpaceX, OpenAI, and Stripe Are Changing the Rules of Investing",
+      "url": "https://www.youtube.com/watch?v=3lLpaKWWtYQ",
+      "video_id": "3lLpaKWWtYQ",
+      "audio_url": null,
+      "published_at": "2026-12-17T16:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 3142,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-17T19:16:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:EYxMsKTXoZ8",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "The Two Great Fears Driving the AI Debate",
+      "url": "https://www.youtube.com/watch?v=EYxMsKTXoZ8",
+      "video_id": "EYxMsKTXoZ8",
+      "audio_url": null,
+      "published_at": "2026-12-17T15:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 1772,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "interconnects-interviews:viFNbE11cK8",
+      "show_id": "interconnects-interviews",
+      "show": "Interconnects (Nathan Lambert)",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "research"
+      ],
+      "title": "From Classical RL to Frontier LLMs: Async Systems, Score Centering, and \"Modern RL\"",
+      "url": "https://www.youtube.com/watch?v=viFNbE11cK8",
+      "video_id": "viFNbE11cK8",
+      "audio_url": null,
+      "published_at": "2026-12-17T14:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 3538,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "latent-space:SX1e13JPYvA",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "From Tasks to Goals — How LangChain Builds Always-On Agents",
+      "url": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+      "video_id": "SX1e13JPYvA",
+      "audio_url": null,
+      "published_at": "2026-12-17T13:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 4791,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "decoder:YgsgyhA4LpU",
+      "show_id": "decoder",
+      "show": "Decoder with Nilay Patel",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+      "video_id": "YgsgyhA4LpU",
+      "audio_url": null,
+      "published_at": "2026-12-17T13:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 3954,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "google-deepmind:aCTQE97erXo",
+      "show_id": "google-deepmind",
+      "show": "Google DeepMind",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "video_id": "aCTQE97erXo",
+      "audio_url": null,
+      "published_at": "2026-12-17T11:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 209,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "nvidia:KopRwfR2RJg",
+      "show_id": "nvidia",
+      "show": "NVIDIA",
+      "kind": "video",
+      "priority": "P1",
+      "tags": [
+        "official",
+        "compute"
+      ],
+      "title": "What Do Airplanes and AI Factories Have in Common?",
+      "url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
+      "video_id": "KopRwfR2RJg",
+      "audio_url": null,
+      "published_at": "2026-12-17T10:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 670,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "no-priors:mWmSEsssR9Y",
+      "show_id": "no-priors",
+      "show": "No Priors",
+      "kind": "podcast",
+      "priority": "P0",
+      "tags": [
+        "interviews",
+        "startups"
+      ],
+      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+      "video_id": "mWmSEsssR9Y",
+      "audio_url": null,
+      "published_at": "2026-12-17T10:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 1688,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:orzfno7-BBo",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
+      "video_id": "orzfno7-BBo",
+      "audio_url": null,
+      "published_at": "2026-12-17T08:46:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-17T19:16:00Z",
+      "duration_s": 202,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "openai:UOM938uBhm0",
       "show_id": "openai",
@@ -6939,118 +7272,6 @@
       },
       "excerpts": [],
       "description": "How do you keep AI spending under control as agents consume more tokens, while giving teams room to experiment and keeping the quality of the work high? In this TWIML Briefing Room episode, Sam Charrington talks with Dan Waibel, HPE’s Global Chief Data and AI Officer, about how HPE is managing that trade-off across its own business. Waibel explains how HPE uses token usage data and quality evaluations to decide which models handle which jobs, where running inference in-house makes"
-    },
-    {
-      "id": "big-technology:9Y4HDQnvCas",
-      "show_id": "big-technology",
-      "show": "Big Technology Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "news-show"
-      ],
-      "title": "Why The Anthropic IPO Will Fail — With Gary Marcus",
-      "url": "https://www.youtube.com/watch?v=9Y4HDQnvCas",
-      "video_id": "9Y4HDQnvCas",
-      "audio_url": null,
-      "published_at": "2026-11-17T19:06:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T22:36:00Z",
-      "duration_s": 3472,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-18T13:23:00Z",
-        "attempts": 2
-      },
-      "excerpts": [],
-      "description": "Gary Marcus is a professor emeritus at NYU and the author of Marcus on AI. Marcus joins Big Technology to discuss his bear case for Anthropic’s IPO and whether its business can justify its enormous valuation. Tune in to hear us debate the company’s explosive revenue growth, massive compute commitments, and prospects for turning AI into a profitable business. We also cover competition from Chinese models, Anthropic’s push into software, and why Gary is becoming more optimistic about the technology"
-    },
-    {
-      "id": "openai:C1zYX5jwqq4",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "GPT-6.2 Astra and GPT-6.2 Sol—Models built for the real world",
-      "url": "https://www.youtube.com/watch?v=C1zYX5jwqq4",
-      "video_id": "C1zYX5jwqq4",
-      "audio_url": null,
-      "published_at": "2026-11-17T18:06:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T22:36:00Z",
-      "duration_s": 119,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-18T13:23:00Z",
-        "attempts": 2
-      },
-      "excerpts": [],
-      "description": "We’re introducing GPT‑6.2 Astra, our new frontier model for your hardest projects, and GPT‑6.2 Sol, our efficient, versatile model for everyday work. Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits. For businesses and developers, that means frontier performance at costs that make sense at scale. GPT‑6.2 Astra sets a new quality bar for AI in complex professional work. Its slides, spreadsheets, and documents read less like"
-    },
-    {
-      "id": "a16z:h_aA1-R70E8",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "OpenAI’s Cofounder & Research Chief Explain Self-Improving AI",
-      "url": "https://www.youtube.com/watch?v=h_aA1-R70E8",
-      "video_id": "h_aA1-R70E8",
-      "audio_url": null,
-      "published_at": "2026-11-17T18:06:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T22:36:00Z",
-      "duration_s": 979,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-18T03:50:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "For decades, the idea of AI improving itself was just a thought experiment. Today, AI is already helping researchers at frontier labs run experiments, write code and test ideas faster. Mark Chen says OpenAI has built “AI research interns.” So how far are we from AI that can do the research on its own? In our first episode of Working Theory, a16z general partner Sarah Wang explores recursive self-improvement with two leading AI researchers: Mark Chen, Chief Research Officer at"
-    },
-    {
-      "id": "microsoft-research:K1iNbVIFcJE",
-      "show_id": "microsoft-research",
-      "show": "Microsoft Research",
-      "kind": "video",
-      "priority": "P2",
-      "tags": [
-        "official",
-        "research"
-      ],
-      "title": "Can AI help build a healthier future?",
-      "url": "https://www.youtube.com/watch?v=K1iNbVIFcJE",
-      "video_id": "K1iNbVIFcJE",
-      "audio_url": null,
-      "published_at": "2026-11-17T17:06:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-17T22:36:00Z",
-      "duration_s": 3429,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-18T03:50:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more."
     }
   ]
 }
