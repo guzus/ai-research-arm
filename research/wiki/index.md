@@ -54,6 +54,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[gemini-3-8-live]] — Google's live-dialogue pair in public preview; 3.8 Live takes the Artificial Analysis speech-to-speech lead at 82.6 and about $0.84/hour, roughly 80% cheaper than OpenAI's GPT-Live 1.
 - [[gemini-4-argon]] — Google's first Gemini 4 flagship; Carbon later took the AA v5 lead, while Argon remains the GA SKU Perplexity rolled out.
 - [[gemini-4-carbon]] — Google's Gemini 4 frontier SKU after Argon; Fairwind-gated, AA Intelligence Index v5 59 and #1 Text Arena (1528), $2/$10.
+- [[gemini-titanium]] — Google DeepMind's dedicated security model (2026-12-16), available only to vetted defenders through a new Fairwind Beacon tier; benchmark claims are all self-reported.
 - [[gemini-transcribe-1]] — Google's batch speech-to-text model and its live companion, launched 2026-12-10 with lower prices and fewer errors and built into the Gemini app.
 - [[gemma-4]] — Google DeepMind's open-weights (Apache 2.0) multimodal family; EmbeddingGemma 2 (740M–270M) is the new multimodal embedder built on Gemma 4.
 - [[gemini-spark]] — Google's persistent consumer agent; GA for US AI Ultra subscribers at $99.99/mo on 2026-05-29, running on dedicated Google Cloud VMs.
@@ -90,6 +91,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[muse-ember]] — Meta's smallest Muse model; Ember 1.1 arrived a month after 1.0, claiming better agent, coding and multimodal results at about half the cost per task.
 - [[muse-glimmer]] — Meta's 30B dense multimodal agent model, released 2026-08-10 under Apache 2.0 with day-0 ecosystem support; the best non-Chinese open-weights release in a year, distilled from Muse Spark.
 - [[muse-spark-open]] — Meta's 816B-total / 42B-active multimodal MoE under a custom Muse Model License, tuned with Apple to run on two M5 Ultra Mac Studios.
+- [[muse-video-2]] — Meta's Muse Video 2 and Image 2 (2026-12-16); Video 2 generates, extends and edits clips with audio made alongside the picture, rolling out across Meta's apps and API.
 - [[muse-wonder]] — Meta's first independently scored frontier pair; Artificial Analysis puts Wonder at 52 and subscriber-only Full at 56 on its Intelligence Index, up from Muse Spark 1.3's 48.
 - [[moonshot-kimi-k2-7-code]] — Moonshot AI open coding model that undercuts GPT-5.5 and Claude by up to roughly 12x on price per token while filling the Fable 5 vacuum.
 - [[moonshot-kimi-k3]] — Moonshot AI's 2.8T / 104B-active K3.1 Pro posts 65.7% on Terminal-Bench 4.0; ungated Hugging Face weights shipped with MXFP4 and a 1M-token window.
@@ -169,4 +171,6 @@ Each page is one of three types — entity, concept, or theme. See
 - [[eu-ai-regulation]] — Europe regulating AI by binding statute; two German courts now treat Google's AI Overviews as Google's own content, after a Munich appeal ended in a settlement.
 - [[federal-ai-policy]] — House Homeland Security and the Select Committee on the CCP asked to extend DHS's DeepSeek exclusion to all PRC open-weight models; the 12 recommendations are investigative, not a statute.
 - [[frontier-lab-financing]] — TechCrunch reports Anthropic's stock slipped below its IPO price; the amended S-1 still shows $16.96B Q3 revenue, a $567M operating loss, and $895B of compute commitments.
+- [[google-ftc-kids-search-settlement]] — Google pays $1B to settle an FTC complaint (filed 2026-12-16) that it added AI to Search for children without parental opt-out; schools and parents get a Search version without AI Overviews or AI Mode.
 - [[open-weights]] — House panels asked to keep PRC models and DeepSeek/Qwen/Kimi/MiniMax derivatives out of federal systems; investigative, not a statute.
+- [[state-ag-frontier-ai-suit]] — Rhode Island, Kentucky, New Hampshire and New Mexico (2026-12-16) seek a preliminary injunction against the frontier labs over "high-risk AI", asking for third-party assessors and 10% of compute on safety, not damages.
