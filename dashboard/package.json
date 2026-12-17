@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@resvg/resvg-js": "^2.6.2",
-    "dompurify": "^3.5.0",
+    "dompurify": "^3.5.1",
     "marked": "^18.3.0"
   }
 }
