@@ -1,19 +1,33 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T19:47:00Z",
-  "headline": "Anthropic publishes 270 agent-found biology conjectures with up to $100M for testing; Mistral returns to open weights; Meta opens voice API",
+  "updated_at": "2026-12-17T21:30:00Z",
+  "headline": "Micron posts record $63.6B quarter, guides to another record; AI capex boom keeps feeding chipmakers",
   "threads": [
     {
       "slug": "hyperscaler-capex-and-chip-selloff",
       "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
-      "status": "developing",
+      "status": "escalating",
       "importance": 5,
       "first_seen": "2026-10-31T08:53:00Z",
-      "updated_at": "2026-12-17T05:46:00Z",
-      "now": "Oracle's FY27 Q2 release: GAAP EPS $1.58, non-GAAP $2.04, up 33% excluding a one-time year-ago gain; revenue beat guidance by nearly $1B; cloud growth guided at 77-83% in constant currency. Broadcom: $35.4B revenue, AI chips $22.3B. Dell: $132.3B AI backlog.",
-      "changed": "Reuters reportedly says SpaceX is co-designing a custom AI chip with Broadcom, built by TSMC from mid-2028. Musk replied \"Not true\"; what he denies is unclear.",
-      "watch": "Whether Reuters stands by its SpaceX-Broadcom story and whether Broadcom or SpaceX comments; Oracle's backlog and capex funding; Broadcom's $125B outlook; the next Nvidia guide.",
+      "updated_at": "2026-12-17T21:30:00Z",
+      "now": "Micron FY27 Q1: revenue $63.61B (prior quarter $54.23B, year-ago $13.64B), GAAP net income $47.21B, non-GAAP EPS $39.93; another record guided. Earlier: Broadcom $35.4B revenue with AI chips $22.3B; Oracle beat guidance by nearly $1B; Dell $132.3B AI backlog.",
+      "changed": "Micron reported record fiscal first-quarter revenue of $63.61B, up from $54.23B last quarter and $13.64B a year ago, and guided to another record quarter. No call transcript yet.",
+      "watch": "Micron's call and fiscal Q2 guidance detail, memory pricing, and market reaction; Oracle's capex funding; Broadcom's $125B outlook; the SpaceX-Broadcom report; the next Nvidia guide.",
       "evidence": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/",
+          "kind": "earnings",
+          "label": "Micron Technology, Inc. (MU)",
+          "at": "2026-12-17T21:02:00Z",
+          "speaker": "Sanjay Mehrotra, Chairman and CEO of Micron Technology",
+          "quote": "Micron delivered record revenue and EPS in fiscal Q1, both exceeding the high end of our guidance ranges, and we expect another record quarter in fiscal Q2"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "kind": "earnings",
+          "label": "Micron Q1 press release",
+          "at": "2026-12-17T21:02:00Z"
+        },
         {
           "url": "https://x.com/elonmusk/status/2133389870076936305",
           "kind": "twitter",
@@ -49,27 +63,9 @@
           "kind": "twitter",
           "label": "@WSWhaleAlert on X (Broadcom call write-up)",
           "at": "2026-12-10T09:00:00Z"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/",
-          "kind": "earnings",
-          "label": "Broadcom FY26 Q4 8-K",
-          "at": "2026-12-09T21:17:56Z"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-          "kind": "earnings",
-          "label": "Broadcom Inc. (AVGO)",
-          "at": "2026-12-09T21:17:56Z",
-          "speaker": "Hock Tan, President and CEO of Broadcom Inc",
-          "quote": "The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion."
         }
       ],
       "history": [
-        {
-          "at": "2026-11-14T22:17:00Z",
-          "change": "20VC: Fractile founder Walter Goodwin on a $7B AI-chip Nvidia challenger; titles only, no transcript yet."
-        },
         {
           "at": "2026-11-15T09:57:00Z",
           "change": "20VC transcript: Fractile $720M Series C at $7B; no model sales; memory-bandwidth bottleneck; Nvidia-Groq pairing claimed."
@@ -113,6 +109,10 @@
         {
           "at": "2026-12-17T05:46:00Z",
           "change": "Dec 17: Musk replies \"Not true\" to a Reuters report of a SpaceX-Broadcom AI chip; scope of denial unclear, single-source."
+        },
+        {
+          "at": "2026-12-17T21:30:00Z",
+          "change": "Dec 17: Micron FY27 Q1: revenue $63.61B, non-GAAP EPS $39.93, record; says fiscal Q2 will be another record. Filing only."
         }
       ]
     },
