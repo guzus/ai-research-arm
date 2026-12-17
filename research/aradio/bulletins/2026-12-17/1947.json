@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "id": "2026-12-17-1947",
+  "aired_at": "2026-12-17T19:47:00Z",
+  "headline": "Anthropic publishes 270 agent-found biology conjectures with up to $100M for testing; Mistral returns to open weights; Meta opens voice API",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's thirteen minutes to eight UTC on Thursday, December seventeenth. This is ARA AI News, and Anthropic has put a pile of agent-found biology claims in front of working scientists."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Anthropic released the first several hundred of what it calls Claude Conjectures, and it is offering up to one hundred million dollars in grants to researchers who will test them."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Walk us through where they came from."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Anthropic says swarms of Claude agents read public genomics data for two months, sometimes tens of thousands of letters of raw DNA at a time. Other agents then critiqued each finding, checked it against the literature and tried to reproduce it."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "And the pile got a lot smaller."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Tens of thousands of candidates were cut to two hundred seventy curated conjectures. One headline claim is evidence of genetic codes read eight letters at a time, rather than three."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Big claim. How much is proven?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Very little so far. Only four have been validated experimentally. The paper also says about three quarters of the conjectures arrived in the last four weeks, after the swarm switched to a newer model."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Now the open model race. Mistral is back with open weights."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "It released two mixture of experts models, Nano and Flash, both pretrained with NVIDIA. Nano has ninety-five billion parameters in total and runs on a single H one hundred, according to Mistral, and Flash has four hundred twenty-two billion."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Both with a million-token context, and the weights are on Hugging Face."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Mistral says Flash matches recent DeepSeek, GLM and Qwen models while being about a third smaller. Those comparisons come from Mistral's own model cards, not independent tests, and it lands days after DeepSeek's own open release."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "One more launch. Meta has opened its Muse Realtime Voice model to developers."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "The idea is that the voice model keeps talking while a reasoning backend or your own agent does the hard work. Artificial Analysis ranks it fifth on its speech index, below Google's Gemini Live Duplex, so Meta is selling on cost and delegation."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "One last housekeeping note. OpenAI's GPT six point three Astra story has gone quiet, so we are closing it out."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "On the watch list, look for outside replications of the six highlighted Anthropic conjectures, independent evaluations of Mistral's models, and Meta's published voice pricing."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's thirteen minutes to eight UTC on Thursday, December seventeenth. This is ARA AI News, and Anthropic has put a pile of agent-found biology claims in front of working scientists.",
+    "Speaker 2: [high_energy] Anthropic released the first several hundred of what it calls Claude Conjectures, and it is offering up to [emphasis]one hundred million dollars[/emphasis] in grants to researchers who will test them.",
+    "Speaker 1: Walk us through where they came from.",
+    "Speaker 2: Anthropic says swarms of Claude agents read public genomics data for two months, sometimes tens of thousands of letters of raw DNA at a time. Other agents then critiqued each finding, checked it against the literature and tried to reproduce it.",
+    "Speaker 1: And the pile got a lot smaller.",
+    "Speaker 2: Tens of thousands of candidates were cut to [emphasis]two hundred seventy[/emphasis] curated conjectures. One headline claim is evidence of genetic codes read eight letters at a time, rather than three.",
+    "Speaker 1: Big claim. How much is proven?",
+    "Speaker 2: Very little so far. Only [emphasis]four[/emphasis] have been validated experimentally. The paper also says about three quarters of the conjectures arrived in the last four weeks, after the swarm switched to a newer model.",
+    "Speaker 1: [transition] Now the open model race. Mistral is back with open weights.",
+    "Speaker 2: It released two mixture of experts models, Nano and Flash, both pretrained with NVIDIA. Nano has ninety-five billion parameters in total and runs on a single H one hundred, according to Mistral, and Flash has four hundred twenty-two billion.",
+    "Speaker 1: Both with a million-token context, and the weights are on Hugging Face.",
+    "Speaker 2: Mistral says Flash matches recent DeepSeek, GLM and Qwen models while being about a third smaller. Those comparisons come from Mistral's own model cards, not independent tests, and it lands days after DeepSeek's own open release.",
+    "Speaker 1: [transition] One more launch. Meta has opened its Muse Realtime Voice model to developers.",
+    "Speaker 2: The idea is that the voice model keeps talking while a reasoning backend or your own agent does the hard work. Artificial Analysis ranks it fifth on its speech index, below Google's Gemini Live Duplex, so Meta is selling on cost and delegation.",
+    "Speaker 1: One last housekeeping note. OpenAI's GPT six point three Astra story has gone quiet, so we are closing it out.",
+    "Speaker 2: On the watch list, look for outside replications of the six highlighted Anthropic conjectures, independent evaluations of Mistral's models, and Meta's published voice pricing.",
+    "Speaker 1: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "ai-drug-discovery",
+    "deepseek-v4-1-flash-open-weights",
+    "voice-and-video-model-launches",
+    "openai-gpt-6-3-astra-launch"
+  ],
+  "threads": [
+    {
+      "slug": "ai-drug-discovery",
+      "title": "AI-driven biology: Claude Conjectures, OpenAI cryo-EM, Isomorphic",
+      "status": "developing"
+    },
+    {
+      "slug": "deepseek-v4-1-flash-open-weights",
+      "title": "DeepSeek's open-weight V4.1 Flash, co-trained on Nvidia and Huawei Ascend chips",
+      "status": "developing"
+    },
+    {
+      "slug": "voice-and-video-model-launches",
+      "title": "Realtime voice and video model launches: Google Gemini Live Duplex, Meta Muse Video 2",
+      "status": "developing"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-launch",
+      "title": "OpenAI's GPT-6.3 Astra and its day-long persistent mode",
+      "status": "resolved"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+      "kind": "twitter",
+      "label": "@AnthropicAI on X (Claude Conjectures)"
+    },
+    {
+      "url": "https://x.com/AndrewCurran_/status/2133621909782986975",
+      "kind": "twitter",
+      "label": "@AndrewCurran_ on X (paper summary)"
+    },
+    {
+      "url": "https://x.com/AndrewCurran_/status/2133637559091912753",
+      "kind": "twitter",
+      "label": "@AndrewCurran_ on X (paper excerpts)"
+    },
+    {
+      "url": "https://x.com/MistralAI/status/2133629913743663493",
+      "kind": "twitter",
+      "label": "@MistralAI on X (Mistral 5 release)"
+    },
+    {
+      "url": "https://x.com/MistralAI/status/2133584867233268201",
+      "kind": "twitter",
+      "label": "@MistralAI on X (weights)"
+    },
+    {
+      "url": "https://x.com/WorldofAINews/status/2133619812513251794",
+      "kind": "twitter",
+      "label": "@WorldofAINews on X (model cards)"
+    },
+    {
+      "url": "https://x.com/AIatMeta/status/2133626130967965841",
+      "kind": "twitter",
+      "label": "@AIatMeta on X (Muse Realtime Voice)"
+    },
+    {
+      "url": "https://x.com/alexandr_wang/status/2133624759003001014",
+      "kind": "twitter",
+      "label": "@alexandr_wang on X (Realtime Voice)"
+    }
+  ],
+  "ops": [
+    {
+      "op": "update",
+      "slug": "ai-drug-discovery"
+    },
+    {
+      "op": "update",
+      "slug": "deepseek-v4-1-flash-open-weights"
+    },
+    {
+      "op": "update",
+      "slug": "voice-and-video-model-launches"
+    },
+    {
+      "op": "resolve",
+      "slug": "openai-gpt-6-3-astra-launch"
+    }
+  ],
+  "warnings": [],
+  "audio": {
+    "key": "audio/aradio/2026-12-17-1947.mp3",
+    "bytes": 906429,
+    "duration_s": 151.0,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 67.39,
+        "lines": [
+          0,
+          7
+        ]
+      },
+      {
+        "start_s": 68.84,
+        "end_s": 103.89,
+        "lines": [
+          8,
+          11
+        ]
+      },
+      {
+        "start_s": 105.34,
+        "end_s": 144.42,
+        "lines": [
+          12,
+          16
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 3,
+    "kinds": {
+      "twitter": 3
+    }
+  }
+}

@@ -1,9 +1,55 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T12:59:00Z",
+  "updated_at": "2026-12-17T19:47:00Z",
   "degraded": false,
-  "latest": "2026-12-17-1259",
+  "latest": "2026-12-17-1947",
   "bulletins": [
+    {
+      "id": "2026-12-17-1947",
+      "aired_at": "2026-12-17T19:47:00Z",
+      "headline": "Anthropic publishes 270 agent-found biology conjectures with up to $100M for testing; Mistral returns to open weights; Meta opens voice API",
+      "path": "bulletins/2026-12-17/1947.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-17-1947.mp3",
+        "bytes": 906429,
+        "duration_s": 151.0,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 67.39,
+            "lines": [
+              0,
+              7
+            ]
+          },
+          {
+            "start_s": 68.84,
+            "end_s": 103.89,
+            "lines": [
+              8,
+              11
+            ]
+          },
+          {
+            "start_s": 105.34,
+            "end_s": 144.42,
+            "lines": [
+              12,
+              16
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "ai-drug-discovery",
+        "deepseek-v4-1-flash-open-weights",
+        "voice-and-video-model-launches",
+        "openai-gpt-6-3-astra-launch"
+      ],
+      "kinds": [
+        "twitter"
+      ]
+    },
     {
       "id": "2026-12-17-1259",
       "aired_at": "2026-12-17T12:59:00Z",
