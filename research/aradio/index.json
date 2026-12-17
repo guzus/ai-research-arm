@@ -1,9 +1,52 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T19:47:00Z",
+  "updated_at": "2026-12-17T21:30:00Z",
   "degraded": false,
-  "latest": "2026-12-17-1947",
+  "latest": "2026-12-17-2130",
   "bulletins": [
+    {
+      "id": "2026-12-17-2130",
+      "aired_at": "2026-12-17T21:30:00Z",
+      "headline": "Micron posts record $63.6B quarter, guides to another record; AI capex boom keeps feeding chipmakers",
+      "path": "bulletins/2026-12-17/2130.json",
+      "audio": {
+        "key": "audio/aradio/2026-12-17-2130.mp3",
+        "bytes": 961005,
+        "duration_s": 160.1,
+        "segments": [
+          {
+            "start_s": 4.2,
+            "end_s": 16.66,
+            "lines": [
+              0,
+              0
+            ]
+          },
+          {
+            "start_s": 18.51,
+            "end_s": 87.57,
+            "lines": [
+              1,
+              7
+            ]
+          },
+          {
+            "start_s": 89.02,
+            "end_s": 153.53,
+            "lines": [
+              8,
+              15
+            ]
+          }
+        ]
+      },
+      "covers": [
+        "hyperscaler-capex-and-chip-selloff"
+      ],
+      "kinds": [
+        "earnings"
+      ]
+    },
     {
       "id": "2026-12-17-1947",
       "aired_at": "2026-12-17T19:47:00Z",

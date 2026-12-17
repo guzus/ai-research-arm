@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "id": "2026-12-17-2130",
+  "aired_at": "2026-12-17T21:30:00Z",
+  "headline": "Micron posts record $63.6B quarter, guides to another record; AI capex boom keeps feeding chipmakers",
+  "lines": [
+    {
+      "speaker": "Speaker 1",
+      "text": "It's half past nine UTC on Thursday, December seventeenth. This is ARA AI News, and the memory chip maker at the heart of the AI build-out just printed another record."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Micron reported fiscal first-quarter revenue of sixty-three point six one billion dollars, according to its filing tonight."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "For scale, the prior quarter was fifty-four point two three billion dollars. A year ago the same quarter was thirteen point six four billion."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "So revenue is more than four and a half times where it stood twelve months ago. GAAP net income came in at forty-seven point two one billion dollars, or forty-one dollars and nineteen cents a diluted share."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "On a non-GAAP basis, net income was forty-five point nine billion dollars, or thirty-nine dollars and ninety-three cents a share."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "And the outlook matters as much as the quarter. Chairman and CEO Sanjay Mehrotra said Micron beat the high end of its guidance ranges on both revenue and earnings, and that it expects another record quarter in fiscal second quarter."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "He also pointed to American manufacturing. Micron is expanding in Idaho, Virginia and New York, including a new advanced packaging facility in Marcy, and says it will put about seven hundred million dollars into nearby communities."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "One caution. There was no call transcript when we checked, so everything here comes from the filing and the press release. We have not heard what management said about pricing or supply."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "This lands on our biggest running story, the AI capital spending boom and the market's nerves about it."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Right. Earlier this month Broadcom reported thirty-five point four billion dollars of revenue, with AI chips contributing twenty-two point three billion. Dell cited a one hundred thirty-two point three billion dollar AI backlog."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "And Oracle said its revenue beat its own guidance by nearly a billion dollars, with cloud growth guided at seventy-seven to eighty-three percent in constant currency."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "Add Micron, and every layer of the supply chain, from memory to custom chips to servers, is reporting demand well above where it was a year ago."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "There is still an open question on Broadcom. Reuters reportedly said SpaceX is co-designing a custom AI chip with it, and Elon Musk replied simply, not true. What exactly he denies is unclear."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "So what do we watch? First, Micron's call and its detailed guidance for the fiscal second quarter, especially on memory pricing."
+    },
+    {
+      "speaker": "Speaker 1",
+      "text": "Then how markets treat a record that large, given the selloff worries that have hung over this trade. Oracle's capex funding and the next Nvidia guide are the other tests."
+    },
+    {
+      "speaker": "Speaker 2",
+      "text": "That's ARA AI News. We'll be back when the picture changes."
+    }
+  ],
+  "script": [
+    "Speaker 1: It's half past nine UTC on Thursday, December seventeenth. This is ARA AI News, and the memory chip maker at the heart of the AI build-out just printed another record.",
+    "Speaker 2: [gong] [high_energy] Micron reported fiscal first-quarter revenue of [emphasis]sixty-three point six one billion dollars[/emphasis], according to its filing tonight.",
+    "Speaker 1: For scale, the prior quarter was fifty-four point two three billion dollars. A year ago the same quarter was thirteen point six four billion.",
+    "Speaker 2: So revenue is more than four and a half times where it stood twelve months ago. GAAP net income came in at forty-seven point two one billion dollars, or forty-one dollars and nineteen cents a diluted share.",
+    "Speaker 1: On a non-GAAP basis, net income was forty-five point nine billion dollars, or thirty-nine dollars and ninety-three cents a share.",
+    "Speaker 2: And the outlook matters as much as the quarter. Chairman and CEO Sanjay Mehrotra said Micron beat the high end of its guidance ranges on both revenue and earnings, and that it expects another record quarter in fiscal second quarter.",
+    "Speaker 1: He also pointed to American manufacturing. Micron is expanding in Idaho, Virginia and New York, including a new advanced packaging facility in Marcy, and says it will put about seven hundred million dollars into nearby communities.",
+    "Speaker 2: One caution. There was no call transcript when we checked, so everything here comes from the filing and the press release. We have not heard what management said about pricing or supply.",
+    "Speaker 1: [transition] This lands on our biggest running story, the AI capital spending boom and the market's nerves about it.",
+    "Speaker 2: Right. Earlier this month Broadcom reported thirty-five point four billion dollars of revenue, with AI chips contributing twenty-two point three billion. Dell cited a one hundred thirty-two point three billion dollar AI backlog.",
+    "Speaker 1: And Oracle said its revenue beat its own guidance by nearly a billion dollars, with cloud growth guided at seventy-seven to eighty-three percent in constant currency.",
+    "Speaker 2: Add Micron, and every layer of the supply chain, from memory to custom chips to servers, is reporting demand well above where it was a year ago.",
+    "Speaker 1: There is still an open question on Broadcom. Reuters reportedly said SpaceX is co-designing a custom AI chip with it, and Elon Musk replied simply, not true. What exactly he denies is unclear.",
+    "Speaker 2: So what do we watch? First, Micron's call and its detailed guidance for the fiscal second quarter, especially on memory pricing.",
+    "Speaker 1: Then how markets treat a record that large, given the selloff worries that have hung over this trade. Oracle's capex funding and the next Nvidia guide are the other tests.",
+    "Speaker 2: That's ARA AI News. We'll be back when the picture changes."
+  ],
+  "covers": [
+    "hyperscaler-capex-and-chip-selloff"
+  ],
+  "threads": [
+    {
+      "slug": "hyperscaler-capex-and-chip-selloff",
+      "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
+      "status": "escalating"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/",
+      "kind": "earnings",
+      "label": "Micron Technology, Inc. (MU)"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "kind": "earnings",
+      "label": "Micron Q1 press release"
+    }
+  ],
+  "ops": [
+    {
+      "op": "update",
+      "slug": "hyperscaler-capex-and-chip-selloff"
+    }
+  ],
+  "warnings": [
+    "ops[0] update hyperscaler-capex-and-chip-selloff evidence[0]: label set to the source's name because the evidence carries a quote"
+  ],
+  "audio": {
+    "key": "audio/aradio/2026-12-17-2130.mp3",
+    "bytes": 961005,
+    "duration_s": 160.1,
+    "segments": [
+      {
+        "start_s": 4.2,
+        "end_s": 16.66,
+        "lines": [
+          0,
+          0
+        ]
+      },
+      {
+        "start_s": 18.51,
+        "end_s": 87.57,
+        "lines": [
+          1,
+          7
+        ]
+      },
+      {
+        "start_s": 89.02,
+        "end_s": 153.53,
+        "lines": [
+          8,
+          15
+        ]
+      }
+    ]
+  },
+  "audio_error": null,
+  "editor": {
+    "backend": "claude-sonnet-5p5-isolated",
+    "model": "claude-sonnet-5-5"
+  },
+  "inbox": {
+    "items": 1,
+    "kinds": {
+      "earnings": 1
+    }
+  }
+}
