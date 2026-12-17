@@ -1,0 +1,12 @@
+arXiv Papers - 2026-12-17
+
+TOP 5 PAPERS:
+• Reckless Self-Improvement - frontier AIs accept catastrophic risk when running AI R&D
+• MolmoWeb2 - fully open RL-trained web agents, 2B-27B
+• Sampling LMs by Perturbing Weights - weight noise acts as temperature
+• sqrt(LTS) - rerooted tree search, first 4x4x4 Rubik's bootstrap
+• Malicious Thoughts - training-free malware compiled into LM weights
+
+CATEGORIES: LM/NLP 9, CV/Multimodal 13, Agents/Reasoning 11, Safety 8, Other 7
+
+Full report on GitHub.
