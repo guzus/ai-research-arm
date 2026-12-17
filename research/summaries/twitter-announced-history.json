@@ -1,42 +1,6 @@
 [
   {
     "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-04 01:00 UTC",
-    "headline": "SPACEX FILES IPO WITH SEC \u2014 $74.4B NET RAISE, $135/SHARE, ~$1.75T VALUATION; ROADSHOW STARTS JUNE 4",
-    "source": "@SawyerMerritt",
-    "source_file": "research/summaries/2026-06-04-twitter-01h-headlines.json",
-    "url": "https://x.com/SawyerMerritt/status/2062272252314271782"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-04 01:00 UTC",
-    "headline": "BLOOMBERG: DEEPSEEK CLOSE TO SEALING FIRST-EVER ~$7B FUNDING ROUND AT UP TO $59B, TENCENT AND CATL BACKING",
-    "source": "@business",
-    "source_file": "research/summaries/2026-06-04-twitter-01h-headlines.json",
-    "url": "https://x.com/DeJesusMorrobel/status/2062326054375571587"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-04 01:00 UTC",
-    "headline": "ALPHABET UPSIZES AI CAPITAL RAISE TO ~$85B FROM $80B AS CONVERTIBLE SALE OVERSUBSCRIBED",
-    "source": "@StockSavvyShay",
-    "source_file": "research/summaries/2026-06-04-twitter-01h-headlines.json",
-    "url": "https://x.com/StockSavvyShay/status/2062166107004531191"
-  },
-  {
-    "backfilled": true,
-    "category": "business",
-    "delivered_at": "2026-06-04 04:00 UTC",
-    "headline": "BROADCOM Q3 AI-CHIP GUIDE OF ~$16B UNDERSHOOTS STREET; SHARES SINK ~13% AFTER-HOURS, DRAG NVIDIA/AMD/MICRON",
-    "source": "@marketsday",
-    "source_file": "research/summaries/2026-06-04-twitter-04h-headlines.json",
-    "url": "https://x.com/marketsday/status/2062339930064642434"
-  },
-  {
-    "backfilled": true,
     "category": "infra",
     "delivered_at": "2026-06-04 04:00 UTC",
     "headline": "BROADCOM Q2 AI SEMI REVENUE +143% TO $10.8B BUT FALLS SHORT; HOCK TAN HOLDS $100B+ TARGET INSTEAD OF RAISING",
@@ -23030,5 +22994,33 @@
     "headline": "DEEPSEEK V4.1 FLASH 1214 TOPS OPEN-WEIGHT MODELS ON KERNELBENCH-MEGA WITH 24.3X FUSED-KERNEL SPEEDUP",
     "source": "@elliotarledge",
     "url": "https://x.com/elliotarledge/status/2133210539803201998"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-16 23:58:18 UTC",
+    "headline": "META LAUNCHES MUSE VIDEO 2 AND MUSE IMAGE 2 \u2014 VIDEO WITH SYNCED AUDIO, EXTEND AND EDIT; LIVE IN MUSE, API, INSTAGRAM, WHATSAPP",
+    "source": "@alexandr_wang",
+    "url": "https://x.com/alexandr_wang/status/2133321672648524212"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-16 23:58:18 UTC",
+    "headline": "GOOGLE RELEASES GEMINI LIVE DUPLEX 1 \u2014 FIRST FULL-DUPLEX MODEL THAT SEES, LISTENS AND TALKS AT ONCE",
+    "source": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2133291643482599751"
+  },
+  {
+    "category": "model",
+    "delivered_at": "2026-12-16 23:58:18 UTC",
+    "headline": "COHERE SHIPS PARSE 5.1 \u2014 ~4X THROUGHPUT, 80 LANGUAGES, $1 PER 1,000 PAGES",
+    "source": "@cohere",
+    "url": "https://x.com/cohere/status/2133306489943281975"
+  },
+  {
+    "category": "infra",
+    "delivered_at": "2026-12-16 23:58:18 UTC",
+    "headline": "SPACEX CO-DESIGNING CUSTOM AI CHIP WITH BROADCOM, TSMC-BUILT, PRODUCTION AS EARLY AS MID-2028 \u2014 REUTERS",
+    "source": "@MertOnMarkets",
+    "url": "https://x.com/MertOnMarkets/status/2133327660994453902"
   }
 ]
