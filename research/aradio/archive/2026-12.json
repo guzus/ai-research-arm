@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-16T17:34:00Z",
+  "updated_at": "2026-12-17T05:46:00Z",
   "threads": [
     {
       "slug": "labs-automating-ai-research",
@@ -629,6 +629,20 @@
       "at": "2026-11-12T23:57:00Z",
       "change": "20VC: nine labs disclosed an October API-key swarming; Unit 42 cites $1M bills before detection; $100k default Claude Ultra cap; syndicates steal Anthropic/OpenAI tokens.",
       "archived_at": "2026-12-16T17:34:00Z"
+    },
+    {
+      "slug": "hyperscaler-capex-and-chip-selloff",
+      "first_seen": "2026-10-31T08:53:00Z",
+      "at": "2026-11-12T23:57:00Z",
+      "change": "20VC guest: OpenAI ARR is the demand test; 10-20% token price cuts vs 21% or 15% usage elasticity; competition is compute capital and token pricing.",
+      "archived_at": "2026-12-17T05:46:00Z"
+    },
+    {
+      "slug": "ai-math-and-physics-discovery-claims",
+      "first_seen": "2026-10-31T14:48:00Z",
+      "at": "2026-10-31T14:48:00Z",
+      "change": "ETH disproof reviewers disclaim certification; verdict still pending.",
+      "archived_at": "2026-12-17T05:46:00Z"
     }
   ]
 }
