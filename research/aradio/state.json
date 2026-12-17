@@ -1,8 +1,121 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T00:04:00Z",
+  "updated_at": "2026-12-17T05:46:00Z",
   "headline": "Google and Meta ship new voice and video models; no change to the main storylines",
   "threads": [
+    {
+      "slug": "hyperscaler-capex-and-chip-selloff",
+      "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
+      "status": "developing",
+      "importance": 5,
+      "first_seen": "2026-10-31T08:53:00Z",
+      "updated_at": "2026-12-17T05:46:00Z",
+      "now": "Oracle's FY27 Q2 release: GAAP EPS $1.58, non-GAAP $2.04, up 33% excluding a one-time year-ago gain; revenue beat guidance by nearly $1B; cloud growth guided at 77-83% in constant currency. Broadcom: $35.4B revenue, AI chips $22.3B. Dell: $132.3B AI backlog.",
+      "changed": "Reuters reportedly says SpaceX is co-designing a custom AI chip with Broadcom, built by TSMC from mid-2028. Musk replied \"Not true\"; what he denies is unclear.",
+      "watch": "Whether Reuters stands by its SpaceX-Broadcom story and whether Broadcom or SpaceX comments; Oracle's backlog and capex funding; Broadcom's $125B outlook; the next Nvidia guide.",
+      "evidence": [
+        {
+          "url": "https://x.com/elonmusk/status/2133389870076936305",
+          "kind": "twitter",
+          "label": "@elonmusk on X (\"Not true\")",
+          "at": "2026-12-17T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2133392880056369573",
+          "kind": "twitter",
+          "label": "@jukan05 on X (Musk denial)",
+          "at": "2026-12-17T05:00:00Z"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/",
+          "kind": "earnings",
+          "label": "Oracle FY27 Q2 8-K",
+          "at": "2026-12-14T21:15:02Z"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+          "kind": "earnings",
+          "label": "Oracle Q2 earnings release",
+          "at": "2026-12-14T21:15:02Z"
+        },
+        {
+          "url": "https://x.com/TheValueist/status/2130834492310925503",
+          "kind": "twitter",
+          "label": "@TheValueist on X (Broadcom call write-up)",
+          "at": "2026-12-10T09:00:00Z"
+        },
+        {
+          "url": "https://x.com/WSWhaleAlert/status/2130943036653989930",
+          "kind": "twitter",
+          "label": "@WSWhaleAlert on X (Broadcom call write-up)",
+          "at": "2026-12-10T09:00:00Z"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/",
+          "kind": "earnings",
+          "label": "Broadcom FY26 Q4 8-K",
+          "at": "2026-12-09T21:17:56Z"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "kind": "earnings",
+          "label": "Broadcom Inc. (AVGO)",
+          "at": "2026-12-09T21:17:56Z",
+          "speaker": "Hock Tan, President and CEO of Broadcom Inc",
+          "quote": "The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion."
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-14T22:17:00Z",
+          "change": "20VC: Fractile founder Walter Goodwin on a $7B AI-chip Nvidia challenger; titles only, no transcript yet."
+        },
+        {
+          "at": "2026-11-15T09:57:00Z",
+          "change": "20VC transcript: Fractile $720M Series C at $7B; no model sales; memory-bandwidth bottleneck; Nvidia-Groq pairing claimed."
+        },
+        {
+          "at": "2026-11-16T18:55:00Z",
+          "change": "a16z: Ramp data cited for exponential token usage and flat revenue from frontier price competition."
+        },
+        {
+          "at": "2026-11-18T03:54:00Z",
+          "change": "NVIDIA Q3 FY27 8-K: $115.8B revenue, Data Center $107.6B; Q4 guide $130B with no China DC compute; Kress says Vera Rubin off to an explosive start."
+        },
+        {
+          "at": "2026-11-19T04:42:00Z",
+          "change": "NVIDIA titles a 48-min SC26 Special Address; transcript pending."
+        },
+        {
+          "at": "2026-11-22T07:29:00Z",
+          "change": "20VC titles a 73-min state-of-compute episode on neo-clouds as businesses. Transcript pending."
+        },
+        {
+          "at": "2026-11-25T03:10:00Z",
+          "change": "Dell FY27 Q3 8-K: $54.9B revenue (+103%), $22.0B AI servers (+291%), $132.3B AI backlog, $202B FY27 guide."
+        },
+        {
+          "at": "2026-12-08T18:12:00Z",
+          "change": "Went quiet: resolved automatically after 7 days without an update."
+        },
+        {
+          "at": "2026-12-10T04:36:00Z",
+          "change": "Dec 9: Broadcom FY26 Q4 8-K: $35.4B revenue (+97%), $22.3B AI chips (+245%), Q1 guide $38.7B with $26.0B AI."
+        },
+        {
+          "at": "2026-12-10T09:30:00Z",
+          "change": "Dec 10: call write-ups (not the 8-K) report FY27 AI outlook raised to $125B from $115B; customer-concentration and TPU-cut bear case noted."
+        },
+        {
+          "at": "2026-12-15T13:29:00Z",
+          "change": "Dec 14: Oracle FY27 Q2 release: revenue beat guidance by nearly $1B; non-GAAP EPS $2.04; cloud growth guide 77-83%. No call transcript."
+        },
+        {
+          "at": "2026-12-17T05:46:00Z",
+          "change": "Dec 17: Musk replies \"Not true\" to a Reuters report of a SpaceX-Broadcom AI chip; scope of denial unclear, single-source."
+        }
+      ]
+    },
     {
       "slug": "ai-cyber-risk-and-key-theft",
       "title": "AI-era security: stolen API keys, AI-built exploits and misalignment tests",
@@ -168,121 +281,6 @@
       ]
     },
     {
-      "slug": "hyperscaler-capex-and-chip-selloff",
-      "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
-      "status": "developing",
-      "importance": 5,
-      "first_seen": "2026-10-31T08:53:00Z",
-      "updated_at": "2026-12-15T13:29:00Z",
-      "now": "Oracle's FY27 Q2 release: GAAP EPS $1.58, non-GAAP $2.04, up 33% excluding a one-time year-ago gain; revenue beat guidance by nearly $1B; cloud growth guided at 77-83% in constant currency. Broadcom: $35.4B revenue, AI chips $22.3B. Dell: $132.3B AI backlog.",
-      "changed": "Oracle's fiscal second-quarter release says it beat its revenue guidance by nearly $1B, with non-GAAP EPS of $2.04, and guides total cloud revenue growth of 77% to 83% in constant currency.",
-      "watch": "Oracle's call, if any, on backlog and capex funding; whether Broadcom's $125B FY27 AI outlook is confirmed; whether Dell's backlog converts; the next Nvidia guide.",
-      "evidence": [
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/",
-          "kind": "earnings",
-          "label": "Oracle FY27 Q2 8-K",
-          "at": "2026-12-14T21:15:02Z"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-          "kind": "earnings",
-          "label": "Oracle Q2 earnings release",
-          "at": "2026-12-14T21:15:02Z"
-        },
-        {
-          "url": "https://x.com/TheValueist/status/2130834492310925503",
-          "kind": "twitter",
-          "label": "@TheValueist on X (Broadcom call write-up)",
-          "at": "2026-12-10T09:00:00Z"
-        },
-        {
-          "url": "https://x.com/WSWhaleAlert/status/2130943036653989930",
-          "kind": "twitter",
-          "label": "@WSWhaleAlert on X (Broadcom call write-up)",
-          "at": "2026-12-10T09:00:00Z"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/",
-          "kind": "earnings",
-          "label": "Broadcom FY26 Q4 8-K",
-          "at": "2026-12-09T21:17:56Z"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-          "kind": "earnings",
-          "label": "Broadcom Inc. (AVGO)",
-          "at": "2026-12-09T21:17:56Z",
-          "speaker": "Hock Tan, President and CEO of Broadcom Inc",
-          "quote": "The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion."
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/",
-          "kind": "earnings",
-          "label": "Dell FY27 Q3 8-K",
-          "at": "2026-11-24T21:09:13Z"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-          "kind": "earnings",
-          "label": "Dell Technologies Inc. (DELL)",
-          "at": "2026-11-24T21:09:13Z",
-          "speaker": "Jeff Clarke, vice chairman and chief operating officer, Dell Technologies",
-          "quote": "We expect record full-year revenue of $202 billion , up 78%."
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-11-12T23:57:00Z",
-          "change": "20VC guest: OpenAI ARR is the demand test; 10-20% token price cuts vs 21% or 15% usage elasticity; competition is compute capital and token pricing."
-        },
-        {
-          "at": "2026-11-14T22:17:00Z",
-          "change": "20VC: Fractile founder Walter Goodwin on a $7B AI-chip Nvidia challenger; titles only, no transcript yet."
-        },
-        {
-          "at": "2026-11-15T09:57:00Z",
-          "change": "20VC transcript: Fractile $720M Series C at $7B; no model sales; memory-bandwidth bottleneck; Nvidia-Groq pairing claimed."
-        },
-        {
-          "at": "2026-11-16T18:55:00Z",
-          "change": "a16z: Ramp data cited for exponential token usage and flat revenue from frontier price competition."
-        },
-        {
-          "at": "2026-11-18T03:54:00Z",
-          "change": "NVIDIA Q3 FY27 8-K: $115.8B revenue, Data Center $107.6B; Q4 guide $130B with no China DC compute; Kress says Vera Rubin off to an explosive start."
-        },
-        {
-          "at": "2026-11-19T04:42:00Z",
-          "change": "NVIDIA titles a 48-min SC26 Special Address; transcript pending."
-        },
-        {
-          "at": "2026-11-22T07:29:00Z",
-          "change": "20VC titles a 73-min state-of-compute episode on neo-clouds as businesses. Transcript pending."
-        },
-        {
-          "at": "2026-11-25T03:10:00Z",
-          "change": "Dell FY27 Q3 8-K: $54.9B revenue (+103%), $22.0B AI servers (+291%), $132.3B AI backlog, $202B FY27 guide."
-        },
-        {
-          "at": "2026-12-08T18:12:00Z",
-          "change": "Went quiet: resolved automatically after 7 days without an update."
-        },
-        {
-          "at": "2026-12-10T04:36:00Z",
-          "change": "Dec 9: Broadcom FY26 Q4 8-K: $35.4B revenue (+97%), $22.3B AI chips (+245%), Q1 guide $38.7B with $26.0B AI."
-        },
-        {
-          "at": "2026-12-10T09:30:00Z",
-          "change": "Dec 10: call write-ups (not the 8-K) report FY27 AI outlook raised to $125B from $115B; customer-concentration and TPU-cut bear case noted."
-        },
-        {
-          "at": "2026-12-15T13:29:00Z",
-          "change": "Dec 14: Oracle FY27 Q2 release: revenue beat guidance by nearly $1B; non-GAAP EPS $2.04; cloud growth guide 77-83%. No call transcript."
-        }
-      ]
-    },
-    {
       "slug": "openai-gpt-6-3-astra-launch",
       "title": "OpenAI's GPT-6.3 Astra and its day-long persistent mode",
       "status": "developing",
@@ -433,117 +431,6 @@
         {
           "at": "2026-12-11T21:30:00Z",
           "change": "Dec 10: Decoder (Anthropic's corporate structure) and 20VC (OpenAI burn, Cognition $3B raise) episodes titled. No transcripts; still no S1 or listing."
-        }
-      ]
-    },
-    {
-      "slug": "ai-math-and-physics-discovery-claims",
-      "title": "Labs claim AI-made math and physics discoveries; experts hold back",
-      "status": "developing",
-      "importance": 5,
-      "first_seen": "2026-10-31T14:48:00Z",
-      "updated_at": "2026-12-10T04:36:00Z",
-      "now": "Lean FRO and Mathlib still certify Alpöge's 17-million-line RH library; the Hexagon GPT-6 Astra Deligne bound remains unchecked by a human. Readers say Anthropic added a vp-vnp folder: a 70-page paper with Claude as sole author and a Lean 4 formalization claiming VP ≠ VNP. The README says no human mathematician has checked it; Anthropic posted no announcement. Clay has not awarded.",
-      "changed": "The AI Daily Brief titled a Dec 9 episode 'Anthropic Just Solved All Math'. Title only; no transcript and no Anthropic announcement seen.",
-      "watch": "A complexity theorist auditing whether the Lean statement encodes VP ≠ VNP; any Anthropic announcement; a named algebraic geometer on the Hexagon Deligne note.",
-      "evidence": [
-        {
-          "url": "https://www.youtube.com/watch?v=aDG1bHODSIg",
-          "kind": "podcast",
-          "label": "The AI Daily Brief (Anthropic Just Solved All Math)",
-          "at": "2026-12-09T16:07:00Z"
-        },
-        {
-          "url": "https://x.com/AndrewCurran_/status/2125001971690315858",
-          "kind": "twitter",
-          "label": "@AndrewCurran_ on X",
-          "at": "2026-11-24T02:00:00Z"
-        },
-        {
-          "url": "https://x.com/AndrewCurran_/status/2125022397820735489",
-          "kind": "twitter",
-          "label": "@AndrewCurran_ on X (no announcement)",
-          "at": "2026-11-24T02:00:00Z"
-        },
-        {
-          "url": "https://x.com/RyanYanBuilds/status/2125048248989794382",
-          "kind": "twitter",
-          "label": "@RyanYanBuilds on X",
-          "at": "2026-11-24T02:00:00Z"
-        },
-        {
-          "url": "https://x.com/MTSlive/status/2125046834628571250",
-          "kind": "twitter",
-          "label": "@MTSlive on X",
-          "at": "2026-11-24T02:00:00Z"
-        },
-        {
-          "url": "https://x.com/AndrewCurran_/status/2124288484563440073",
-          "kind": "twitter",
-          "label": "@AndrewCurran_ on X",
-          "at": "2026-11-22T01:00:00Z"
-        },
-        {
-          "url": "https://x.com/jdlichtman/status/2124244181417906543",
-          "kind": "twitter",
-          "label": "@jdlichtman on X",
-          "at": "2026-11-22T01:00:00Z"
-        },
-        {
-          "url": "https://hexagonmath.org/2611.00789v1",
-          "kind": "twitter",
-          "label": "Hexagon 2611.00789v1",
-          "at": "2026-11-22T01:00:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-10-31T14:48:00Z",
-          "change": "ETH disproof reviewers disclaim certification; verdict still pending."
-        },
-        {
-          "at": "2026-11-01T23:55:00Z",
-          "change": "Lex Fridman and MLST transcripts add context: Lean-checked Erdos results, guests favouring human-AI collaboration over AI-only maths."
-        },
-        {
-          "at": "2026-11-05T06:41:00Z",
-          "change": "Anthropic: Claude-assisted 3D map of a bacterial vault particle; preprint submitted, function unknown, unaudited."
-        },
-        {
-          "at": "2026-11-11T06:00:00Z",
-          "change": "Went quiet: no new math or physics discovery claims since November fifth; ETH and bioRxiv watches unmet."
-        },
-        {
-          "at": "2026-11-11T09:54:00Z",
-          "change": "Reopened: DevDay architecture talk claims a Navier-Stokes/unforced-Euler result from 10,000 agents, 2.7M messages, ~130B output tokens."
-        },
-        {
-          "at": "2026-11-17T03:11:00Z",
-          "change": "Resolved after six quiet days; DevDay Euler claim and vault-particle preprint watches unmet."
-        },
-        {
-          "at": "2026-11-21T11:00:00Z",
-          "change": "Reopened: Alpöge Lean archive of a Claude-assisted RH proof; Arledge reports Lean 4.33.1 plus Rust-kernel check with 0 errors. Musk hedges; Anthropic silent."
-        },
-        {
-          "at": "2026-11-21T19:13:00Z",
-          "change": "Lean FRO and Mathlib certify Alpöge's 17-million-line RH proof as correct; MIT checker live. Clay has not awarded; no readable paper."
-        },
-        {
-          "at": "2026-11-22T01:16:00Z",
-          "change": "Hexagon posts an AI-generated six-page Deligne bound from Alpöge's footnote; GPT-6 Astra wrote it, no human has checked it."
-        },
-        {
-          "at": "2026-11-25T03:10:00Z",
-          "change": "Anthropic GitHub: Claude-authored VP ≠ VNP paper plus Lean 4; README says unchecked; no company post."
-        },
-        {
-          "at": "2026-12-08T18:12:00Z",
-          "change": "Went quiet: resolved automatically after 7 days without an update."
-        },
-        {
-          "at": "2026-12-10T04:36:00Z",
-          "change": "Dec 9: AI Daily Brief episode titled 'Anthropic Just Solved All Math'. Title only; claims remain unverified."
         }
       ]
     },
@@ -772,6 +659,117 @@
         {
           "at": "2026-12-17T00:04:00Z",
           "change": "Created: Google ships Gemini Live Duplex 1 and Meta ships Muse Video 2 and Muse Image 2 on Dec 16."
+        }
+      ]
+    },
+    {
+      "slug": "ai-math-and-physics-discovery-claims",
+      "title": "Labs claim AI-made math and physics discoveries; experts hold back",
+      "status": "resolved",
+      "importance": 5,
+      "first_seen": "2026-10-31T14:48:00Z",
+      "updated_at": "2026-12-17T05:46:00Z",
+      "now": "Lean FRO and Mathlib still certify Alpöge's 17-million-line RH library; the Hexagon GPT-6 Astra Deligne bound remains unchecked by a human. Readers say Anthropic added a vp-vnp folder: a 70-page paper with Claude as sole author and a Lean 4 formalization claiming VP ≠ VNP. The README says no human mathematician has checked it; Anthropic posted no announcement. Clay has not awarded.",
+      "changed": "No new developments for 7 days.",
+      "watch": "A complexity theorist auditing whether the Lean statement encodes VP ≠ VNP; any Anthropic announcement; a named algebraic geometer on the Hexagon Deligne note.",
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=aDG1bHODSIg",
+          "kind": "podcast",
+          "label": "The AI Daily Brief (Anthropic Just Solved All Math)",
+          "at": "2026-12-09T16:07:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2125001971690315858",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X",
+          "at": "2026-11-24T02:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2125022397820735489",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X (no announcement)",
+          "at": "2026-11-24T02:00:00Z"
+        },
+        {
+          "url": "https://x.com/RyanYanBuilds/status/2125048248989794382",
+          "kind": "twitter",
+          "label": "@RyanYanBuilds on X",
+          "at": "2026-11-24T02:00:00Z"
+        },
+        {
+          "url": "https://x.com/MTSlive/status/2125046834628571250",
+          "kind": "twitter",
+          "label": "@MTSlive on X",
+          "at": "2026-11-24T02:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2124288484563440073",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X",
+          "at": "2026-11-22T01:00:00Z"
+        },
+        {
+          "url": "https://x.com/jdlichtman/status/2124244181417906543",
+          "kind": "twitter",
+          "label": "@jdlichtman on X",
+          "at": "2026-11-22T01:00:00Z"
+        },
+        {
+          "url": "https://hexagonmath.org/2611.00789v1",
+          "kind": "twitter",
+          "label": "Hexagon 2611.00789v1",
+          "at": "2026-11-22T01:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-01T23:55:00Z",
+          "change": "Lex Fridman and MLST transcripts add context: Lean-checked Erdos results, guests favouring human-AI collaboration over AI-only maths."
+        },
+        {
+          "at": "2026-11-05T06:41:00Z",
+          "change": "Anthropic: Claude-assisted 3D map of a bacterial vault particle; preprint submitted, function unknown, unaudited."
+        },
+        {
+          "at": "2026-11-11T06:00:00Z",
+          "change": "Went quiet: no new math or physics discovery claims since November fifth; ETH and bioRxiv watches unmet."
+        },
+        {
+          "at": "2026-11-11T09:54:00Z",
+          "change": "Reopened: DevDay architecture talk claims a Navier-Stokes/unforced-Euler result from 10,000 agents, 2.7M messages, ~130B output tokens."
+        },
+        {
+          "at": "2026-11-17T03:11:00Z",
+          "change": "Resolved after six quiet days; DevDay Euler claim and vault-particle preprint watches unmet."
+        },
+        {
+          "at": "2026-11-21T11:00:00Z",
+          "change": "Reopened: Alpöge Lean archive of a Claude-assisted RH proof; Arledge reports Lean 4.33.1 plus Rust-kernel check with 0 errors. Musk hedges; Anthropic silent."
+        },
+        {
+          "at": "2026-11-21T19:13:00Z",
+          "change": "Lean FRO and Mathlib certify Alpöge's 17-million-line RH proof as correct; MIT checker live. Clay has not awarded; no readable paper."
+        },
+        {
+          "at": "2026-11-22T01:16:00Z",
+          "change": "Hexagon posts an AI-generated six-page Deligne bound from Alpöge's footnote; GPT-6 Astra wrote it, no human has checked it."
+        },
+        {
+          "at": "2026-11-25T03:10:00Z",
+          "change": "Anthropic GitHub: Claude-authored VP ≠ VNP paper plus Lean 4; README says unchecked; no company post."
+        },
+        {
+          "at": "2026-12-08T18:12:00Z",
+          "change": "Went quiet: resolved automatically after 7 days without an update."
+        },
+        {
+          "at": "2026-12-10T04:36:00Z",
+          "change": "Dec 9: AI Daily Brief episode titled 'Anthropic Just Solved All Math'. Title only; claims remain unverified."
+        },
+        {
+          "at": "2026-12-17T05:46:00Z",
+          "change": "Went quiet: resolved automatically after 7 days without an update."
         }
       ]
     },
