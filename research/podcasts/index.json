@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-18T05:54:00Z",
+  "updated_at": "2026-12-18T13:18:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -83,6 +83,34 @@
         "source": null,
         "words": 0,
         "checked_at": "2026-12-18T05:54:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "cognitive-revolution-live:DY0Il29g2GY",
+      "show_id": "cognitive-revolution-live",
+      "show": "The Cognitive Revolution (live)",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "livestream"
+      ],
+      "title": "Fired Safety Researcher Testimony, Voice AI’s Next Interface, and more! | AI:AM",
+      "url": "https://www.youtube.com/watch?v=DY0Il29g2GY",
+      "video_id": "DY0Il29g2GY",
+      "audio_url": null,
+      "published_at": "2026-12-17T19:48:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T13:18:00Z",
+      "duration_s": 10856,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-18T13:18:00Z",
         "attempts": 1
       },
       "excerpts": [],
@@ -356,13 +384,34 @@
       "first_seen_at": "2026-12-17T19:16:00Z",
       "duration_s": 670,
       "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "available": true,
+        "source": "youtube_captions",
+        "words": 1895,
+        "checked_at": "2026-12-18T13:18:00Z",
+        "attempts": 1
       },
-      "excerpts": [],
+      "excerpts": [
+        {
+          "text": "100%. And, you know, software like yours is obviously incredibly important for the people who are actually building and operating these intelligence factories. UBS is a full stack AI cloud. How do you view the actual building and deployment of these incredibly complex systems? Well, it's an important part of what we do.",
+          "at_s": 111,
+          "url": "https://www.youtube.com/watch?v=KopRwfR2RJg&t=111s"
+        },
+        {
+          "text": "And so when you're making an investment of, you know, Jensen said to the order of $50 billion for a gigawatt, the time to come online every month that you are not producing tokens is in a way it hurts. I'm sure people like you.",
+          "at_s": 264,
+          "url": "https://www.youtube.com/watch?v=KopRwfR2RJg&t=264s"
+        },
+        {
+          "text": "And so first I want to see to you, Stefan, when you think about agents using your tools and what they're able to do, how do you see the the sort of step function in productivity in terms of the people who maybe actually weren't even familiar with how to use some of your tools and the things that they",
+          "at_s": 457,
+          "url": "https://www.youtube.com/watch?v=KopRwfR2RJg&t=457s"
+        },
+        {
+          "text": "These are incredible kind of modular building blocks to an AI factory are able to give a higher cumulative token output. I think it's up to 30% over the first 12 months of cumulative token output.",
+          "at_s": 584,
+          "url": "https://www.youtube.com/watch?v=KopRwfR2RJg&t=584s"
+        }
+      ],
       "description": ""
     },
     {
@@ -387,8 +436,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-18T13:18:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -415,8 +464,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-18T13:18:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -778,8 +827,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-18T13:18:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -946,8 +995,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-18T13:18:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -1141,8 +1190,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-18T13:18:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -7158,62 +7207,6 @@
       },
       "excerpts": [],
       "description": "AI agents are getting smarter, but every new agent still has to learn who you are. What if your preferences, priorities, relationships, and digital context could move with you instead? First Person Labs co-founder Ken Liu joins a16z’s Martin Casado and Joel de la Garza to introduce Second, a personal context layer designed to understand what you’re doing across your digital life and make that context available to the agents you choose. They discuss how Second can proactively connect information"
-    },
-    {
-      "id": "nvidia:y9AALMeAeGI",
-      "show_id": "nvidia",
-      "show": "NVIDIA",
-      "kind": "video",
-      "priority": "P1",
-      "tags": [
-        "official",
-        "compute"
-      ],
-      "title": "Making AI Agents Safer With Open Source",
-      "url": "https://www.youtube.com/watch?v=y9AALMeAeGI",
-      "video_id": "y9AALMeAeGI",
-      "audio_url": null,
-      "published_at": "2026-11-18T10:53:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-18T13:23:00Z",
-      "duration_s": 1000,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T04:30:00Z",
-        "attempts": 2
-      },
-      "excerpts": [],
-      "description": "Hugging Face co-founder Thomas Wolf and ServiceNow’s Amanda Grady, SVP of AI Platform Security, join the NVIDIA AI Podcast to explain how to keep AI agents safe when telling a model “please don’t” is no longer enough. They cover why firm boundaries beat persuadable models, what happened when Hugging Face was attacked by a swarm of AI agents, and why security is what lets companies put agents to real work. This is the 15-minute best-moments edit. The full-length episode is"
-    },
-    {
-      "id": "training-data:uMO3zS5FLoc",
-      "show_id": "training-data",
-      "show": "Sequoia Capital (Training Data)",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "startups"
-      ],
-      "title": "The Boomerang CEO(s): With MongoDB’s Dev Ittycheria",
-      "url": "https://www.youtube.com/watch?v=uMO3zS5FLoc",
-      "video_id": "uMO3zS5FLoc",
-      "audio_url": null,
-      "published_at": "2026-11-18T10:24:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 3350,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-21T03:25:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Dev Ittycheria ran MongoDB for 11 years, took it from about $35 million in revenue to more than $2.3 billion, and retired. Ten months later his successor left, and within a week Dev was back in the chair. Since we recorded this, I’ve announced that I’m going back to HubSpot as CEO in addition to my work at Sequoia, so I’ve been replaying his advice with a lot more at stake. The center of this conversation is Dev’s definition of"
     }
   ]
 }
