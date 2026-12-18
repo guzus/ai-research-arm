@@ -1,9 +1,148 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-18T13:18:00Z",
+  "updated_at": "2026-12-18T19:14:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "openai:QPYTYjiotXQ",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+      "video_id": "QPYTYjiotXQ",
+      "audio_url": null,
+      "published_at": "2026-12-18T19:00:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T19:14:00Z",
+      "duration_s": 90,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-18T19:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:gTyzGrtjL8Y",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "GPT-Live 1.2 is here",
+      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+      "video_id": "gTyzGrtjL8Y",
+      "audio_url": null,
+      "published_at": "2026-12-18T16:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T19:14:00Z",
+      "duration_s": 103,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-18T19:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:TBuAG_EuwH4",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
+      "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+      "video_id": "TBuAG_EuwH4",
+      "audio_url": null,
+      "published_at": "2026-12-18T15:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T19:14:00Z",
+      "duration_s": 2984,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-18T19:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "latent-space:5AC_gIAjrtg",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "Why Software Factories Still Need Human Teams — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
+      "video_id": "5AC_gIAjrtg",
+      "audio_url": null,
+      "published_at": "2026-12-18T14:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T19:14:00Z",
+      "duration_s": 3344,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:c0C39cPLWZw",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "Why AI Anxiety is Worse than AI Unemployment For Now",
+      "url": "https://www.youtube.com/watch?v=c0C39cPLWZw",
+      "video_id": "c0C39cPLWZw",
+      "audio_url": null,
+      "published_at": "2026-12-18T14:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T19:14:00Z",
+      "duration_s": 1643,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-18T19:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "openai:c0lNaI0BaUM",
       "show_id": "openai",
@@ -1380,6 +1519,34 @@
       "published_precision": "approximate",
       "first_seen_at": "2026-12-16T03:55:00Z",
       "duration_s": 1338,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:1VSE7szTivg",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
+      "url": "https://www.youtube.com/watch?v=1VSE7szTivg",
+      "video_id": "1VSE7szTivg",
+      "audio_url": null,
+      "published_at": "2026-12-15T07:14:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T19:14:00Z",
+      "duration_s": 3158,
       "transcript": {
         "available": false,
         "source": null,
@@ -7068,145 +7235,6 @@
         }
       ],
       "description": "Anthropic reported $17B in quarterly revenue. What did it cost to get there? Tanay Jaipuria, a partner at Wing Venture Capital, opens the S-1 with swyx and explains how the picture changes when you count the compute spent on free users and model training. The opening update walks through the preliminary IPO price range, Anthropic’s roadshow, Cowork adoption, the AMD inference slide, and where Claude Fable 5.2 and GPT-6.2 Astra landed on the leaderboard, with Fable demos in motion. Then"
-    },
-    {
-      "id": "nvidia:uJG53ligJt4",
-      "show_id": "nvidia",
-      "show": "NVIDIA",
-      "kind": "video",
-      "priority": "P1",
-      "tags": [
-        "official",
-        "compute"
-      ],
-      "title": "NVIDIA SC26 Special Address",
-      "url": "https://www.youtube.com/watch?v=uJG53ligJt4",
-      "video_id": "uJG53ligJt4",
-      "audio_url": null,
-      "published_at": "2026-11-18T18:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-18T22:17:00Z",
-      "duration_s": 2899,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T13:50:00Z",
-        "attempts": 3
-      },
-      "excerpts": [],
-      "description": "Scientific computing is entering the era of agentic AI. Bringing simulation, AI, and agents together gives researchers new ways to tackle complex problems and accelerate scientific discovery. Watch Ian Buck, VP of Hyperscale and HPC at NVIDIA, highlight the latest cutting-edge breakthroughs revolutionizing the scientific computing community."
-    },
-    {
-      "id": "google-deepmind:pVc6KkjeCfU",
-      "show_id": "google-deepmind",
-      "show": "Google DeepMind",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Behind the scenes with Genie 4",
-      "url": "https://www.youtube.com/watch?v=pVc6KkjeCfU",
-      "video_id": "pVc6KkjeCfU",
-      "audio_url": null,
-      "published_at": "2026-11-18T17:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-18T22:17:00Z",
-      "duration_s": 154,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T04:30:00Z",
-        "attempts": 2
-      },
-      "excerpts": [],
-      "description": "Go behind the scenes of our recent Genie 4 film as we explore our most realistic and interactive world model yet. Instead of generating static video, Genie 4 simulates dynamic worlds in real time. Watch how our team used Genie 4 and Project Genie to turn text prompts into explorable environments in seconds, navigate scenes with keyboard controls, and direct action on the fly with live prompts. Using the built-in agent in Project Genie, the team also built custom apps"
-    },
-    {
-      "id": "google-deepmind:EDp4IoAUsXY",
-      "show_id": "google-deepmind",
-      "show": "Google DeepMind",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Step inside your imagination with Project Genie and Genie 4",
-      "url": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
-      "video_id": "EDp4IoAUsXY",
-      "audio_url": null,
-      "published_at": "2026-11-18T17:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-18T22:17:00Z",
-      "duration_s": 92,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T04:30:00Z",
-        "attempts": 2
-      },
-      "excerpts": [],
-      "description": "Step inside your imagination with Project Genie, now powered by Google DeepMind’s most realistic and interactive world model yet, Genie 4. Project Genie brings our most advanced world and multimodal models together with Gemini so you can turn ideas into explorable, shareable worlds right in your browser: • Shape worlds in real time with Genie 4: Trigger dynamic events using natural language—like shifting the weather, introducing new characters, or changing the action mid-session—complete with simulated physics, natural lighting, and native"
-    },
-    {
-      "id": "ai-daily-brief:YN4fId6Jn8k",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "How Business AI Use is Changing",
-      "url": "https://www.youtube.com/watch?v=YN4fId6Jn8k",
-      "video_id": "YN4fId6Jn8k",
-      "audio_url": null,
-      "published_at": "2026-11-18T16:47:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-18T22:17:00Z",
-      "duration_s": 1462,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T04:30:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Business AI usage is growing much faster than spending as token prices fall and buyers gain leverage. NLW breaks down new data from Ramp, Databricks, and Arcana on model switching, spend concentration, and where enterprise agents really stand. In the headlines: the Nvidia board shutting the door on a Jensen return, new remote-access chip rules, and OpenAI’s embedded safety evaluators. The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "a16z:kBJe4H_WobA",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "What It Takes to Build an AI That Actually Knows You",
-      "url": "https://www.youtube.com/watch?v=kBJe4H_WobA",
-      "video_id": "kBJe4H_WobA",
-      "audio_url": null,
-      "published_at": "2026-11-18T15:20:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T13:50:00Z",
-      "duration_s": 1991,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T13:50:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "AI agents are getting smarter, but every new agent still has to learn who you are. What if your preferences, priorities, relationships, and digital context could move with you instead? First Person Labs co-founder Ken Liu joins a16z’s Martin Casado and Joel de la Garza to introduce Second, a personal context layer designed to understand what you’re doing across your digital life and make that context available to the agents you choose. They discuss how Second can proactively connect information"
     }
   ]
 }
