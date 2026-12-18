@@ -1,9 +1,93 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-17T23:51:00Z",
+  "updated_at": "2026-12-18T05:54:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "openai:c0lNaI0BaUM",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Access your dot on Apple Watch",
+      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+      "video_id": "c0lNaI0BaUM",
+      "audio_url": null,
+      "published_at": "2026-12-18T03:24:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T05:54:00Z",
+      "duration_s": 112,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-18T05:54:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:bu_S9DR5cjs",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "ChatGPT plugins: Build, publish, and measure",
+      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+      "video_id": "bu_S9DR5cjs",
+      "audio_url": null,
+      "published_at": "2026-12-18T01:24:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T05:54:00Z",
+      "duration_s": 331,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-18T05:54:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:ATvEGA9jpeM",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Calling your dot from Apple CarPlay",
+      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
+      "video_id": "ATvEGA9jpeM",
+      "audio_url": null,
+      "published_at": "2026-12-17T20:24:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-18T05:54:00Z",
+      "duration_s": 107,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-18T05:54:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "ai-explained:7GZkLqD6qJg",
       "show_id": "ai-explained",
@@ -247,8 +331,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-18T05:54:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
