@@ -40,7 +40,7 @@
     0.9,
     0.95
   ],
-  "generated_at": "2026-12-19T19:10:10Z",
+  "generated_at": "2026-12-19T23:55:36Z",
   "history": [
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.14,"0.6":0.17,"0.7":0.17,"0.8":0.18,"0.9":0.18,"0.95":null},"pareto":10,"plotted":76,"ts":"2026-08-06T17:50:12Z"},
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.13,"0.6":0.13,"0.7":0.13,"0.8":0.13,"0.9":0.18,"0.95":null},"pareto":9,"plotted":85,"ts":"2026-08-08T09:57:44Z"},
@@ -447,7 +447,8 @@
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T00:41:01Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T09:26:02Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T15:04:58Z"},
-    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T19:10:10Z"}
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T19:10:10Z"},
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T23:55:36Z"}
   ],
   "history_fields": [
     "benchmark",
@@ -4625,7 +4626,7 @@
         }
       ]
     },
-    "as_of": "2026-12-19T19:10:10Z",
+    "as_of": "2026-12-19T23:55:36Z",
     "counts": {
       "pareto": 11,
       "plotted": 114,
