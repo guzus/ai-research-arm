@@ -1,9 +1,175 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-19T12:45:00Z",
+  "updated_at": "2026-12-19T18:46:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "openai:rULRmRt6UT0",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "GPT-6.3 Astra for Developers",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "video_id": "rULRmRt6UT0",
+      "audio_url": null,
+      "published_at": "2026-12-19T17:16:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-19T18:46:00Z",
+      "duration_s": 496,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-19T18:46:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "big-technology:gF11jhPJmSg",
+      "show_id": "big-technology",
+      "show": "Big Technology Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "news-show"
+      ],
+      "title": "OpenAI’s Stunning New Voice AI, Meta’s 2027 Ambitions, Microsoft’s Copilot Woes",
+      "url": "https://www.youtube.com/watch?v=gF11jhPJmSg",
+      "video_id": "gF11jhPJmSg",
+      "audio_url": null,
+      "published_at": "2026-12-19T17:16:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-19T18:46:00Z",
+      "duration_s": 2545,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-19T18:46:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "ai-daily-brief:36pzvQzuV1k",
+      "show_id": "ai-daily-brief",
+      "show": "The AI Daily Brief",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "How AI Acceleration Heals the World",
+      "url": "https://www.youtube.com/watch?v=36pzvQzuV1k",
+      "video_id": "36pzvQzuV1k",
+      "audio_url": null,
+      "published_at": "2026-12-19T16:16:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-19T18:46:00Z",
+      "duration_s": 1795,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-19T18:46:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "20vc:JEXN5KyWSNk",
+      "show_id": "20vc",
+      "show": "20VC",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "10 Lessons from 1,000+ Investments | Missing Etched & Hugging Face and How it Changed Me | Ed Lando",
+      "url": "https://www.youtube.com/watch?v=JEXN5KyWSNk",
+      "video_id": "JEXN5KyWSNk",
+      "audio_url": null,
+      "published_at": "2026-12-19T15:16:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-19T18:46:00Z",
+      "duration_s": 4687,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-19T18:46:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "interconnects:pod-3od21c9qxhlef",
+      "show_id": "interconnects",
+      "show": "Interconnects (narrated essays)",
+      "kind": "podcast",
+      "priority": "P2",
+      "tags": [
+        "research",
+        "audio-only"
+      ],
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/230026282/10fe8128ca8c20f3eb093deeb7f8a787.mp3",
+      "video_id": null,
+      "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/230026282/10fe8128ca8c20f3eb093deeb7f8a787.mp3",
+      "published_at": "2026-12-19T14:24:00Z",
+      "published_precision": "exact",
+      "first_seen_at": "2026-12-19T18:46:00Z",
+      "duration_s": 825,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research. This is a major step in the story we’ve seen unfold this year in Anthropic’s attempts to control knowledge at the frontier of AI. We’ll walk through the post, and its inferred world model for the future, which is a narrow-minded notion of safety that reduces to “only we can be trusted to build and understand AI.” It is very important"
+    },
+    {
+      "id": "decoder:dUREvHCxutY",
+      "show_id": "decoder",
+      "show": "Decoder with Nilay Patel",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "AI got better in 2026. So why does everyone hate it?",
+      "url": "https://www.youtube.com/watch?v=dUREvHCxutY",
+      "video_id": "dUREvHCxutY",
+      "audio_url": null,
+      "published_at": "2026-12-19T14:16:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-19T18:46:00Z",
+      "duration_s": 2811,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "openai:2Lx_Bgd7ILo",
       "show_id": "openai",
@@ -6978,172 +7144,6 @@
       },
       "excerpts": [],
       "description": "GPT 6.2 Astra is OpenAI’s best model, so for each of the last 4 years this would have been the only headline. But now Gemini is catching up fast, with 4 Carbon and Neon, and Anthropic are IPO-ing after promising imminent RSI. And even all this isn’t quite the main story, is it? We now have data on what drives model improvement, how close AI is to automating AI, and whether, as Dario Amodei of Anthropic promised, we are witnessing"
-    },
-    {
-      "id": "a16z:gDW9An30_c0",
-      "show_id": "a16z",
-      "show": "a16z",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Nick Bostrom on Superintelligence, Longer Lives, and Deep Utopia",
-      "url": "https://www.youtube.com/watch?v=gDW9An30_c0",
-      "video_id": "gDW9An30_c0",
-      "audio_url": null,
-      "published_at": "2026-11-19T15:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 2329,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-20T03:41:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "The question isn’t simply whether humanity should race toward superintelligence or stop. Nick Bostrom argues the harder challenge is preserving the ability to slow down when safety falls behind, without turning a temporary pause into permanent technological stagnation. a16z’s Eddy Lazzarin and Elena Burger sit down with Bostrom to revisit the ideas he helped bring into the mainstream, now that increasingly capable AI systems actually exist. They discuss why alignment may become harder as models grow more situationally aware, which"
-    },
-    {
-      "id": "big-technology:2n24npKhP6g",
-      "show_id": "big-technology",
-      "show": "Big Technology Podcast",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "news-show"
-      ],
-      "title": "Why The Anthropic IPO Will Succeed — With Aaron Levie",
-      "url": "https://www.youtube.com/watch?v=2n24npKhP6g",
-      "video_id": "2n24npKhP6g",
-      "audio_url": null,
-      "published_at": "2026-11-19T14:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 3210,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-20T03:41:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Aaron Levie is the CEO of Box. Aaron joins Big Technology to discuss the bull case for Anthropic’s IPO and the future of enterprise AI. Tune in to hear why he believes AI agents will drive massive demand, how adoption could expand beyond coding, and why cheaper models could benefit the frontier labs. We also cover AI’s reliability challenges, the risk that revenue won’t arrive before the bills come due, and how Box is putting agents to work. Hit play"
-    },
-    {
-      "id": "20vc:RZ4BBkSZ3io",
-      "show_id": "20vc",
-      "show": "20VC",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "Anthropic Set for Largest IPO of All Time | Kalshi, Mercor, Fractile Mega-Rounds Continue",
-      "url": "https://www.youtube.com/watch?v=RZ4BBkSZ3io",
-      "video_id": "RZ4BBkSZ3io",
-      "audio_url": null,
-      "published_at": "2026-11-19T14:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 4512,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-20T03:41:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more. Rory O’Driscoll is a General Partner @ Scale where he has led investments in category leaders such as Bill.com (BILL), Box (BOX), DocuSign (DOCU), and WalkMe (WKME), among others. Timestamps: Intro Should Jensen Huang Be Reinstated at Nvidia? Could Jensen’s Exit Strengthen Anthropic’s Position? Anthropic's $1.5 Trillion IPO: A New Era for Tech?"
-    },
-    {
-      "id": "mlst:io7qhEjJoik",
-      "show_id": "mlst",
-      "show": "Machine Learning Street Talk",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "research"
-      ],
-      "title": "What It Would Actually Take for a Machine to Have Agency (Michael Tomasello)",
-      "url": "https://www.youtube.com/watch?v=io7qhEjJoik",
-      "video_id": "io7qhEjJoik",
-      "audio_url": null,
-      "published_at": "2026-11-19T13:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 3994,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-20T21:57:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Michael Tomasello is a developmental psychologist who spent twenty years at the Max Planck Institute in Germany putting children and great apes into the same experiments, and is now back at Duke University. His book The Evolution of Agency asks what it takes for a living thing, or a machine, to act for its own reasons."
-    },
-    {
-      "id": "decoder:qipZy90Mz6U",
-      "show_id": "decoder",
-      "show": "Decoder with Nilay Patel",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "How Silicon Valley lost the public (w/Crooked Media’s Jon Favreau)",
-      "url": "https://www.youtube.com/watch?v=qipZy90Mz6U",
-      "video_id": "qipZy90Mz6U",
-      "audio_url": null,
-      "published_at": "2026-11-19T13:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 3891,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-20T21:57:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "My guest today is Jon Favreau, a political commentator and cofounder of Crooked Media. You probably know Jon best from a little show called Pod Save America, which Jon started with a group of fellow Obama staffers in the wake of Donald Trump’s election in 2016. It’s now one of the most popular podcasts in the country. So I wanted Jon to come on the show to talk through what just happened in the midterms, what helping run Crooked has"
-    },
-    {
-      "id": "ai-daily-brief:uSzew8QPRX0",
-      "show_id": "ai-daily-brief",
-      "show": "The AI Daily Brief",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "news-show"
-      ],
-      "title": "Is GPT-6.2 Astra Actually a Flop or Just Misunderstood",
-      "url": "https://www.youtube.com/watch?v=uSzew8QPRX0",
-      "video_id": "uSzew8QPRX0",
-      "audio_url": null,
-      "published_at": "2026-11-19T13:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 1492,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-20T13:31:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "OpenAI’s GPT-6.2 Astra and Sol launch drew some of the worst first impressions on record, yet the efficiency numbers tell a different story. NLW breaks down the benchmarks, the early tester backlash, and what the release says about OpenAI’s push toward cost-efficient enterprise work. In the headlines: the Nvidia board refusing to bring Jensen back, a wave of infrastructure outages, and strong Nvidia earnings. The AI Daily Brief helps you understand the most important news and discussions in AI."
     }
   ]
 }
