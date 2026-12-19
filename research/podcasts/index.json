@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-19T18:46:00Z",
+  "updated_at": "2026-12-19T23:27:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -26,8 +26,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-19T18:46:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-19T23:27:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -54,8 +54,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-19T18:46:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-19T23:27:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-19T18:46:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-19T23:27:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -164,8 +164,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": null,
-        "attempts": 0
+        "checked_at": "2026-12-19T23:27:00Z",
+        "attempts": 1
       },
       "excerpts": [],
       "description": ""
@@ -7005,145 +7005,6 @@
       },
       "excerpts": [],
       "description": "Anthropic’s first day of trading makes a fitting moment to look back at the biggest days in AI history. NLW counts down ten dates, from the founding of OpenAI and the launch of ChatGPT to the DeepSeek sell-off, the agentic era, and the Anthropic IPO. Honorable mentions include Stable Diffusion, the first reasoning models, Project Stargate, and Jensen Huang’s resignation. The AI Daily Brief helps you understand the most important news and discussions in AI."
-    },
-    {
-      "id": "anthropic:sof3vW4mHTs",
-      "show_id": "anthropic",
-      "show": "Anthropic",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Why we built Anthropic",
-      "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
-      "video_id": "sof3vW4mHTs",
-      "audio_url": null,
-      "published_at": "2026-11-19T20:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 881,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T22:24:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Anthropic’s co-founders on why they started the company, what they’ve learned, and the work still ahead. Told by Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, and Chris Olah."
-    },
-    {
-      "id": "nvidia:N5YwZjN4_oI",
-      "show_id": "nvidia",
-      "show": "NVIDIA",
-      "kind": "video",
-      "priority": "P1",
-      "tags": [
-        "official",
-        "compute"
-      ],
-      "title": "Europe’s AI Future With Judith Dada | Pub Conversations",
-      "url": "https://www.youtube.com/watch?v=N5YwZjN4_oI",
-      "video_id": "N5YwZjN4_oI",
-      "audio_url": null,
-      "published_at": "2026-11-19T19:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 2175,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T22:24:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "What does Europe need to get right about AI? Langdock Co-CEO Judith Dada joins NVIDIA’s Chris Alexiuk to talk about Europe’s AI future, from building computing infrastructure to bringing AI’s benefits to everyday life. They discuss her move from venture capital to Langdock, the scenario she co-wrote in Europe 2031, and why human dignity matters as AI becomes more capable. Learn more about Judith’s work at Langdock: Judith: Pub Conversations brings people together over a drink to talk about AI,"
-    },
-    {
-      "id": "latent-space:x0VSm6IjcDQ",
-      "show_id": "latent-space",
-      "show": "Latent Space",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews",
-        "engineering"
-      ],
-      "title": "How Linear Pivoted Beyond Issue Tracking — Cristina Cordova, COO",
-      "url": "https://www.youtube.com/watch?v=x0VSm6IjcDQ",
-      "video_id": "x0VSm6IjcDQ",
-      "audio_url": null,
-      "published_at": "2026-11-19T19:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 5012,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T22:24:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Over half the issues created in Linear now come from agents instead of people. I sat down with Cristina Cordova (COO at Linear) to talk about what that does to the software industry. They shipped an MCP server early, watched agents take over half the work, and then had to answer an uncomfortable question: if your product is mostly a database an agent writes to, why would humans open the app? A few things I didn't expect. Three weeks into"
-    },
-    {
-      "id": "google-deepmind:FORdPIWOH5k",
-      "show_id": "google-deepmind",
-      "show": "Google DeepMind",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Gemini and the path to AGI with Koray Kavukcuoglu",
-      "url": "https://www.youtube.com/watch?v=FORdPIWOH5k",
-      "video_id": "FORdPIWOH5k",
-      "audio_url": null,
-      "published_at": "2026-11-19T19:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 2818,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-19T22:24:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "Seven years after their last conversation at Google DeepMind’s London office, Professor Hannah Fry reunites with Koray Kavukcuoglu, SVP at Google DeepMind and Chief AI Architect at Google. Back then, DeepMind was focused on specialized breakthroughs; today, Koray is leading the charge toward general-purpose intelligence with Gemini. In this episode, they discuss why real-world products are essential to building artificial general intelligence (AGI), how Gemini’s architecture continuously evolves, and the topic on everyone's mind: recursive self-improvement (RSI). Introduction Evolution of"
-    },
-    {
-      "id": "ai-explained:KGA7B_c_S4s",
-      "show_id": "ai-explained",
-      "show": "AI Explained",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "commentary"
-      ],
-      "title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
-      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
-      "video_id": "KGA7B_c_S4s",
-      "audio_url": null,
-      "published_at": "2026-11-19T19:54:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-19T22:24:00Z",
-      "duration_s": 1842,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-20T03:41:00Z",
-        "attempts": 1
-      },
-      "excerpts": [],
-      "description": "GPT 6.2 Astra is OpenAI’s best model, so for each of the last 4 years this would have been the only headline. But now Gemini is catching up fast, with 4 Carbon and Neon, and Anthropic are IPO-ing after promising imminent RSI. And even all this isn’t quite the main story, is it? We now have data on what drives model improvement, how close AI is to automating AI, and whether, as Dario Amodei of Anthropic promised, we are witnessing"
     }
   ]
 }
