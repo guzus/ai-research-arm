@@ -1,0 +1,9 @@
+Daily AI Digest - 2026-12-19 (deterministic fallback)
+
+TOP OF EACH LANE:
+• [Expert Blogs] Search open data portals and import data into Datasette (Datasette Advent Day 18)
+• [YouTube] Introducing GPT-6.3 Astra
+
+SOURCES: 2/8 lanes had data; missing: Twitter/X, RSS / Official Announcements, Hacker News, Reddit, Bluesky, arXiv Papers
+
+Verbatim, unranked lane excerpts. Full digest on GitHub.
