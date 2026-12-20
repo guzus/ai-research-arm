@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-17T21:30:00Z",
+  "updated_at": "2026-12-20T21:33:00Z",
   "threads": [
     {
       "slug": "labs-automating-ai-research",
@@ -522,6 +522,42 @@
         }
       ],
       "archived_at": "2026-12-16T01:36:00Z"
+    },
+    {
+      "slug": "black-forest-labs-mimic-robotics",
+      "title": "Black Forest Labs buys mimic and moves into robotics",
+      "status": "resolved",
+      "importance": 2,
+      "first_seen": "2026-12-10T09:30:00Z",
+      "updated_at": "2026-12-11T23:53:00Z",
+      "now": "Black Forest Labs, maker of the FLUX image models, acquired Zurich-based mimic, a dexterous robot-hand maker, in a reported nine-figure deal. Co-founder Andreas Blattmann announced it. The 60+ mimic staff form BFL Robotics, aiming at factory assembly with deployments in 2027. Price and BMW results are not disclosed or independently verified.",
+      "changed": "No new facts since the Dec 10 announcement; the story is absorbed.",
+      "watch": "A first BFL robotics model or open-weights release, and any disclosed price.",
+      "evidence": [
+        {
+          "url": "https://x.com/andi_blatt/status/2130945614099742971",
+          "kind": "twitter",
+          "label": "@andi_blatt on X",
+          "at": "2026-12-10T09:00:00Z"
+        },
+        {
+          "url": "https://x.com/lukas_m_ziegler/status/2130943099979628725",
+          "kind": "twitter",
+          "label": "@lukas_m_ziegler on X",
+          "at": "2026-12-10T09:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-10T09:30:00Z",
+          "change": "Created: Black Forest Labs acquires mimic, launching BFL Robotics; reported nine-figure price."
+        },
+        {
+          "at": "2026-12-11T23:53:00Z",
+          "change": "Resolved to make room: BFL's mimic deal is announced and nothing new has arrived."
+        }
+      ],
+      "archived_at": "2026-12-20T21:33:00Z"
     }
   ],
   "history": [
@@ -650,6 +686,13 @@
       "at": "2026-11-14T22:17:00Z",
       "change": "20VC: Fractile founder Walter Goodwin on a $7B AI-chip Nvidia challenger; titles only, no transcript yet.",
       "archived_at": "2026-12-17T21:30:00Z"
+    },
+    {
+      "slug": "anthropic-ipo-and-ai-funding",
+      "first_seen": "2026-10-31T08:53:00Z",
+      "at": "2026-11-12T23:57:00Z",
+      "change": "20VC: private-side 1.4T vs 1T is options; per-share up 20-30%; allocator unworried about $80B, worried the next $100B layer is thin.",
+      "archived_at": "2026-12-20T21:33:00Z"
     }
   ]
 }
