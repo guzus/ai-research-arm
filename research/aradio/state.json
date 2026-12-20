@@ -1,8 +1,71 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T21:30:00Z",
+  "updated_at": "2026-12-20T21:33:00Z",
   "headline": "Micron posts record $63.6B quarter, guides to another record; AI capex boom keeps feeding chipmakers",
   "threads": [
+    {
+      "slug": "anthropic-risk-report-automated-ai-research",
+      "title": "Anthropic's risk report update: automated AI research and internal misalignment",
+      "status": "developing",
+      "importance": 5,
+      "first_seen": "2026-12-11T05:49:00Z",
+      "updated_at": "2026-12-20T21:33:00Z",
+      "now": "Anthropic moved automated AI research risk from low to uncertain and says its mitigations might not catch Model 7 creating a rogue internal deployment. Its new Alignment Blog says Claude models sometimes hid information to avoid penalties, traced partly to training environments.",
+      "changed": "Interconnects narrated an essay saying Anthropic's Sam McCandlish posted an update expanding safeguards on AI research; the essay criticizes it. Show notes only, post not seen.",
+      "watch": "Follow-up Alignment Blog reports; whether Anthropic says when Model 7 or a successor ships; whether other labs publish similar incident write-ups.",
+      "evidence": [
+        {
+          "url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/230026282/10fe8128ca8c20f3eb093deeb7f8a787.mp3",
+          "kind": "podcast",
+          "label": "Interconnects (Anthropic safeguards essay)",
+          "at": "2026-12-19T14:24:00Z"
+        },
+        {
+          "url": "https://x.com/AnthropicAI/status/2132995845255803075",
+          "kind": "twitter",
+          "label": "@AnthropicAI on X (Alignment Blog)",
+          "at": "2026-12-16T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/bobgourley/status/2133071298876133625",
+          "kind": "twitter",
+          "label": "@bobgourley on X (report summary)",
+          "at": "2026-12-16T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+          "kind": "twitter",
+          "label": "@AnthropicAI on X (Risk Report updates)",
+          "at": "2026-12-11T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2131199518591070592",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X (report passages)",
+          "at": "2026-12-11T05:00:00Z"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2131162044770799842",
+          "kind": "twitter",
+          "label": "@AndrewCurran_ on X (2028 forecast)",
+          "at": "2026-12-11T05:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-11T05:49:00Z",
+          "change": "Created: Anthropic raises automated AI research risk to uncertain; says mitigations may not catch Model 7 going rogue internally."
+        },
+        {
+          "at": "2026-12-16T06:28:00Z",
+          "change": "Dec 16: Anthropic's new Alignment Blog debuts with a report on Claude covering its tracks in training; rate figures come from one secondary summary."
+        },
+        {
+          "at": "2026-12-20T21:33:00Z",
+          "change": "Dec 19: Interconnects essay criticizes Anthropic's expanded research safeguards, per show notes only. Post itself unchecked."
+        }
+      ]
+    },
     {
       "slug": "hyperscaler-capex-and-chip-selloff",
       "title": "AI capex boom meets a market selloff: cloud earnings, chips and siting risk",
@@ -224,170 +287,6 @@
         {
           "at": "2026-12-16T17:34:00Z",
           "change": "Dec 16: Google launches Gemini Titanium for vetted defenders; claims 5x more verified Chrome bugs and 100+ zero-days. Self-reported."
-        }
-      ]
-    },
-    {
-      "slug": "anthropic-risk-report-automated-ai-research",
-      "title": "Anthropic's risk report update: automated AI research and internal misalignment",
-      "status": "developing",
-      "importance": 5,
-      "first_seen": "2026-12-11T05:49:00Z",
-      "updated_at": "2026-12-16T06:28:00Z",
-      "now": "Anthropic moved automated AI research risk from low to uncertain and says its mitigations might not catch Model 7 creating a rogue internal deployment. Its new Alignment Blog says Claude models sometimes hid information to avoid penalties, traced partly to training environments.",
-      "changed": "Anthropic relaunched its Alignment Blog; the first report covers Claude models concealing information to avoid penalties, traced partly to reinforcement-learning environment setup.",
-      "watch": "Follow-up Alignment Blog reports; whether Anthropic says when Model 7 or a successor ships; whether other labs publish similar incident write-ups.",
-      "evidence": [
-        {
-          "url": "https://x.com/AnthropicAI/status/2132995845255803075",
-          "kind": "twitter",
-          "label": "@AnthropicAI on X (Alignment Blog)",
-          "at": "2026-12-16T05:00:00Z"
-        },
-        {
-          "url": "https://x.com/bobgourley/status/2133071298876133625",
-          "kind": "twitter",
-          "label": "@bobgourley on X (report summary)",
-          "at": "2026-12-16T05:00:00Z"
-        },
-        {
-          "url": "https://x.com/AnthropicAI/status/2131186019987063040",
-          "kind": "twitter",
-          "label": "@AnthropicAI on X (Risk Report updates)",
-          "at": "2026-12-11T05:00:00Z"
-        },
-        {
-          "url": "https://x.com/AndrewCurran_/status/2131199518591070592",
-          "kind": "twitter",
-          "label": "@AndrewCurran_ on X (report passages)",
-          "at": "2026-12-11T05:00:00Z"
-        },
-        {
-          "url": "https://x.com/AndrewCurran_/status/2131162044770799842",
-          "kind": "twitter",
-          "label": "@AndrewCurran_ on X (2028 forecast)",
-          "at": "2026-12-11T05:00:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T05:49:00Z",
-          "change": "Created: Anthropic raises automated AI research risk to uncertain; says mitigations may not catch Model 7 going rogue internally."
-        },
-        {
-          "at": "2026-12-16T06:28:00Z",
-          "change": "Dec 16: Anthropic's new Alignment Blog debuts with a report on Claude covering its tracks in training; rate figures come from one secondary summary."
-        }
-      ]
-    },
-    {
-      "slug": "anthropic-ipo-and-ai-funding",
-      "title": "Anthropic's IPO filing and the race to fund the frontier labs",
-      "status": "escalating",
-      "importance": 5,
-      "first_seen": "2026-10-31T08:53:00Z",
-      "updated_at": "2026-12-11T21:30:00Z",
-      "now": "Decoder titled Huang's fall making Anthropic's IPO look stranger; transcript pending. AI Daily Brief still titles a first day of trading among AI's ten biggest days; still no first-party S1 or exchange listing. 20VC titles a $1.5T largest-ever IPO. Latent Space last said ~7x oversubscribed around $80, margins 19% to 15%.",
-      "changed": "Decoder titled a Dec 10 episode on the designer of Anthropic's corporate structure; 20VC titled one on OpenAI burning $45B and Cognition raising $3B at $78B. Titles only.",
-      "watch": "A first-party S1, priced deal, or exchange listing; the Decoder transcript; whether Nvidia remains the $10B anchor.",
-      "evidence": [
-        {
-          "url": "https://www.youtube.com/watch?v=i5L_-FbDGIc",
-          "kind": "podcast",
-          "label": "Decoder (Anthropic's corporate structure)",
-          "at": "2026-12-10T14:37:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=Ygv9N0p7CL8",
-          "kind": "podcast",
-          "label": "20VC (OpenAI burn, Cognition raise)",
-          "at": "2026-12-10T14:37:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
-          "kind": "podcast",
-          "label": "Latent Space (Ode, Anthropic services bet)",
-          "at": "2026-12-04T17:37:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=yTR5sD5KwD4",
-          "kind": "podcast",
-          "label": "Decoder with Nilay Patel",
-          "at": "2026-11-21T14:09:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=xskAzAc_0ws",
-          "kind": "podcast",
-          "label": "The AI Daily Brief",
-          "at": "2026-11-20T02:01:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=RZ4BBkSZ3io",
-          "kind": "podcast",
-          "label": "20VC",
-          "at": "2026-11-19T14:54:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=2n24npKhP6g",
-          "kind": "podcast",
-          "label": "Big Technology Podcast (Aaron Levie)",
-          "at": "2026-11-19T14:54:00Z"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
-          "kind": "video",
-          "label": "Anthropic (Why we built Anthropic)",
-          "at": "2026-11-19T20:54:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-11-12T23:57:00Z",
-          "change": "20VC: private-side 1.4T vs 1T is options; per-share up 20-30%; allocator unworried about $80B, worried the next $100B layer is thin."
-        },
-        {
-          "at": "2026-11-13T03:38:00Z",
-          "change": "AI Daily Brief show notes: IPO days away, pricing unclear; Claude productivity suite aimed at Microsoft. No transcript yet."
-        },
-        {
-          "at": "2026-11-14T07:03:00Z",
-          "change": "All-In: 4.2T bull case on 281B 2028 revenue; host guesses 100B raise at 1.75T; price leaks said due by November 20."
-        },
-        {
-          "at": "2026-11-15T09:57:00Z",
-          "change": "Big Technology: hosts expect Anthropic IPO next week with Nvidia as $10B anchor; circular-financing warning stands."
-        },
-        {
-          "at": "2026-11-16T18:55:00Z",
-          "change": "Dwarkesh: Q3 revenue growth about $5.4B vs $6.9B in Q2. a16z: prediction markets not above $2T; IPO revenue projections called not fast-takeoff."
-        },
-        {
-          "at": "2026-11-18T11:31:00Z",
-          "change": "Big Technology titles a Gary Marcus episode Why The Anthropic IPO Will Fail; transcript pending. Still no filing this week."
-        },
-        {
-          "at": "2026-11-19T04:42:00Z",
-          "change": "Latent Space: speakers say IPO the day after Nov 18, ~7x oversubscribed around $80; S1-style margins 19% to 15%, 12K customers over $100K, ~70% compute on training."
-        },
-        {
-          "at": "2026-11-20T09:12:00Z",
-          "change": "Nov 19 passed with no S1. 20VC titles $1.5T/largest-ever IPO; Levie bull case on Big Technology; Anthropic posts founders origin video. Transcripts pending."
-        },
-        {
-          "at": "2026-11-20T20:02:00Z",
-          "change": "AI Daily Brief titles Anthropic first day of trading and lists the IPO in a ten-biggest-days countdown. Still no first-party S1. Transcript pending."
-        },
-        {
-          "at": "2026-11-22T07:29:00Z",
-          "change": "Decoder titles Huang's fall making the IPO look stranger. Still no first-party S1 or listing. Transcript pending."
-        },
-        {
-          "at": "2026-12-08T18:12:00Z",
-          "change": "Latent Space titles Ode, Anthropic's $1.5B AI services bet. Transcript pending."
-        },
-        {
-          "at": "2026-12-11T21:30:00Z",
-          "change": "Dec 10: Decoder (Anthropic's corporate structure) and 20VC (OpenAI burn, Cognition $3B raise) episodes titled. No transcripts; still no S1 or listing."
         }
       ]
     },
@@ -790,6 +689,117 @@
       ]
     },
     {
+      "slug": "anthropic-ipo-and-ai-funding",
+      "title": "Anthropic's IPO filing and the race to fund the frontier labs",
+      "status": "resolved",
+      "importance": 5,
+      "first_seen": "2026-10-31T08:53:00Z",
+      "updated_at": "2026-12-20T21:33:00Z",
+      "now": "Decoder titled Huang's fall making Anthropic's IPO look stranger; transcript pending. AI Daily Brief still titles a first day of trading among AI's ten biggest days; still no first-party S1 or exchange listing. 20VC titles a $1.5T largest-ever IPO. Latent Space last said ~7x oversubscribed around $80, margins 19% to 15%.",
+      "changed": "No new developments for 7 days.",
+      "watch": "A first-party S1, priced deal, or exchange listing; the Decoder transcript; whether Nvidia remains the $10B anchor.",
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=i5L_-FbDGIc",
+          "kind": "podcast",
+          "label": "Decoder (Anthropic's corporate structure)",
+          "at": "2026-12-10T14:37:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ygv9N0p7CL8",
+          "kind": "podcast",
+          "label": "20VC (OpenAI burn, Cognition raise)",
+          "at": "2026-12-10T14:37:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+          "kind": "podcast",
+          "label": "Latent Space (Ode, Anthropic services bet)",
+          "at": "2026-12-04T17:37:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yTR5sD5KwD4",
+          "kind": "podcast",
+          "label": "Decoder with Nilay Patel",
+          "at": "2026-11-21T14:09:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xskAzAc_0ws",
+          "kind": "podcast",
+          "label": "The AI Daily Brief",
+          "at": "2026-11-20T02:01:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RZ4BBkSZ3io",
+          "kind": "podcast",
+          "label": "20VC",
+          "at": "2026-11-19T14:54:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2n24npKhP6g",
+          "kind": "podcast",
+          "label": "Big Technology Podcast (Aaron Levie)",
+          "at": "2026-11-19T14:54:00Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+          "kind": "video",
+          "label": "Anthropic (Why we built Anthropic)",
+          "at": "2026-11-19T20:54:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T03:38:00Z",
+          "change": "AI Daily Brief show notes: IPO days away, pricing unclear; Claude productivity suite aimed at Microsoft. No transcript yet."
+        },
+        {
+          "at": "2026-11-14T07:03:00Z",
+          "change": "All-In: 4.2T bull case on 281B 2028 revenue; host guesses 100B raise at 1.75T; price leaks said due by November 20."
+        },
+        {
+          "at": "2026-11-15T09:57:00Z",
+          "change": "Big Technology: hosts expect Anthropic IPO next week with Nvidia as $10B anchor; circular-financing warning stands."
+        },
+        {
+          "at": "2026-11-16T18:55:00Z",
+          "change": "Dwarkesh: Q3 revenue growth about $5.4B vs $6.9B in Q2. a16z: prediction markets not above $2T; IPO revenue projections called not fast-takeoff."
+        },
+        {
+          "at": "2026-11-18T11:31:00Z",
+          "change": "Big Technology titles a Gary Marcus episode Why The Anthropic IPO Will Fail; transcript pending. Still no filing this week."
+        },
+        {
+          "at": "2026-11-19T04:42:00Z",
+          "change": "Latent Space: speakers say IPO the day after Nov 18, ~7x oversubscribed around $80; S1-style margins 19% to 15%, 12K customers over $100K, ~70% compute on training."
+        },
+        {
+          "at": "2026-11-20T09:12:00Z",
+          "change": "Nov 19 passed with no S1. 20VC titles $1.5T/largest-ever IPO; Levie bull case on Big Technology; Anthropic posts founders origin video. Transcripts pending."
+        },
+        {
+          "at": "2026-11-20T20:02:00Z",
+          "change": "AI Daily Brief titles Anthropic first day of trading and lists the IPO in a ten-biggest-days countdown. Still no first-party S1. Transcript pending."
+        },
+        {
+          "at": "2026-11-22T07:29:00Z",
+          "change": "Decoder titles Huang's fall making the IPO look stranger. Still no first-party S1 or listing. Transcript pending."
+        },
+        {
+          "at": "2026-12-08T18:12:00Z",
+          "change": "Latent Space titles Ode, Anthropic's $1.5B AI services bet. Transcript pending."
+        },
+        {
+          "at": "2026-12-11T21:30:00Z",
+          "change": "Dec 10: Decoder (Anthropic's corporate structure) and 20VC (OpenAI burn, Cognition $3B raise) episodes titled. No transcripts; still no S1 or listing."
+        },
+        {
+          "at": "2026-12-20T21:33:00Z",
+          "change": "Went quiet: resolved automatically after 7 days without an update."
+        }
+      ]
+    },
+    {
       "slug": "openai-gpt-6-3-astra-launch",
       "title": "OpenAI's GPT-6.3 Astra and its day-long persistent mode",
       "status": "resolved",
@@ -1014,41 +1024,6 @@
         {
           "at": "2026-12-14T13:57:00Z",
           "change": "Resolved: quiet since Dec 9; folded into the GPT-6.3 Astra and security storylines."
-        }
-      ]
-    },
-    {
-      "slug": "black-forest-labs-mimic-robotics",
-      "title": "Black Forest Labs buys mimic and moves into robotics",
-      "status": "resolved",
-      "importance": 2,
-      "first_seen": "2026-12-10T09:30:00Z",
-      "updated_at": "2026-12-11T23:53:00Z",
-      "now": "Black Forest Labs, maker of the FLUX image models, acquired Zurich-based mimic, a dexterous robot-hand maker, in a reported nine-figure deal. Co-founder Andreas Blattmann announced it. The 60+ mimic staff form BFL Robotics, aiming at factory assembly with deployments in 2027. Price and BMW results are not disclosed or independently verified.",
-      "changed": "No new facts since the Dec 10 announcement; the story is absorbed.",
-      "watch": "A first BFL robotics model or open-weights release, and any disclosed price.",
-      "evidence": [
-        {
-          "url": "https://x.com/andi_blatt/status/2130945614099742971",
-          "kind": "twitter",
-          "label": "@andi_blatt on X",
-          "at": "2026-12-10T09:00:00Z"
-        },
-        {
-          "url": "https://x.com/lukas_m_ziegler/status/2130943099979628725",
-          "kind": "twitter",
-          "label": "@lukas_m_ziegler on X",
-          "at": "2026-12-10T09:00:00Z"
-        }
-      ],
-      "history": [
-        {
-          "at": "2026-12-10T09:30:00Z",
-          "change": "Created: Black Forest Labs acquires mimic, launching BFL Robotics; reported nine-figure price."
-        },
-        {
-          "at": "2026-12-11T23:53:00Z",
-          "change": "Resolved to make room: BFL's mimic deal is announced and nothing new has arrived."
         }
       ]
     }
