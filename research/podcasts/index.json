@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-20T05:38:00Z",
+  "updated_at": "2026-12-20T12:51:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -26,8 +26,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-20T05:38:00Z",
-        "attempts": 3
+        "checked_at": "2026-12-20T12:51:00Z",
+        "attempts": 4
       },
       "excerpts": [],
       "description": ""
@@ -54,8 +54,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-20T05:38:00Z",
-        "attempts": 3
+        "checked_at": "2026-12-20T12:51:00Z",
+        "attempts": 4
       },
       "excerpts": [],
       "description": ""
@@ -81,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-20T05:38:00Z",
-        "attempts": 3
+        "checked_at": "2026-12-20T12:51:00Z",
+        "attempts": 4
       },
       "excerpts": [],
       "description": ""
@@ -109,8 +109,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-20T05:38:00Z",
-        "attempts": 2
+        "checked_at": "2026-12-20T12:51:00Z",
+        "attempts": 3
       },
       "excerpts": [],
       "description": ""
@@ -6950,34 +6950,6 @@
       },
       "excerpts": [],
       "description": "Grand Theft Auto VI is finally out, the first release of the video game franchise in 13 years. The new installment from Rockstar Games is rapturous and mesmerizing — a monumental human achievement. Max Read, our guest host, is joined by the reporter Joseph Bernstein, who had early access to the video game, as well as the tech reporters Erin Griffith and Mike Isaac. They discuss the making of G.T.A.VI, how the franchise grew so big, and why we might"
-    },
-    {
-      "id": "openai:KrlfehIapEA",
-      "show_id": "openai",
-      "show": "OpenAI",
-      "kind": "video",
-      "priority": "P0",
-      "tags": [
-        "official",
-        "frontier-lab"
-      ],
-      "title": "Meet the Data Agent in ChatGPT",
-      "url": "https://www.youtube.com/watch?v=KrlfehIapEA",
-      "video_id": "KrlfehIapEA",
-      "audio_url": null,
-      "published_at": "2026-11-20T06:01:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-20T13:31:00Z",
-      "duration_s": 97,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-23T03:02:00Z",
-        "attempts": 2
-      },
-      "excerpts": [],
-      "description": "Get started with the Data plugin in ChatGPT. Take a quick tour of how to ask questions about your data, create visualizations, build dashboards, and share reports with your team. See where to find Data in the plugin marketplace, how it works with your files and connected tools, and the skills available for tasks like checking data quality, defining KPIs, and business analysis. Explore the Data plugin: Plugin availability depends on your workspace settings. Part 1 of the Data Agent"
     }
   ]
 }
