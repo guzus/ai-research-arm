@@ -40,7 +40,7 @@
     0.9,
     0.95
   ],
-  "generated_at": "2026-12-19T23:55:36Z",
+  "generated_at": "2026-12-20T09:34:19Z",
   "history": [
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.14,"0.6":0.17,"0.7":0.17,"0.8":0.18,"0.9":0.18,"0.95":null},"pareto":10,"plotted":76,"ts":"2026-08-06T17:50:12Z"},
     {"benchmark":"GPQA diamond","best_score":0.946,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.13,"0.6":0.13,"0.7":0.13,"0.8":0.13,"0.9":0.18,"0.95":null},"pareto":9,"plotted":85,"ts":"2026-08-08T09:57:44Z"},
@@ -448,7 +448,8 @@
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T09:26:02Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T15:04:58Z"},
     {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T19:10:10Z"},
-    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T23:55:36Z"}
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":11,"plotted":114,"ts":"2026-12-19T23:55:36Z"},
+    {"benchmark":"GPQA diamond","best_score":0.9684343434343434,"cheapest_plotted":0.03,"frontier_price_at":{"0.5":0.099,"0.6":0.099,"0.7":0.099,"0.8":0.099,"0.9":0.18,"0.95":4.125},"pareto":10,"plotted":114,"ts":"2026-12-20T09:34:19Z"}
   ],
   "history_fields": [
     "benchmark",
@@ -749,8 +750,8 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.4,
-          "pareto": false,
+          "output_usd_per_mtok": 0.294,
+          "pareto": true,
           "score": 0.46,
           "stderr": 0.05009082659620331,
           "vendor": "deepseek"
@@ -1606,8 +1607,8 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.4,
-          "pareto": false,
+          "output_usd_per_mtok": 0.294,
+          "pareto": true,
           "score": 0.712280701754386,
           "stderr": 0.02686277751301251,
           "vendor": "deepseek"
@@ -2256,7 +2257,7 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.4,
+          "output_usd_per_mtok": 0.294,
           "pareto": true,
           "score": 0.49,
           "stderr": 0.05024183937956914,
@@ -3041,8 +3042,8 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.4,
-          "pareto": false,
+          "output_usd_per_mtok": 0.294,
+          "pareto": true,
           "score": 0.9944444444444445,
           "stderr": 0.003883473863441843,
           "vendor": "deepseek"
@@ -3392,7 +3393,7 @@
         {
           "key": "kimik2.5",
           "name": "Kimi K2.5",
-          "output_usd_per_mtok": 2.5,
+          "output_usd_per_mtok": 3.0,
           "pareto": false,
           "score": 0.922,
           "stderr": 0.039,
@@ -3770,7 +3771,7 @@
         {
           "key": "gemma327b",
           "name": "Gemma 3 27B",
-          "output_usd_per_mtok": 0.16,
+          "output_usd_per_mtok": 0.45,
           "pareto": false,
           "score": 0.225,
           "stderr": 0.052794388667238824,
@@ -4285,7 +4286,7 @@
         {
           "key": "deepseekv4.1flash1017",
           "name": "DeepSeek V4.1 Flash 1017",
-          "output_usd_per_mtok": 0.4,
+          "output_usd_per_mtok": 0.294,
           "pareto": true,
           "score": 0.425,
           "stderr": 0.01564032031704017,
@@ -4384,7 +4385,7 @@
         {
           "key": "kimik2.5",
           "name": "Kimi K2.5",
-          "output_usd_per_mtok": 2.5,
+          "output_usd_per_mtok": 3.0,
           "pareto": false,
           "score": 0.343,
           "stderr": 0.015019206922357007,
@@ -4626,9 +4627,9 @@
         }
       ]
     },
-    "as_of": "2026-12-19T23:55:36Z",
+    "as_of": "2026-12-20T09:34:19Z",
     "counts": {
-      "pareto": 11,
+      "pareto": 10,
       "plotted": 114,
       "priced": 335,
       "scored": 220,
@@ -5187,14 +5188,14 @@
         "vendor": "openai"
       },
       {
-        "blended_usd_per_mtok": 0.175,
+        "blended_usd_per_mtok": 0.147,
         "context_length": 1048576,
         "epoch_model": "DeepSeek V4.1 Flash 1017",
-        "input_usd_per_mtok": 0.1,
+        "input_usd_per_mtok": 0.098,
         "key": "deepseekv4.1flash1017",
         "name": "DeepSeek V4.1 Flash 1017",
         "openrouter_id": "deepseek/deepseek-v4.1-flash-1017",
-        "output_usd_per_mtok": 0.4,
+        "output_usd_per_mtok": 0.294,
         "pareto": true,
         "price_variant": null,
         "runs": 1,
@@ -5290,7 +5291,7 @@
         "name": "Muse Ember 1.1",
         "openrouter_id": "meta/muse-ember-1.1",
         "output_usd_per_mtok": 0.35,
-        "pareto": true,
+        "pareto": false,
         "price_variant": null,
         "runs": 1,
         "score": 0.922979797979798,
@@ -5909,14 +5910,14 @@
         "vendor": "openai"
       },
       {
-        "blended_usd_per_mtok": 1.0,
+        "blended_usd_per_mtok": 1.2,
         "context_length": 262144,
         "epoch_model": "Kimi K2.5",
-        "input_usd_per_mtok": 0.5,
+        "input_usd_per_mtok": 0.6,
         "key": "kimik2.5",
         "name": "Kimi K2.5",
         "openrouter_id": "moonshotai/kimi-k2.5",
-        "output_usd_per_mtok": 2.5,
+        "output_usd_per_mtok": 3.0,
         "pareto": false,
         "price_variant": null,
         "runs": 1,
@@ -6669,14 +6670,14 @@
         "vendor": "qwen"
       },
       {
-        "blended_usd_per_mtok": 0.1,
+        "blended_usd_per_mtok": 0.1725,
         "context_length": 131072,
         "epoch_model": "Gemma 3 27B",
         "input_usd_per_mtok": 0.08,
         "key": "gemma327b",
         "name": "Gemma 3 27B",
         "openrouter_id": "google/gemma-3-27b-it",
-        "output_usd_per_mtok": 0.16,
+        "output_usd_per_mtok": 0.45,
         "pareto": false,
         "price_variant": null,
         "runs": 1,
@@ -7042,13 +7043,6 @@
         "vendor": "tencent"
       },
       {
-        "input_usd_per_mtok": 0.075,
-        "key": "minimaxm3.1flash",
-        "name": "MiniMax M3.1 Flash",
-        "output_usd_per_mtok": 0.3,
-        "vendor": "minimax"
-      },
-      {
         "input_usd_per_mtok": 0.1,
         "key": "voxtralsmall24b2507",
         "name": "Voxtral Small 24B 2507",
@@ -7264,6 +7258,13 @@
         "name": "Ripple 65B Preview",
         "output_usd_per_mtok": 0.6,
         "vendor": "ricursiveai"
+      },
+      {
+        "input_usd_per_mtok": 0.15,
+        "key": "minimaxm3.1flash",
+        "name": "MiniMax M3.1 Flash",
+        "output_usd_per_mtok": 0.6,
+        "vendor": "minimax"
       },
       {
         "input_usd_per_mtok": 0.034,
