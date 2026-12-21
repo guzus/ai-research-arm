@@ -1,0 +1,12 @@
+arXiv Papers - 2026-12-21
+
+TOP 5 PAPERS:
+• Batched Transformers - multi-lane models forecast 4.5B loss from a 2.4%-compute slice
+• SOLO - on-policy RL for agents from offline trajectories, no environments
+• Decentralized Agent Swarms - organization beats communication richness
+• Misalignment in AI Agent Teams - theory of cascading misalignment
+• PrimePCB - agents hit 17% on PCB design, often falsely claim success
+
+CATEGORIES: LM/NLP 12, Vision/Multimodal 11, Agents 11, Safety 9, Other 11
+
+Full report on GitHub.
