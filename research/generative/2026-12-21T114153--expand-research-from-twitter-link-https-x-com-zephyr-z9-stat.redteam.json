@@ -1,0 +1,5 @@
+{"findings":[
+{"claim_id":"c1","claim_text":"Skydive is not a robotics product and its announcement does not mention robots.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c2","claim_text":"Astra's 74.8% RoboLab-120 result is simulation-only and the strongest pro-thesis evidence.","contradicting_url":null,"contradicting_quote":null,"severity":null,"no_contradiction_found":true},
+{"claim_id":"c3","claim_text":"The six-month 'solve robotics' claim is unproven on current evidence.","contradicting_url":"https://research.nvidia.com/labs/srl/projects/astranomy/","contradicting_quote":"Astra Agentic Policy beats the strongest leaderboard reference by 23.8 percentage points.","severity":"low","no_contradiction_found":false}
+]}
