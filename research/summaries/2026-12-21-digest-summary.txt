@@ -1,0 +1,14 @@
+Daily AI Digest - 2026-12-21
+
+TOP STORIES:
+• US Senate passes 3 chip export bills; House vote possible Monday
+• Lenders tighten terms on OpenAI chip-backed debt (5y -> 3y)
+• OpenAI claims unverified Birch and Swinnerton-Dyer proof
+
+KEY NUMBERS:
+• OpenAI: $600B infra plan to 2030, ~$45B projected 2026 loss, $20B round still open
+• HN: 1,809 pts on Opus 5.5 "bio" refusals
+
+TRENDING: Opus 5.5 safety classifiers blocking legitimate biology ML work
+
+Full digest on GitHub.
