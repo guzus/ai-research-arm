@@ -23,7 +23,7 @@ Each page is one of three types — entity, concept, or theme. See
 - [[claude-haiku-5-5]] — Anthropic's 2026-10-07 small Claude 5.5 model; $0.10/$0.50 to 100K tokens then $0.50/$2.50, first Haiku with effort controls.
 - [[claude-opus-4-8]] — Anthropic's 2026-05-29 frontier flagship; now also the safeguard-reroute target for Fable 5.
 - [[claude-opus-5]] — Anthropic's 2026-07-25 frontier flagship, superseded as the Opus line's current SKU by Claude Opus 5.5 (2026-09-23); pitched as near-Fable-5 performance at half the price.
-- [[claude-opus-5-5]] — Anthropic's 2026-09-23 frontier flagship at $4/$20 per MTok; Opus 5.5 fast mode is generally available at $8/$40, up to 2.5× faster.
+- [[claude-opus-5-5]] — Anthropic's 2026-09-23 frontier flagship at $4/$20 per MTok; Opus 5.5 fast mode is generally available at $8/$40, and its bio safeguards drew a 1,809-point Hacker News complaint on 2026-12-21.
 - [[claude-science]] — Anthropic's agentic research workbench; Anthropic disclosed a July purchase of Mithril Medicine and Claude-assisted programs with six life-sciences partners, citing a preclinical mouse study.
 - [[claude-sonnet-5]] — Anthropic's 2026-06-30 mid-tier model, superseded as the Sonnet SKU by Claude Sonnet 5.5 (2026-09-28); $2/$10 intro pricing was made permanent on 2026-08-10.
 - [[claude-sonnet-5-5]] — Anthropic's 2026-09-28 mid-tier Claude 5.5 model at unchanged $2/$10; vendor Terminal-Bench 4.0 70.6% vs Sonnet 5's 10.3%, with the 30% cheaper claim a per-task assertion, not a price cut.
@@ -168,9 +168,10 @@ Each page is one of three types — entity, concept, or theme. See
 - [[black-october-ai-platform-breaches]] — Wiz counts nine AI platforms breached in October 2026 (Northflank, Fireworks AI, Railway, Warp, OpenCode, Lightning AI among them), with stolen AI keys resold and two keys alone running up more than $100K of Bedrock calls.
 - [[california-ai-regulation]] — Sacramento as the operative US AI regulator; Anthropic's draft federal frontier-AI bill would preempt some California laws.
 - [[china-ai-regulation]] — Beijing regulating AI on two axes — domestic companion-agent rules and a draft export-control regime covering open-weight systems above 10^26 FLOPs or 2T parameters.
+- [[chip-export-legislation]] — The US Senate passed the CHIP Security, AI Overwatch and MATCH Acts after the Nvidia diversion scandal; the House could vote as soon as Monday, and the outcome is uncertain.
 - [[eu-ai-regulation]] — Europe regulating AI by binding statute; two German courts now treat Google's AI Overviews as Google's own content, after a Munich appeal ended in a settlement.
 - [[federal-ai-policy]] — House Homeland Security and the Select Committee on the CCP asked to extend DHS's DeepSeek exclusion to all PRC open-weight models; the 12 recommendations are investigative, not a statute.
-- [[frontier-lab-financing]] — TechCrunch reports Anthropic's stock slipped below its IPO price; the amended S-1 still shows $16.96B Q3 revenue, a $567M operating loss, and $895B of compute commitments.
+- [[frontier-lab-financing]] — Lenders reportedly want OpenAI's chip-backed loans cut from five years to as little as three, while Anthropic's amended S-1 shows $16.96B Q3 revenue, a $567M operating loss, and $895B of compute commitments.
 - [[google-ftc-kids-search-settlement]] — Google pays $1B to settle an FTC complaint (filed 2026-12-16) that it added AI to Search for children without parental opt-out; schools and parents get a Search version without AI Overviews or AI Mode.
 - [[open-weights]] — House panels asked to keep PRC models and DeepSeek/Qwen/Kimi/MiniMax derivatives out of federal systems; investigative, not a statute.
 - [[state-ag-frontier-ai-suit]] — Rhode Island, Kentucky, New Hampshire and New Mexico (2026-12-16) seek a preliminary injunction against the frontier labs over "high-risk AI", asking for third-party assessors and 10% of compute on safety, not damages.

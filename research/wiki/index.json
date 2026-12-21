@@ -258,6 +258,7 @@
         "broadcom",
         "california-ai-regulation",
         "chai-discovery",
+        "chip-export-legislation",
         "claude-sonnet-5",
         "cognition-ai",
         "coreweave",
@@ -1398,6 +1399,37 @@
       ]
     },
     {
+      "slug": "chip-export-legislation",
+      "title": "Chip Export Legislation (CHIP Security, AI Overwatch, MATCH Acts)",
+      "type": "theme",
+      "tags": [
+        "policy",
+        "export-controls",
+        "congress",
+        "chips",
+        "china"
+      ],
+      "summary": "The US Senate passed the CHIP Security, AI Overwatch and MATCH Acts after the Nvidia diversion scandal; the House could vote as soon as Monday, and the outcome is uncertain.",
+      "description": "The US Senate passed the CHIP Security, AI Overwatch and MATCH Acts after the Nvidia diversion scandal; the House could vote as soon as Monday, and the outcome is uncertain.",
+      "created_at": "2026-12-21",
+      "updated_at": "2026-12-21",
+      "timestamp": "2026-12-21T00:00:00Z",
+      "file": "themes/chip-export-legislation.md",
+      "aliases": [
+        "CHIP Security Act",
+        "AI Overwatch Act",
+        "MATCH Act",
+        "Senate chip export bills",
+        "chip export crackdown"
+      ],
+      "outbound": [
+        "ai-capex",
+        "federal-ai-policy",
+        "nvidia"
+      ],
+      "inbound": []
+    },
+    {
       "slug": "claude-fable-5",
       "title": "Claude Fable 5 / Mythos 5",
       "type": "entity",
@@ -1657,11 +1689,11 @@
         "frontier-model",
         "pricing"
       ],
-      "summary": "Anthropic's 2026-09-23 frontier flagship at $4/$20 per MTok; Opus 5.5 fast mode is generally available at $8/$40, up to 2.5× faster.",
-      "description": "Anthropic's 2026-09-23 frontier flagship at $4/$20 per MTok; Opus 5.5 fast mode is generally available at $8/$40, up to 2.5× faster.",
+      "summary": "Anthropic's 2026-09-23 frontier flagship at $4/$20 per MTok; Opus 5.5 fast mode is generally available at $8/$40, and its bio safeguards drew a 1,809-point Hacker News complaint on 2026-12-21.",
+      "description": "Anthropic's 2026-09-23 frontier flagship at $4/$20 per MTok; Opus 5.5 fast mode is generally available at $8/$40, and its bio safeguards drew a 1,809-point Hacker News complaint on 2026-12-21.",
       "created_at": "2026-09-23",
-      "updated_at": "2026-10-29",
-      "timestamp": "2026-10-29T00:00:00Z",
+      "updated_at": "2026-12-21",
+      "timestamp": "2026-12-21T00:00:00Z",
       "file": "entities/claude-opus-5-5.md",
       "aliases": [
         "Claude Opus 5.5",
@@ -2842,6 +2874,7 @@
         "california-ai-regulation",
         "character-ai",
         "china-ai-regulation",
+        "chip-export-legislation",
         "claude-fable-5",
         "claude-science",
         "claude-sonnet-5",
@@ -3032,11 +3065,11 @@
         "valuation",
         "frontier-lab"
       ],
-      "summary": "TechCrunch reports Anthropic's stock slipped below its IPO price; the amended S-1 still shows $16.96B Q3 revenue, a $567M operating loss, and $895B of compute commitments.",
-      "description": "TechCrunch reports Anthropic's stock slipped below its IPO price; the amended S-1 still shows $16.96B Q3 revenue, a $567M operating loss, and $895B of compute commitments.",
+      "summary": "Lenders reportedly want OpenAI's chip-backed loans cut from five years to as little as three, while Anthropic's amended S-1 shows $16.96B Q3 revenue, a $567M operating loss, and $895B of compute commitments.",
+      "description": "Lenders reportedly want OpenAI's chip-backed loans cut from five years to as little as three, while Anthropic's amended S-1 shows $16.96B Q3 revenue, a $567M operating loss, and $895B of compute commitments.",
       "created_at": "2026-11-01",
-      "updated_at": "2026-11-25",
-      "timestamp": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-12-21",
+      "timestamp": "2026-12-21T00:00:00Z",
       "file": "themes/frontier-lab-financing.md",
       "aliases": [
         "OpenAI mega-round",
@@ -3045,7 +3078,9 @@
         "Anthropic chip-financing deal",
         "lab capital raises",
         "Anthropic S-1/A",
-        "Anthropic amended S-1"
+        "Anthropic amended S-1",
+        "OpenAI chip-backed debt",
+        "OpenAI chip-lease loans"
       ],
       "outbound": [
         "ai-capex",
@@ -6044,6 +6079,7 @@
         "apple",
         "astra",
         "broadcom",
+        "chip-export-legislation",
         "crusoe",
         "decart",
         "deepseek-v4-flash",
@@ -8318,6 +8354,7 @@
     "ai force": "federal-ai-policy",
     "ai infrastructure buildout": "ai-capex",
     "ai mode": "meta",
+    "ai overwatch act": "chip-export-legislation",
     "ai supply-chain security": "agentic-ai-security",
     "ai training-data lawsuits": "ai-copyright-litigation",
     "ai-capex": "ai-capex",
@@ -8419,6 +8456,9 @@
     "china ai regulation": "china-ai-regulation",
     "china-ai-regulation": "china-ai-regulation",
     "chinese ai regulation": "china-ai-regulation",
+    "chip export crackdown": "chip-export-legislation",
+    "chip security act": "chip-export-legislation",
+    "chip-export-legislation": "chip-export-legislation",
     "chris olah": "anthropic",
     "cj desai": "meta",
     "claude code dynamic workflows": "dynamic-workflows",
@@ -8815,6 +8855,7 @@
     "marvell": "marvell",
     "marvell technology inc.": "marvell",
     "marvell-lumentum": "marvell",
+    "match act": "chip-export-legislation",
     "math 2.0": "verification-bottleneck",
     "matrix multiplication exponent": "matrix-multiplication-exponent",
     "matrix-multiplication-exponent": "matrix-multiplication-exponent",
@@ -8969,6 +9010,8 @@
     "openai": "openai",
     "openai $20b round": "frontier-lab-financing",
     "openai astra": "astra",
+    "openai chip-backed debt": "frontier-lab-financing",
+    "openai chip-lease loans": "frontier-lab-financing",
     "openai dots": "openai",
     "openai inc.": "openai",
     "openai mega-round": "frontier-lab-financing",
@@ -9083,6 +9126,7 @@
     "seedance-2-5": "seedance-2-5",
     "self-rewriting": "weight-space-programming",
     "semianalysis gdpx": "gdpx",
+    "senate chip export bills": "chip-export-legislation",
     "shazeer": "noam-shazeer",
     "shieldstral": "mistral-shieldstral",
     "sif": "federal-ai-policy",

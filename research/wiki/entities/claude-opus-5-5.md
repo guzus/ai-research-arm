@@ -4,10 +4,11 @@ title: Claude Opus 5.5
 type: entity
 aliases: ["Claude Opus 5.5", "Opus 5.5", "claude-opus-5-5", "claude-opus-5.5"]
 tags: [model-release, anthropic, claude, frontier-model, pricing]
-description: Anthropic's 2026-09-23 frontier flagship at $4/$20 per MTok; Opus 5.5 fast mode is generally available at $8/$40, up to 2.5× faster.
+description: Anthropic's 2026-09-23 frontier flagship at $4/$20 per MTok; Opus 5.5 fast mode is generally available at $8/$40, and its bio safeguards drew a 1,809-point Hacker News complaint on 2026-12-21.
 created_at: 2026-09-23
-timestamp: 2026-10-29T00:00:00Z
+timestamp: 2026-12-21T00:00:00Z
 sources:
+  - {title: "ARA daily digest 2026-12-21", path: research/digest/2026-12-21-digest.md}
   - {title: "ARA daily digest 2026-10-29", path: research/digest/2026-10-29-digest.md}
   - {title: "ARA daily digest 2026-10-24", path: research/digest/2026-10-24-digest.md}
   - {title: "ARA daily digest 2026-10-16", path: research/digest/2026-10-16-digest.md}
@@ -187,3 +188,17 @@ generally available. See
 [[google]] (Artificial
 Analysis, Google DeepMind;
 ARA daily digest 2026-10-29).
+
+## Bio safeguards flag legitimate science (2026-12-21)
+
+- **The top Hacker News thread of the cycle (1,809 points / 541
+  comments)** reports Opus 5.5 flagging legitimate blood-cell ML work
+  as "[bio]". A postdoc working on healthy-donor blood-cell data says
+  sessions get flagged by safety classifiers, while Fable 5.2 (see
+  [[claude-fable-5]]) still handles the same work. The thread is
+  about over-broad safeguards hurting legitimate science; it is a
+  single user report plus community reaction, not an Anthropic
+  statement.
+- The digest ties it to Nathan Lambert's 2026-12-19 Interconnects
+  critique of Anthropic's open-science guardrails. See [[anthropic]]
+  (Hacker News; ARA daily digest 2026-12-21).
