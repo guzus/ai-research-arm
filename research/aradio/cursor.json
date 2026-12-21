@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T21:33:00Z",
-  "last_editor_run_at": "2026-12-20T21:33:00Z",
+  "updated_at": "2026-12-21T15:05:00Z",
+  "last_editor_run_at": "2026-12-21T15:05:00Z",
   "last_bulletin_at": "2026-12-17T21:30:00Z",
   "keys": {
     "earn:0000723125-26-000042": "2026-12-17T21:30:00Z",
@@ -112,6 +112,7 @@
     "ep:latent-space:lOqm7UGEbwo:meta": "2026-12-08T22:38:00Z",
     "ep:latent-space:w-qJVSKI0zk:meta": "2026-12-08T18:12:00Z",
     "ep:latent-space:wyM8cSv85hk:meta": "2026-12-08T18:12:00Z",
+    "ep:lex-fridman:Ghu6Od2nCuA:meta": "2026-12-21T15:05:00Z",
     "ep:microsoft-research:DA2vKlt0TP0:meta": "2026-12-08T22:38:00Z",
     "ep:mlst:phJuX__-a5Q:meta": "2026-12-08T18:12:00Z",
     "ep:no-priors:K-7ml6dpVJo:meta": "2026-12-14T08:18:00Z",
@@ -151,6 +152,7 @@
     "ep:openai:KaJxrRVUeDE:meta": "2026-12-08T18:12:00Z",
     "ep:openai:M3dDhUOHmF4:meta": "2026-12-16T21:56:00Z",
     "ep:openai:NXDwvNO4_HI:meta": "2026-12-08T22:38:00Z",
+    "ep:openai:OA4coY6IbQ4:meta": "2026-12-21T15:05:00Z",
     "ep:openai:PTuBIC_1tmc:meta": "2026-12-16T01:36:00Z",
     "ep:openai:QPYTYjiotXQ:meta": "2026-12-20T21:33:00Z",
     "ep:openai:RF7Tv4AF4tU:meta": "2026-12-08T22:38:00Z",
