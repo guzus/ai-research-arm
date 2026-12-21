@@ -1,5 +1,5 @@
 {
-  "article_count": 143,
+  "article_count": 144,
   "articles": [
     {
       "claim_count": 18,
@@ -1359,6 +1359,16 @@
         "twitter-seed"
       ],
       "title": "Elad Gil's '10X in 2027' essay, audited: what the primary sources back, and what they don't"
+    },
+    {
+      "claim_count": 11,
+      "created_at": "2026-12-21T11:41:53Z",
+      "slug": "expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "stem": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "tags": [
+        "twitter-seed"
+      ],
+      "title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't"
     }
   ],
   "by_host": {
@@ -1570,7 +1580,8 @@
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c9",
       "2026-10-18T211006--anthropic-public-benefit-fund-what-5-of-shares-valuation-lin#c14",
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c2",
-      "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c3"
+      "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c3",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c9"
     ],
     "alearesearch.substack.com": [
       "2026-09-25T145149--expand-research-from-twitter-link-https-x-com-ethena-status#c13"
@@ -1936,6 +1947,9 @@
     ],
     "apolloresearch.ai": [
       "2026-07-25T150015--claude-opus-5-launch-the-non-monotonic-effort-scaling-anomal#c19"
+    ],
+    "app.dealroom.co": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c11"
     ],
     "app.hedgeye.com": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c14"
@@ -2405,7 +2419,9 @@
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c23",
       "2026-12-16T173246--gemini-titanium-google-s-gated-cyber-model-its-self-reported#c4",
       "2026-12-21T080927--expand-research-from-twitter-link-https-x-com-eladgil-status#c17",
-      "2026-12-21T080927--expand-research-from-twitter-link-https-x-com-eladgil-status#c18"
+      "2026-12-21T080927--expand-research-from-twitter-link-https-x-com-eladgil-status#c18",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c6",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c7"
     ],
     "assets-us-01.kc-usercontent.com": [
       "2026-09-07T134142--anthropic-s-1-5b-copyright-settlement-how-500-000-titles-at#c1",
@@ -4395,7 +4411,8 @@
       "2026-08-18T172511--expand-research-from-twitter-link-https-x-com-haydenzadams-s#c7",
       "2026-08-20T152813--unitree-star-market-ipo-debut#c8",
       "2026-08-21T140936--expand-research-from-twitter-link-https-x-com-layerggofficia#c10",
-      "2026-10-30T055440--expand-research-from-twitter-link-https-x-com-odysseas-eth-s#c11"
+      "2026-10-30T055440--expand-research-from-twitter-link-https-x-com-odysseas-eth-s#c11",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c4"
     ],
     "finance.eastmoney.com": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c14",
@@ -4590,7 +4607,8 @@
       "2026-10-30T055440--expand-research-from-twitter-link-https-x-com-odysseas-eth-s#c10",
       "2026-10-30T161254--expand-research-from-twitter-link-https-x-com-khushjammu-sta#c7",
       "2026-11-19T042844--expand-research-from-twitter-link-https-x-com-anzep13-status#c18",
-      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c8"
+      "2026-12-11T010650--expand-research-from-twitter-link-https-x-com-60minutes-stat#c8",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c10"
     ],
     "fortunebusinessinsights.com": [
       "2026-07-30T162031--gpt-5-6-sol-rewriting-its-own-production-gpu-kernels-what-op-2#c26"
@@ -5142,7 +5160,9 @@
     "humanoidsdaily.com": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c4",
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c6",
-      "2026-08-20T152813--unitree-star-market-ipo-debut#c16"
+      "2026-08-20T152813--unitree-star-market-ipo-debut#c16",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c3",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c4"
     ],
     "hyperliquid.gitbook.io": [
       "2026-10-27T132807--expand-research-from-twitter-link-https-x-com-ust-mean-statu#c14",
@@ -5558,7 +5578,8 @@
       "2026-08-04T171206--comfyui-company#c5",
       "2026-09-22T181309--xiaomi-s-mimo-v2-6-pro-scored-46-on-the-aa-intelligence-inde#c20",
       "2026-10-07T062236--openai-s-722-manuscript-math-release-auditing-the-sub-n-log#c19",
-      "2026-10-29T232159--expand-research-from-twitter-link-https-x-com-sui414-status#c12"
+      "2026-10-29T232159--expand-research-from-twitter-link-https-x-com-sui414-status#c12",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c2"
     ],
     "latepost.com": [
       "2026-07-17T145553--moonshot-ai-the-company-behind-kimi-k3#c34"
@@ -6355,7 +6376,10 @@
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c3",
       "2026-12-17T133500--four-state-ags-sue-nine-ai-labs-seeking-court-monitors-and-a#c6",
       "2026-12-21T080927--expand-research-from-twitter-link-https-x-com-eladgil-status#c11",
-      "2026-12-21T080927--expand-research-from-twitter-link-https-x-com-eladgil-status#c12"
+      "2026-12-21T080927--expand-research-from-twitter-link-https-x-com-eladgil-status#c12",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c1",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c2",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c3"
     ],
     "opencompute.org": [
       "2026-05-27T035557--800-vdc-architecture#c9"
@@ -6952,6 +6976,9 @@
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c38",
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c4",
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c45"
+    ],
+    "research.nvidia.com": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c5"
     ],
     "researchgate.net": [
       "2026-08-18T184417--expand-research-from-twitter-link-https-x-com-gakonst-status#c27"
@@ -7939,6 +7966,9 @@
     ],
     "theenergymag.com": [
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c13"
+    ],
+    "thefinancialengineer.substack.com": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c8"
     ],
     "theglobeandmail.com": [
       "2026-07-28T152656--nvidia-s-5b-cash-bet-on-ilya-sutskever-s-safe-superintellige#c7"
@@ -8936,6 +8966,9 @@
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c2",
       "2026-10-21T121156--openai-s-gpt-6-astra-and-6-1-sol-agents-disabling-misalignme#c3"
     ],
+    "https://aiweekly.co/alerts/physical-intelligence-releases-1-robot-foundation-model-holds-tasks-10x-longer": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c9"
+    ],
     "https://aiweekly.co/alerts/the-information-typesafe-in-talks-to-raise-1b-at-10b-valuation-days-after-40m": [
       "2026-10-02T010505--decision-models-commoditize-in-a-week-perplexity-pplx-decide#c9"
     ],
@@ -9249,6 +9282,9 @@
     ],
     "https://apimaster.ai/blog/gemini-4-hydrogen-vs-sonnet-5-5-vs-gpt-6-1-terra": [
       "2026-11-19T165913--expand-research-from-twitter-link-https-x-com-banteg-status#c5"
+    ],
+    "https://app.dealroom.co/news/note/tutor-intelligence-raises-75m-series-b-from-a16z-for-robot-workforce": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c11"
     ],
     "https://app.hedgeye.com/insights/185196-goldman-s-high-beta-momentum-basket-on-track-for-worst-monthly-perform?type=macro": [
       "2026-07-31T051841--situational-awareness-lp-collapse#c14"
@@ -10087,6 +10123,12 @@
     ],
     "https://arxiv.org/abs/2610.22319": [
       "2026-10-16T165851--gemini-4-argon-beats-minecraft-in-27h-what-four-agents-a-min#c1"
+    ],
+    "https://arxiv.org/abs/2610.28259": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c7"
+    ],
+    "https://arxiv.org/abs/2610.34527": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c6"
     ],
     "https://arxiv.org/abs/2611.01656": [
       "2026-11-30T114332--expand-research-from-twitter-link-https-x-com-0xpsyche1-stat#c8"
@@ -12127,6 +12169,9 @@
     "https://finance.biggo.com/news/0FZvz54B5GWQxSUZ6mk3": [
       "2026-08-12T093431--glassem-slips-to-2028-samsung-electro-mechanics-glass-core-s#c24"
     ],
+    "https://finance.biggo.com/news/140dd48a-065f-4f38-ab38-9033f9293e7c": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c4"
+    ],
     "https://finance.biggo.com/news/4040e4bf-0936-4930-8231-7617ba9b7e90": [
       "2026-10-30T055440--expand-research-from-twitter-link-https-x-com-odysseas-eth-s#c11"
     ],
@@ -12452,6 +12497,9 @@
     "https://fortune.com/2026/09/29/anthropic-leaked-ipo-prospectus-losses-growth-ai-end-humanity": [
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c15",
       "2026-10-15T115250--anthropic-s-16-8b-q3-to-ipo-investors-what-adjusted-profitab#c8"
+    ],
+    "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c10"
     ],
     "https://fortune.com/crypto/2024/04/19/ethena-labs-stablecoin-synthetic-dollar-tether-circle": [
       "2026-09-25T145149--expand-research-from-twitter-link-https-x-com-ethena-status#c23"
@@ -13485,6 +13533,9 @@
     "https://latency.glassnode.com/hyperliquid/fill-latency": [
       "2026-10-27T132807--expand-research-from-twitter-link-https-x-com-ust-mean-statu#c7"
     ],
+    "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c2"
+    ],
     "https://law.justia.com/cases/california/court-of-appeal/2020/h044395.html": [
       "2026-08-04T102207--apple-v-openai-the-post-departure-emails-openai-filed-and-wh#c24"
     ],
@@ -14197,6 +14248,9 @@
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c32",
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c6"
     ],
+    "https://openai.com/index/introducing-gpt-6-1-terra": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c3"
+    ],
     "https://openai.com/index/introducing-gpt-6-cyber": [
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c15",
       "2026-12-16T061831--gpt-6-cyber-vs-a-live-nginx-http-2-bug-does-adaptive-runtime#c25"
@@ -14210,6 +14264,10 @@
       "2026-08-25T215952--openai-s-jalape-o-asic-beats-vera-rubin-on-throughput-per-mw#jal-2",
       "2026-08-25T215952--openai-s-jalape-o-asic-beats-vera-rubin-on-throughput-per-mw#jal-5",
       "2026-08-25T215952--openai-s-jalape-o-asic-beats-vera-rubin-on-throughput-per-mw#jal-6"
+    ],
+    "https://openai.com/index/meet-skydive": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c1",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c2"
     ],
     "https://openai.com/index/moderna": [
       "2026-05-25T053654--ai-adoption-in-bio-industry#c11"
@@ -14975,6 +15033,9 @@
     ],
     "https://research.meta.ai/static/muse-glimmer-methodology": [
       "2026-08-10T180630--meta-s-muse-glimmer-a-30b-apache-2-0-model-winning-12-of-24#c20"
+    ],
+    "https://research.nvidia.com/labs/srl/projects/astranomy": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c5"
     ],
     "https://research/2026-06-05-ai-news.md": [
       "2026-06-13T065002--us-export-controls-reach-a-frontier-model-anthropic-s-forced#c19"
@@ -15872,6 +15933,9 @@
     ],
     "https://theenergymag.com/news/2026-08-11/coreweave-ai-2-6-billion-wider-spread": [
       "2026-08-11T204817--nvidia-s-500b-ai-factory-financing-mou-and-the-25-project-ba#c13"
+    ],
+    "https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c8"
     ],
     "https://thehackernews.com/2024/03/over-100-malicious-aiml-models-found-on.html": [
       "2026-07-22T094105--openai-models-breached-hugging-face-s-production-database-du#c10"
@@ -18307,6 +18371,10 @@
     "https://www.humanoidsdaily.com/news/inside-unitree-s-prospectus-revenue-climbs-and-profits-dip-as-star-market-ipo-hearing-approaches": [
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c4",
       "2026-06-10T102113--unitree-humanoid-dominance-thesis-audit#c6"
+    ],
+    "https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa": [
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c3",
+      "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c4"
     ],
     "https://www.humanoidsdaily.com/news/robostrategy-hits-nasdaq-new-bot-ticker-offers-retail-path-to-figure-and-apptronik": [
       "2026-08-20T152813--unitree-star-market-ipo-debut#c16"
@@ -21032,7 +21100,7 @@
       "2026-11-24T042243--expand-research-from-twitter-link-https-x-com-tensorfish-sta#c16"
     ]
   },
-  "claim_count": 3850,
+  "claim_count": 3861,
   "claims": [
     {
       "article": "2026-05-25T053654--ai-adoption-in-bio-industry",
@@ -112077,9 +112145,271 @@
         "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026"
       ],
       "type": "metric"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-12-21",
+      "claim": "Skydive launched 14 Dec 2026 in ChatGPT for macOS; OpenAI's page does not mention robots",
+      "confidence": "high",
+      "hosts": [
+        "openai.com"
+      ],
+      "id": "c1",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c1",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/meet-skydive"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-11-13",
+      "claim": "OpenAI disbanded its stand-alone robotics team (Fortune 13 Nov 2026)",
+      "confidence": "medium",
+      "hosts": [
+        "fortune.com"
+      ],
+      "id": "c10",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c10",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-11-02",
+      "claim": "Tutor Intelligence raised a $75M Series B led by a16z on 2 Nov 2026",
+      "confidence": "medium",
+      "hosts": [
+        "app.dealroom.co"
+      ],
+      "id": "c11",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c11",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://app.dealroom.co/news/note/tutor-intelligence-raises-75m-series-b-from-a16z-for-robot-workforce"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-12-18",
+      "claim": "Skydive is 17x (Default) and 26x (Fastest) faster in response time than same-model prior computer use; OSWorld 2.1 task time 11 to 2 minutes",
+      "confidence": "medium",
+      "hosts": [
+        "latent.space",
+        "openai.com"
+      ],
+      "id": "c2",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c2",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/meet-skydive",
+        "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-12-17",
+      "claim": "Skydive is powered by GPT-6.1 Terra (priced $1/$5 per Mtok), not GPT-6.3 Astra",
+      "confidence": "high",
+      "hosts": [
+        "humanoidsdaily.com",
+        "openai.com"
+      ],
+      "id": "c3",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c3",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-1-terra",
+        "https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa"
+      ],
+      "type": "technical"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-12-17",
+      "claim": "Tutor Intelligence placed a block in a box in about 66 seconds on the first attempt, model viewing roughly 5 times per second",
+      "confidence": "medium",
+      "hosts": [
+        "finance.biggo.com",
+        "humanoidsdaily.com"
+      ],
+      "id": "c4",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c4",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary",
+        "secondary"
+      ],
+      "source_urls": [
+        "https://finance.biggo.com/news/140dd48a-065f-4f38-ab38-9033f9293e7c",
+        "https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa"
+      ],
+      "type": "event"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-10-14",
+      "claim": "Nvidia Astranomy: Astra Agentic Policy 74.8% on RoboLab-120 vs 51.0% best reference; sim only; 18.56 s per direct call; $36.40 per agentic episode",
+      "confidence": "high",
+      "hosts": [
+        "research.nvidia.com"
+      ],
+      "id": "c5",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c5",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "primary"
+      ],
+      "source_urls": [
+        "https://research.nvidia.com/labs/srl/projects/astranomy"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-11-03",
+      "claim": "LLM4Robot-Bench: Astra real 80.0/47.6/0.0% and sim 66.7/47.6/0.0% across L1-L3",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c6",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c6",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2610.34527"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-10-20",
+      "claim": "Direct-control study: RoboDojo 26.92%, RoboTwin 2.0 76.0%, LIBERO-GeoMotion zero-shot 11.1%",
+      "confidence": "medium",
+      "hosts": [
+        "arxiv.org"
+      ],
+      "id": "c7",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c7",
+      "reusable": true,
+      "reuse_block": null,
+      "risk": "stable",
+      "source_tiers": [
+        "academic"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2610.28259"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-12-17",
+      "claim": "Skydive analysis: $2/min, $120/hour; $9 vs $0.15 for 96 office answers",
+      "confidence": "low",
+      "hosts": [
+        "thefinancialengineer.substack.com"
+      ],
+      "id": "c8",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c8",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "opinion"
+      ],
+      "source_urls": [
+        "https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket"
+      ],
+      "type": "metric"
+    },
+    {
+      "article": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+      "article_created_at": "2026-12-21T11:41:53Z",
+      "article_title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+      "as_of": "2026-12-16",
+      "claim": "Physical Intelligence pi1 task horizon 6m53s vs 39s for pi0.7",
+      "confidence": "low",
+      "hosts": [
+        "aiweekly.co"
+      ],
+      "id": "c9",
+      "key": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat#c9",
+      "reusable": false,
+      "reuse_block": "single-source",
+      "risk": "single-source",
+      "source_tiers": [
+        "secondary"
+      ],
+      "source_urls": [
+        "https://aiweekly.co/alerts/physical-intelligence-releases-1-robot-foundation-model-holds-tasks-10x-longer"
+      ],
+      "type": "metric"
     }
   ],
   "generated_from": "research/generative/*.claims.json",
-  "reusable_count": 1817,
+  "reusable_count": 1824,
   "schema_version": 1
 }

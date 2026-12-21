@@ -1,0 +1,16 @@
+{"claims":[
+{"id":"v1","text":"Skydive is a mode of the ChatGPT desktop app for macOS, launched 14 December 2026.","verdict":"supported","citation":"https://openai.com/index/meet-skydive/"},
+{"id":"v2","text":"response time is 17x faster on the Default tier and 26x faster on the Fastest tier.","verdict":"supported","citation":"https://openai.com/index/meet-skydive/"},
+{"id":"v3","text":"On OSWorld 2.1 a task takes about two minutes against eleven minutes before, at similar accuracy.","verdict":"supported","citation":"https://openai.com/index/meet-skydive/"},
+{"id":"v4","text":"Astra 6.3 is a separate flagship released on 11 December.","verdict":"weak","citation":"https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa"},
+{"id":"v5","text":"the Astra Agentic Policy reached 74.8% success against 51.0% for the strongest leaderboard reference, a margin of 23.8 points.","verdict":"supported","citation":"https://research.nvidia.com/labs/srl/projects/astranomy/"},
+{"id":"v6","text":"the direct policy averaged 18.56 seconds per call, and the agentic policy 13.37 seconds, against 713.76 ms for Cosmos3-Nano-Policy and 46.96 ms for π0.5.","verdict":"supported","citation":"https://research.nvidia.com/labs/srl/projects/astranomy/"},
+{"id":"v7","text":"Astra scores 80.0% real and 66.7% simulated at the first level, 47.6% in both at force regulation, and 0.0% at the coordinated-contact level","verdict":"supported","citation":"https://arxiv.org/abs/2610.34527"},
+{"id":"v8","text":"RoboDojo 26.92%, RoboTwin 2.0 76.0% and only 11.1% on its new geometry-constrained LIBERO-GeoMotion zero-shot","verdict":"supported","citation":"https://arxiv.org/abs/2610.28259"},
+{"id":"v9","text":"One independent analysis prices Skydive at 50 credits per minute with one credit at $0.04, or $2 a minute and $120 an hour","verdict":"weak","citation":"https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket"},
+{"id":"v10","text":"the Latent Space recap reports a reaction test beating the human median of 273 ms, secondhand from a named engineer's post.","verdict":"weak","citation":"https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"},
+{"id":"v11","text":"Its claim is a task horizon of 6 minutes 53 seconds before progress falls below 50%, against 39 seconds for π0.7 eight months earlier","verdict":"weak","citation":"https://aiweekly.co/alerts/physical-intelligence-releases-1-robot-foundation-model-holds-tasks-10x-longer"},
+{"id":"v12","text":"Fortune reported on 13 November that OpenAI disbanded its stand-alone robotics team","verdict":"supported","citation":"https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/"},
+{"id":"v13","text":"closed a $75M Series B on 2 November.","verdict":"supported","citation":"https://app.dealroom.co/news/note/tutor-intelligence-raises-75m-series-b-from-a16z-for-robot-workforce"},
+{"id":"v14","text":"Jay Li of Proception took it for $1, with until 31 December 2027","verdict":"supported","citation":"https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/"}
+]}

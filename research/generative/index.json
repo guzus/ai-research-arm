@@ -4248,5 +4248,19 @@
         "source_sha256": "ade6bfecc54def6b1b26829e7514e35b21ed423a0e8e04e1fc0e1373d14faac0"
       }
     }
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-zephyr-z9-stat",
+    "file": "2026-12-21T114153--expand-research-from-twitter-link-https-x-com-zephyr-z9-stat.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "“OpenAI will solve robotics within 6 months”: what the Skydive robot demos prove, and what the primary sources say they don't",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-21T11:41:53Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/zephyr_z9/status/2132832040425066738\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]
