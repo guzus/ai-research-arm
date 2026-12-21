@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "month": "2026-12",
-  "updated_at": "2026-12-20T21:33:00Z",
+  "updated_at": "2026-12-21T15:05:00Z",
   "threads": [
     {
       "slug": "labs-automating-ai-research",
@@ -558,6 +558,36 @@
         }
       ],
       "archived_at": "2026-12-20T21:33:00Z"
+    },
+    {
+      "slug": "openai-astra-industry-case-studies",
+      "title": "OpenAI's Astra agent in industry case studies: Mazda and Microsoft .NET",
+      "status": "resolved",
+      "importance": 2,
+      "first_seen": "2026-12-09T21:17:00Z",
+      "updated_at": "2026-12-14T13:57:00Z",
+      "now": "OpenAI published research with Mazda in which Astra in Codex designed and simulated car parts inside engineers' existing tools. It says a drag predictor had under one percent error on a separate dataset and screened over 1,200 designs in four hours. All results are simulation, from OpenAI's own thread.",
+      "changed": "No new case-study material since Dec 9; the Mazda and .NET stories are absorbed into the Astra launch and cyber threads.",
+      "watch": "A Mazda statement on whether any Astra-designed part reaches a production vehicle.",
+      "evidence": [
+        {
+          "url": "https://x.com/OpenAI/status/2130698932653363576",
+          "kind": "twitter",
+          "label": "@OpenAI on X (Mazda)",
+          "at": "2026-12-09T20:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-09T21:17:00Z",
+          "change": "Created: OpenAI-Mazda Astra design research, second vendor case study this week."
+        },
+        {
+          "at": "2026-12-14T13:57:00Z",
+          "change": "Resolved: quiet since Dec 9; folded into the GPT-6.3 Astra and security storylines."
+        }
+      ],
+      "archived_at": "2026-12-21T15:05:00Z"
     }
   ],
   "history": [
