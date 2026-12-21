@@ -1,9 +1,64 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-20T23:49:00Z",
+  "updated_at": "2026-12-21T06:14:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "lex-fridman:Ghu6Od2nCuA",
+      "show_id": "lex-fridman",
+      "show": "Lex Fridman Podcast",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews"
+      ],
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "video_id": "Ghu6Od2nCuA",
+      "audio_url": null,
+      "published_at": "2026-12-20T21:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-21T06:14:00Z",
+      "duration_s": 9229,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-21T06:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:OA4coY6IbQ4",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "Introducing Skydive",
+      "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+      "video_id": "OA4coY6IbQ4",
+      "audio_url": null,
+      "published_at": "2026-12-20T19:44:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-21T06:14:00Z",
+      "duration_s": 173,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-21T06:14:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "openai:rULRmRt6UT0",
       "show_id": "openai",
@@ -26,8 +81,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-20T23:49:00Z",
-        "attempts": 5
+        "checked_at": "2026-12-21T06:14:00Z",
+        "attempts": 6
       },
       "excerpts": [],
       "description": ""
@@ -54,8 +109,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-20T23:49:00Z",
-        "attempts": 5
+        "checked_at": "2026-12-21T06:14:00Z",
+        "attempts": 6
       },
       "excerpts": [],
       "description": ""
