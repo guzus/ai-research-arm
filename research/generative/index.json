@@ -4216,5 +4216,19 @@
     "source": "workflow_dispatch",
     "prompt": "Four state AGs sue nine AI labs seeking court monitors and a pre-release gate: legal theory, standing, preemption and odds",
     "tags": []
+  },
+  {
+    "slug": "expand-research-from-twitter-link-https-x-com-eladgil-status",
+    "file": "2026-12-21T080927--expand-research-from-twitter-link-https-x-com-eladgil-status.html",
+    "kind": "fragment",
+    "language": "en",
+    "title": "Elad Gil's '10X in 2027' essay, audited: what the primary sources back, and what they don't",
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-21T08:09:27Z",
+    "source": "workflow_dispatch-twitter-url",
+    "prompt": "Seed Twitter/X URL: https://x.com/eladgil/status/2133665154470683001\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
+    "tags": [
+      "twitter-seed"
+    ]
   }
 ]

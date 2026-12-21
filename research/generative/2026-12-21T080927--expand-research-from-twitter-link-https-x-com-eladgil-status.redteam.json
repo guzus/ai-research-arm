@@ -1,0 +1,7 @@
+{
+  "findings": [
+    {"claim_id": "c1", "claim_text": "Its 20 November 2026 update reports a pooled doubling time of about 3.6 months (95% CI 2.08 to 4.94), and places GPT-6 Astra at roughly 40 hours and Opus 5.5 at roughly 39 hours.", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true},
+    {"claim_id": "c2", "claim_text": "Epoch's analysis finds that since January 2026 the most capable open-weight models lagged closed models by about four months on average.", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true},
+    {"claim_id": "c3", "claim_text": "Cognition's own announcement says it crossed $1B in annualized run-rate on 25 September 2026, about 20 months after its January 2024 launch.", "contradicting_url": null, "contradicting_quote": null, "severity": null, "no_contradiction_found": true}
+  ]
+}
