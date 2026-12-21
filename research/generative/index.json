@@ -4229,6 +4229,24 @@
     "prompt": "Seed Twitter/X URL: https://x.com/eladgil/status/2133665154470683001\n\nStart by reading this tweet and its thread/conversation with the authenticated bird CLI. Treat the tweet as a seed primary source for what the author said, not as proof that every claim is true. Infer the underlying research question, identify the named entities and claims, then expand into a full generative-research article using primary sources outside X/Twitter.",
     "tags": [
       "twitter-seed"
-    ]
+    ],
+    "translations": {
+      "ko": {
+        "file": "2026-12-21T081531--expand-research-from-twitter-link-https-x-com-eladgil-status.ko.html",
+        "kind": "fragment",
+        "language": "ko",
+        "title": "엘라드 길의 ‘10X in 2027’ 에세이 검증: 1차 자료가 뒷받침하는 것과 그렇지 않은 것",
+        "model": "claude-sonnet-5-5",
+        "created_at": "2026-12-21T08:15:31Z",
+        "source": "workflow_dispatch-ko-backfill",
+        "prompt": "Korean translation backfill for expand-research-from-twitter-link-https-x-com-eladgil-status",
+        "tags": [
+          "twitter-seed"
+        ],
+        "translated_at": "2026-12-21T08:15:31Z",
+        "source_file": "research/generative/2026-12-21T080927--expand-research-from-twitter-link-https-x-com-eladgil-status.ara.md",
+        "source_sha256": "ade6bfecc54def6b1b26829e7514e35b21ed423a0e8e04e1fc0e1373d14faac0"
+      }
+    }
   }
 ]
