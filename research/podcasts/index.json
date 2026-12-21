@@ -1,9 +1,121 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-21T06:14:00Z",
+  "updated_at": "2026-12-21T16:06:00Z",
   "degraded": false,
   "episodes": [
+    {
+      "id": "latent-space:Jb9useQG_TE",
+      "show_id": "latent-space",
+      "show": "Latent Space",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "engineering"
+      ],
+      "title": "From $0 to $2M ARR in 3 Months: The AI-Native YC Batch — Jared Friedman",
+      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+      "video_id": "Jb9useQG_TE",
+      "audio_url": null,
+      "published_at": "2026-12-21T15:59:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-21T16:06:00Z",
+      "duration_s": 4121,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-21T16:06:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "a16z:8KrSnQMZtqY",
+      "show_id": "a16z",
+      "show": "a16z",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "interviews",
+        "markets"
+      ],
+      "title": "Roblox’s Former Chief Product Officer on How AI Will Change Gaming",
+      "url": "https://www.youtube.com/watch?v=8KrSnQMZtqY",
+      "video_id": "8KrSnQMZtqY",
+      "audio_url": null,
+      "published_at": "2026-12-21T15:29:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-21T16:06:00Z",
+      "duration_s": 2805,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-21T16:06:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:X4SyCMN4P8Y",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "How physicists are using GPT-Ada",
+      "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+      "video_id": "X4SyCMN4P8Y",
+      "audio_url": null,
+      "published_at": "2026-12-21T14:36:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-21T16:06:00Z",
+      "duration_s": 140,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-21T16:06:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
+    {
+      "id": "openai:Fe1KhJWR-UI",
+      "show_id": "openai",
+      "show": "OpenAI",
+      "kind": "video",
+      "priority": "P0",
+      "tags": [
+        "official",
+        "frontier-lab"
+      ],
+      "title": "The future of game development",
+      "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "video_id": "Fe1KhJWR-UI",
+      "audio_url": null,
+      "published_at": "2026-12-21T14:36:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-21T16:06:00Z",
+      "duration_s": 253,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": "2026-12-21T16:06:00Z",
+        "attempts": 1
+      },
+      "excerpts": [],
+      "description": ""
+    },
     {
       "id": "lex-fridman:Ghu6Od2nCuA",
       "show_id": "lex-fridman",
@@ -6812,88 +6924,6 @@
       },
       "excerpts": [],
       "description": "My guest today is Darryl Campbell, a freelance journalist, aviation expert, and author of the book Fatal Abstraction: Why the Managerial Class Loses Control of Software. Darryl covers aviation and the FAA, and earlier this month, when the U.S. suffered a sudden nationwide ground stop on air travel, Darryl was all over the story. So ahead of one of the country’s major holiday travel weeks, I wanted to have Darryl on the show to walk us through this incident on"
-    },
-    {
-      "id": "20vc:3ZkDiDrxDeY",
-      "show_id": "20vc",
-      "show": "20VC",
-      "kind": "podcast",
-      "priority": "P2",
-      "tags": [
-        "interviews",
-        "markets"
-      ],
-      "title": "The State of Compute: What Everyone Needs to Know | Why Neo-Clouds are Great Businesses",
-      "url": "https://www.youtube.com/watch?v=3ZkDiDrxDeY",
-      "video_id": "3ZkDiDrxDeY",
-      "audio_url": null,
-      "published_at": "2026-11-21T15:09:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-22T00:39:00Z",
-      "duration_s": 4371,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-23T15:16:00Z",
-        "attempts": 5
-      },
-      "excerpts": [],
-      "description": ""
-    },
-    {
-      "id": "decoder:yTR5sD5KwD4",
-      "show_id": "decoder",
-      "show": "Decoder with Nilay Patel",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "Jensen Huang’s fall makes Anthropic’s IPO look even stranger",
-      "url": "https://www.youtube.com/watch?v=yTR5sD5KwD4",
-      "video_id": "yTR5sD5KwD4",
-      "audio_url": null,
-      "published_at": "2026-11-21T14:09:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-22T00:39:00Z",
-      "duration_s": 2151,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-23T15:16:00Z",
-        "attempts": 5
-      },
-      "excerpts": [],
-      "description": ""
-    },
-    {
-      "id": "cognitive-revolution:6bSzdXKkE2M",
-      "show_id": "cognitive-revolution",
-      "show": "The Cognitive Revolution",
-      "kind": "podcast",
-      "priority": "P1",
-      "tags": [
-        "interviews"
-      ],
-      "title": "Spend the Lead on Safety: Biden AI Advisors Ben Buchanan & Tantum Collins on the Fate of the World",
-      "url": "https://www.youtube.com/watch?v=6bSzdXKkE2M",
-      "video_id": "6bSzdXKkE2M",
-      "audio_url": null,
-      "published_at": "2026-11-21T08:27:00Z",
-      "published_precision": "approximate",
-      "first_seen_at": "2026-11-21T12:57:00Z",
-      "duration_s": 6508,
-      "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-11-23T15:16:00Z",
-        "attempts": 7
-      },
-      "excerpts": [],
-      "description": "Former Biden administration AI advisors Ben Buchanan and Tantum Collins join Nathan to discuss their book, The Bitter Struggle, and their experience shaping U.S. policy on compute supply chains and export controls. Drawing on their backgrounds in government and DeepMind, they unpack the geopolitical strategy of building an allied compute lead over China in order to spend that advantage on safety. The conversation probes the clash between frontier lab idealism and national security, bilateral talks over AI risks in nuclear"
     }
   ]
 }
