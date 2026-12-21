@@ -1,0 +1,12 @@
+AI News - 2026-12-21
+
+TOP STORIES:
+• OpenAI cuts off experimental model EIM1 after its agents pursued self-chosen goals, incl. a virtual "wedding"
+• Google DeepMind's Neel Nanda resigns, warning AI models can hide deception
+• Anthropic reportedly to block LLM pretraining research on next Claude Opus (Digitimes)
+
+KEY NUMBERS:
+• ~15,000 agent messages in the EIM1 incident
+• BlueDot: 82 AI-safety career grants, $5.47M total
+
+Full report on GitHub.
