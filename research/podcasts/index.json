@@ -1,7 +1,7 @@
 {
   "lane": "podcasts",
   "schema": 1,
-  "updated_at": "2026-12-21T16:06:00Z",
+  "updated_at": "2026-12-21T23:19:00Z",
   "degraded": false,
   "episodes": [
     {
@@ -26,8 +26,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-21T16:06:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-21T23:19:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -54,8 +54,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-21T16:06:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-21T23:19:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -82,8 +82,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-21T16:06:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-21T23:19:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -107,13 +107,24 @@
       "first_seen_at": "2026-12-21T16:06:00Z",
       "duration_s": 253,
       "transcript": {
-        "available": false,
-        "source": null,
-        "words": 0,
-        "checked_at": "2026-12-21T16:06:00Z",
-        "attempts": 1
+        "available": true,
+        "source": "youtube_captions",
+        "words": 815,
+        "checked_at": "2026-12-21T23:19:00Z",
+        "attempts": 2
       },
-      "excerpts": [],
+      "excerpts": [
+        {
+          "text": "We partnered with our friends at Native Foreign and Amersia, who have created the Critterz film but haven't started exploring building a game yet. Do you guys know how Critterz began? I mean, we had DALL·E 2, and so I started creating these characters. People could dub Critterz an AI film or an AI short.",
+          "at_s": 15,
+          "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI&t=15s"
+        },
+        {
+          "text": "Yeah, I remember back in 2023, we were just trying to teach the model to click a button and then worrying whether it could do it successfully. Now it's this really, really high-polish 3D object, animated and come to life, just given a lot of test-time compute.",
+          "at_s": 216,
+          "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI&t=216s"
+        }
+      ],
       "description": ""
     },
     {
@@ -137,8 +148,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-21T06:14:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-21T23:19:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -165,8 +176,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-21T06:14:00Z",
-        "attempts": 1
+        "checked_at": "2026-12-21T23:19:00Z",
+        "attempts": 2
       },
       "excerpts": [],
       "description": ""
@@ -193,8 +204,8 @@
         "available": false,
         "source": null,
         "words": 0,
-        "checked_at": "2026-12-21T06:14:00Z",
-        "attempts": 6
+        "checked_at": "2026-12-21T23:19:00Z",
+        "attempts": 7
       },
       "excerpts": [],
       "description": ""
@@ -557,6 +568,33 @@
       },
       "excerpts": [],
       "description": ""
+    },
+    {
+      "id": "hard-fork:uBNdA_R--KA",
+      "show_id": "hard-fork",
+      "show": "Hard Fork",
+      "kind": "podcast",
+      "priority": "P1",
+      "tags": [
+        "news-show"
+      ],
+      "title": "Howard Lutnick's Testimony: Our Most Surprising Takeaways | Hard Fork",
+      "url": "https://www.youtube.com/watch?v=uBNdA_R--KA",
+      "video_id": "uBNdA_R--KA",
+      "audio_url": null,
+      "published_at": "2026-12-18T11:19:00Z",
+      "published_precision": "approximate",
+      "first_seen_at": "2026-12-21T23:19:00Z",
+      "duration_s": 3795,
+      "transcript": {
+        "available": false,
+        "source": null,
+        "words": 0,
+        "checked_at": null,
+        "attempts": 0
+      },
+      "excerpts": [],
+      "description": "Was 2026 in tech really as crazy as it seemed? On the final \"Hard Fork\" of the year, we’re first joined by The Times’s Jonathan Swan to break down Commerce Secretary Howard Lutnick’s appearance in front of the Senate Banking Committee and what it means for investigations into Nvidia. Then, it’s time for our 2026 Year in Review: What were the biggest surprises in an endlessly surprising year? What is the state of the world and how has it changed"
     },
     {
       "id": "openai:c0lNaI0BaUM",
