@@ -1,0 +1,10 @@
+AI News - 2026-12-22
+
+TOP STORIES:
+• OpenAI launches "Voyager" program giving select orgs access to advanced internal models; GPT-Ada first
+• OpenAI unveils GPT-6.2 Cyber via Daybreak Red program for approved security researchers
+
+KEY NUMBERS:
+• GPT-6.2 Cyber ran code via known Chrome flaws 82.7% of the time (vs 63.5% Gemini Titanium, 36.5% Claude Mythos 5.2), per OpenAI tests
+
+Full report on GitHub.
